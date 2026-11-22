@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "90%",
+  "start": 0.03,
+  "end": 0.858
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.858,
+  "end": 1.036
+ },
+ {
+  "id": "w2",
+  "text": "units",
+  "start": 1.036,
+  "end": 1.509
+ },
+ {
+  "id": "w3",
+  "text": "have",
+  "start": 1.509,
+  "end": 1.746
+ },
+ {
+  "id": "w4",
+  "text": "an",
+  "start": 1.746,
+  "end": 1.923
+ },
+ {
+  "id": "w5",
+  "text": "unblocked",
+  "start": 1.923,
+  "end": 2.456
+ },
+ {
+  "id": "w6",
+  "text": "view",
+  "start": 2.456,
+  "end": 2.752
+ },
+ {
+  "id": "w7",
+  "text": "of",
+  "start": 2.752,
+  "end": 2.929
+ },
+ {
+  "id": "w8",
+  "text": "KL",
+  "start": 2.929,
+  "end": 3.343
+ },
+ {
+  "id": "w9",
+  "text": "city",
+  "start": 3.343,
+  "end": 3.639
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 3.639,
+  "end": 3.876
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.876,
+  "end": 4.053
+ },
+ {
+  "id": "w12",
+  "text": "TNB",
+  "start": 4.053,
+  "end": 4.704
+ },
+ {
+  "id": "w13",
+  "text": "tower.",
+  "start": 4.704,
+  "end": 5.0
+ }
+]

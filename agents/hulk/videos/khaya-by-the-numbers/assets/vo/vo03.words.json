@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Getting",
+  "start": 0.03,
+  "end": 0.36
+ },
+ {
+  "id": "w1",
+  "text": "around",
+  "start": 0.36,
+  "end": 0.745
+ },
+ {
+  "id": "w2",
+  "text": "inside:",
+  "start": 0.745,
+  "end": 1.13
+ },
+ {
+  "id": "w3",
+  "text": "10",
+  "start": 1.49,
+  "end": 1.702
+ },
+ {
+  "id": "w4",
+  "text": "lifts",
+  "start": 1.702,
+  "end": 2.02
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 2.02,
+  "end": 2.179
+ },
+ {
+  "id": "w6",
+  "text": "total",
+  "start": 2.179,
+  "end": 2.551
+ },
+ {
+  "id": "w7",
+  "text": "serve",
+  "start": 2.551,
+  "end": 2.816
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.816,
+  "end": 2.975
+ },
+ {
+  "id": "w9",
+  "text": "tower.",
+  "start": 2.975,
+  "end": 3.24
+ }
+]

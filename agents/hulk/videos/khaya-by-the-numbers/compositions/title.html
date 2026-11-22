@@ -1,0 +1,180 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+.ground { position: absolute; inset: 0; background: #142E2B; }
+.hw { display: inline-block; }
+
+    .sheet-wrap { position: absolute; left: 120px; top: 470px; width: 840px; height: 710px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B; box-shadow: 0 24px 48px rgba(0,0,0,.35); }
+    .hdr { position: absolute; left: 0; right: 0; top: 16px; text-align: center; font: 600 28px Outfit; letter-spacing: .14em; }
+    .rule { position: absolute; left: 40px; right: 40px; height: 0; border-top: 3px dotted #B9B2A3; }
+    .tower { position: absolute; left: 30px; top: 84px; width: 300px; height: 520px; }
+    .lay { position: absolute; inset: 0; }
+    .lay svg { position: absolute; inset: 0; overflow: visible; }
+    .band { position: absolute; left: 82px; top: 34.8px; width: 136px; height: 368.9px; background: #F87947; opacity: .9; transform-origin: 50% 100%; }
+    .core { position: absolute; left: 132px; top: 20px; width: 36px; height: 450px; background: #142E2B; transform-origin: 50% 100%; }
+    .coren { position: absolute; left: 132px; width: 36px; top: 220px; opacity: 0; text-align: center; font: 600 28px Outfit; color: #F3F0E7; }
+    .shop { position: absolute; top: 454px; width: 12px; height: 14px; background: #142E2B; }
+    .lv { position: absolute; left: 228px; font: 600 28px Outfit; color: #B5531C; }
+    .acres { position: absolute; left: 0; width: 300px; top: 484px; text-align: center; font: 600 28px Outfit; color: #B5531C; }
+    .row { position: absolute; left: 360px; width: 440px; height: 72px; }
+    .rl { font: 500 28px/1 Outfit; letter-spacing: .12em; color: #5B6B66; }
+    .rv { position: relative; margin-top: 2px; font: 600 38px/1.1 Outfit; color: #142E2B; white-space: nowrap; width: fit-content; }
+    #v6 { font-size: 33px; }
+    .hl { position: absolute; left: -6px; right: -6px; top: 6px; bottom: 0; background: #FFD84D; opacity: .55; mix-blend-mode: multiply; transform: scaleX(0); }
+    .lrt-l { position: absolute; left: 360px; top: 572px; font: 500 28px Outfit; letter-spacing: .12em; color: #5B6B66; white-space: nowrap; }
+    .lrt-line { position: absolute; left: 392px; top: 629px; width: 376px; height: 6px; background: #142E2B; transform-origin: 0% 50%; }
+    .dot { position: absolute; top: 620px; width: 24px; height: 24px; border-radius: 12px; background: #F87947; border: 4px solid #142E2B; }
+    .stn { position: absolute; top: 654px; font: 600 28px Outfit; color: #142E2B; white-space: nowrap; }
+    .stamp { position: absolute; left: 34px; top: 640px; padding: 4px 12px; border: 5px solid #B5531C; border-radius: 8px; color: #B5531C;
+              font: 600 28px Outfit; letter-spacing: .06em; white-space: nowrap; transform: rotate(-8deg); opacity: 0; }
+    .tick { position: absolute; width: 56px; height: 56px; border-radius: 28px; background: #F87947; color: #142E2B;
+             font: 600 36px/56px Outfit; text-align: center; opacity: 0; }
+    .note-wrap { position: absolute; left: 624px; top: 256px; width: 340px; height: 214px; }
+    .note { position: absolute; inset: 0; background: #FFAA78; transform: rotate(4deg); padding: 14px 20px;
+            box-shadow: 0 10px 18px rgba(0,0,0,.25); font: 600 40px/1.08 Caveat; color: #142E2B; }
+    .note .ln { display: block; position: relative; width: fit-content; white-space: nowrap; }
+    .note .sul { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #9A3418; border-radius: 2px; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper"><div class="sheet">
+      <div class="hdr" id="hdr">THE BUILDING · BY THE NUMBERS</div>
+      <div class="rule" style="top:58px"></div>
+      <div class="tower" id="tower">
+        <div class="lay" id="land"><svg viewBox="0 0 300 520"><rect x="4" y="471" width="292" height="9" fill="#E5DED0"/>
+          <line id="landl" x1="4" x2="296" y1="470" y2="470" stroke="#142E2B" stroke-width="4" pathLength="1" stroke-dasharray="1 1"/></svg></div>
+        <div class="band" id="band"></div>
+        <div class="lay" id="floors"><svg viewBox="0 0 300 520"><g stroke="#142E2B" stroke-opacity=".28" stroke-width="1.5"><line x1="80" x2="220" y1="462.6" y2="462.6"/><line x1="80" x2="220" y1="455.2" y2="455.2"/><line x1="80" x2="220" y1="447.9" y2="447.9"/><line x1="80" x2="220" y1="440.5" y2="440.5"/><line x1="80" x2="220" y1="433.1" y2="433.1"/><line x1="80" x2="220" y1="425.7" y2="425.7"/><line x1="80" x2="220" y1="418.4" y2="418.4"/><line x1="80" x2="220" y1="411.0" y2="411.0"/><line x1="80" x2="220" y1="403.6" y2="403.6"/><line x1="80" x2="220" y1="396.2" y2="396.2"/><line x1="80" x2="220" y1="388.9" y2="388.9"/><line x1="80" x2="220" y1="381.5" y2="381.5"/><line x1="80" x2="220" y1="374.1" y2="374.1"/><line x1="80" x2="220" y1="366.7" y2="366.7"/><line x1="80" x2="220" y1="359.3" y2="359.3"/><line x1="80" x2="220" y1="352.0" y2="352.0"/><line x1="80" x2="220" y1="344.6" y2="344.6"/><line x1="80" x2="220" y1="337.2" y2="337.2"/><line x1="80" x2="220" y1="329.8" y2="329.8"/><line x1="80" x2="220" y1="322.5" y2="322.5"/><line x1="80" x2="220" y1="315.1" y2="315.1"/><line x1="80" x2="220" y1="307.7" y2="307.7"/><line x1="80" x2="220" y1="300.3" y2="300.3"/><line x1="80" x2="220" y1="293.0" y2="293.0"/><line x1="80" x2="220" y1="285.6" y2="285.6"/><line x1="80" x2="220" y1="278.2" y2="278.2"/><line x1="80" x2="220" y1="270.8" y2="270.8"/><line x1="80" x2="220" y1="263.4" y2="263.4"/><line x1="80" x2="220" y1="256.1" y2="256.1"/><line x1="80" x2="220" y1="248.7" y2="248.7"/><line x1="80" x2="220" y1="241.3" y2="241.3"/><line x1="80" x2="220" y1="233.9" y2="233.9"/><line x1="80" x2="220" y1="226.6" y2="226.6"/><line x1="80" x2="220" y1="219.2" y2="219.2"/><line x1="80" x2="220" y1="211.8" y2="211.8"/><line x1="80" x2="220" y1="204.4" y2="204.4"/><line x1="80" x2="220" y1="197.0" y2="197.0"/><line x1="80" x2="220" y1="189.7" y2="189.7"/><line x1="80" x2="220" y1="182.3" y2="182.3"/><line x1="80" x2="220" y1="174.9" y2="174.9"/><line x1="80" x2="220" y1="167.5" y2="167.5"/><line x1="80" x2="220" y1="160.2" y2="160.2"/><line x1="80" x2="220" y1="152.8" y2="152.8"/><line x1="80" x2="220" y1="145.4" y2="145.4"/><line x1="80" x2="220" y1="138.0" y2="138.0"/><line x1="80" x2="220" y1="130.7" y2="130.7"/><line x1="80" x2="220" y1="123.3" y2="123.3"/><line x1="80" x2="220" y1="115.9" y2="115.9"/><line x1="80" x2="220" y1="108.5" y2="108.5"/><line x1="80" x2="220" y1="101.1" y2="101.1"/><line x1="80" x2="220" y1="93.8" y2="93.8"/><line x1="80" x2="220" y1="86.4" y2="86.4"/><line x1="80" x2="220" y1="79.0" y2="79.0"/><line x1="80" x2="220" y1="71.6" y2="71.6"/><line x1="80" x2="220" y1="64.3" y2="64.3"/><line x1="80" x2="220" y1="56.9" y2="56.9"/><line x1="80" x2="220" y1="49.5" y2="49.5"/><line x1="80" x2="220" y1="42.1" y2="42.1"/><line x1="80" x2="220" y1="34.8" y2="34.8"/><line x1="80" x2="220" y1="27.4" y2="27.4"/></g></svg></div>
+        <div class="core" id="core"></div><div class="coren" id="coren">10</div>
+        <div class="lay" id="shell"><svg viewBox="0 0 300 520"><rect x="80" y="20" width="140" height="450" fill="none" stroke="#142E2B" stroke-width="5"/>
+          <line x1="150" x2="150" y1="20" y2="4" stroke="#142E2B" stroke-width="4"/></svg></div>
+        <div class="lay" id="sky"><svg viewBox="0 0 300 520">
+          <path id="skyl" d="M4 470 V400 H22 V372 H34 V418 H50 V388 H64 V470" fill="none" stroke="#142E2B" stroke-width="4" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1"/>
+          <path id="tnb" d="M40 372 V300 M40 300 V286 M32 340 H48" fill="none" stroke="#B5531C" stroke-width="5" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1"/></svg></div>
+        <div class="shop" style="left:83px"></div><div class="shop" style="left:98px"></div><div class="shop" style="left:113px"></div><div class="shop" style="left:128px"></div><div class="shop" style="left:143px"></div><div class="shop" style="left:158px"></div><div class="shop" style="left:173px"></div><div class="shop" style="left:188px"></div><div class="shop" style="left:203px"></div>
+        <div class="lv" id="l59" style="top:17px">L59</div>
+        <div class="lv" id="l10" style="top:386px">L10</div>
+        <div class="acres" id="acres">3.88 acres</div>
+      </div>
+      <div class="row" id="r1" style="top:76px"><div class="rl">FLOORS</div><div class="rv" id="v1">61</div></div><div class="row" id="r2" style="top:156px"><div class="rl">LAND</div><div class="rv" id="v2">—</div></div><div class="row" id="r3" style="top:236px"><div class="rl">HOMES</div><div class="rv" id="v3">—</div></div><div class="row" id="r4" style="top:316px"><div class="rl">LIFTS</div><div class="rv" id="v4">—</div></div><div class="row" id="r5" style="top:396px"><div class="rl">UNBLOCKED VIEW</div><div class="rv" id="v5"><span id="v5t">—</span><span class="hl" id="v5hl"></span></div></div><div class="row" id="r6" style="top:476px"><div class="rl">GROUND LEVEL</div><div class="rv" id="v6">—</div></div>
+      <div class="lrt-l" id="lrtl">LRT · KELANA JAYA LINE</div>
+      <div class="lrt-line" id="lrt"></div>
+      <div class="dot" id="d1" style="left:380px"></div><div class="dot" id="d2" style="left:756px"></div>
+      <div class="stn" id="s1" style="left:360px">Abdullah Hukum</div>
+      <div class="stn" id="s2" style="right:40px">Kerinchi</div>
+      <div class="stamp" id="stamp">AIRBNB ALLOWED</div>
+      <div class="tick" id="k1" style="left:744px;top:244px">✓</div>
+      <div class="tick" id="k2" style="left:744px;top:404px">✓</div>
+    </div></div>
+    <div class="clip" id="n1c" data-start="36.20" data-duration="6.21" data-track-index="0"><div class="note-wrap" id="n1" data-layout-allow-occlusion><div class="note" data-layout-allow-overlap>
+      <span class="ln">Commercial (HTA)</span><span class="ln" id="n1-b">Type C &amp; Type D</span><span class="ln" id="n1-c">suit short stays<span class="sul" id="n1-ul"></span></span></div></div></div>
+    <div class="clip" id="n2c" data-start="42.11" data-duration="7.35" data-track-index="0"><div class="note-wrap" id="n2" data-layout-allow-occlusion><div class="note" data-layout-allow-overlap>
+      <span class="ln">Near Pantai</span><span class="ln" id="n2-a">Hospital</span><span class="ln" id="n2-b">Landscape by</span><span class="ln" id="n2-c">Land Art<span class="sul" id="n2-ul"></span></span></div></div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const noteIn = (sel, t) => tl.fromTo(sel, { y: -760, rotation: 16 }, { y: 0, rotation: 0, duration: 0.55, ease: "back.out(1.3)" }, t);
+    const noteOut = (sel, t) => tl.to(sel, { x: 700, rotation: 25, duration: 0.4, ease: "power3.in" }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from }, { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+
+    const swap = (sel, text, t, d = 0.45) => { tl.set(sel, { textContent: text, color: "#142E2B" }, t); reveal(sel, t, d); };
+    const up = (sel, t, d = 0.8) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const draw = (sel, t, d = 0.9) => tl.fromTo(sel, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+
+    // frame 0 rest state = thumbnail: tower outline + 61 floor lines + "61", dashes in the other rows
+    gsap.set("#v2, #v3, #v4, #v5t, #v6", { color: "#8A8478" });
+    gsap.set("#core", { scaleY: 0 });   // the band is up at frame 0 (thumbnail), then rebuilds
+    gsap.set("#landl", { strokeDashoffset: 1 });
+    gsap.set(".shop, #acres, #d1, #d2, #s1, #s2, #lrtl", { opacity: 0 });
+    gsap.set("#lrt", { scaleX: 0 });
+    // hook
+    pulse("#s-paper", 0.32, 1.03);                      // "Khaya Residences"
+    pulse("#hdr", 2.37, 1.08);                        // "by the numbers"
+    pulse("#shell", 3.95, 1.04);                        // "the tower"
+    tl.set("#v1", { textContent: 0 }, 3.95);
+    tl.to("#band", { scaleY: 0, duration: 0.3, ease: "power2.in" }, 3.33);
+    tl.fromTo("#floors", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 0.9, ease: "power2.out", immediateRender: false }, 4.44);
+    count("#v1", 0, 61, 4.44, 0.9);                        // "sixty-one floors"
+    pulse("#v1", 5.21, 1.15);
+    // land and homes
+    draw("#landl", 6.36, 0.7);                           // "It sits on"
+    tl.to("#acres", { opacity: 1, duration: 0.01 }, 6.86); reveal("#acres", 6.86, 0.45);
+    swap("#v2", "3.88 acres", 6.86);                     // "3.88 acres"
+    up("#band", 9.23, 1.6);                             // "the homes run from level 10 to 59"
+    tl.to("#l59, #l10", { opacity: 0, duration: 0.2 }, 3.33);
+    tl.to("#l10", { opacity: 1, duration: 0.2 }, 10.44);
+    swap("#v3", "Level 10", 10.44, 0.35);
+    tl.to("#l59", { opacity: 1, duration: 0.2 }, 11.24);
+    swap("#v3", "Level 10 to 59", 11.24, 0.45);
+    pulse("#l59", 11.54, 1.2);
+    // lifts
+    pulse("#tower", 12.44, 1.03);                      // "Getting around inside"
+    up("#core", 13.15, 0.8);
+    tl.to("#coren", { opacity: 1, duration: 0.01 }, 13.9); count("#coren", 0, 10, 13.9, 0.5);                     // "ten lifts"
+    swap("#v4", "10 in total", 13.9);
+    pulse("#v4", 14.59, 1.12);                           // "in total"
+    pulse("#core", 15.38, 1.06);
+    // view
+    swap("#v5t", "90% of units", 16.29);                    // "90% of units"
+    sweep("#v5hl", 18.18, 0.5);                      // "unblocked view"
+    draw("#skyl", 19.19, 0.8);                              // "KL city"
+    draw("#tnb", 20.31, 0.6);                              // "the TNB tower"
+    pulse("#v5", 20.96, 1.08);
+    // ground level
+    pulse("#land", 22.02, 1.04);                        // "At ground level"
+    pop(".shop", 23.05, 0.05);                               // "nine shoplots"
+    swap("#v6", "9 shoplots", 23.05);
+    swap("#v6", "9 shoplots · 18,000 sqft", 24.74, 0.6); // "18,000 square feet"
+    pulse(".shop", 26.5, 1.4);                        // "Anytime Fitness"
+    pulse("#v6", 27.74, 1.08);                         // "a grocery store"
+    // LRT
+    tl.to("#lrtl", { opacity: 1, duration: 0.01 }, 29.89); reveal("#lrtl", 29.89, 0.5);   // "LRT stations"
+    pop("#d1", 31.36);                                // "Abdullah Hukum"
+    tl.to("#s1", { opacity: 1, duration: 0.01 }, 31.36); reveal("#s1", 31.36, 0.5);
+    sweep("#lrt", 32.28, 0.5);
+    pop("#d2", 32.53);                                // "Kerinchi"
+    tl.to("#s2", { opacity: 1, duration: 0.01 }, 32.53); reveal("#s2", 32.53, 0.5);
+    pulse("#lrtl", 34.17, 1.08);                        // "Kelana Jaya Line"
+    pulse("#lrt", 35.06, 1.1);
+    // commercial title, Airbnb
+    noteIn("#n1", 36.20);                 // "a commercial title"
+    tl.fromTo("#stamp", { opacity: 0, scale: 1.8, rotation: -26 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.2, ease: "power4.out" }, 38.46);   // "Airbnb is allowed"
+    tl.to("#s-paper", { keyframes: [{ x: -6, duration: 0.033 }, { x: 5, duration: 0.033 }, { x: 0, duration: 0.033 }] }, 38.66);
+    reveal("#n1-b", 39.27, 0.45);                         // "Type C and Type D"
+    reveal("#n1-c", 40.56, 0.45);                         // "suit short stays"
+    sweep("#n1-ul", 40.85, 0.5);
+    noteOut("#n1", 41.91);
+    // Pantai Hospital, Land Art
+    noteIn("#n2", 42.14);                                   // "near Pantai Hospital"
+    reveal("#n2-a", 43.02, 0.4);
+    reveal("#n2-b", 43.96, 0.45);                   // "landscaped by"
+    reveal("#n2-c", 44.9, 0.4);                          // "Land Art"
+    sweep("#n2-ul", 47.75, 0.5);                           // "as TRX"
+    pulse("#land", 46.34, 1.04);
+    noteOut("#n2", 48.86);
+    // floor and facing
+    pulse("#band", 50.05, 1.05);                         // "the floor"
+    pop("#k1", 50.05);
+    pop("#k2", 50.7);                                  // "and the facing"
+    pulse("#v5", 51.97, 1.1);                             // "ask for both"
+    pulse("#v3", 52.12, 1.1);
+    // close: the sheet drops away
+    tl.to("#s-paper", { y: 2000, rotation: 9, duration: 0.45, ease: "power3.in" }, 53.0);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

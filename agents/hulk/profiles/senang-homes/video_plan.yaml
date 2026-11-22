@@ -25,7 +25,7 @@ calendar:
        title: "Freehold vs leasehold", object: "a title deed with a lease clock", project: videos/freehold-vs-leasehold, status: ready}
     - {date: 2026-11-27, slug: khaya-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Khaya Residences by the numbers", sheet_projects: [Khaya Residences],
-       campaign: campaigns/khaya.yaml, status: planned}
+       campaign: campaigns/khaya.yaml, note: "building facts from campaigns/khaya.yaml only, no prices", project: videos/khaya-by-the-numbers, status: ready}
   2026-12:
     - {date: 2026-12-01, slug: rental-yield, type: education, angle: by-the-numbers,
        title: "Rental yield in one line", object: "a calculator that works one example", status: planned}

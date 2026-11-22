@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Khaya",
+  "start": 0.02,
+  "end": 0.371
+ },
+ {
+  "id": "w1",
+  "text": "Residences",
+  "start": 0.371,
+  "end": 1.016
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 1.016,
+  "end": 1.191
+ },
+ {
+  "id": "w3",
+  "text": "Bangsar,",
+  "start": 1.191,
+  "end": 1.66
+ },
+ {
+  "id": "w4",
+  "text": "by",
+  "start": 1.66,
+  "end": 1.894
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.894,
+  "end": 2.07
+ },
+ {
+  "id": "w6",
+  "text": "numbers.",
+  "start": 2.07,
+  "end": 2.48
+ },
+ {
+  "id": "w7",
+  "text": "First,",
+  "start": 3.03,
+  "end": 3.441
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 3.441,
+  "end": 3.647
+ },
+ {
+  "id": "w9",
+  "text": "tower:",
+  "start": 3.647,
+  "end": 3.99
+ },
+ {
+  "id": "w10",
+  "text": "61",
+  "start": 4.14,
+  "end": 4.811
+ },
+ {
+  "id": "w11",
+  "text": "floors.",
+  "start": 4.811,
+  "end": 5.28
+ }
+]

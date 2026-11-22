@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.22,
+  "end": 0.362
+ },
+ {
+  "id": "w2",
+  "text": "commercial",
+  "start": 0.362,
+  "end": 0.788
+ },
+ {
+  "id": "w3",
+  "text": "title,",
+  "start": 0.788,
+  "end": 1.12
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.4,
+  "end": 1.613
+ },
+ {
+  "id": "w5",
+  "text": "Airbnb",
+  "start": 1.613,
+  "end": 2.36
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 2.36,
+  "end": 2.52
+ },
+ {
+  "id": "w7",
+  "text": "allowed.",
+  "start": 2.52,
+  "end": 2.84
+ },
+ {
+  "id": "w8",
+  "text": "Type",
+  "start": 3.33,
+  "end": 3.622
+ },
+ {
+  "id": "w9",
+  "text": "C",
+  "start": 3.622,
+  "end": 3.856
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 3.856,
+  "end": 4.09
+ },
+ {
+  "id": "w11",
+  "text": "Type",
+  "start": 4.09,
+  "end": 4.382
+ },
+ {
+  "id": "w12",
+  "text": "D",
+  "start": 4.382,
+  "end": 4.616
+ },
+ {
+  "id": "w13",
+  "text": "suit",
+  "start": 4.616,
+  "end": 4.908
+ },
+ {
+  "id": "w14",
+  "text": "short",
+  "start": 4.908,
+  "end": 5.259
+ },
+ {
+  "id": "w15",
+  "text": "stays.",
+  "start": 5.259,
+  "end": 5.61
+ }
+]

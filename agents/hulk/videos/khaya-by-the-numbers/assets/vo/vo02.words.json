@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.214
+ },
+ {
+  "id": "w1",
+  "text": "sits",
+  "start": 0.214,
+  "end": 0.521
+ },
+ {
+  "id": "w2",
+  "text": "on",
+  "start": 0.521,
+  "end": 0.705
+ },
+ {
+  "id": "w3",
+  "text": "3.88",
+  "start": 0.705,
+  "end": 1.872
+ },
+ {
+  "id": "w4",
+  "text": "acres,",
+  "start": 1.872,
+  "end": 2.24
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 2.68,
+  "end": 2.909
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.909,
+  "end": 3.081
+ },
+ {
+  "id": "w7",
+  "text": "homes",
+  "start": 3.081,
+  "end": 3.425
+ },
+ {
+  "id": "w8",
+  "text": "run",
+  "start": 3.425,
+  "end": 3.654
+ },
+ {
+  "id": "w9",
+  "text": "from",
+  "start": 3.654,
+  "end": 3.941
+ },
+ {
+  "id": "w10",
+  "text": "level",
+  "start": 3.941,
+  "end": 4.285
+ },
+ {
+  "id": "w11",
+  "text": "10",
+  "start": 4.285,
+  "end": 4.514
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 4.514,
+  "end": 4.743
+ },
+ {
+  "id": "w13",
+  "text": "level",
+  "start": 4.743,
+  "end": 5.087
+ },
+ {
+  "id": "w14",
+  "text": "59.",
+  "start": 5.087,
+  "end": 5.66
+ }
+]

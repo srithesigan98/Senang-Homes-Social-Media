@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Views",
+  "start": 0.04,
+  "end": 0.34
+ },
+ {
+  "id": "w1",
+  "text": "depend",
+  "start": 0.34,
+  "end": 0.69
+ },
+ {
+  "id": "w2",
+  "text": "on",
+  "start": 0.69,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.84,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 0.99,
+  "end": 1.29
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.29,
+  "end": 1.49
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.49,
+  "end": 1.64
+ },
+ {
+  "id": "w7",
+  "text": "facing,",
+  "start": 1.64,
+  "end": 1.99
+ },
+ {
+  "id": "w8",
+  "text": "so",
+  "start": 2.3,
+  "end": 2.488
+ },
+ {
+  "id": "w9",
+  "text": "ask",
+  "start": 2.488,
+  "end": 2.677
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 2.677,
+  "end": 2.912
+ },
+ {
+  "id": "w11",
+  "text": "both",
+  "start": 2.912,
+  "end": 3.148
+ },
+ {
+  "id": "w12",
+  "text": "when",
+  "start": 3.148,
+  "end": 3.336
+ },
+ {
+  "id": "w13",
+  "text": "you",
+  "start": 3.336,
+  "end": 3.525
+ },
+ {
+  "id": "w14",
+  "text": "view.",
+  "start": 3.525,
+  "end": 3.76
+ }
+]
