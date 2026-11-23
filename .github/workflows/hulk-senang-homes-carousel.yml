@@ -1,33 +1,26 @@
-name: Hulk (Senang Homes) one-off — 2,000–5,000 sqft carousel
+name: Hulk (Senang Homes) post a carousel now
 
-# One-off: posts the "7 big homes" carousel at 20:00 MYT on 2026-11-21.
-#   Threads + Instagram — the priced slides (senang-homes-big-homes-2k-5k-N.png)
-#   TikTok (Buffer)     — the price-free slides (senang-homes-tiktok-big-homes-2k-5k-N.jpg), after tiktok_guard
-# Starts 19:40 MYT and sleeps to 20:00 so GitHub's cron lag doesn't make it late. The date check
-# stops it firing again on 2027-11-21; delete this file once it has run. Platforms already in the
-# posting history are skipped, so a manual re-run only fills in whichever side failed.
-#
-# The carousel is tonight's only post: the regular daily post (19:30) and TikTok backlog (20:30)
-# workflows were disabled by hand for tonight. This job re-enables them at 22:00 MYT; the 23:00
-# cron is a backup in case this job never started.
+# Posts a pre-rendered carousel from scripts/posters/ on demand (Run workflow, or `gh workflow run`).
+# Starts within a minute, unlike scheduled crons, which GitHub has started hours late.
+#   Threads + Instagram — senang-homes-<name>-N.png with senang-homes-<name>-{threads,instagram}.txt
+#   TikTok (Buffer)     — senang-homes-tiktok-<name>-N.jpg with senang-homes-<name>-tiktok.txt,
+#                         only after tiktok_guard clears it (no property prices; fails closed)
+# Platforms already in the posting history for carousel-<name> are skipped, so a re-run only
+# fills in whichever side failed.
 
 on:
-  schedule:
-    - cron: "40 11 21 11 *"   # post
-    - cron: "0 15 21 11 *"    # backup: re-enable the regular workflows
   workflow_dispatch:
+    inputs:
+      name:
+        description: "Carousel slug, e.g. kl-gta-2013-vs-2026"
+        required: true
+        type: string
 
 permissions:
   contents: write   # to commit the posting history
-  actions: write    # to re-enable the regular workflows
-
-env:
-  GH_TOKEN: ${{ github.token }}
-  GH_REPO: ${{ github.repository }}
 
 jobs:
   post:
-    if: github.event.schedule != '0 15 21 11 *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,14 +29,9 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r agents/hulk/scripts/requirements.txt
-      - name: Wait until 20:00 MYT
-        if: github.event_name == 'schedule'
-        run: |
-          [ "$(date -u +%F)" = 2026-11-21 ] || { echo "Not 2026-11-21, nothing to do."; exit 1; }
-          wait=$(( $(date -u -d "2026-11-21 12:00:00" +%s) - $(date -u +%s) ))
-          [ "$wait" -gt 0 ] && sleep "$wait" || true
       - name: Post
         env:
+          NAME: ${{ inputs.name }}   # via env, never interpolated into the script
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SENANG_THREADS_USER_ID: ${{ secrets.SENANG_THREADS_USER_ID }}
           SENANG_THREADS_ACCESS_TOKEN: ${{ secrets.SENANG_THREADS_ACCESS_TOKEN }}
@@ -54,16 +42,22 @@ jobs:
         working-directory: agents/hulk/scripts
         run: |
           python - <<'EOF'
-          import sys
+          import os, re, sys
           import common, platforms, tiktok_guard
 
+          name = os.environ["NAME"]
+          if not re.fullmatch(r"[a-z0-9-]+", name):
+              sys.exit(f"bad carousel name: {name!r}")
           cfg = common.load_config("senang-homes")
-          P, base, name = common.POSTERS_DIR, cfg["poster"]["public_base_url"], "big-homes-2k-5k"
+          P, base = common.POSTERS_DIR, cfg["poster"]["public_base_url"]
+          num = lambda p: int(p.stem.rsplit("-", 1)[1])
+          slides = sorted(P.glob(f"senang-homes-{name}-[0-9]*.png"), key=num)
+          tiktok = sorted(P.glob(f"senang-homes-tiktok-{name}-[0-9]*.jpg"), key=num)
+          if not slides:
+              sys.exit(f"no slides for {name}")
           REF = f"carousel-{name}"
-          state = common.read_state(cfg, "posted")
-          done = {p["platform"] for p in state.get("listings", {}).get(REF, {}).get("posts", [])}
+          done = {p["platform"] for p in common.read_state(cfg, "posted").get("listings", {}).get(REF, {}).get("posts", [])}
           caption = lambda p: (P / f"senang-homes-{name}-{p}.txt").read_text(encoding="utf-8")
-          priced = [f"{base}/senang-homes-{name}-{i}.png" for i in range(1, 10)]
           failed = False
 
           for platform, publish in (("threads", platforms.threads_publish_carousel),
@@ -71,22 +65,21 @@ jobs:
               if platform in done:
                   print(f"{platform}: already posted, skipping"); continue
               try:
-                  post_id = publish(cfg, caption(platform), priced)
+                  post_id = publish(cfg, caption(platform), [f"{base}/{s.name}" for s in slides])
                   common.mark_posted(cfg, REF, platform, post_id)
                   print(f"{platform}: posted {post_id}")
               except Exception as exc:
                   failed = True
                   print(f"{platform}: FAILED {exc}")
 
-          if "tiktok" not in done:
-              media = [P / f"senang-homes-tiktok-{name}-{i}.jpg" for i in range(1, 10)]
+          if tiktok and "tiktok" not in done:
               tt = tiktok_guard.clean_caption(caption("tiktok"))   # no money amounts on TikTok
               try:
-                  found = tiktok_guard.problems(tt, media)
+                  found = tiktok_guard.problems(tt, tiktok)
                   if found:
                       raise RuntimeError("held back by tiktok_guard: " + "; ".join(found))
                   link = platforms.tiktok_publish_carousel(
-                      cfg, tt, [f"{base}/{m.name}" for m in media], title=tt.splitlines()[0])
+                      cfg, tt, [f"{base}/{m.name}" for m in tiktok], title=tt.splitlines()[0])
                   # appended without touching last_posted, as tiktok_backlog.py does
                   state = common.read_state(cfg, "posted")
                   state["listings"].setdefault(REF, {}).setdefault("posts", []).append(
@@ -108,19 +101,3 @@ jobs:
           git commit -m "hulk: senang-homes posting history"
           git pull --rebase origin main
           git push origin HEAD:main
-      - name: Resume the regular schedule at 22:00 MYT
-        # Well after tonight's 19:30 and 20:30 slots, so neither fires late; runs even if posting failed.
-        if: always()
-        run: |
-          wait=$(( $(date -u -d "2026-11-21 14:00:00" +%s) - $(date -u +%s) ))
-          [ "$wait" -gt 0 ] && sleep "$wait" || true
-          gh workflow enable hulk-senang-homes-daily.yml
-          gh workflow enable hulk-senang-homes-tiktok.yml
-
-  reenable-backup:
-    if: github.event.schedule == '0 15 21 11 *'
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          gh workflow enable hulk-senang-homes-daily.yml
-          gh workflow enable hulk-senang-homes-tiktok.yml
