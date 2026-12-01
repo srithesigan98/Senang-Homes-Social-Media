@@ -39,7 +39,25 @@ structure:                     # voice is the clock; ~19 spoken words per scene,
   - {beat: point x 4, seconds: 6-9 each, rule: "note pins in -> MYTH stamp -> 'In fact' strike -> the object rebuilds to prove the fact"}
   - {beat: support, seconds: 5-7, rule: "worked example with one illustrative number, labelled 'Illustration'"}
   - {beat: close, seconds: 9-10, rule: "object drops away, recap notes fly in, one claim line, CTA 'Comment <WORD>', logo lands once, hold 2.5s"}
-  angles: [myths-vs-facts, how-to-steps, before-after, by-the-numbers, mistakes-to-avoid, faq]
+angles: [myths-vs-facts, how-to-steps, before-after, by-the-numbers, mistakes-to-avoid, faq, two-sides-story]
+
+story_angle:                   # two-sides-story. Learned 2026-11-16 from @vickyvaswani_ (SG marketer for realtors): his
+                               # stick-figure "Same condo. Two agents." reel hit 24.9K views (~7.6x his 3.3K followers) while his
+                               # talking-head reels sit at 0.5-7K. Use it whenever the topic is really a choice
+                               # (freehold/leasehold, off-plan/completed, flexi/term, prepared vs unprepared buyer).
+  hook: "frame 0 states a counterintuitive result as a puzzle ('Same condo. Two buyers. The one who paid more saved more.'); 'Here's why.' lands by 0:05"
+  cast: "two stroke-only line figures either side of one drawn building. Wrong path #F87947, right path #8FD9B6 (mint tint of brand forest), buyer/neutral ivory. Never colour alone: every chip also carries a cross/tick or a label"
+  beats:
+    - "setup: both figures + building; the result tick lands on one figure"
+    - "side A: chips stack in a 2-column grid as A does the 'normal' thing (brochure, more viewings, bigger loan); a live counter climbs (RM, months); the other figure dims to 30%"
+    - "turn: A's chips strike through and fade, section label switches"
+    - "side B: B does ONE different thing (one question, one check); speech-bubble chips show what actually mattered; tick chips land one per sentence"
+    - "result: tick on B, the building fills in B's colour"
+    - "the reason: one chip per side, A's crossed out, B's lit"
+    - "close: two-line antithesis, line 1 in A's colour, line 2 in B's ('Brochures move clicks. / Answers move buyers.'), then CTA + logo as usual"
+  section_labels: "tiny tracked caps at the top naming the act (BUYER ONE / THE TURN / THE REASON) so the viewer always knows where they are"
+  captions: "one full sentence per beat, 4-10 words; about one new visual element per sentence. Same word and length budget as the other angles: cut side A, never the payoff"
+  keep: "our forest ground, fonts, motion vocabulary and fact rules. Borrow his story grammar, not his navy look"
 
 motion:                        # something new every 1–2 s, each move keyed to the word that names it
   vocabulary:
@@ -82,4 +100,9 @@ publish:                       # auto-approved by the user 2026-11-11: no review
   first_frame: "reel_covers.prepend_cover(cover, video) — 0.5 s cover at the start so Threads shows the topic too"
   host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = its raw.githubusercontent URL. Not a GitHub release link: it 302-redirects and Buffer/TikTok reject redirects"
   post_copy: "videos/<slug>/post.yaml: video_url, cover, captions.threads (<=500 with CTA) and captions.instagram, incl. any required disclaimer; TikTok gets captions.tiktok: the Instagram caption with every money amount removed (owner rule 2026-11-19: no amounts in TikTok captions; on-screen educational figures are fine, real property prices/instalments never go to TikTok)"
+  caption_formula: >-          # IG/TikTok caption shape @vickyvaswani_ uses on every post (2026-11-16)
+    1) emoji + ALL-CAPS line that repeats the video's puzzle; 2) three short "❌" pains the buyer recognises;
+    3) pivot "Here's what most buyers don't realise..."; 4) one reframe line with 2-3 key words in CAPS;
+    5) "🎥 Watch to see..." (carousels: "👉 Swipe to see..."); 6) our one CTA "Comment <WORD>" + "🎯 Save this before you...";
+    7) at most 5 hashtags. Threads: puzzle line + reframe + CTA only.
   hand_off: "set the slot's status to ready in video_plan.yaml and push; .github/workflows/hulk-senang-homes-videos.yml posts it Tue/Fri 20:30 MYT (post_video.py) to Threads, Instagram and TikTok and marks it posted"

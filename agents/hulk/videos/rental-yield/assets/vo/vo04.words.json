@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "RM24,000,",
+  "start": 0.03,
+  "end": 1.11
+ },
+ {
+  "id": "w1",
+  "text": "divided",
+  "start": 1.24,
+  "end": 1.706
+ },
+ {
+  "id": "w2",
+  "text": "by",
+  "start": 1.706,
+  "end": 1.913
+ },
+ {
+  "id": "w3",
+  "text": "RM500,000:",
+  "start": 1.913,
+  "end": 3.0
+ },
+ {
+  "id": "w4",
+  "text": "4.8%.",
+  "start": 3.32,
+  "end": 4.59
+ },
+ {
+  "id": "w5",
+  "text": "That's",
+  "start": 5.04,
+  "end": 5.3
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 5.3,
+  "end": 5.456
+ },
+ {
+  "id": "w7",
+  "text": "gross",
+  "start": 5.456,
+  "end": 5.768
+ },
+ {
+  "id": "w8",
+  "text": "yield.",
+  "start": 5.768,
+  "end": 6.08
+ }
+]

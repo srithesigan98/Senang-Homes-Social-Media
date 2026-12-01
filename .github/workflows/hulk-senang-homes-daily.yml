@@ -61,7 +61,7 @@ jobs:
             fi
             exit
           fi
-          # Focus projects (profile.yaml focus_campaigns: Khaya + One Seputeh, equal priority) get
+          # Focus projects (profile.yaml focus_campaigns: Khaya + One Seputeh + Eskala, equal priority) get
           # every other day; the other days rotate the rest of the sheet with them excluded.
           DOW=$(date -u +%u)                  # 1 = Monday ... 7 = Sunday
           ODD_DAY=$(( 10#$(date -u +%j) % 2 ))
@@ -73,7 +73,8 @@ jobs:
             python campaign_post.py focus --profile senang-homes --next --yes
           else
             python daily_posts.py --profile senang-homes --count 1 \
-              --exclude-project "Khaya Residences" --exclude-project "One Seputeh Residence" --yes
+              --exclude-project "Khaya Residences" --exclude-project "One Seputeh Residence" \
+              --exclude-project "Eskala Residence" --yes
           fi
       - name: Save posting history
         # Runs even if a platform failed, so whatever DID post is remembered and not reposted.

@@ -85,7 +85,7 @@ poster:
 
 # Priority projects (campaigns/<name>.yaml), equal weight: every other day is a focus post —
 # reels, carousels or unit posts — going to whichever of these went longest without a post.
-focus_campaigns: [khaya, oneseputeh]
+focus_campaigns: [khaya, oneseputeh, eskala]
 
 schedule:
   # Two posts a day, as asked. Times are local to the machine running the scheduler.

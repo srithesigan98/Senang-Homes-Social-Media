@@ -67,7 +67,7 @@ def main() -> None:
     post = yaml.safe_load((HERE.parent / entry["project"] / "post.yaml").read_text(encoding="utf-8"))
     ref = f"video-{entry['slug']}"
     cover = make_poster.public_url(cfg, common.POSTERS_DIR / post["cover"])
-    cta = common.cta_line(cfg, {"title": "a property", "ref": ""})
+    cta = common.cta_line(cfg, {"title": post.get("cta_title", "a property"), "ref": ""})
     print(f"Video: {entry['title']} ({entry['date']})\n  video {post['video_url']}\n  cover {cover}")
 
     failures, done = 0, 0

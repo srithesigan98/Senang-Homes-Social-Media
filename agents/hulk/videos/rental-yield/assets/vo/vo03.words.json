@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Illustration:",
+  "start": 0.02,
+  "end": 0.84
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 1.22,
+  "end": 1.377
+ },
+ {
+  "id": "w2",
+  "text": "RM500,000",
+  "start": 1.377,
+  "end": 2.48
+ },
+ {
+  "id": "w3",
+  "text": "condo,",
+  "start": 2.48,
+  "end": 2.9
+ },
+ {
+  "id": "w4",
+  "text": "rented",
+  "start": 3.07,
+  "end": 3.376
+ },
+ {
+  "id": "w5",
+  "text": "at",
+  "start": 3.376,
+  "end": 3.507
+ },
+ {
+  "id": "w6",
+  "text": "RM2,000",
+  "start": 3.507,
+  "end": 4.031
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 4.031,
+  "end": 4.162
+ },
+ {
+  "id": "w8",
+  "text": "month.",
+  "start": 4.162,
+  "end": 4.38
+ },
+ {
+  "id": "w9",
+  "text": "That's",
+  "start": 5.03,
+  "end": 5.285
+ },
+ {
+  "id": "w10",
+  "text": "RM24,000",
+  "start": 5.285,
+  "end": 6.253
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 6.253,
+  "end": 6.406
+ },
+ {
+  "id": "w12",
+  "text": "year.",
+  "start": 6.406,
+  "end": 6.61
+ }
+]

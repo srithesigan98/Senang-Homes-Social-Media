@@ -1,0 +1,157 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+.ground { position: absolute; inset: 0; background: #142E2B; }
+.hw { display: inline-block; }
+
+    .sheet-wrap { position: absolute; left: 120px; top: 480px; width: 840px; height: 670px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B; box-shadow: 0 24px 48px rgba(0,0,0,.35); }
+    .hdr { position: absolute; left: 0; right: 0; top: 24px; text-align: center; font: 600 28px Outfit; letter-spacing: .14em; }
+    .rule { position: absolute; left: 40px; right: 40px; height: 0; border-top: 3px dotted #B9B2A3; }
+    .formula { position: absolute; left: 0; right: 0; top: 92px; text-align: center; font: 600 40px Outfit; white-space: nowrap; }
+    .formula .f { display: inline-block; opacity: .18; margin: 0 7px; }
+    .formula .op { color: #B5531C; }
+    .chip { position: absolute; top: 162px; width: 360px; height: 100px; background: #FFAA78; color: #142E2B;
+             border-radius: 3px; text-align: center; padding-top: 10px; }
+    .chip .l { font: 600 28px Outfit; letter-spacing: .12em; }
+    .chip .v { position: relative; display: inline-block; font: 600 46px Outfit; }
+    .hl { position: absolute; left: -10px; right: -10px; top: 6px; bottom: 0; background: #FFD84D; opacity: .55; mix-blend-mode: multiply; }
+    .t { position: absolute; top: 290px; width: 56px; height: 96px; background: #142E2B; border-radius: 4px; overflow: hidden; }
+    .t .c { position: absolute; inset: 0; background: #F87947; opacity: 0; }
+    .t .e { position: absolute; inset: 0; background: #F3F0E7; border: 3px dashed #142E2B; border-radius: 4px; opacity: 0; }
+    .t span { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font: 600 30px Outfit; color: #F3F0E7; }
+    .cb { position: absolute; left: 616px; top: 394px; width: 184px; height: 6px; background: #F87947; }
+    .cl { position: absolute; right: 40px; top: 406px; font: 600 28px Outfit; letter-spacing: .08em; color: #B5531C; opacity: 0; }
+    .el { position: absolute; left: 40px; top: 406px; font: 600 28px Outfit; letter-spacing: .08em; color: #5B6B66; opacity: 0; }
+    .ro1 { position: absolute; left: 40px; right: 40px; top: 456px; text-align: center; font: 600 34px Outfit; color: #5B6B66; }
+    .ro1 b { color: #142E2B; font-weight: 600; }
+    .ro2 { position: absolute; left: 40px; right: 40px; top: 508px; text-align: center; font: 600 60px/1 Outfit; }
+    .ro2 .k { position: relative; display: inline-block; }
+    .ro2 .num { display: inline-block; min-width: 96px; text-align: right; color: #B5531C; }
+    .ul { position: absolute; left: 0; right: 0; bottom: -8px; height: 6px; background: #F87947; }
+    .kind { position: absolute; left: 40px; top: 516px; padding: 0 14px; height: 42px; line-height: 40px; border-radius: 21px;
+             background: #F87947; color: #142E2B; font: 600 28px Outfit; letter-spacing: .06em; opacity: 0; }
+    .tick { position: absolute; left: 720px; top: 506px; width: 60px; height: 60px; border-radius: 30px; background: #F87947;
+             color: #142E2B; font: 600 38px/60px Outfit; text-align: center; opacity: 0; }
+    .nl { position: absolute; left: 40px; right: 40px; top: 604px; text-align: center; font: 500 30px Outfit; color: #142E2B;
+           clip-path: inset(-10% 100% -10% 0); }
+    .note-wrap { position: absolute; left: 640px; width: 340px; }
+    .note { position: absolute; inset: 0; background: #FFAA78; transform: rotate(4deg); padding: 14px 20px;
+            box-shadow: 0 10px 18px rgba(0,0,0,.25); font: 600 38px/1.0 Caveat; color: #142E2B; }
+    .note .ln { display: block; position: relative; width: fit-content; }
+    .note .sul { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #9A3418; border-radius: 2px; }
+  </style>
+  <div id="root" data-composition-id="calc" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper"><div class="sheet">
+      <div class="hdr">RENTAL YIELD · ILLUSTRATION</div>
+      <div class="rule" style="top:74px"></div>
+      <div class="formula"><span class="f" id="f1">Year's rent</span><span class="f op" id="f2">÷</span><span class="f" id="f3">price</span><span class="f" id="f4"><span class="op">×</span> 100</span><span class="f op" id="f5">=</span><span class="f" id="f6">yield</span></div>
+      <div class="chip" id="cp" style="left:40px"><div class="l">PRICE</div><div class="v">RM500,000<span class="hl" id="hp"></span></div></div>
+      <div class="chip" id="cr" style="left:440px"><div class="l">MONTHLY RENT</div><div class="v">RM2,000<span class="hl" id="hr"></span></div></div>
+      <div class="t" id="t0" style="left:40px"><div class="c"></div><div class="e"></div><span>J</span></div><div class="t" id="t1" style="left:104px"><div class="c"></div><div class="e"></div><span>F</span></div><div class="t" id="t2" style="left:168px"><div class="c"></div><div class="e"></div><span>M</span></div><div class="t" id="t3" style="left:232px"><div class="c"></div><div class="e"></div><span>A</span></div><div class="t" id="t4" style="left:296px"><div class="c"></div><div class="e"></div><span>M</span></div><div class="t" id="t5" style="left:360px"><div class="c"></div><div class="e"></div><span>J</span></div><div class="t" id="t6" style="left:424px"><div class="c"></div><div class="e"></div><span>J</span></div><div class="t" id="t7" style="left:488px"><div class="c"></div><div class="e"></div><span>A</span></div><div class="t" id="t8" style="left:552px"><div class="c"></div><div class="e"></div><span>S</span></div><div class="t" id="t9" style="left:616px"><div class="c"></div><div class="e"></div><span>O</span></div><div class="t" id="t10" style="left:680px"><div class="c"></div><div class="e"></div><span>N</span></div><div class="t" id="t11" style="left:744px"><div class="c"></div><div class="e"></div><span>D</span></div>
+      <div class="cb" id="cb"></div><div class="cl" id="cl">COSTS</div><div class="el" id="el">EMPTY</div>
+      <div class="ro1" id="ro1"><b>RM<span id="rn">24,000</span></b> ÷ <b>RM500,000</b> × 100</div>
+      <div class="kind" id="kind">GROSS</div>
+      <div class="ro2" id="ro2"><span class="k">YIELD <span class="num" id="pn">??</span>%<span class="ul" id="ro-ul"></span></span></div>
+      <div class="tick" id="tick">✓</div>
+      <div class="nl" id="nl">Net: (rent − costs) ÷ price × 100</div>
+    </div></div>
+    <div class="clip" id="n1c" data-start="26.80" data-duration="6.40" data-track-index="0"><div class="note-wrap" id="n1" style="top:236px;height:262px" data-layout-allow-occlusion><div class="note">
+      <span class="ln">Owners pay:</span><span class="ln" id="n1-a">maintenance</span><span class="ln" id="n1-b">+ sinking fund</span><span class="ln" id="n1-c">assessment</span><span class="ln" id="n1-d">+ quit rent</span><span class="ln" id="n1-e">repairs</span></div></div></div>
+    <div class="clip" id="n2c" data-start="44.20" data-duration="6.30" data-track-index="0"><div class="note-wrap" id="n2" style="top:250px;height:224px" data-layout-allow-occlusion><div class="note" style="font-size:42px">
+      <span class="ln">Compare by</span><span class="ln" id="n2-b">net yield<span class="sul" id="n2-ul"></span></span><span class="ln" id="n2-c">real rents,</span><span class="ln" id="n2-d">not asking</span></div></div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% 0% -10% 0)", duration: d, ease: "power2.inOut" }, t);
+    const noteIn = (sel, t) => tl.fromTo(sel, { y: -760, rotation: 16 }, { y: 0, rotation: 0, duration: 0.55, ease: "back.out(1.3)" }, t);
+    const noteOut = (sel, t) => tl.to(sel, { x: 700, rotation: 25, duration: 0.4, ease: "power3.in" }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+
+    const pv = { v: 0 };
+    const pn = document.getElementById("pn");
+    const pct = (from, to, t, d) => tl.fromTo(pv, { v: from }, { v: to, duration: d, ease: "power2.out", immediateRender: false,
+      onUpdate: () => { pn.textContent = pv.v === 0 ? "??" : pv.v.toFixed(1); } }, t);
+    const drop = (s, t) => tl.fromTo(s, { y: -70, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.2)", immediateRender: false }, t);
+    const lit = (s, t) => tl.to(s, { opacity: 1, duration: 0.25 }, t);
+
+    // hook (frame 0 = thumbnail: full year of tiles, "YIELD ??%")
+    pulse("#cr", 0.32, 1.06);                                      // "RM2,000 a month"
+    pop("#tick", 1.79); tl.to("#tick", { opacity: 0, duration: 0.2 }, 2.6);   // "sounds good"
+    pulse("#cp", 3.41, 1.05);                                      // "the home"
+    pulse("#ro2", 3.91, 1.1);                                      // "really earning you?"
+    sweep("#ro-ul", 5.29, 0.4);                                    // "One line tells you"
+    // formula
+    lit("#f6, #f5", 6.54);                                         // "Rental yield"
+    lit("#f1", 8.15); tl.to(".t", { keyframes: [{ y: -10, duration: 0.12 }, { y: 0, duration: 0.2 }], stagger: 0.03 }, 8.15);  // "a year's rent"
+    lit("#f2", 8.79); pop("#f2", 8.79);                            // "divide"
+    lit("#f3", 9.62); pulse("#cp", 9.62, 1.05);                    // "the price you paid"
+    lit("#f4", 10.86); pop("#f4", 10.86);                          // "times one hundred"
+    // illustration: the year clears, then rebuilds one month at a time
+    tl.to(".t", { y: -70, opacity: 0, duration: 0.35, ease: "power2.in", stagger: { each: 0.04, from: "end" } }, 12.62);
+    tl.set("#rn", { textContent: "0" }, 12.9);
+    sweep("#hp", 13.98, 0.5);                                      // "a RM500,000 condo"
+    sweep("#hr", 16.11, 0.5);                                      // "rented at RM2,000 a month"
+    drop("#t0", 17.89); tl.set("#rn", { textContent: "2,000" }, 18.09);
+    drop("#t1", 17.96); tl.set("#rn", { textContent: "4,000" }, 18.16);
+    drop("#t2", 18.03); tl.set("#rn", { textContent: "6,000" }, 18.23);
+    drop("#t3", 18.10); tl.set("#rn", { textContent: "8,000" }, 18.30);
+    drop("#t4", 18.17); tl.set("#rn", { textContent: "10,000" }, 18.37);
+    drop("#t5", 18.24); tl.set("#rn", { textContent: "12,000" }, 18.44);
+    drop("#t6", 18.31); tl.set("#rn", { textContent: "14,000" }, 18.51);
+    drop("#t7", 18.38); tl.set("#rn", { textContent: "16,000" }, 18.58);
+    drop("#t8", 18.45); tl.set("#rn", { textContent: "18,000" }, 18.65);
+    drop("#t9", 18.52); tl.set("#rn", { textContent: "20,000" }, 18.72);
+    drop("#t10", 18.59); tl.set("#rn", { textContent: "22,000" }, 18.79);
+    drop("#t11", 18.66); tl.set("#rn", { textContent: "24,000" }, 18.86);
+    pulse("#ro1", 19.01, 1.06);                                    // "a year"
+    // gross
+    pulse("#ro1", 19.98, 1.06);                                    // "RM24,000"
+    pulse("#cp", 21.66, 1.05);                                     // "divided by RM500,000"
+    pct(0, 4.8, 23.27, 0.9); pulse("#ro2", 23.27, 1.08);           // "4.8%"
+    pop("#kind", 25.41);                                           // "That's the gross yield"
+    // costs: the note lists what owners pay
+    noteIn("#n1", 26.84);                                          // "But owners pay costs too"
+    reveal("#n1-a", 28.62, 0.45); reveal("#n1-b", 29.41, 0.5);     // "maintenance and sinking fund"
+    reveal("#n1-c", 30.31, 0.45); reveal("#n1-d", 31.07, 0.45);    // "assessment and quit rent"
+    reveal("#n1-e", 31.88, 0.4);                                   // "and repairs"
+    noteOut("#n1", 32.75);
+    // net: RM6,000 of costs = three months' rent
+    tl.to("#t9 .c, #t10 .c, #t11 .c", { opacity: 1, duration: 0.25, stagger: 0.12 }, 33.29);   // "Here, RM6,000"
+    tl.to("#t9 span, #t10 span, #t11 span", { color: "#142E2B", duration: 0.25, stagger: 0.12 }, 33.29);
+    sweep("#cb", 33.6, 0.45); pop("#cl", 34.17);                   // "a year"
+    reveal("#nl", 34.78, 0.7);                                     // "Take it off"
+    tl.set("#rn", { textContent: "18,000" }, 35.19); pulse("#ro1", 35.19, 1.06);
+    tl.set("#kind", { textContent: "NET" }, 35.92); pulse("#kind", 35.92, 1.15);   // "the net yield"
+    pct(4.8, 3.6, 36.56, 0.6); pulse("#ro2", 36.56, 1.08);         // "3.6%"
+    // one empty month
+    tl.to("#t0 .e", { opacity: 1, duration: 0.3 }, 38.79);   // "Leave it empty"
+    tl.to("#t0 span", { color: "#5B6B66", duration: 0.3 }, 38.79);
+    pop("#el", 39.28);                                             // "for one month"
+    tl.set("#rn", { textContent: "16,000" }, 40.63); pulse("#ro1", 40.63, 1.06);   // "you lose RM2,000 more"
+    pct(3.6, 3.2, 42.16, 0.5); pulse("#ro2", 42.16, 1.08);         // "now 3.2%"
+    // compare by net yield, on real rents
+    noteIn("#n2", 44.22);                                          // "So compare homes"
+    reveal("#n2-b", 45.39, 0.45); pulse("#kind", 45.39, 1.15);     // "by net yield"
+    sweep("#n2-ul", 45.62, 0.45); pop("#tick", 45.62);
+    reveal("#n2-c", 46.99, 0.5);                                   // "use the rent similar units really get"
+    reveal("#n2-d", 48.92, 0.5);                                   // "not the asking rent"
+    noteOut("#n2", 49.95);
+    // close: the sheet drops away
+    tl.to("#s-paper", { y: 2000, rotation: 9, duration: 0.45, ease: "power3.in" }, 50.6);
+    window.__timelines["calc"] = tl;
+  </script>
+</template>

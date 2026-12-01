@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.02,
+  "end": 0.5
+ },
+ {
+  "id": "w1",
+  "text": "\"YIELD\",",
+  "start": 0.5,
+  "end": 0.86
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 1.21,
+  "end": 1.37
+ },
+ {
+  "id": "w3",
+  "text": "we'll",
+  "start": 1.37,
+  "end": 1.57
+ },
+ {
+  "id": "w4",
+  "text": "work",
+  "start": 1.57,
+  "end": 1.77
+ },
+ {
+  "id": "w5",
+  "text": "out",
+  "start": 1.77,
+  "end": 1.93
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.93,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "numbers",
+  "start": 2.05,
+  "end": 2.33
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.33,
+  "end": 2.45
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.45,
+  "end": 2.57
+ },
+ {
+  "id": "w10",
+  "text": "unit",
+  "start": 2.57,
+  "end": 2.85
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 2.85,
+  "end": 3.01
+ },
+ {
+  "id": "w12",
+  "text": "like.",
+  "start": 3.01,
+  "end": 3.21
+ }
+]

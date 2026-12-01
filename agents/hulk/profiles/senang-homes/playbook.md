@@ -19,6 +19,16 @@ message. Everything in the post either moves toward that or gets cut.
 5. **Honest omission over padding.** A missing field is dropped, never guessed and never
    softened into "price on request, but a steal".
 
+## Education carousels and captions (learned from @vickyvaswani_, 2026-11-16)
+
+- **Cover = a relatable pain with a number**, two-tone headline, one teaser line, slide counter
+  `01 / 08` so it reads as swipeable ("You saved for 3 years. / The bank said no.").
+- **Contrast beats lists.** "Two buyers, same condo" stories out-pull tips; see
+  `formats/animated-explainer.yaml` → `story_angle`.
+- **One idea everywhere.** He ties every post to one word (TRUST). Ours should tie back to one
+  promise too; until one is chosen, end on "no surprises after you sign".
+- Caption shape: `formats/animated-explainer.yaml` → `caption_formula`.
+
 ## Framework selection
 
 | Row looks like | Use |

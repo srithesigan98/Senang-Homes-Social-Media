@@ -1,0 +1,124 @@
+# Eskala Residence focus campaign — same priority as Khaya and One Seputeh (see focus_campaigns
+# in profile.yaml). Facts are from the developer's Eskala SaleKit V6 and the live sheet only.
+# Photos in campaigns/eskala/ are cropped from the Sales Kit renders.
+# NOT used: the sheet's rental estimates and the Sales Kit's "passive income" line — no rental
+# promises. Short-stay rules are unconfirmed, so never mention Airbnb or short stays.
+project: Eskala Residence
+trigger_word: ESKALA
+location: Jalan Klang Lama
+series: Eskala Residence
+
+facts:   # the only claims the caption writer may use
+  - Freehold, Eskala Residence (Residensi Selesaria) on Jalan Selesaria 1, Happy Garden, off Jalan Klang Lama, Kuala Lumpur
+  - Developer Mutiara Johan Group; its recent project is Mutiara Central in Cheras
+  - Low density - only 166 units
+  - Every unit has 4 bedrooms and 5 bathrooms, 1,376 to 1,560 sqft
+  - Unit types - Type A 1,376 sqft (corner), Type B 1,408 sqft, Type D 1,416 sqft, Type D1 1,465 sqft, Type B1 1,498 sqft, Type C1 1,518 sqft, Type C2 1,553 sqft, Type C 1,560 sqft
+  - Triple-key layouts (Types A, B, C, D and D1) - one layout with three secure access points, so you can live with family while keeping personal space, rent out one or two sub-units, or set up a home office or guest suite
+  - Expandable door - open up the living room, or close it off as a private bedroom or home office
+  - Sky Semi-D living - each unit shares only 1 party wall
+  - All bedrooms face outside, for views, daylight and ventilation
+  - Minimum 2 single-bay car parks per unit, plus EV charging facilities
+  - 3-tier security with keyless digital smart lock and RFID car access
+  - Branded kitchen partnership with Signature Kitchen and Teka
+  - GreenRE certified building
+  - Facilities include a swimming pool, kids' wading pool, jacuzzi, pickleball court, gym, aerobic studio, infrared and traditional sauna, steam room, game room, co-working lounge, function hall, children's playground, barbecue pit and viewing deck
+  - Homes on Levels 9 to 30, facing Salak South, OUG or KL
+  - SJK(C) La Salle 500m, SMK Seri Saujana 1.2km, NSK Kuchai Lama 1.7km, Sri Petaling LRT 1.8km, KESAS Highway 1.8km
+  - Bukit Jalil LRT 2.3km, KL-Seremban Expressway 2.3km, MU Medical Centre 2.4km, IMU University 2.5km, Pearl Point 2.6km
+  - Taman Naga Emas MRT 3.1km, MEX Highway 3.1km, Pavilion Bukit Jalil 3.5km, APU University 4.5km, Mid Valley Mall 9.5km
+  - Under construction, expected vacant possession estimated Q4 2029
+  - NOT allowed to claim - rental income, yields or short-stay/Airbnb use. Never mention them.
+
+slides:
+  - layout: cover
+    photo: tower.jpg
+    label: Eskala Residence · Jalan Klang Lama
+    headline: Every home,
+    italic: four bedrooms
+    subtitle: Ten things to know before your viewing.
+    sticker: Freehold
+  - layout: bignumber
+    photo: tower-day.jpg
+    label: Low density
+    headline: A freehold tower,
+    italic: few neighbours
+    number: "166"
+    caption: Homes in total, off Jalan Klang Lama in Happy Garden.
+    takeaway: Ask which floors and facings are still available.
+  - layout: list
+    photo: lobby.jpg
+    label: Triple-key concept
+    headline: One layout,
+    italic: three doors
+    items:
+      - {title: "Live with family", line: "While keeping personal space"}
+      - {title: "Rent out a sub-unit", line: "One or two, each with its own access"}
+      - {title: "Home office or guest suite", line: "Convert a sub-unit"}
+    takeaway: Triple-key layouts are Types A, B, C, D and D1.
+  - layout: arch
+    photo: living.jpg
+    label: Expandable door
+    headline: Open it up,
+    italic: or close it off
+    body: The living room opens wide, or closes off as a private bedroom or home office.
+    aside: Expandable living room, artist's impression.
+    takeaway: Ask how it works in the layout you like.
+  - layout: compare
+    photo: playground.jpg
+    label: Choose your size
+    headline: Four bedrooms,
+    italic: five bathrooms
+    compare:
+      - {label: "Type A", value: "1,376 sqft", lines: ["Corner unit", "From {from_price}"]}
+      - {label: "Type C", value: "1,560 sqft", lines: ["The largest layout", "Triple-key"]}
+    takeaway: "{unit_count} unit types, from {min_size} to {max_size} sqft."
+  - layout: bignumber
+    photo: facade.jpg
+    label: Parking and security
+    headline: Car parks
+    italic: for every home
+    number: "2"
+    caption: A minimum of 2 single-bay car parks per unit, plus EV charging.
+    takeaway: 3-tier security with keyless digital lock and RFID car access.
+  - layout: list
+    photo: tower-dusk.jpg
+    label: Getting around
+    headline: Schools, trains
+    italic: and highways
+    items:
+      - {title: "SJK(C) La Salle", line: "500m"}
+      - {title: "Sri Petaling LRT", line: "1.8km"}
+      - {title: "KESAS Highway", line: "1.8km"}
+      - {title: "Pavilion Bukit Jalil", line: "3.5km"}
+    takeaway: Bukit Jalil LRT 2.3km, MU Medical Centre 2.4km.
+  - layout: list
+    photo: pool.jpg
+    label: Facilities
+    headline: Pool, pickleball
+    italic: and a sauna
+    items:
+      - {title: "Swimming pool and jacuzzi", line: "Plus a kids' wading pool"}
+      - {title: "Pickleball court and gym", line: "Plus an aerobic studio"}
+      - {title: "Infrared and traditional sauna", line: "With a steam room"}
+      - {title: "Co-working lounge", line: "And a game room"}
+    takeaway: Children's playground, barbecue pit and viewing deck outdoors.
+  - layout: statement
+    photo: game-room.jpg
+    label: Pricing
+    headline: "From {from_price},"
+    italic: "{psf_min} per sqft"
+    body: Freehold and GreenRE certified. Based on current listed units; prices can change.
+    takeaway: Expected completion estimated Q4 2029.
+  - layout: checklist
+    label: Save this
+    headline: Eskala
+    italic: at a glance
+    items:
+      - "Freehold, off Jalan Klang Lama"
+      - "Only 166 homes"
+      - "4 bedrooms, 5 bathrooms in every unit"
+      - "Triple-key layouts"
+      - "Min. 2 car parks per unit"
+      - "From {from_price}"
+    cta: 'Comment "ESKALA" for full details'

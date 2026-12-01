@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Rental",
+  "start": 0.04,
+  "end": 0.46
+ },
+ {
+  "id": "w1",
+  "text": "yield.",
+  "start": 0.46,
+  "end": 0.82
+ },
+ {
+  "id": "w2",
+  "text": "Take",
+  "start": 1.25,
+  "end": 1.503
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 1.503,
+  "end": 1.654
+ },
+ {
+  "id": "w4",
+  "text": "year's",
+  "start": 1.654,
+  "end": 1.907
+ },
+ {
+  "id": "w5",
+  "text": "rent,",
+  "start": 1.907,
+  "end": 2.16
+ },
+ {
+  "id": "w6",
+  "text": "divide",
+  "start": 2.29,
+  "end": 2.633
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.633,
+  "end": 2.781
+ },
+ {
+  "id": "w8",
+  "text": "by",
+  "start": 2.781,
+  "end": 2.977
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.977,
+  "end": 3.124
+ },
+ {
+  "id": "w10",
+  "text": "price",
+  "start": 3.124,
+  "end": 3.418
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 3.418,
+  "end": 3.615
+ },
+ {
+  "id": "w12",
+  "text": "paid,",
+  "start": 3.615,
+  "end": 3.86
+ },
+ {
+  "id": "w13",
+  "text": "then",
+  "start": 4.15,
+  "end": 4.363
+ },
+ {
+  "id": "w14",
+  "text": "times",
+  "start": 4.363,
+  "end": 4.682
+ },
+ {
+  "id": "w15",
+  "text": "100.",
+  "start": 4.682,
+  "end": 5.32
+ }
+]

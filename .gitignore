@@ -30,6 +30,8 @@ agents/hulk/scripts/state/*
 # old hulk-daily.yml's posted_assets/). The global *.mp4 / *.jpg rules above (Watcher scratch)
 # would otherwise silently drop the animated posters and the campaign photos the cron renders from.
 !agents/hulk/scripts/posters/*.mp4
+# Real-footage tours are 60 MB+ (git warns at 50, refuses 100); they post from the PC via catbox.
+agents/hulk/scripts/posters/senang-homes-video-aetas-taman-desa-tour.mp4
 # TikTok photo-carousel slides (build_tiktok_queue.py), served from raw.githubusercontent:
 !agents/hulk/scripts/posters/*-tiktok-*.jpg
 !agents/hulk/profiles/*/campaigns/**/*.jpg
@@ -51,3 +53,7 @@ agents/black-panther/scripts/drafts/*
 agents/hulk/videos/*/.hyperframes/
 agents/hulk/videos/*/snaps/
 agents/hulk/videos/*/renders/
+
+# Tool state (claude-flow / ruflo) and review contact sheets from the Seedance trial — not project files.
+.claude-flow/
+agents/hulk/videos/*/broll/*.png

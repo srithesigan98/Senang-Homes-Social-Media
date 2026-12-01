@@ -56,7 +56,8 @@ def spaced(d, xy, text, f, fill, tracking):
         x += d.textlength(ch, font=f) + f.size * tracking
 
 
-def make_cover(title: str, hook: str, frame: Path, out: Path, label: str = "SENANG HOMES · BEFORE YOU BUY") -> Path:
+def make_cover(title: str, hook: str, frame: Path, out: Path, label: str = "SENANG HOMES · BEFORE YOU BUY",
+               tag: str = "60-SEC EXPLAINER") -> Path:
     img = Image.new("RGB", (W, H), FOREST)
     d = ImageDraw.Draw(img)
     y = 285
@@ -90,8 +91,7 @@ def make_cover(title: str, hook: str, frame: Path, out: Path, label: str = "SENA
     img.paste(rot, (x, top), rot)
 
     tag_f = font("Outfit-SemiBold.ttf", 34)
-    tag = "60-SEC EXPLAINER"
-    tw = int(d.textlength(tag, font=tag_f)) + 84
+    tw =int(d.textlength(tag, font=tag_f)) + 84
     d.rectangle((M, top - 34, M + tw, top + 30), fill=ORANGE)
     d.polygon([(M + 22, top - 16), (M + 22, top + 12), (M + 46, top - 2)], fill=FOREST)   # play mark
     d.text((M + 60, top - 26), tag, font=tag_f, fill=FOREST)
@@ -112,5 +112,7 @@ if __name__ == "__main__":
     ap.add_argument("--hook", required=True)
     ap.add_argument("--frame", required=True, type=Path, help="a still from the video (1080x1920)")
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--label", default="SENANG HOMES · BEFORE YOU BUY")
+    ap.add_argument("--tag", default="60-SEC EXPLAINER")
     a = ap.parse_args()
-    print(make_cover(a.title, a.hook, a.frame, a.out))
+    print(make_cover(a.title, a.hook, a.frame, a.out, a.label, a.tag))

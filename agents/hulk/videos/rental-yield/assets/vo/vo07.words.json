@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Leave",
+  "start": 0.04,
+  "end": 0.261
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.261,
+  "end": 0.394
+ },
+ {
+  "id": "w2",
+  "text": "empty",
+  "start": 0.394,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.66,
+  "end": 0.881
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 0.881,
+  "end": 1.059
+ },
+ {
+  "id": "w5",
+  "text": "month,",
+  "start": 1.059,
+  "end": 1.28
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 1.6,
+  "end": 1.795
+ },
+ {
+  "id": "w7",
+  "text": "you",
+  "start": 1.795,
+  "end": 1.989
+ },
+ {
+  "id": "w8",
+  "text": "lose",
+  "start": 1.989,
+  "end": 2.233
+ },
+ {
+  "id": "w9",
+  "text": "RM2,000",
+  "start": 2.233,
+  "end": 2.817
+ },
+ {
+  "id": "w10",
+  "text": "more:",
+  "start": 2.817,
+  "end": 3.06
+ },
+ {
+  "id": "w11",
+  "text": "now",
+  "start": 3.53,
+  "end": 3.764
+ },
+ {
+  "id": "w12",
+  "text": "3.2%.",
+  "start": 3.764,
+  "end": 5.05
+ }
+]

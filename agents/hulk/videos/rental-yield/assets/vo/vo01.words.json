@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "RM2,000",
+  "start": 0.02,
+  "end": 0.651
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.651,
+  "end": 0.808
+ },
+ {
+  "id": "w2",
+  "text": "month",
+  "start": 0.808,
+  "end": 1.071
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 1.071,
+  "end": 1.229
+ },
+ {
+  "id": "w4",
+  "text": "rent",
+  "start": 1.229,
+  "end": 1.492
+ },
+ {
+  "id": "w5",
+  "text": "sounds",
+  "start": 1.492,
+  "end": 1.86
+ },
+ {
+  "id": "w6",
+  "text": "good.",
+  "start": 1.86,
+  "end": 2.07
+ },
+ {
+  "id": "w7",
+  "text": "But",
+  "start": 2.48,
+  "end": 2.661
+ },
+ {
+  "id": "w8",
+  "text": "what",
+  "start": 2.661,
+  "end": 2.841
+ },
+ {
+  "id": "w9",
+  "text": "is",
+  "start": 2.841,
+  "end": 2.977
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.977,
+  "end": 3.112
+ },
+ {
+  "id": "w11",
+  "text": "home",
+  "start": 3.112,
+  "end": 3.338
+ },
+ {
+  "id": "w12",
+  "text": "really",
+  "start": 3.338,
+  "end": 3.609
+ },
+ {
+  "id": "w13",
+  "text": "earning",
+  "start": 3.609,
+  "end": 3.879
+ },
+ {
+  "id": "w14",
+  "text": "you?",
+  "start": 3.879,
+  "end": 4.06
+ },
+ {
+  "id": "w15",
+  "text": "One",
+  "start": 4.45,
+  "end": 4.688
+ },
+ {
+  "id": "w16",
+  "text": "line",
+  "start": 4.688,
+  "end": 4.985
+ },
+ {
+  "id": "w17",
+  "text": "tells",
+  "start": 4.985,
+  "end": 5.282
+ },
+ {
+  "id": "w18",
+  "text": "you.",
+  "start": 5.282,
+  "end": 5.52
+ }
+]

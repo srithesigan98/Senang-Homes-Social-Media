@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "compare",
+  "start": 0.243,
+  "end": 0.634
+ },
+ {
+  "id": "w2",
+  "text": "homes",
+  "start": 0.634,
+  "end": 0.969
+ },
+ {
+  "id": "w3",
+  "text": "by",
+  "start": 0.969,
+  "end": 1.192
+ },
+ {
+  "id": "w4",
+  "text": "net",
+  "start": 1.192,
+  "end": 1.415
+ },
+ {
+  "id": "w5",
+  "text": "yield,",
+  "start": 1.415,
+  "end": 1.75
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.15,
+  "end": 2.362
+ },
+ {
+  "id": "w7",
+  "text": "use",
+  "start": 2.362,
+  "end": 2.628
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.628,
+  "end": 2.787
+ },
+ {
+  "id": "w9",
+  "text": "rent",
+  "start": 2.787,
+  "end": 3.053
+ },
+ {
+  "id": "w10",
+  "text": "similar",
+  "start": 3.053,
+  "end": 3.424
+ },
+ {
+  "id": "w11",
+  "text": "units",
+  "start": 3.424,
+  "end": 3.849
+ },
+ {
+  "id": "w12",
+  "text": "really",
+  "start": 3.849,
+  "end": 4.168
+ },
+ {
+  "id": "w13",
+  "text": "get,",
+  "start": 4.168,
+  "end": 4.38
+ },
+ {
+  "id": "w14",
+  "text": "not",
+  "start": 4.72,
+  "end": 4.994
+ },
+ {
+  "id": "w15",
+  "text": "the",
+  "start": 4.994,
+  "end": 5.158
+ },
+ {
+  "id": "w16",
+  "text": "asking",
+  "start": 5.158,
+  "end": 5.486
+ },
+ {
+  "id": "w17",
+  "text": "rent.",
+  "start": 5.486,
+  "end": 5.76
+ }
+]
