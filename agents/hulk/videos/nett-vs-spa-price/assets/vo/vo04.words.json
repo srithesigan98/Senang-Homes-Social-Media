@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Say",
+  "start": 0.05,
+  "end": 0.256
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.256,
+  "end": 0.411
+ },
+ {
+  "id": "w2",
+  "text": "SPA",
+  "start": 0.411,
+  "end": 0.927
+ },
+ {
+  "id": "w3",
+  "text": "price",
+  "start": 0.927,
+  "end": 1.236
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.236,
+  "end": 1.391
+ },
+ {
+  "id": "w5",
+  "text": "100,",
+  "start": 1.391,
+  "end": 2.01
+ },
+ {
+  "id": "w6",
+  "text": "with",
+  "start": 2.26,
+  "end": 2.46
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.46,
+  "end": 2.61
+ },
+ {
+  "id": "w8",
+  "text": "10%",
+  "start": 2.61,
+  "end": 3.16
+ },
+ {
+  "id": "w9",
+  "text": "rebate.",
+  "start": 3.16,
+  "end": 3.56
+ },
+ {
+  "id": "w10",
+  "text": "Your",
+  "start": 4.01,
+  "end": 4.22
+ },
+ {
+  "id": "w11",
+  "text": "nett",
+  "start": 4.22,
+  "end": 4.43
+ },
+ {
+  "id": "w12",
+  "text": "price",
+  "start": 4.43,
+  "end": 4.745
+ },
+ {
+  "id": "w13",
+  "text": "is",
+  "start": 4.745,
+  "end": 4.902
+ },
+ {
+  "id": "w14",
+  "text": "90.",
+  "start": 4.902,
+  "end": 5.27
+ }
+]

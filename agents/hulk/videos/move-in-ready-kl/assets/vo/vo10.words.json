@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "\"READY\",",
+  "start": 0.28,
+  "end": 0.6
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 1.1,
+  "end": 1.28
+ },
+ {
+  "id": "w3",
+  "text": "we'll",
+  "start": 1.28,
+  "end": 1.4
+ },
+ {
+  "id": "w4",
+  "text": "send",
+  "start": 1.4,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.6,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "id": "w7",
+  "text": "units",
+  "start": 1.84,
+  "end": 2.06
+ },
+ {
+  "id": "w8",
+  "text": "you",
+  "start": 2.06,
+  "end": 2.3
+ },
+ {
+  "id": "w9",
+  "text": "can",
+  "start": 2.3,
+  "end": 2.44
+ },
+ {
+  "id": "w10",
+  "text": "view.",
+  "start": 2.44,
+  "end": 2.66
+ }
+]

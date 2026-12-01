@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.12,
+  "end": 0.2
+ },
+ {
+  "id": "w2",
+  "text": "bigger",
+  "start": 0.2,
+  "end": 0.38
+ },
+ {
+  "id": "w3",
+  "text": "headline",
+  "start": 0.38,
+  "end": 0.66
+ },
+ {
+  "id": "w4",
+  "text": "price",
+  "start": 0.66,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "with",
+  "start": 1.28,
+  "end": 1.52
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "id": "w7",
+  "text": "bigger",
+  "start": 1.6,
+  "end": 1.84
+ },
+ {
+  "id": "w8",
+  "text": "rebate",
+  "start": 1.84,
+  "end": 2.12
+ },
+ {
+  "id": "w9",
+  "text": "can",
+  "start": 2.12,
+  "end": 2.78
+ },
+ {
+  "id": "w10",
+  "text": "still",
+  "start": 2.78,
+  "end": 3.02
+ },
+ {
+  "id": "w11",
+  "text": "cost",
+  "start": 3.02,
+  "end": 3.32
+ },
+ {
+  "id": "w12",
+  "text": "you",
+  "start": 3.32,
+  "end": 3.56
+ },
+ {
+  "id": "w13",
+  "text": "more",
+  "start": 3.56,
+  "end": 3.76
+ },
+ {
+  "id": "w14",
+  "text": "in",
+  "start": 3.76,
+  "end": 3.9
+ },
+ {
+  "id": "w15",
+  "text": "fees.",
+  "start": 3.9,
+  "end": 4.1
+ }
+]

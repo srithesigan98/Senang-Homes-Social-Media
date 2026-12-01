@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Five",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "id": "w1",
+  "text": "mistakes",
+  "start": 0.32,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "first-time",
+  "start": 0.66,
+  "end": 1.46
+ },
+ {
+  "id": "w3",
+  "text": "home",
+  "start": 1.46,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "buyers",
+  "start": 1.68,
+  "end": 1.98
+ },
+ {
+  "id": "w5",
+  "text": "make,",
+  "start": 1.98,
+  "end": 2.42
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.42,
+  "end": 2.92
+ },
+ {
+  "id": "w7",
+  "text": "how",
+  "start": 2.92,
+  "end": 3.1
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 3.1,
+  "end": 3.24
+ },
+ {
+  "id": "w9",
+  "text": "avoid",
+  "start": 3.24,
+  "end": 3.48
+ },
+ {
+  "id": "w10",
+  "text": "each",
+  "start": 3.48,
+  "end": 3.7
+ },
+ {
+  "id": "w11",
+  "text": "one.",
+  "start": 3.7,
+  "end": 3.96
+ }
+]

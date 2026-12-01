@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Rebates",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "id": "w1",
+  "text": "and",
+  "start": 0.4,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "discounts",
+  "start": 0.62,
+  "end": 0.82
+ },
+ {
+  "id": "w3",
+  "text": "come",
+  "start": 0.82,
+  "end": 1.32
+ },
+ {
+  "id": "w4",
+  "text": "off",
+  "start": 1.32,
+  "end": 1.56
+ },
+ {
+  "id": "w5",
+  "text": "it.",
+  "start": 1.56,
+  "end": 1.68
+ },
+ {
+  "id": "w6",
+  "text": "What",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "id": "w7",
+  "text": "you",
+  "start": 2.24,
+  "end": 2.34
+ },
+ {
+  "id": "w8",
+  "text": "actually",
+  "start": 2.34,
+  "end": 2.64
+ },
+ {
+  "id": "w9",
+  "text": "pay",
+  "start": 2.64,
+  "end": 3.02
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 3.02,
+  "end": 3.28
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.28,
+  "end": 3.4
+ },
+ {
+  "id": "w12",
+  "text": "nett",
+  "start": 3.4,
+  "end": 3.52
+ },
+ {
+  "id": "w13",
+  "text": "price.",
+  "start": 3.52,
+  "end": 3.8
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Keys",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "id": "w1",
+  "text": "are",
+  "start": 0.18,
+  "end": 0.42
+ },
+ {
+  "id": "w2",
+  "text": "expected",
+  "start": 0.42,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.78,
+  "end": 1.12
+ },
+ {
+  "id": "w4",
+  "text": "early",
+  "start": 1.12,
+  "end": 1.42
+ },
+ {
+  "id": "w5",
+  "text": "2030.",
+  "start": 1.42,
+  "end": 1.86
+ }
+]

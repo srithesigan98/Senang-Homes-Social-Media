@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "Off-plan",
+  "start": 0.03,
+  "end": 0.45
+ },
+ {
+  "id": "w1",
+  "text": "means",
+  "start": 0.45,
+  "end": 0.81
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.81,
+  "end": 1.05
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 1.05,
+  "end": 1.29
+ },
+ {
+  "id": "w4",
+  "text": "before",
+  "start": 1.29,
+  "end": 1.71
+ },
+ {
+  "id": "w5",
+  "text": "it's",
+  "start": 1.71,
+  "end": 1.95
+ },
+ {
+  "id": "w6",
+  "text": "built.",
+  "start": 1.95,
+  "end": 2.25
+ },
+ {
+  "id": "w7",
+  "text": "You",
+  "start": 2.75,
+  "end": 2.925
+ },
+ {
+  "id": "w8",
+  "text": "sign",
+  "start": 2.925,
+  "end": 3.143
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.143,
+  "end": 3.274
+ },
+ {
+  "id": "w10",
+  "text": "agreement,",
+  "start": 3.274,
+  "end": 3.71
+ },
+ {
+  "id": "w11",
+  "text": "then",
+  "start": 4.02,
+  "end": 4.25
+ },
+ {
+  "id": "w12",
+  "text": "pay",
+  "start": 4.25,
+  "end": 4.48
+ },
+ {
+  "id": "w13",
+  "text": "in",
+  "start": 4.48,
+  "end": 4.653
+ },
+ {
+  "id": "w14",
+  "text": "stages",
+  "start": 4.653,
+  "end": 5.171
+ },
+ {
+  "id": "w15",
+  "text": "as",
+  "start": 5.171,
+  "end": 5.344
+ },
+ {
+  "id": "w16",
+  "text": "construction",
+  "start": 5.344,
+  "end": 6.035
+ },
+ {
+  "id": "w17",
+  "text": "moves.",
+  "start": 6.035,
+  "end": 6.38
+ }
+]

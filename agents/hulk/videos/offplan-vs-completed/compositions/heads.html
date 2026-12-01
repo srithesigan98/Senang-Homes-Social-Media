@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+    .hw { display: inline-block; }
+    .hg { position: absolute; left: 75px; top: 205px; width: 930px; }
+    .label { font: 500 28px Outfit; letter-spacing: .16em; color: #FFAA78; text-transform: uppercase; }
+    .a { margin-top: 12px; font: 600 84px/1 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 72px/1.15 Gelasio; color: #FFAA78; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="hg clip" id="h0" data-start="0.0" data-duration="4.77" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Off-plan</span></div><div class="b"><span class="hw">or</span> <span class="hw">completed?</span></div></div><div class="hg clip" id="h1" data-start="4.77" data-duration="6.79" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Off-plan</span></div><div class="b"><span class="hw">pay</span> <span class="hw">in</span> <span class="hw">stages</span></div></div><div class="hg clip" id="h2" data-start="11.56" data-duration="6.58" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Loan</span> <span class="hw">released</span></div><div class="b"><span class="hw">in</span> <span class="hw">stages</span> <span class="hw">too</span></div></div><div class="hg clip" id="h3" data-start="18.14" data-duration="8.03" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Interest</span> <span class="hw">starts</span></div><div class="b"><span class="hw">before</span> <span class="hw">your</span> <span class="hw">keys</span></div></div><div class="hg clip" id="h4" data-start="26.17" data-duration="6.75" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Completed</span></div><div class="b"><span class="hw">see</span> <span class="hw">the</span> <span class="hw">real</span> <span class="hw">home</span></div></div><div class="hg clip" id="h5" data-start="32.92" data-duration="5.26" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Completed</span></div><div class="b"><span class="hw">loan</span> <span class="hw">in</span> <span class="hw">one</span> <span class="hw">go</span></div></div><div class="hg clip" id="h6" data-start="38.18" data-duration="5.34" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Off-plan</span></div><div class="b"><span class="hw">keys</span> <span class="hw">are</span> <span class="hw">years</span> <span class="hw">away</span></div></div><div class="hg clip" id="h7" data-start="43.52" data-duration="6.92" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Check</span> <span class="hw">the</span></div><div class="b"><span class="hw">developer</span></div></div><div class="hg clip" id="h8" data-start="50.44" data-duration="6.38" data-track-index="0"><div class="label">Off-plan vs completed · Malaysia</div><div class="a"><span class="hw">Which</span> <span class="hw">suits</span></div><div class="b"><span class="hw">your</span> <span class="hw">timing?</span></div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from }, { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const grow = (sel, t, d = 0.8, axis = "scaleY", origin = "50% 100%") => tl.fromTo(sel, { [axis]: 0 }, { [axis]: 1, duration: d, ease: "power3.out", transformOrigin: origin, immediateRender: false }, t);
+    const draw = (sel, t, d = 0.9) => tl.fromTo(sel, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+
+        words("#h1", 4.82);
+    words("#h2", 11.61);
+    words("#h3", 18.19);
+    words("#h4", 26.22);
+    words("#h5", 32.97);
+    words("#h6", 38.23);
+    words("#h7", 43.57);
+    words("#h8", 50.49);
+    window.__timelines["heads"] = tl;
+  </script>
+</template>

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Handover",
+  "start": 0.07,
+  "end": 0.578
+ },
+ {
+  "id": "w1",
+  "text": "was",
+  "start": 0.578,
+  "end": 0.804
+ },
+ {
+  "id": "w2",
+  "text": "expected",
+  "start": 0.804,
+  "end": 1.369
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 1.369,
+  "end": 1.538
+ },
+ {
+  "id": "w4",
+  "text": "mid",
+  "start": 1.538,
+  "end": 1.764
+ },
+ {
+  "id": "w5",
+  "text": "2026,",
+  "start": 1.764,
+  "end": 2.78
+ },
+ {
+  "id": "w6",
+  "text": "so",
+  "start": 3.12,
+  "end": 3.335
+ },
+ {
+  "id": "w7",
+  "text": "ask",
+  "start": 3.335,
+  "end": 3.55
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 3.55,
+  "end": 3.819
+ },
+ {
+  "id": "w9",
+  "text": "its",
+  "start": 3.819,
+  "end": 4.034
+ },
+ {
+  "id": "w10",
+  "text": "latest",
+  "start": 4.034,
+  "end": 4.464
+ },
+ {
+  "id": "w11",
+  "text": "status.",
+  "start": 4.464,
+  "end": 4.84
+ }
+]

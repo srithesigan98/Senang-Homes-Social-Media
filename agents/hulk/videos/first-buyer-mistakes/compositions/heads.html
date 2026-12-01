@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+    .hw { display: inline-block; }
+    .hg { position: absolute; left: 75px; top: 205px; width: 930px; }
+    .label { font: 500 28px Outfit; letter-spacing: .16em; color: #FFAA78; text-transform: uppercase; }
+    .a { margin-top: 12px; font: 600 76px/1 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 72px/1.15 Gelasio; color: #FFAA78; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="hg clip" id="h0" data-start="0.0" data-duration="4.77" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">5</span> <span class="hw">mistakes</span></div><div class="b"><span class="hw">first-time</span> <span class="hw">buyers</span> <span class="hw">make</span></div></div><div class="hg clip" id="h1" data-start="4.77" data-duration="7.82" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Mistake</span> <span class="hw">1</span></div><div class="b"><span class="hw">booking</span> <span class="hw">before</span> <span class="hw">the</span> <span class="hw">loan</span></div></div><div class="hg clip" id="h2" data-start="12.59" data-duration="7.82" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Mistake</span> <span class="hw">2</span></div><div class="b"><span class="hw">a</span> <span class="hw">new</span> <span class="hw">loan</span> <span class="hw">after</span> <span class="hw">approval</span></div></div><div class="hg clip" id="h3" data-start="20.41" data-duration="8.46" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Mistake</span> <span class="hw">3</span></div><div class="b"><span class="hw">the</span> <span class="hw">first</span> <span class="hw">bank</span> <span class="hw">that</span> <span class="hw">says</span> <span class="hw">yes</span></div></div><div class="hg clip" id="h4" data-start="28.87" data-duration="5.94" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Mistake</span> <span class="hw">4</span></div><div class="b"><span class="hw">signing</span> <span class="hw">without</span> <span class="hw">reading</span></div></div><div class="hg clip" id="h5" data-start="34.81" data-duration="7.24" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Mistake</span> <span class="hw">5</span></div><div class="b"><span class="hw">forgetting</span> <span class="hw">the</span> <span class="hw">costs</span> <span class="hw">on</span> <span class="hw">top</span></div></div><div class="hg clip" id="h6" data-start="42.05" data-duration="2.98" data-track-index="0"><div class="label">First home · Malaysia</div><div class="a"><span class="hw">Avoid</span> <span class="hw">all</span> <span class="hw">five</span></div><div class="b"><span class="hw">and</span> <span class="hw">buying</span> <span class="hw">gets</span> <span class="hw">simpler</span></div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from }, { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const grow = (sel, t, d = 0.8, axis = "scaleY", origin = "50% 100%") => tl.fromTo(sel, { [axis]: 0 }, { [axis]: 1, duration: d, ease: "power3.out", transformOrigin: origin, immediateRender: false }, t);
+    const draw = (sel, t, d = 0.9) => tl.fromTo(sel, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+
+        words("#h1", 4.82);
+    words("#h2", 12.64);
+    words("#h3", 20.46);
+    words("#h4", 28.92);
+    words("#h5", 34.86);
+    words("#h6", 42.10);
+    window.__timelines["heads"] = tl;
+  </script>
+</template>

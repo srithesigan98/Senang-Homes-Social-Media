@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.196
+ },
+ {
+  "id": "w1",
+  "text": "SPA",
+  "start": 0.196,
+  "end": 0.751
+ },
+ {
+  "id": "w2",
+  "text": "price",
+  "start": 0.751,
+  "end": 1.083
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.083,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.25,
+  "end": 1.416
+ },
+ {
+  "id": "w5",
+  "text": "one",
+  "start": 1.416,
+  "end": 1.638
+ },
+ {
+  "id": "w6",
+  "text": "written",
+  "start": 1.638,
+  "end": 1.915
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 1.915,
+  "end": 2.081
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.081,
+  "end": 2.303
+ },
+ {
+  "id": "w9",
+  "text": "sale",
+  "start": 2.303,
+  "end": 2.58
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 2.58,
+  "end": 2.802
+ },
+ {
+  "id": "w11",
+  "text": "purchase",
+  "start": 2.802,
+  "end": 3.246
+ },
+ {
+  "id": "w12",
+  "text": "agreement.",
+  "start": 3.246,
+  "end": 3.8
+ }
+]

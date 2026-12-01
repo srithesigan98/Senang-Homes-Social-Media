@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Cappella",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "id": "w1",
+  "text": "Embassy,",
+  "start": 0.38,
+  "end": 0.68
+ },
+ {
+  "id": "w2",
+  "text": "off",
+  "start": 1.32,
+  "end": 1.46
+ },
+ {
+  "id": "w3",
+  "text": "Jalan",
+  "start": 1.46,
+  "end": 1.96
+ },
+ {
+  "id": "w4",
+  "text": "Ampang",
+  "start": 1.96,
+  "end": 2.34
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 2.34,
+  "end": 2.58
+ },
+ {
+  "id": "w6",
+  "text": "Embassy",
+  "start": 2.58,
+  "end": 2.86
+ },
+ {
+  "id": "w7",
+  "text": "Row.",
+  "start": 2.86,
+  "end": 3.2
+ },
+ {
+  "id": "w8",
+  "text": "Condominiums",
+  "start": 4.1,
+  "end": 4.78
+ },
+ {
+  "id": "w9",
+  "text": "from",
+  "start": 4.78,
+  "end": 4.9
+ },
+ {
+  "id": "w10",
+  "text": "about",
+  "start": 4.9,
+  "end": 5.06
+ },
+ {
+  "id": "w11",
+  "text": "1,100",
+  "start": 5.06,
+  "end": 5.8
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 5.8,
+  "end": 6.34
+ },
+ {
+  "id": "w13",
+  "text": "2,200",
+  "start": 6.34,
+  "end": 7.18
+ },
+ {
+  "id": "w14",
+  "text": "square",
+  "start": 7.18,
+  "end": 7.44
+ },
+ {
+  "id": "w15",
+  "text": "feet.",
+  "start": 7.44,
+  "end": 7.8
+ }
+]

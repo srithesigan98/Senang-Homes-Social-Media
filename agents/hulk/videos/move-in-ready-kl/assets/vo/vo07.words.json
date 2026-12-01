@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "38",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "id": "w1",
+  "text": "Bangsar",
+  "start": 0.42,
+  "end": 1.1
+ },
+ {
+  "id": "w2",
+  "text": "Residensi,",
+  "start": 1.1,
+  "end": 1.72
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 1.72,
+  "end": 2.22
+ },
+ {
+  "id": "w4",
+  "text": "Bangsar",
+  "start": 2.22,
+  "end": 2.72
+ },
+ {
+  "id": "w5",
+  "text": "Utama.",
+  "start": 2.84,
+  "end": 3.02
+ },
+ {
+  "id": "w6",
+  "text": "Studios",
+  "start": 3.72,
+  "end": 4.28
+ },
+ {
+  "id": "w7",
+  "text": "up",
+  "start": 4.28,
+  "end": 4.62
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 4.62,
+  "end": 4.8
+ },
+ {
+  "id": "w9",
+  "text": "3",
+  "start": 4.8,
+  "end": 5.02
+ },
+ {
+  "id": "w10",
+  "text": "bedrooms,",
+  "start": 5.02,
+  "end": 5.36
+ },
+ {
+  "id": "w11",
+  "text": "from",
+  "start": 5.36,
+  "end": 6.06
+ },
+ {
+  "id": "w12",
+  "text": "about",
+  "start": 6.06,
+  "end": 6.24
+ },
+ {
+  "id": "w13",
+  "text": "580",
+  "start": 6.24,
+  "end": 6.74
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 6.74,
+  "end": 7.88
+ },
+ {
+  "id": "w15",
+  "text": "1,180",
+  "start": 7.88,
+  "end": 9.06
+ },
+ {
+  "id": "w16",
+  "text": "square",
+  "start": 9.06,
+  "end": 9.4
+ },
+ {
+  "id": "w17",
+  "text": "feet.",
+  "start": 9.4,
+  "end": 9.76
+ }
+]

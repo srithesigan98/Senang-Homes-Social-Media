@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "id": "w1",
+  "text": "leasehold",
+  "start": 0.18,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.62,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "2105,",
+  "start": 0.84,
+  "end": 1.3
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.3,
+  "end": 2.36
+ },
+ {
+  "id": "w5",
+  "text": "was",
+  "start": 2.36,
+  "end": 2.48
+ },
+ {
+  "id": "w6",
+  "text": "completed",
+  "start": 2.48,
+  "end": 2.9
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.9,
+  "end": 3.24
+ },
+ {
+  "id": "w8",
+  "text": "2025.",
+  "start": 3.24,
+  "end": 3.6
+ }
+]

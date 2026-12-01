@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Handover",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.46,
+  "end": 0.76
+ },
+ {
+  "id": "w2",
+  "text": "expected",
+  "start": 0.76,
+  "end": 1.18
+ },
+ {
+  "id": "w3",
+  "text": "around",
+  "start": 1.18,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.68,
+  "end": 1.86
+ },
+ {
+  "id": "w5",
+  "text": "end",
+  "start": 1.86,
+  "end": 2.06
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 2.06,
+  "end": 2.24
+ },
+ {
+  "id": "w7",
+  "text": "2029.",
+  "start": 2.24,
+  "end": 3.0
+ }
+]

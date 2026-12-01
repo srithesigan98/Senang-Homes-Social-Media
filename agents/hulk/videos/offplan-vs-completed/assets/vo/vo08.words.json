@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "Delays",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.3,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "happen,",
+  "start": 0.52,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "so",
+  "start": 1.3,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "check",
+  "start": 1.42,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "that",
+  "start": 1.7,
+  "end": 2.06
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.06,
+  "end": 2.14
+ },
+ {
+  "id": "w7",
+  "text": "developer",
+  "start": 2.14,
+  "end": 2.36
+ },
+ {
+  "id": "w8",
+  "text": "holds",
+  "start": 2.36,
+  "end": 2.88
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.88,
+  "end": 3.0
+ },
+ {
+  "id": "w10",
+  "text": "housing",
+  "start": 3.0,
+  "end": 3.22
+ },
+ {
+  "id": "w11",
+  "text": "licence,",
+  "start": 3.22,
+  "end": 3.84
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 3.84,
+  "end": 4.58
+ },
+ {
+  "id": "w13",
+  "text": "has",
+  "start": 4.58,
+  "end": 4.72
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 4.72,
+  "end": 4.84
+ },
+ {
+  "id": "w15",
+  "text": "record",
+  "start": 4.84,
+  "end": 5.12
+ },
+ {
+  "id": "w16",
+  "text": "of",
+  "start": 5.12,
+  "end": 5.36
+ },
+ {
+  "id": "w17",
+  "text": "finishing",
+  "start": 5.36,
+  "end": 5.62
+ },
+ {
+  "id": "w18",
+  "text": "projects.",
+  "start": 5.62,
+  "end": 6.1
+ }
+]

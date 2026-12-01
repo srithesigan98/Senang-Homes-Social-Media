@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.0,
+  "end": 0.06
+ },
+ {
+  "id": "w1",
+  "text": "Shang",
+  "start": 0.06,
+  "end": 0.24
+ },
+ {
+  "id": "w2",
+  "text": "Residence,",
+  "start": 0.24,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 0.66,
+  "end": 1.38
+ },
+ {
+  "id": "w4",
+  "text": "Jalan",
+  "start": 1.38,
+  "end": 1.8
+ },
+ {
+  "id": "w5",
+  "text": "Kuchai",
+  "start": 1.8,
+  "end": 2.34
+ },
+ {
+  "id": "w6",
+  "text": "Lama:",
+  "start": 2.34,
+  "end": 2.58
+ },
+ {
+  "id": "w7",
+  "text": "homes",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "id": "w8",
+  "text": "from",
+  "start": 3.52,
+  "end": 3.84
+ },
+ {
+  "id": "w9",
+  "text": "about",
+  "start": 3.84,
+  "end": 3.98
+ },
+ {
+  "id": "w10",
+  "text": "900",
+  "start": 3.98,
+  "end": 4.48
+ },
+ {
+  "id": "w11",
+  "text": "to",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "id": "w12",
+  "text": "1,100",
+  "start": 4.96,
+  "end": 5.42
+ },
+ {
+  "id": "w13",
+  "text": "square",
+  "start": 5.42,
+  "end": 5.88
+ },
+ {
+  "id": "w14",
+  "text": "feet.",
+  "start": 5.88,
+  "end": 6.26
+ }
+]

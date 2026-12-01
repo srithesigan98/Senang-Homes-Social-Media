@@ -1,0 +1,162 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+.ground { position: absolute; inset: 0; background: #142E2B; } .hw { display: inline-block; }
+    
+    .sheet-wrap { position: absolute; left: 120px; top: 470px; width: 840px; height: 710px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B; box-shadow: 0 24px 48px rgba(0,0,0,.35); overflow: hidden; }
+    .hdr { position: absolute; left: 0; right: 0; top: 16px; text-align: center; font: 600 28px Outfit; letter-spacing: .14em; }
+    .rule { position: absolute; left: 40px; right: 40px; top: 58px; height: 0; border-top: 3px dotted #B9B2A3; }
+    .panel { position: absolute; left: 40px; top: 90px; width: 760px; height: 600px; opacity: 0; }
+    #p1 { opacity: 1; }
+    .full { position: absolute; inset: 0; width: 760px; height: 600px; overflow: visible; }
+    .cap { position: absolute; font: 500 28px Outfit; letter-spacing: .12em; color: #5B6B66; white-space: nowrap; }
+    .tag { position: absolute; padding: 8px 18px; border: 5px solid #B5531C; border-radius: 8px; color: #B5531C; font: 600 34px Outfit; letter-spacing: .06em; white-space: nowrap; }
+    .chip { position: absolute; padding: 10px 24px; background: #142E2B; color: #F3F0E7; border-radius: 40px; font: 600 34px Outfit; white-space: nowrap; }
+    .flag { position: absolute; padding: 8px 18px; background: #B5531C; color: #F3F0E7; font: 600 28px Outfit; letter-spacing: .06em; white-space: nowrap; }
+    .stp { position: absolute; bottom: 60px; width: 170px; background: #142E2B; color: #F3F0E7; font: 600 34px Outfit; text-align: center; padding-top: 16px; transform-origin: 50% 100%; }
+    .stp.hot { background: #F87947; color: #142E2B; }
+    .vault { position: absolute; left: 60px; top: 40px; width: 230px; height: 460px; border: 6px solid #142E2B; }
+    .seg { position: absolute; left: 0; right: 0; height: 25%; background: #F87947; border-top: 4px solid #142E2B; transform-origin: 50% 100%; }
+    .tline { position: absolute; left: 40px; top: 260px; width: 700px; height: 8px; background: #142E2B; transform-origin: 0 50%; }
+    .seg2 { position: absolute; left: 100px; top: 244px; width: 520px; height: 40px; background: #F87947; opacity: .9; transform-origin: 0 50%; }
+    .strike { position: absolute; left: -8px; right: -8px; top: 50%; height: 6px; background: #9A3418; transform-origin: 0 50%; }
+    .row { position: absolute; left: 40px; width: 680px; height: 110px; border: 6px solid #142E2B; display: flex; align-items: center; padding-left: 32px; font: 600 46px Outfit; letter-spacing: .04em; }
+    .row.big { height: 150px; font-size: 52px; }
+    .row i { position: absolute; right: 28px; font-style: normal; color: #B5531C; font-size: 64px; }
+    .trk { position: absolute; left: 40px; top: 210px; width: 680px; height: 90px; border: 6px solid #142E2B; }
+    .fillb { position: absolute; inset: 0; background: #F87947; transform-origin: 0 50%; }
+    .coin { position: absolute; top: 255px; width: 70px; height: 70px; border-radius: 35px; background: #F87947; border: 5px solid #142E2B; }
+    .card { position: absolute; left: 40px; width: 680px; height: 220px; background: #142E2B; color: #F3F0E7; padding: 28px 36px; font: 600 70px/1.1 Outfit; }
+    .card.hot { background: #F87947; color: #142E2B; }
+    .card small { display: block; font: 500 28px Outfit; letter-spacing: .14em; color: #FFAA78; margin-bottom: 8px; }
+    .card.hot small { color: #142E2B; }
+    .card em { display: block; font: italic 500 34px Gelasio; margin-top: 4px; }
+
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper"><div class="sheet">
+      <div class="hdr" id="hdr">OFF-PLAN VS COMPLETED</div><div class="rule"></div>
+      
+<div class="panel" id="p1">
+  <svg class="full" viewBox="0 0 760 600"><line x1="20" x2="740" y1="520" y2="520" stroke="#142E2B" stroke-width="5"/>
+    <g id="p1L"><rect x="70" y="170" width="200" height="350" fill="none" stroke="#142E2B" stroke-width="6" stroke-dasharray="14 10"/>
+      <g stroke="#142E2B" stroke-opacity=".35" stroke-width="2"><line x1="70" x2="270" y1="470.0" y2="470.0"/><line x1="70" x2="270" y1="420.0" y2="420.0"/><line x1="70" x2="270" y1="370.0" y2="370.0"/><line x1="70" x2="270" y1="320.0" y2="320.0"/><line x1="70" x2="270" y1="270.0" y2="270.0"/><line x1="70" x2="270" y1="220.0" y2="220.0"/></g>
+      <g stroke="#142E2B" stroke-width="6" fill="none"><line x1="300" x2="300" y1="520" y2="90"/><line x1="170" x2="340" y1="90" y2="90"/><line x1="200" x2="200" y1="90" y2="150"/></g></g>
+    <g id="p1R"><rect x="500" y="90" width="200" height="430" fill="#142E2B"/><rect x="512" y="116" width="30" height="40" fill="#F87947"/><rect x="558" y="116" width="30" height="40" fill="#F87947"/><rect x="604" y="116" width="30" height="40" fill="#F87947"/><rect x="650" y="116" width="30" height="40" fill="#F87947"/><rect x="512" y="180" width="30" height="40" fill="#F87947"/><rect x="558" y="180" width="30" height="40" fill="#F87947"/><rect x="604" y="180" width="30" height="40" fill="#F87947"/><rect x="650" y="180" width="30" height="40" fill="#F87947"/><rect x="512" y="244" width="30" height="40" fill="#F87947"/><rect x="558" y="244" width="30" height="40" fill="#F87947"/><rect x="604" y="244" width="30" height="40" fill="#F87947"/><rect x="650" y="244" width="30" height="40" fill="#F87947"/><rect x="512" y="308" width="30" height="40" fill="#F87947"/><rect x="558" y="308" width="30" height="40" fill="#F87947"/><rect x="604" y="308" width="30" height="40" fill="#F87947"/><rect x="650" y="308" width="30" height="40" fill="#F87947"/><rect x="512" y="372" width="30" height="40" fill="#F87947"/><rect x="558" y="372" width="30" height="40" fill="#F87947"/><rect x="604" y="372" width="30" height="40" fill="#F87947"/><rect x="650" y="372" width="30" height="40" fill="#F87947"/><rect x="512" y="436" width="30" height="40" fill="#F87947"/><rect x="558" y="436" width="30" height="40" fill="#F87947"/><rect x="604" y="436" width="30" height="40" fill="#F87947"/><rect x="650" y="436" width="30" height="40" fill="#F87947"/></g></svg>
+  <div class="cap" id="p1c1" style="left:70px;top:545px">OFF-PLAN</div><div class="cap" id="p1c2" style="left:500px;top:545px">COMPLETED</div>
+</div>
+<div class="panel" id="p2"><div class="stp" id="p2s0" style="left:30px;height:120px">SIGN</div><div class="stp" id="p2s1" style="left:210px;height:230px">FRAME</div><div class="stp" id="p2s2" style="left:390px;height:340px">FINISH</div><div class="stp hot" id="p2s3" style="left:570px;height:450px">KEYS</div><div class="cap" id="p2c" style="left:30px;top:550px">PAY AS IT BUILDS</div></div>
+<div class="panel" id="p3">
+  <div class="vault"><div class="seg" id="p3s0" style="bottom:0%"></div><div class="seg" id="p3s1" style="bottom:25%"></div><div class="seg" id="p3s2" style="bottom:50%"></div><div class="seg" id="p3s3" style="bottom:75%"></div></div><div class="cap" style="left:60px;top:520px">LOAN RELEASED</div>
+  <div class="chip" id="p3c1" style="left:340px;top:150px">INTEREST</div><div class="tag" id="p3c2" style="left:340px;top:250px">ON RELEASED ONLY</div>
+</div>
+<div class="panel" id="p4">
+  <div class="tline" id="p4l"></div><div class="seg2" id="p4seg"></div>
+  <div class="flag" id="p4f1" style="left:50px;top:190px">LOAN STARTS</div><div class="chip" id="p4f2" style="left:590px;top:180px">KEYS</div>
+  <div class="cap" id="p4cap" style="left:130px;top:340px">YOU PAY INTEREST</div>
+  <div class="tag" id="p4tag" style="left:60px;top:440px">DIBS<span class="strike" id="p4st"></span></div><div class="cap" id="p4c2" style="left:250px;top:450px">SCRAPPED 2014</div>
+</div>
+<div class="panel" id="p5">
+  <div class="row" id="p5r1" style="top:50px">THE VIEW<i>✓</i></div><div class="row" id="p5r2" style="top:200px">THE FINISHING<i>✓</i></div><div class="row" id="p5r3" style="top:350px">THE SURROUNDINGS<i>✓</i></div>
+</div>
+<div class="panel" id="p6">
+  <div class="cap" style="left:40px;top:140px">LOAN DRAWN</div><div class="trk"><div class="fillb" id="p6f"></div></div>
+  <div class="chip" id="p6c1" style="left:40px;top:380px">NO STAGE BILLING</div><div class="chip" id="p6c2" style="left:40px;top:470px">NO WAITING</div>
+</div>
+<div class="panel" id="p7">
+  <div class="cap" id="p7c" style="left:40px;top:120px">PAYMENTS SPREAD OVER THE BUILD</div>
+  <div class="tline" id="p7l" style="top:290px"></div><div class="coin" style="left:60px"></div><div class="coin" style="left:195px"></div><div class="coin" style="left:330px"></div><div class="coin" style="left:465px"></div><div class="coin" style="left:600px"></div>
+  <div class="flag" id="p7f" style="left:400px;top:400px">KEYS: YEARS AWAY</div>
+</div>
+<div class="panel" id="p8">
+  <div class="row big" id="p8r1" style="top:80px">HOUSING LICENCE<i>✓</i></div><div class="row big" id="p8r2" style="top:290px">TRACK RECORD<i>✓</i></div>
+</div>
+<div class="panel" id="p9">
+  <div class="card" id="p9a" style="top:50px"><small>NEED KEYS SOON?</small>COMPLETED</div>
+  <div class="card hot" id="p9b" style="top:300px"><small>TIME TO BUILD SAVINGS?</small>OFF-PLAN<em>with a developer you trust</em></div>
+</div>
+
+    </div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from }, { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const grow = (sel, t, d = 0.8, axis = "scaleY", origin = "50% 100%") => tl.fromTo(sel, { [axis]: 0 }, { [axis]: 1, duration: d, ease: "power3.out", transformOrigin: origin, immediateRender: false }, t);
+    const draw = (sel, t, d = 0.9) => tl.fromTo(sel, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+
+        tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 4.77, ease: "none", immediateRender: false }, 0.00);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 6.79, ease: "none", immediateRender: false }, 4.77);
+    tl.to("#p1", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 4.75);
+    tl.fromTo("#p2", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 4.89);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 6.58, ease: "none", immediateRender: false }, 11.56);
+    tl.to("#p2", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 11.54);
+    tl.fromTo("#p3", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 11.68);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 8.03, ease: "none", immediateRender: false }, 18.14);
+    tl.to("#p3", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 18.12);
+    tl.fromTo("#p4", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 18.26);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 6.75, ease: "none", immediateRender: false }, 26.17);
+    tl.to("#p4", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 26.15);
+    tl.fromTo("#p5", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 26.29);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 5.26, ease: "none", immediateRender: false }, 32.92);
+    tl.to("#p5", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 32.90);
+    tl.fromTo("#p6", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 33.04);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 5.34, ease: "none", immediateRender: false }, 38.18);
+    tl.to("#p6", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 38.16);
+    tl.fromTo("#p7", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 38.30);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 6.92, ease: "none", immediateRender: false }, 43.52);
+    tl.to("#p7", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 43.50);
+    tl.fromTo("#p8", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 43.64);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 6.38, ease: "none", immediateRender: false }, 50.44);
+    tl.to("#p8", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 50.42);
+    tl.fromTo("#p9", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 50.56);
+    tl.to("#p9", { opacity: 0, duration: 0.2 }, 56.82);
+    pulse("#s-paper", 0.33, 1.03);
+    pulse("#hdr", 1.99, 1.08);
+    tl.fromTo("#p1L", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 1.1, ease: "power2.out" }, 0.33);
+    tl.fromTo("#p1R", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 1.1, ease: "power2.out" }, 0.97);
+    pop("#p1c1", 0.33); pop("#p1c2", 0.97);
+    tl.fromTo("#p2s0", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "back.out(1.4)" }, 7.69);
+    tl.fromTo("#p2s1", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "back.out(1.4)" }, 8.54);
+    tl.fromTo("#p2s2", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "back.out(1.4)" }, 9.39);
+    tl.fromTo("#p2s3", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "back.out(1.4)" }, 10.24);
+    pop("#p2c", 9.42);
+    tl.fromTo("#p3s0", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.4)" }, 11.92);
+    tl.fromTo("#p3s1", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.4)" }, 12.82);
+    tl.fromTo("#p3s2", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.4)" }, 13.72);
+    tl.fromTo("#p3s3", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.4)" }, 14.62);
+    pop("#p3c1", 15.64); pop("#p3c2", 15.98);
+    tl.fromTo("#p4l", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, 18.14);
+    pop("#p4f1", 18.38);
+    tl.fromTo("#p4seg", { scaleX: 0 }, { scaleX: 1, duration: 1.3, ease: "power2.inOut" }, 18.38);
+    pop("#p4cap", 18.6);
+    pop("#p4f2", 20.18);
+    pop("#p4tag", 21.3);
+    tl.fromTo("#p4st", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut" }, 23.96);
+    pop("#p4c2", 23.96);
+    pop("#p5r1", 29.35); pop("#p5r2", 30.03); pop("#p5r3", 30.93);
+    tl.fromTo("#p6f", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 33.54);
+    pop("#p6c1", 35.48); pop("#p6c2", 36.7);
+    tl.fromTo("#p7l", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 38.56);
+    pop(".coin", 39.11, 0.45);
+    pop("#p7c", 38.56); pop("#p7f", 42.48);
+    pop("#p8r1", 46.74); pop("#p8r2", 48.36);
+    pop("#p9a", 51.66); pop("#p9b", 52.8);
+    tl.to("#s-paper", { y: 2000, rotation: 9, duration: 0.45, ease: "power3.in" }, 56.82);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

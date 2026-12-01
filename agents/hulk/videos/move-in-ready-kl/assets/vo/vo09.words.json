@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Completed",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "id": "w1",
+  "text": "means",
+  "start": 0.38,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.66,
+  "end": 1.04
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 1.04,
+  "end": 1.18
+ },
+ {
+  "id": "w4",
+  "text": "see",
+  "start": 1.18,
+  "end": 1.36
+ },
+ {
+  "id": "w5",
+  "text": "exactly",
+  "start": 1.36,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "what",
+  "start": 1.76,
+  "end": 2.12
+ },
+ {
+  "id": "w7",
+  "text": "you're",
+  "start": 2.12,
+  "end": 2.2
+ },
+ {
+  "id": "w8",
+  "text": "buying.",
+  "start": 2.2,
+  "end": 2.5
+ },
+ {
+  "id": "w9",
+  "text": "Ask",
+  "start": 3.32,
+  "end": 3.32
+ },
+ {
+  "id": "w10",
+  "text": "which",
+  "start": 3.32,
+  "end": 3.54
+ },
+ {
+  "id": "w11",
+  "text": "units",
+  "start": 3.54,
+  "end": 3.82
+ },
+ {
+  "id": "w12",
+  "text": "are",
+  "start": 3.82,
+  "end": 4.04
+ },
+ {
+  "id": "w13",
+  "text": "still",
+  "start": 4.04,
+  "end": 4.22
+ },
+ {
+  "id": "w14",
+  "text": "available.",
+  "start": 4.22,
+  "end": 4.62
+ }
+]

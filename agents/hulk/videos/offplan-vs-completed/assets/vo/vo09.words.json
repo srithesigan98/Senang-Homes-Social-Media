@@ -1,0 +1,128 @@
+[
+ {
+  "id": "w0",
+  "text": "Need",
+  "start": 0.03,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "to",
+  "start": 0.269,
+  "end": 0.46
+ },
+ {
+  "id": "w2",
+  "text": "move",
+  "start": 0.46,
+  "end": 0.698
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.698,
+  "end": 0.841
+ },
+ {
+  "id": "w4",
+  "text": "soon?",
+  "start": 0.841,
+  "end": 1.08
+ },
+ {
+  "id": "w5",
+  "text": "Go",
+  "start": 1.22,
+  "end": 1.412
+ },
+ {
+  "id": "w6",
+  "text": "completed.",
+  "start": 1.412,
+  "end": 1.94
+ },
+ {
+  "id": "w7",
+  "text": "Have",
+  "start": 2.36,
+  "end": 2.572
+ },
+ {
+  "id": "w8",
+  "text": "time",
+  "start": 2.572,
+  "end": 2.838
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.838,
+  "end": 3.05
+ },
+ {
+  "id": "w10",
+  "text": "build",
+  "start": 3.05,
+  "end": 3.316
+ },
+ {
+  "id": "w11",
+  "text": "up",
+  "start": 3.316,
+  "end": 3.475
+ },
+ {
+  "id": "w12",
+  "text": "savings?",
+  "start": 3.475,
+  "end": 3.9
+ },
+ {
+  "id": "w13",
+  "text": "Off-plan",
+  "start": 4.34,
+  "end": 4.742
+ },
+ {
+  "id": "w14",
+  "text": "can",
+  "start": 4.742,
+  "end": 4.973
+ },
+ {
+  "id": "w15",
+  "text": "work,",
+  "start": 4.973,
+  "end": 5.26
+ },
+ {
+  "id": "w16",
+  "text": "with",
+  "start": 5.39,
+  "end": 5.573
+ },
+ {
+  "id": "w17",
+  "text": "a",
+  "start": 5.573,
+  "end": 5.71
+ },
+ {
+  "id": "w18",
+  "text": "developer",
+  "start": 5.71,
+  "end": 6.122
+ },
+ {
+  "id": "w19",
+  "text": "you",
+  "start": 6.122,
+  "end": 6.305
+ },
+ {
+  "id": "w20",
+  "text": "trust.",
+  "start": 6.305,
+  "end": 6.58
+ }
+]

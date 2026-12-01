@@ -1,0 +1,41 @@
+# Post copy for "Three freehold homes in KL" (property; Seedance 2.0 Mini 3D clips + HyperFrames brand layer).
+# Facts from the listings sheet (2026-12-01): tenure, location, size range, expected VP. No prices anywhere (TikTok rule).
+# The buildings in the video are AI illustrations, labelled on screen; copy says so too.
+# The Lantern Bangsar: VP was expected Q2 2026 and the sheet still says under-con, so the copy asks viewers to check status.
+video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-freehold-homes-kl.mp4
+cover: senang-homes-video-freehold-homes-kl-cover.png
+captions:
+  threads: |-
+    Three freehold homes in KL, side by side 👇
+    The Shang Residence, Jalan Kuchai Lama: about 900 to 1,100 sqft, keys expected early 2030
+    One Seputeh Residence, Jalan Syed Putra: 2 and 3 bedrooms, about 660 to 930 sqft, handover around end 2029
+    The Lantern Bangsar, Jalan Abdullah: about 570 to 1,090 sqft, ask us for its latest status
+    Freehold = no lease counting down on the land.
+    Comment "FREEHOLD" for the details on all three.
+  instagram: |-
+    🏙️ THREE FREEHOLD HOMES IN KL
+
+    Freehold means there's no lease counting down on the land.
+
+    • The Shang Residence · Jalan Kuchai Lama: homes from about 900 to 1,100 sqft. Keys expected early 2030.
+    • One Seputeh Residence · Jalan Syed Putra: 2 and 3 bedrooms, about 660 to 930 sqft. Handover expected around end 2029.
+    • The Lantern Bangsar · Jalan Abdullah: homes from about 570 to 1,090 sqft. Handover was expected mid 2026, so ask for its latest status.
+
+    Pick by location, size, and when you want your keys.
+    Buildings in the video are illustrations, not the actual towers. Dates are developer estimates and can change.
+
+    Comment "FREEHOLD" and we'll send you the details for all three.
+
+    #freeholdkl #klcondo #propertymalaysia #bangsar #seputeh #senanghomes
+  tiktok: |-
+    🏙️ THREE FREEHOLD HOMES IN KL
+
+    • The Shang Residence, Kuchai Lama: ~900 to 1,100 sqft
+    • One Seputeh Residence, Seputeh: ~660 to 930 sqft
+    • The Lantern Bangsar, Bangsar: ~570 to 1,090 sqft
+
+    Buildings shown are illustrations. Dates can change, so ask for the latest.
+
+    Comment "FREEHOLD" and we'll send you the details for all three.
+
+    #freeholdkl #klcondo #propertymalaysia #senanghomes

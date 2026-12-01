@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "id": "w1",
+  "text": "leasehold,",
+  "start": 0.14,
+  "end": 0.64
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.64,
+  "end": 1.08
+ },
+ {
+  "id": "w3",
+  "text": "listed",
+  "start": 1.08,
+  "end": 1.28
+ },
+ {
+  "id": "w4",
+  "text": "as",
+  "start": 1.28,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "move-in",
+  "start": 1.6,
+  "end": 2.04
+ },
+ {
+  "id": "w6",
+  "text": "ready.",
+  "start": 2.04,
+  "end": 2.14
+ }
+]

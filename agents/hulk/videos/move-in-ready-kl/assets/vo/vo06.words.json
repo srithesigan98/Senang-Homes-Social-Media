@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.244
+ },
+ {
+  "id": "w1",
+  "text": "freehold,",
+  "start": 0.244,
+  "end": 0.78
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 1.08,
+  "end": 1.265
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 1.265,
+  "end": 1.449
+ },
+ {
+  "id": "w4",
+  "text": "completed",
+  "start": 1.449,
+  "end": 1.957
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.957,
+  "end": 2.095
+ },
+ {
+  "id": "w6",
+  "text": "late",
+  "start": 2.095,
+  "end": 2.326
+ },
+ {
+  "id": "w7",
+  "text": "2022.",
+  "start": 2.326,
+  "end": 3.11
+ }
+]

@@ -31,24 +31,29 @@ calendar:
        note: "one-off real-footage tour, posted by hand on request, outside the Tue/Fri slots", project: videos/aetas-taman-desa-tour, status: posted}
   2026-12:
     - {date: 2026-12-01, slug: rental-yield, type: education, angle: by-the-numbers,
-       title: "Rental yield in one line", object: "a calculator that works one example", project: videos/rental-yield, status: ready}
+       title: "Rental yield in one line", object: "a calculator that works one example", project: videos/rental-yield, status: posted}
     - {date: 2026-12-04, slug: one-seputeh-by-the-numbers, type: property, angle: by-the-numbers,
        title: "One Seputeh by the numbers", sheet_projects: [One Seputeh Residence],
        campaign: campaigns/oneseputeh.yaml, note: "never imply Airbnb/short stays", project: videos/one-seputeh-by-the-numbers,
        note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: ready}
     - {date: 2026-12-08, slug: offplan-vs-completed, type: education, angle: before-after,
-       title: "Off-plan or completed?", status: planned}
-    - {date: 2026-12-11, slug: freehold-under-800k, type: property, angle: by-the-numbers,
-       title: "Freehold homes under RM800K in KL",
-       sheet_projects: [The Shang Residence, One Seputeh Residence, The Lantern Bangsar], status: planned}
+       title: "Off-plan or completed?", project: videos/offplan-vs-completed,
+       note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: ready}
+    - {date: 2026-12-11, slug: freehold-homes-kl, type: property, angle: by-the-numbers,
+       title: "Three freehold homes in KL",
+       sheet_projects: [The Shang Residence, One Seputeh Residence, The Lantern Bangsar], project: videos/freehold-homes-kl,
+       note: "trial: Seedance 2.0 Mini 3D clips (30 Higgsfield credits) + HyperFrames; retitled, no prices (TikTok)", status: ready}
     - {date: 2026-12-15, slug: first-buyer-mistakes, type: education, angle: mistakes-to-avoid,
-       title: "5 mistakes first-time buyers make", status: planned}
+       title: "5 mistakes first-time buyers make", project: videos/first-buyer-mistakes,
+       note: "trial: Seedance 2.0 Mini 3D clips (30 Higgsfield credits) + HyperFrames", status: ready}
     - {date: 2026-12-18, slug: nett-vs-spa-price, type: education, angle: how-to-steps,
-       title: "Nett price vs SPA price: how rebates work", status: planned}
+       title: "Nett price vs SPA price: how rebates work", project: videos/nett-vs-spa-price,
+       note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + reused bank clip + HyperFrames", status: ready}
     - {date: 2026-12-22, slug: vp-and-dlp, type: education, angle: how-to-steps,
        title: "Getting your keys: VP and the defect liability period", status: planned}
     - {date: 2026-12-25, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
-       title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi], status: planned}
+       title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
+       project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
     - {date: 2026-12-29, slug: flexi-vs-term-loan, type: education, angle: before-after,
        title: "Flexi vs term loan", status: planned}
 

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Before",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.18,
+  "end": 0.38
+ },
+ {
+  "id": "w2",
+  "text": "book,",
+  "start": 0.38,
+  "end": 0.56
+ },
+ {
+  "id": "w3",
+  "text": "ask",
+  "start": 0.8,
+  "end": 1.08
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.08,
+  "end": 1.3
+ },
+ {
+  "id": "w5",
+  "text": "both",
+  "start": 1.3,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "prices,",
+  "start": 1.46,
+  "end": 1.92
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 1.92,
+  "end": 2.5
+ },
+ {
+  "id": "w8",
+  "text": "check",
+  "start": 2.5,
+  "end": 2.66
+ },
+ {
+  "id": "w9",
+  "text": "what",
+  "start": 2.66,
+  "end": 2.9
+ },
+ {
+  "id": "w10",
+  "text": "your",
+  "start": 2.9,
+  "end": 3.0
+ },
+ {
+  "id": "w11",
+  "text": "loan",
+  "start": 3.0,
+  "end": 3.14
+ },
+ {
+  "id": "w12",
+  "text": "covers.",
+  "start": 3.14,
+  "end": 3.58
+ }
+]

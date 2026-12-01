@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Off-plan",
+  "start": 0.03,
+  "end": 0.382
+ },
+ {
+  "id": "w1",
+  "text": "spreads",
+  "start": 0.382,
+  "end": 0.733
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.733,
+  "end": 0.934
+ },
+ {
+  "id": "w3",
+  "text": "payments",
+  "start": 0.934,
+  "end": 1.386
+ },
+ {
+  "id": "w4",
+  "text": "across",
+  "start": 1.386,
+  "end": 1.738
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.738,
+  "end": 1.889
+ },
+ {
+  "id": "w6",
+  "text": "build.",
+  "start": 1.889,
+  "end": 2.14
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.57,
+  "end": 2.753
+ },
+ {
+  "id": "w8",
+  "text": "trade-off:",
+  "start": 2.753,
+  "end": 3.24
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 3.51,
+  "end": 3.752
+ },
+ {
+  "id": "w10",
+  "text": "keys",
+  "start": 3.752,
+  "end": 4.054
+ },
+ {
+  "id": "w11",
+  "text": "are",
+  "start": 4.054,
+  "end": 4.296
+ },
+ {
+  "id": "w12",
+  "text": "years",
+  "start": 4.296,
+  "end": 4.598
+ },
+ {
+  "id": "w13",
+  "text": "away.",
+  "start": 4.598,
+  "end": 4.9
+ }
+]

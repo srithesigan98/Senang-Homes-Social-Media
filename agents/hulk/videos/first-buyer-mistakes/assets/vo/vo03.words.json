@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.03,
+  "end": 0.198
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.198,
+  "end": 0.365
+ },
+ {
+  "id": "w2",
+  "text": "loan",
+  "start": 0.365,
+  "end": 0.645
+ },
+ {
+  "id": "w3",
+  "text": "falls",
+  "start": 0.645,
+  "end": 0.98
+ },
+ {
+  "id": "w4",
+  "text": "through,",
+  "start": 0.98,
+  "end": 1.26
+ },
+ {
+  "id": "w5",
+  "text": "getting",
+  "start": 1.61,
+  "end": 1.899
+ },
+ {
+  "id": "w6",
+  "text": "that",
+  "start": 1.899,
+  "end": 2.091
+ },
+ {
+  "id": "w7",
+  "text": "fee",
+  "start": 2.091,
+  "end": 2.284
+ },
+ {
+  "id": "w8",
+  "text": "back",
+  "start": 2.284,
+  "end": 2.477
+ },
+ {
+  "id": "w9",
+  "text": "depends",
+  "start": 2.477,
+  "end": 2.862
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 2.862,
+  "end": 3.006
+ },
+ {
+  "id": "w11",
+  "text": "what",
+  "start": 3.006,
+  "end": 3.199
+ },
+ {
+  "id": "w12",
+  "text": "you",
+  "start": 3.199,
+  "end": 3.391
+ },
+ {
+  "id": "w13",
+  "text": "signed.",
+  "start": 3.391,
+  "end": 3.68
+ }
+]

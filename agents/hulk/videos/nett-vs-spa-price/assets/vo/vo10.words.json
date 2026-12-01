@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "\"NETT\",",
+  "start": 0.3,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.54,
+  "end": 1.26
+ },
+ {
+  "id": "w3",
+  "text": "we'll",
+  "start": 1.26,
+  "end": 1.4
+ },
+ {
+  "id": "w4",
+  "text": "break",
+  "start": 1.4,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "down",
+  "start": 1.6,
+  "end": 1.88
+ },
+ {
+  "id": "w6",
+  "text": "both",
+  "start": 1.88,
+  "end": 2.16
+ },
+ {
+  "id": "w7",
+  "text": "prices",
+  "start": 2.16,
+  "end": 2.5
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 2.5,
+  "end": 2.9
+ },
+ {
+  "id": "w9",
+  "text": "any",
+  "start": 2.9,
+  "end": 3.06
+ },
+ {
+  "id": "w10",
+  "text": "project",
+  "start": 3.06,
+  "end": 3.4
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 3.4,
+  "end": 3.66
+ },
+ {
+  "id": "w12",
+  "text": "like.",
+  "start": 3.66,
+  "end": 3.86
+ }
+]
