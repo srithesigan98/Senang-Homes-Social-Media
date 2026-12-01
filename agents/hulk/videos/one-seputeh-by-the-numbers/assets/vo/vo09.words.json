@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Handover",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.46,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "expected",
+  "start": 0.7,
+  "end": 1.1
+ },
+ {
+  "id": "w3",
+  "text": "around",
+  "start": 1.1,
+  "end": 1.56
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.56,
+  "end": 1.74
+ },
+ {
+  "id": "w5",
+  "text": "end",
+  "start": 1.74,
+  "end": 1.96
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 1.96,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "2029,",
+  "start": 2.08,
+  "end": 2.8
+ },
+ {
+  "id": "w8",
+  "text": "so",
+  "start": 3.34,
+  "end": 3.58
+ },
+ {
+  "id": "w9",
+  "text": "ask",
+  "start": 3.58,
+  "end": 3.86
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 3.86,
+  "end": 4.1
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 4.1,
+  "end": 4.2
+ },
+ {
+  "id": "w12",
+  "text": "latest",
+  "start": 4.2,
+  "end": 4.52
+ },
+ {
+  "id": "w13",
+  "text": "progress",
+  "start": 4.52,
+  "end": 4.96
+ },
+ {
+  "id": "w14",
+  "text": "when",
+  "start": 4.96,
+  "end": 5.24
+ },
+ {
+  "id": "w15",
+  "text": "you",
+  "start": 5.24,
+  "end": 5.4
+ },
+ {
+  "id": "w16",
+  "text": "view.",
+  "start": 5.4,
+  "end": 5.5
+ }
+]

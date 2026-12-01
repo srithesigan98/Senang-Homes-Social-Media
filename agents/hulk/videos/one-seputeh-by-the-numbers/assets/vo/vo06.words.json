@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.1,
+  "end": 0.18
+ },
+ {
+  "id": "w2",
+  "text": "views",
+  "start": 0.18,
+  "end": 0.32
+ },
+ {
+  "id": "w3",
+  "text": "look",
+  "start": 0.32,
+  "end": 0.66
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 0.66,
+  "end": 0.88
+ },
+ {
+  "id": "w5",
+  "text": "toward",
+  "start": 0.88,
+  "end": 1.26
+ },
+ {
+  "id": "w6",
+  "text": "Merdeka",
+  "start": 1.26,
+  "end": 1.66
+ },
+ {
+  "id": "w7",
+  "text": "118.",
+  "start": 1.66,
+  "end": 2.14
+ }
+]

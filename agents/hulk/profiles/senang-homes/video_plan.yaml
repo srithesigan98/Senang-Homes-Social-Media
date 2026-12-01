@@ -22,16 +22,20 @@ calendar:
     - {date: 2026-11-20, slug: dsr-explained, type: education, angle: how-to-steps,
        title: "Why banks reject home loans: your DSR", object: "a balance scale: debts vs net income", project: videos/dsr-explained, status: posted}
     - {date: 2026-11-24, slug: freehold-vs-leasehold, type: education, angle: before-after,
-       title: "Freehold vs leasehold", object: "a title deed with a lease clock", project: videos/freehold-vs-leasehold, status: ready}
+       title: "Freehold vs leasehold", object: "a title deed with a lease clock", project: videos/freehold-vs-leasehold, status: posted}
     - {date: 2026-11-27, slug: khaya-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Khaya Residences by the numbers", sheet_projects: [Khaya Residences],
-       campaign: campaigns/khaya.yaml, note: "building facts from campaigns/khaya.yaml only, no prices", project: videos/khaya-by-the-numbers, status: ready}
+       campaign: campaigns/khaya.yaml, note: "building facts from campaigns/khaya.yaml only, no prices", project: videos/khaya-by-the-numbers, status: posted}
+    - {date: 2026-11-29, slug: aetas-taman-desa-tour, type: property, angle: unit-tour,
+       title: "Aetas Taman Desa Type B show-unit tour", sheet_projects: [Aetas Taman Desa],
+       note: "one-off real-footage tour, posted by hand on request, outside the Tue/Fri slots", project: videos/aetas-taman-desa-tour, status: posted}
   2026-12:
     - {date: 2026-12-01, slug: rental-yield, type: education, angle: by-the-numbers,
-       title: "Rental yield in one line", object: "a calculator that works one example", status: planned}
+       title: "Rental yield in one line", object: "a calculator that works one example", project: videos/rental-yield, status: ready}
     - {date: 2026-12-04, slug: one-seputeh-by-the-numbers, type: property, angle: by-the-numbers,
        title: "One Seputeh by the numbers", sheet_projects: [One Seputeh Residence],
-       campaign: campaigns/oneseputeh.yaml, note: "never imply Airbnb/short stays", status: planned}
+       campaign: campaigns/oneseputeh.yaml, note: "never imply Airbnb/short stays", project: videos/one-seputeh-by-the-numbers,
+       note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: ready}
     - {date: 2026-12-08, slug: offplan-vs-completed, type: education, angle: before-after,
        title: "Off-plan or completed?", status: planned}
     - {date: 2026-12-11, slug: freehold-under-800k, type: property, angle: by-the-numbers,

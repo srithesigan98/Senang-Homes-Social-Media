@@ -1,0 +1,203 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+.ground { position: absolute; inset: 0; background: #142E2B; } .hw { display: inline-block; }
+    
+    .sheet-wrap { position: absolute; left: 120px; top: 470px; width: 840px; height: 710px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B; box-shadow: 0 24px 48px rgba(0,0,0,.35); overflow: hidden; }
+    .hdr { position: absolute; left: 0; right: 0; top: 16px; text-align: center; font: 600 28px Outfit; letter-spacing: .14em; }
+    .rule { position: absolute; left: 40px; right: 40px; top: 58px; height: 0; border-top: 3px dotted #B9B2A3; }
+    .panel { position: absolute; left: 40px; top: 90px; width: 760px; height: 600px; opacity: 0; }
+    #p1 { opacity: 1; }
+    .full { position: absolute; inset: 0; width: 760px; height: 600px; overflow: visible; }
+    .bignum { position: absolute; font: 600 150px/1 Outfit; color: #142E2B; letter-spacing: -0.02em; }
+    .cap { position: absolute; font: 500 28px Outfit; letter-spacing: .12em; color: #5B6B66; white-space: nowrap; }
+    .small { position: absolute; font: 500 28px Outfit; color: #5B6B66; }
+    .tag { position: absolute; padding: 8px 18px; border: 5px solid #B5531C; border-radius: 8px; color: #B5531C; font: 600 28px Outfit; letter-spacing: .06em; white-space: nowrap; }
+    .plan { position: absolute; left: 60px; top: 60px; width: 600px; height: 450px; border: 6px solid #142E2B; }
+    .corr { position: absolute; left: 0; right: 0; top: 190px; height: 70px; background: #E5DED0; }
+    .unit { position: absolute; width: 100px; height: 170px; background: #F87947; opacity: .9; border: 3px solid #142E2B; }
+    .lift { position: absolute; top: 210px; width: 30px; height: 30px; border-radius: 15px; background: #142E2B; }
+    .ruler { position: absolute; left: 40px; top: 190px; width: 680px; height: 6px; background: #142E2B; }
+    .tk { position: absolute; top: 120px; font: 500 28px Outfit; color: #5B6B66; transform: translateX(-30%); }
+    .rng { position: absolute; top: 178px; height: 30px; background: #F87947; opacity: .85; transform-origin: 0 50%; }
+    .mk { position: absolute; top: 230px; transform: translateX(-50%); text-align: center; font: 500 28px/1.1 Outfit; color: #B5531C; }
+    .mk b { display: block; font: 600 64px/1 Outfit; color: #142E2B; }
+    .chip { position: absolute; padding: 10px 24px; background: #142E2B; color: #F3F0E7; border-radius: 40px; font: 600 34px Outfit; white-space: nowrap; }
+    .bar { position: absolute; width: 150px; bottom: 40px; background: #142E2B; transform-origin: 50% 100%; }
+    .bar.hot { background: #F87947; }
+    .dash { position: absolute; height: 0; border-top: 4px dashed #B5531C; }
+    .dots { position: absolute; left: 440px; top: 10px; width: 150px; display: flex; gap: 8px; }
+    .dots i { width: 22px; height: 22px; border-radius: 11px; background: #B5531C; display: block; }
+    .lv { position: absolute; font: 600 28px Outfit; color: #B5531C; }
+    .rowl { position: absolute; left: 0; font: 500 28px Outfit; letter-spacing: .12em; color: #5B6B66; white-space: nowrap; }
+    .hb { position: absolute; left: 0; height: 56px; background: #142E2B; transform-origin: 0 50%; }
+    .hb.hot { background: #F87947; }
+    .hv { position: absolute; font: 600 52px Outfit; color: #142E2B; white-space: nowrap; }
+    .tline { position: absolute; left: 40px; top: 260px; width: 700px; height: 8px; background: #142E2B; transform-origin: 0 50%; }
+    .flag { position: absolute; padding: 8px 18px; background: #B5531C; color: #F3F0E7; font: 600 28px Outfit; letter-spacing: .06em; white-space: nowrap; }
+
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper"><div class="sheet">
+      <div class="hdr" id="hdr">THE TOWER · BY THE NUMBERS</div><div class="rule"></div>
+      
+<div class="panel" id="p1">
+  <svg class="full" viewBox="0 0 760 600"><line id="p1land" x1="20" x2="740" y1="560" y2="560" stroke="#142E2B" stroke-width="5"/>
+    <g id="p1floors" stroke="#142E2B" stroke-opacity=".3" stroke-width="1.5"><line x1="90" x2="250" y1="550.0" y2="550.0"/><line x1="90" x2="250" y1="540.0" y2="540.0"/><line x1="90" x2="250" y1="530.0" y2="530.0"/><line x1="90" x2="250" y1="520.0" y2="520.0"/><line x1="90" x2="250" y1="510.0" y2="510.0"/><line x1="90" x2="250" y1="500.0" y2="500.0"/><line x1="90" x2="250" y1="490.0" y2="490.0"/><line x1="90" x2="250" y1="480.0" y2="480.0"/><line x1="90" x2="250" y1="470.0" y2="470.0"/><line x1="90" x2="250" y1="460.0" y2="460.0"/><line x1="90" x2="250" y1="450.0" y2="450.0"/><line x1="90" x2="250" y1="440.0" y2="440.0"/><line x1="90" x2="250" y1="430.0" y2="430.0"/><line x1="90" x2="250" y1="420.0" y2="420.0"/><line x1="90" x2="250" y1="410.0" y2="410.0"/><line x1="90" x2="250" y1="400.0" y2="400.0"/><line x1="90" x2="250" y1="390.0" y2="390.0"/><line x1="90" x2="250" y1="380.0" y2="380.0"/><line x1="90" x2="250" y1="370.0" y2="370.0"/><line x1="90" x2="250" y1="360.0" y2="360.0"/><line x1="90" x2="250" y1="350.0" y2="350.0"/><line x1="90" x2="250" y1="340.0" y2="340.0"/><line x1="90" x2="250" y1="330.0" y2="330.0"/><line x1="90" x2="250" y1="320.0" y2="320.0"/><line x1="90" x2="250" y1="310.0" y2="310.0"/><line x1="90" x2="250" y1="300.0" y2="300.0"/><line x1="90" x2="250" y1="290.0" y2="290.0"/><line x1="90" x2="250" y1="280.0" y2="280.0"/><line x1="90" x2="250" y1="270.0" y2="270.0"/><line x1="90" x2="250" y1="260.0" y2="260.0"/><line x1="90" x2="250" y1="250.0" y2="250.0"/><line x1="90" x2="250" y1="240.0" y2="240.0"/><line x1="90" x2="250" y1="230.0" y2="230.0"/><line x1="90" x2="250" y1="220.0" y2="220.0"/><line x1="90" x2="250" y1="210.0" y2="210.0"/><line x1="90" x2="250" y1="200.0" y2="200.0"/><line x1="90" x2="250" y1="190.0" y2="190.0"/><line x1="90" x2="250" y1="180.0" y2="180.0"/><line x1="90" x2="250" y1="170.0" y2="170.0"/><line x1="90" x2="250" y1="160.0" y2="160.0"/><line x1="90" x2="250" y1="150.0" y2="150.0"/><line x1="90" x2="250" y1="140.0" y2="140.0"/><line x1="90" x2="250" y1="130.0" y2="130.0"/><line x1="90" x2="250" y1="120.0" y2="120.0"/><line x1="90" x2="250" y1="110.0" y2="110.0"/><line x1="90" x2="250" y1="100.0" y2="100.0"/><line x1="90" x2="250" y1="90.0" y2="90.0"/><line x1="90" x2="250" y1="80.0" y2="80.0"/><line x1="90" x2="250" y1="70.0" y2="70.0"/></g>
+    <rect id="p1shell" x="90" y="60" width="160" height="500" fill="none" stroke="#142E2B" stroke-width="6"/>
+    <line x1="170" x2="170" y1="60" y2="30" stroke="#142E2B" stroke-width="5"/></svg>
+  <div class="bignum" id="p1n" style="left:300px;top:130px">383</div>
+  <div class="cap" style="left:304px;top:310px">HOMES IN ONE TOWER</div>
+  <div class="tag" id="p1tag" style="left:304px;top:390px">FREEHOLD · SEPUTEH, KL</div>
+</div>
+<div class="panel" id="p2">
+  <div class="plan" id="p2plan"><div class="corr"></div><div class="unit" style="left:20px;top:10px"></div><div class="unit" style="left:132px;top:10px"></div><div class="unit" style="left:244px;top:10px"></div><div class="unit" style="left:356px;top:10px"></div><div class="unit" style="left:468px;top:10px"></div><div class="unit" style="left:20px;top:240px"></div><div class="unit" style="left:132px;top:240px"></div><div class="unit" style="left:244px;top:240px"></div><div class="unit" style="left:356px;top:240px"></div><div class="unit" style="left:468px;top:240px"></div><div class="lift" style="left:150px"></div><div class="lift" style="left:210px"></div><div class="lift" style="left:270px"></div><div class="lift" style="left:330px"></div><div class="lift" style="left:390px"></div><div class="lift" style="left:450px"></div></div>
+  <div class="cap" id="p2c1" style="left:60px;top:520px">10 HOMES A FLOOR</div>
+  <div class="cap" id="p2c2" style="left:470px;top:520px">6 LIFTS</div>
+</div>
+<div class="panel" id="p3">
+  <div class="ruler" id="p3r"></div>
+  <div class="tk" style="left:40px">600</div><div class="tk" style="left:380px">800</div><div class="tk" style="left:720px">1,000</div>
+  <div class="rng" id="p3rng" style="left:125px;width:476px"></div>
+  <div class="mk" id="p3a" style="left:125px"><b>650</b>sqft</div><div class="mk" id="p3b" style="left:601px"><b>930</b>sqft</div>
+  <div class="chip" id="p3c1" style="left:60px;top:430px">2 BEDROOMS</div><div class="chip" id="p3c2" style="left:400px;top:430px">3 BEDROOMS</div>
+</div>
+<div class="panel" id="p4">
+  <div class="bar" id="p4a" style="left:150px;height:241px"></div><div class="bar hot" id="p4b" style="left:440px;height:441px"></div>
+  <div class="dash" id="p4d" style="left:150px;width:440px;top:319px"></div>
+  <div class="cap" style="left:90px;top:575px">3.45 m typical</div><div class="cap" id="p4l" style="left:400px;top:575px">6.3 m · level 48</div>
+  <div class="dots" id="p4dots"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="panel" id="p5">
+  <svg class="full" viewBox="0 0 760 600"><line x1="20" x2="740" y1="560" y2="560" stroke="#142E2B" stroke-width="5"/>
+    <g stroke="#142E2B" stroke-opacity=".3" stroke-width="1.5"><line x1="90" x2="210" y1="549.6" y2="549.6"/><line x1="90" x2="210" y1="539.2" y2="539.2"/><line x1="90" x2="210" y1="528.8" y2="528.8"/><line x1="90" x2="210" y1="518.4" y2="518.4"/><line x1="90" x2="210" y1="508.0" y2="508.0"/><line x1="90" x2="210" y1="497.6" y2="497.6"/><line x1="90" x2="210" y1="487.2" y2="487.2"/><line x1="90" x2="210" y1="476.8" y2="476.8"/><line x1="90" x2="210" y1="466.4" y2="466.4"/><line x1="90" x2="210" y1="456.0" y2="456.0"/><line x1="90" x2="210" y1="445.6" y2="445.6"/><line x1="90" x2="210" y1="435.2" y2="435.2"/><line x1="90" x2="210" y1="424.8" y2="424.8"/><line x1="90" x2="210" y1="414.4" y2="414.4"/><line x1="90" x2="210" y1="404.0" y2="404.0"/><line x1="90" x2="210" y1="393.6" y2="393.6"/><line x1="90" x2="210" y1="383.2" y2="383.2"/><line x1="90" x2="210" y1="372.8" y2="372.8"/><line x1="90" x2="210" y1="362.4" y2="362.4"/><line x1="90" x2="210" y1="352.0" y2="352.0"/><line x1="90" x2="210" y1="341.6" y2="341.6"/><line x1="90" x2="210" y1="331.2" y2="331.2"/><line x1="90" x2="210" y1="320.8" y2="320.8"/><line x1="90" x2="210" y1="310.4" y2="310.4"/><line x1="90" x2="210" y1="300.0" y2="300.0"/><line x1="90" x2="210" y1="289.6" y2="289.6"/><line x1="90" x2="210" y1="279.2" y2="279.2"/><line x1="90" x2="210" y1="268.8" y2="268.8"/><line x1="90" x2="210" y1="258.4" y2="258.4"/><line x1="90" x2="210" y1="248.0" y2="248.0"/><line x1="90" x2="210" y1="237.6" y2="237.6"/><line x1="90" x2="210" y1="227.2" y2="227.2"/><line x1="90" x2="210" y1="216.8" y2="216.8"/><line x1="90" x2="210" y1="206.4" y2="206.4"/><line x1="90" x2="210" y1="196.0" y2="196.0"/><line x1="90" x2="210" y1="185.6" y2="185.6"/><line x1="90" x2="210" y1="175.2" y2="175.2"/><line x1="90" x2="210" y1="164.8" y2="164.8"/><line x1="90" x2="210" y1="154.4" y2="154.4"/><line x1="90" x2="210" y1="144.0" y2="144.0"/><line x1="90" x2="210" y1="133.6" y2="133.6"/><line x1="90" x2="210" y1="123.2" y2="123.2"/><line x1="90" x2="210" y1="112.8" y2="112.8"/><line x1="90" x2="210" y1="102.4" y2="102.4"/><line x1="90" x2="210" y1="92.0" y2="92.0"/><line x1="90" x2="210" y1="81.6" y2="81.6"/><line x1="90" x2="210" y1="71.2" y2="71.2"/><line x1="90" x2="210" y1="60.8" y2="60.8"/><line x1="90" x2="210" y1="50.4" y2="50.4"/></g>
+    <rect id="p5b9" x="90" y="466.4" width="120" height="10.4" fill="#F87947"/>
+    <rect id="p5b50" x="90" y="40" width="120" height="10.4" fill="#F87947"/>
+    <rect x="90" y="40" width="120" height="520" fill="none" stroke="#142E2B" stroke-width="6"/></svg>
+  <div class="lv" id="p5l50" style="left:226px;top:20px">L50</div><div class="lv" id="p5l9" style="left:226px;top:446px">L9</div>
+  <div class="bignum" id="p5n" style="left:360px;top:60px">23</div><div class="cap" style="left:364px;top:225px">FACILITIES</div>
+  <div class="chip" id="p5c1" style="left:364px;top:300px">Infinity pool</div>
+  <div class="chip" id="p5c2" style="left:364px;top:380px">Sky gym</div>
+  <div class="chip" id="p5c3" style="left:364px;top:460px">Sky lounge</div>
+</div>
+<div class="panel" id="p6">
+  <svg class="full" viewBox="0 0 760 600"><line x1="10" x2="750" y1="540" y2="540" stroke="#142E2B" stroke-width="5"/><rect x="10" y="420" width="50" height="120" fill="#E5DED0"/><rect x="250" y="370" width="40" height="170" fill="#E5DED0"/><rect x="300" y="430" width="55" height="110" fill="#E5DED0"/><rect x="370" y="330" width="45" height="210" fill="#E5DED0"/><rect x="440" y="390" width="50" height="150" fill="#E5DED0"/><rect x="640" y="400" width="50" height="140" fill="#E5DED0"/><rect x="700" y="440" width="45" height="100" fill="#E5DED0"/>
+    <rect x="110" y="210" width="60" height="330" fill="#142E2B"/>
+    <path id="p6m" d="M560 540 V170 L575 110 L590 170 V540 Z" fill="#F87947" stroke="#142E2B" stroke-width="5"/>
+    <line x1="575" x2="575" y1="110" y2="50" stroke="#142E2B" stroke-width="5"/>
+    <path id="p6sight" d="M170 235 L560 150" fill="none" stroke="#B5531C" stroke-width="5" pathLength="1" stroke-dasharray="1 1"/></svg>
+  <div class="cap" style="left:70px;top:560px">ONE SEPUTEH</div><div class="cap" id="p6c" style="left:450px;top:560px">MERDEKA 118</div>
+  <div class="small" style="left:20px;top:10px">Schematic, not to scale</div>
+</div>
+<div class="panel" id="p7">
+  <div class="rowl" style="top:40px">MID VALLEY CITY</div><div class="hb" id="p7a" style="top:90px;width:140px"></div><div class="hv" id="p7av" style="top:84px;left:170px">2 km</div>
+  <div class="rowl" style="top:220px">KL SENTRAL</div><div class="hb" id="p7b" style="top:270px;width:175px"></div><div class="hv" id="p7bv" style="top:264px;left:205px">2.5 km</div>
+  <div class="rowl" style="top:400px">KLCC</div><div class="hb hot" id="p7c" style="top:450px;width:490px"></div><div class="hv" id="p7cv" style="top:444px;left:520px">7 km</div>
+</div>
+<div class="panel" id="p8">
+  <div class="rowl" style="top:80px">THEAN HOU TEMPLE</div><div class="hb" id="p8a" style="top:130px;width:480px"></div><div class="hv" id="p8av" style="top:124px;left:510px">600 m</div>
+  <div class="rowl" style="top:300px">TUN SAMBANTHAN MONORAIL</div><div class="hb hot" id="p8b" style="top:350px;width:680px"></div><div class="hv" id="p8bv" style="top:410px;left:560px">850 m</div>
+</div>
+<div class="panel" id="p9">
+  <div class="tline" id="p9l"></div>
+  <div class="tk" style="left:50px;top:300px">2026</div><div class="tk" style="left:190px;top:300px">2027</div><div class="tk" style="left:330px;top:300px">2028</div>
+  <div class="tk" style="left:470px;top:300px">2029</div><div class="tk" style="left:610px;top:300px">2030</div>
+  <div class="rng" id="p9w" style="left:585px;width:70px;top:244px;height:44px"></div>
+  <div class="flag" id="p9f" style="left:330px;top:150px">HANDOVER, EXPECTED</div>
+  <div class="chip" id="p9c" style="left:60px;top:440px">ASK FOR THE LATEST PROGRESS ✓</div>
+</div>
+
+    </div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const sweep = (sel, t, d = 0.45) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power2.inOut", transformOrigin: "0% 50%" }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from }, { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const grow = (sel, t, d = 0.8, axis = "scaleY", origin = "50% 100%") => tl.fromTo(sel, { [axis]: 0 }, { [axis]: 1, duration: d, ease: "power3.out", transformOrigin: origin, immediateRender: false }, t);
+    const draw = (sel, t, d = 0.9) => tl.fromTo(sel, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", immediateRender: false }, t);
+
+        gsap.set(".unit, .lift, .dots i, .chip, .mk, .rng, .hb, .hv, .bar, .dash, .tline, .flag, #p5b9, #p5b50, .lv, #p1tag, .tk", { opacity: 0 });
+    gsap.set("#p6sight", { strokeDashoffset: 1 }); gsap.set("#p6m", { opacity: 0 });
+    gsap.set("#p3r", { scaleX: 0, transformOrigin: "0 50%" });
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 8.16, ease: "none", immediateRender: false }, 0.00);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 3.83, ease: "none", immediateRender: false }, 8.16);
+    tl.to("#p1", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 8.14);
+    tl.fromTo("#p2", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 8.28);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 6.70, ease: "none", immediateRender: false }, 11.99);
+    tl.to("#p2", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 11.97);
+    tl.fromTo("#p3", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 12.11);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 7.97, ease: "none", immediateRender: false }, 18.69);
+    tl.to("#p3", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 18.67);
+    tl.fromTo("#p4", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 18.81);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 7.20, ease: "none", immediateRender: false }, 26.66);
+    tl.to("#p4", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 26.64);
+    tl.fromTo("#p5", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 26.78);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 3.04, ease: "none", immediateRender: false }, 33.86);
+    tl.to("#p5", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 33.84);
+    tl.fromTo("#p6", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 33.98);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 7.47, ease: "none", immediateRender: false }, 36.90);
+    tl.to("#p6", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 36.88);
+    tl.fromTo("#p7", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 37.02);
+    tl.fromTo("#s-paper", { scale: 1, rotation: 0.5 }, { scale: 1.035, rotation: -0.6, duration: 7.24, ease: "none", immediateRender: false }, 44.37);
+    tl.to("#p7", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 44.35);
+    tl.fromTo("#p8", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 44.49);
+    tl.fromTo("#s-paper", { scale: 1, rotation: -0.6 }, { scale: 1.035, rotation: 0.5, duration: 5.53, ease: "none", immediateRender: false }, 51.61);
+    tl.to("#p8", { opacity: 0, x: -140, scale: 1.05, duration: 0.35, ease: "power2.in" }, 51.59);
+    tl.fromTo("#p9", { opacity: 0, x: 160, scale: 0.92 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "expo.out", immediateRender: false }, 51.73);
+    tl.to("#p9", { opacity: 0, duration: 0.2 }, 57.14);
+    pulse("#s-paper", 0.3, 1.03);
+    pulse("#hdr", 2.72, 1.08);
+    tl.set("#p1n", { textContent: 0 }, 4.22);
+    tl.fromTo("#p1floors", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 1.0, ease: "power2.out", immediateRender: false }, 4.22);
+    count("#p1n", 0, 383, 4.46, 1.1); pulse("#p1n", 5.46, 1.1);
+    tl.to("#p1tag", { opacity: 1, duration: 0.01 }, 6.68); tl.fromTo("#p1tag", { scale: 1.8, rotation: -20 }, { scale: 1, rotation: -4, duration: 0.25, ease: "power4.out", immediateRender: false }, 6.68);
+    pop(".unit", 9.28, 0.07);
+    pop(".lift", 10.8, 0.09);
+    tl.to("#p2c1, #p2c2", { opacity: 1, duration: 0.01 }, 9.28); pulse("#p2c1", 9.28, 1.1); pulse("#p2c2", 10.8, 1.1);
+    tl.to("#p3r", { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 12.07);
+    tl.to("#p3 .tk", { opacity: 1, duration: 0.3 }, 12.07);
+    pop("#p3a", 13.07); tl.fromTo("#p3rng", { scaleX: 0 }, { scaleX: 1, opacity: .85, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 13.07);
+    pop("#p3b", 14.67);
+    pop("#p3c1", 16.93); pop("#p3c2", 17.43);
+    tl.to("#p4a, #p4b, #p4d", { opacity: 1, duration: 0.01 }, 18.69);
+    grow("#p4a", 18.69, 0.8);
+    grow("#p4b", 20.57, 1.1);
+    pop("#p4dots i", 20.57, 0.12);
+    tl.fromTo("#p4d", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.out", transformOrigin: "0 50%", immediateRender: false }, 24.37);
+    pulse("#p4b", 24.79, 1.05);
+    tl.to("#p5b9, #p5b50, #p5l9, #p5l50", { opacity: 1, duration: 0.2 }, 28.28);
+    count("#p5n", 0, 23, 26.8, 0.8); pulse("#p5n", 27.22, 1.12);
+    pop("#p5c1", 30.6); pop("#p5c2", 31.8); pop("#p5c3", 32.6);
+    tl.to("#p6m", { opacity: 1, duration: 0.01 }, 34.74); grow("#p6m", 34.74, 0.9);
+    draw("#p6sight", 34.18, 1.0); pulse("#p6c", 35.52, 1.15);
+    tl.to("#p7 .hb, #p7 .hv", { opacity: 1, duration: 0.01 }, 36.9);
+    grow("#p7a", 37.42, 0.7, "scaleX", "0% 50%"); tl.fromTo("#p7av", { x: -30 }, { x: 0, duration: 0.4, immediateRender: false }, 39.34);
+    grow("#p7b", 41.12, 0.7, "scaleX", "0% 50%"); tl.fromTo("#p7bv", { x: -30 }, { x: 0, duration: 0.4, immediateRender: false }, 41.52);
+    grow("#p7c", 42.72, 1.1, "scaleX", "0% 50%"); tl.fromTo("#p7cv", { x: -30 }, { x: 0, duration: 0.4, immediateRender: false }, 43.72);
+    tl.to("#p8 .hb, #p8 .hv", { opacity: 1, duration: 0.01 }, 44.37);
+    grow("#p8a", 45.63, 0.9, "scaleX", "0% 50%"); tl.fromTo("#p8av", { x: -30 }, { x: 0, duration: 0.4, immediateRender: false }, 46.71);
+    grow("#p8b", 48.19, 1.1, "scaleX", "0% 50%"); tl.fromTo("#p8bv", { x: -30 }, { x: 0, duration: 0.4, immediateRender: false }, 49.87);
+    tl.to("#p9l, #p9f", { opacity: 1, duration: 0.01 }, 51.61);
+    tl.fromTo("#p9l", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 51.61);
+    tl.to("#p9 .tk", { opacity: 1, duration: 0.3 }, 52.31);
+    tl.to("#p9w", { opacity: .9, duration: 0.01 }, 53.69); tl.fromTo("#p9w", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "back.out(1.6)", immediateRender: false }, 53.69);
+    tl.fromTo("#p9f", { y: -60 }, { y: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, 53.69);
+    pop("#p9c", 55.19);
+    tl.to("#s-paper", { y: 2000, rotation: 9, duration: 0.45, ease: "power3.in" }, 57.14);
+    window.__timelines["title"] = tl;
+  </script>
+</template>
