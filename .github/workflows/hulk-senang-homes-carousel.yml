@@ -9,11 +9,15 @@ name: Hulk (Senang Homes) post a carousel now
 # fills in whichever side failed.
 
 on:
+  schedule:
+    # Thursday 12:30 MYT: the next unposted tip carousel (campaigns/tip-carousels.yaml order); once all
+    # are posted, the single tip poster (weekly_posts.py --tip). Thursday's daily run skips its tip.
+    - cron: "30 4 * * 4"
   workflow_dispatch:
     inputs:
       name:
         description: "Carousel slug, e.g. kl-gta-2013-vs-2026"
-        required: true
+        required: false   # empty on the Thursday schedule
         type: string
 
 env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
@@ -41,6 +45,7 @@ jobs:
           SENANG_THREADS_ACCESS_TOKEN: ${{ secrets.SENANG_THREADS_ACCESS_TOKEN }}
           SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
           SENANG_IG_ACCESS_TOKEN: ${{ secrets.SENANG_IG_ACCESS_TOKEN }}
+          SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SENANG_TIKTOK_CHANNEL_ID: ${{ secrets.SENANG_TIKTOK_CHANNEL_ID }}
         working-directory: agents/hulk/scripts
@@ -49,7 +54,18 @@ jobs:
           import os, re, sys
           import common, make_poster, platforms, tiktok_guard
 
-          name = os.environ["NAME"]
+          name = os.environ.get("NAME", "")
+          if not name:   # Thursday schedule
+              import subprocess, yaml
+              cfg = common.load_config("senang-homes")
+              posted = common.read_state(cfg, "posted").get("listings", {})
+              tips = yaml.safe_load((common.AGENT_DIR / "profiles/senang-homes/campaigns/tip-carousels.yaml")
+                                    .read_text(encoding="utf-8"))["topics"]
+              name = next((f"tip-{k}" for k in tips if f"carousel-tip-{k}" not in posted), "")
+              if not name:
+                  print("All tip carousels posted; posting the single tip poster instead.")
+                  sys.exit(subprocess.call([sys.executable, "weekly_posts.py", "--profile", "senang-homes", "--tip", "--yes"]))
+              print(f"Thursday tip carousel: {name}")
           if not re.fullmatch(r"[a-z0-9-]+", name):
               sys.exit(f"bad carousel name: {name!r}")
           cfg = common.load_config("senang-homes")

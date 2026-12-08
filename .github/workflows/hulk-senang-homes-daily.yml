@@ -72,7 +72,7 @@ jobs:
           if [ "$DOW" = 1 ]; then
             python weekly_posts.py --profile senang-homes --recap --yes
           elif [ "$DOW" = 4 ]; then
-            python weekly_posts.py --profile senang-homes --tip --yes
+            echo "Thursday: the tip posts at 12:30 from hulk-senang-homes-carousel.yml"
           elif [ "$ODD_DAY" = 1 ]; then
             python campaign_post.py focus --profile senang-homes --next --yes
           else
