@@ -5,13 +5,14 @@ name: Hulk (Senang Homes) comment replies
 # no DM API). Instagram: private DM + public reply. Already-answered comment ids are committed
 # to state/senang-homes-replied.json so no comment is answered twice.
 #
-# One short pass an hour, 08:07-00:07 MYT (none overnight, to save private-repo minutes), nothing more. Do NOT turn this back into a long-running or
+# Started within ~3 min of a new comment by the Cloudflare Worker in cloudflare/reply-trigger (it polls
+# Meta, not GitHub), plus a safety sweep 3x a day. One short pass per run, nothing more. Do NOT turn this back into a long-running or
 # self-restarting poller: that kept a runner busy 24/7 and got the repo blocked by GitHub
 # (Actions terms, 2026-11-23). If GitHub delays the cron, replies wait; that is acceptable.
 
 on:
   schedule:
-    - cron: "7 0-16 * * *"   # hourly 08:07-00:07 MYT; each run is one pass of about a minute
+    - cron: "7 1,7,13 * * *"   # safety sweep 09:07, 15:07, 21:07 MYT (also flags expired tokens)
   workflow_dispatch: {}   # manual one-off pass, e.g. to check renewed tokens
 
 concurrency:

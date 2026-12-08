@@ -58,3 +58,7 @@ node_modules/
 # Tool state (claude-flow / ruflo) and review contact sheets from the Seedance trial — not project files.
 .claude-flow/
 agents/hulk/videos/*/broll/*.png
+
+# local Worker test secrets
+.dev.vars
+.wrangler/

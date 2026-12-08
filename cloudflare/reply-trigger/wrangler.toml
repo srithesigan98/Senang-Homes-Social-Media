@@ -1,0 +1,18 @@
+# Starts the GitHub replies workflow within ~3 minutes of a new comment (worker.js). Deploy:
+#   cd cloudflare/reply-trigger && npx wrangler deploy
+# Secrets (wrangler secret put): IG_TOKEN, THREADS_TOKEN (same as SENANG_*_ACCESS_TOKEN: renew both
+# here and in GitHub), GH_TOKEN (fine-grained PAT, Actions read/write on Senang-Homes-Social-Media).
+name = "senang-reply-trigger"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false   # no HTTP surface, cron only
+
+[triggers]
+crons = ["*/3 * * * *"]
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "68c2461ffa834239afe69817e502cdf4"
+
+[vars]
+THREADS_USERNAME = "senanghomes"   # our own replies don't count as new comments
