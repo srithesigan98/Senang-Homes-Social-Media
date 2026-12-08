@@ -13,7 +13,6 @@ the reply bot knows which posts to watch.
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
 import traceback
 from pathlib import Path
@@ -31,34 +30,6 @@ try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
     pass
-
-
-def commit_poster(path: Path) -> None:
-    """Commit + push the rendered poster before we try to attach it, so its
-    raw.githubusercontent.com URL is actually live by the time Meta's servers fetch it. Mirrors
-    the pattern in agents/blue-hulk/scripts/daily_post.py's log_publish(). A failure here must
-    never kill the run — it just means posting falls back to text-only, same as an unset
-    poster.public_base_url."""
-    repo_root = common.AGENT_DIR.parent.parent
-    try:
-        branch = subprocess.run(
-            ["git", "rev-parse", "--abbrev-ref", "HEAD"],
-            cwd=repo_root, capture_output=True, text=True, check=True,
-        ).stdout.strip()
-        subprocess.run(["git", "add", str(path)], cwd=repo_root, check=True)
-        commit = subprocess.run(
-            ["git", "commit", "-m", f"hulk: poster for {path.stem}"],
-            cwd=repo_root, capture_output=True, text=True,
-        )
-        if commit.returncode != 0 and "nothing" not in commit.stdout:  # "nothing to/added to commit"
-            raise RuntimeError(f"git commit failed: {commit.stdout}\n{commit.stderr}")
-        if commit.returncode == 0:
-            # Other jobs (metrics snapshots etc.) push to main too — rebase first or the push
-            # gets rejected and the poster URL 404s when Meta tries to fetch it.
-            subprocess.run(["git", "pull", "--rebase", "origin", branch], cwd=repo_root, check=True)
-            subprocess.run(["git", "push", "origin", branch], cwd=repo_root, check=True)
-    except Exception as e:
-        print(f"  ! could not commit poster to git: {e}")
 
 
 def draft(generate, *args, tries: int = 3) -> str:
@@ -94,10 +65,8 @@ def poster_url(cfg: dict, listing: dict, dry_run: bool = False) -> str | None:
         if sheet_url:
             return sheet_url  # a hand-made image in the sheet always wins over a generated one
         path = make_poster.render(cfg, listing)
-        url = make_poster.public_url(cfg, path)
-        if url and not dry_run:
-            commit_poster(path)  # must be live at the URL before we try to attach it
-        elif not url:
+        url = make_poster.public_url(cfg, path)  # uploads to R2, live before we attach it
+        if not url:
             print(f"  ! poster rendered to {path} but poster.public_base_url is empty, "
                   f"so it can't be attached — posting text-only.")
         return url
@@ -115,10 +84,7 @@ def video_url(cfg: dict, listing: dict, dry_run: bool = False) -> str | None:
     except Exception as exc:  # e.g. no ffmpeg — the still poster still goes out
         print(f"  ! animated poster failed, posting the still: {exc}")
         return None
-    url = make_poster.public_url(cfg, path)
-    if url and not dry_run:
-        commit_poster(path)
-    return url
+    return make_poster.public_url(cfg, path)
 
 
 def publish(cfg: dict, platform: str, text: str, image_url: str | None,
@@ -158,8 +124,6 @@ def run_area_post(cfg: dict, platform_list: list[str], args) -> None:
     for path in poster_paths:
         url = make_poster.public_url(cfg, path)
         if url:
-            if not args.dry_run:
-                commit_poster(path)  # must be live at the URL before we try to attach it
             photos.append(url)
     if len(photos) < 2:
         if poster_paths and not photos:

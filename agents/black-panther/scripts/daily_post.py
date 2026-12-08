@@ -47,7 +47,7 @@ REPO_ROOT = AGENT_DIR.parent.parent
 GRAPH_API_BASE = "https://graph.facebook.com/v21.0"
 MODEL = "claude-sonnet-5"
 
-GITHUB_OWNER_REPO = "srithesigan98/SocialMediaAgents"
+GITHUB_OWNER_REPO = "srithesigan98/Senang-Homes-Social-Media"
 POSTER_PATH = HERE / "posted_assets" / "black-panther-poster.png"
 POST_LOG_PATH = HERE / "metrics" / "post_log.jsonl"
 

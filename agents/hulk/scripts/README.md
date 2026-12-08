@@ -345,7 +345,7 @@ posts to watch, so don't delete it.
 ```cron
 30 9  * * * cd /path/to/SocialMediaAgents/agents/hulk/scripts && venv/bin/python daily_posts.py --profile senang-homes --count 1 --yes >> state/cron.log 2>&1
 30 19 * * * cd /path/to/SocialMediaAgents/agents/hulk/scripts && venv/bin/python daily_posts.py --profile senang-homes --count 1 --yes >> state/cron.log 2>&1
-*/5 *  * * * cd /path/to/SocialMediaAgents/agents/hulk/scripts && venv/bin/python reply_bot.py   --profile senang-homes >> state/cron.log 2>&1
+7,37 *  * * * cd /path/to/SocialMediaAgents/agents/hulk/scripts && venv/bin/python reply_bot.py   --profile senang-homes >> state/cron.log 2>&1
 ```
 
 Run `--dry-run` for a few days first — `--yes` publishes with no human in the loop.

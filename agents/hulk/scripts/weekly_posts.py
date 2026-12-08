@@ -70,8 +70,10 @@ def run_tip(cfg: dict, platform_list: list[str], args) -> int:
     cfg["_tips"] = tips
     posted = common.read_state(cfg, "posted").get("listings", {})
     topics = tips["topics"]
-    # Least recently used topic; never-posted ones first, in file order.
-    topic = min(topics, key=lambda t: posted.get(f"tip-{t['key']}", {}).get("last_posted", ""))
+    # Least recently used topic; never-posted ones first, in file order. A topic posted as a tip
+    # carousel (tip_carousels.py, ref carousel-tip-<key>) counts as used too.
+    topic = min(topics, key=lambda t: max(posted.get(ref, {}).get("last_posted", "")
+                                          for ref in (f"tip-{t['key']}", f"carousel-tip-{t['key']}")))
     pool = photo_pool(cfg)
     photo = pool[topics.index(topic) * 3 % len(pool)] if pool else ""
     print(f"Tip: {topic['headline']}  (photo: {photo})")
@@ -85,9 +87,6 @@ def run_tip(cfg: dict, platform_list: list[str], args) -> int:
     png = poster.save_png(stem.with_suffix(".png"))
     mp4 = poster.save_mp4(stem.with_suffix(".mp4"))
     image_url, video = (make_poster.public_url(cfg, p) for p in (png, mp4))
-    if not args.dry_run:
-        daily_posts.commit_poster(png)
-        daily_posts.commit_poster(mp4)
 
     failures = 0
     for platform in platform_list:
@@ -185,9 +184,6 @@ def run_recap(cfg: dict, platform_list: list[str], args) -> int:
                                      out_prefix=common.POSTERS_DIR / f"{cfg['_profile']}-recap-{stamp}",
                                      style=make_poster.style_for(cfg))
     urls = [make_poster.public_url(cfg, p) for p in paths]
-    if not args.dry_run:
-        for p in paths:
-            daily_posts.commit_poster(p)
     print(f"Recap: {', '.join(i['title'] for i in items)}")
 
     failures = 0

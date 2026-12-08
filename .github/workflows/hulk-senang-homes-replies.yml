@@ -5,13 +5,13 @@ name: Hulk (Senang Homes) comment replies
 # no DM API). Instagram: private DM + public reply. Already-answered comment ids are committed
 # to state/senang-homes-replied.json so no comment is answered twice.
 #
-# One short pass per hourly cron, nothing more. Do NOT turn this back into a long-running or
+# One short pass an hour, 08:07-00:07 MYT (none overnight, to save private-repo minutes), nothing more. Do NOT turn this back into a long-running or
 # self-restarting poller: that kept a runner busy 24/7 and got the repo blocked by GitHub
 # (Actions terms, 2026-11-23). If GitHub delays the cron, replies wait; that is acceptable.
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "7 0-16 * * *"   # hourly 08:07-00:07 MYT; each run is one pass of about a minute
   workflow_dispatch: {}   # manual one-off pass, e.g. to check renewed tokens
 
 concurrency:
@@ -27,6 +27,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:   # skip the ~400 MB of posters/videos this job never reads
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/agents/hulk/scripts/posters/
+            !/agents/hulk/videos/
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

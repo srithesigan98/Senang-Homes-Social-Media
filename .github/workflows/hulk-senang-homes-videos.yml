@@ -1,6 +1,6 @@
 name: Hulk (Senang Homes) animated videos
 
-# Tue + Fri at 20:30 MYT (12:30 UTC), an hour after the daily post: publish the next video in
+# Daily at 20:30 MYT (12:30 UTC), an hour after the daily post: publish the next video in
 # agents/hulk/profiles/senang-homes/video_plan.yaml that is status "ready" and due (post_video.py).
 # Videos are produced ahead of time (script, render, topic cover, upload to the explainer-videos
 # release) — this job only posts, so it needs no laptop and no rendering tools. Auto-approved by the
@@ -8,8 +8,12 @@ name: Hulk (Senang Homes) animated videos
 
 on:
   schedule:
-    - cron: "30 12 * * 2,5"
+    - cron: "30 12 * * *"   # one short run a day; posts only when video_plan.yaml has a ready video due
   workflow_dispatch:
+
+env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
 permissions:
   contents: write   # commit the posting history + plan status

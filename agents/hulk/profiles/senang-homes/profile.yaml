@@ -81,7 +81,7 @@ poster:
   size: [1080, 1350]        # 4:5 — the tallest ratio Instagram shows in full
   # Posters render to scripts/posters/, which daily_posts.py commits + pushes (see
   # commit_poster()) so Threads/Instagram can fetch it from here — see scripts/README.md.
-  public_base_url: "https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters"
+  public_base_url: "https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev"   # Cloudflare R2 (media.py); the repo is private
 
 # Priority projects (campaigns/<name>.yaml), equal weight: every other day is a focus post —
 # reels, carousels or unit posts — going to whichever of these went longest without a post.

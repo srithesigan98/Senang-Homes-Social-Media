@@ -19,6 +19,7 @@ state/replied.json, so re-running never double-replies.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 import time
@@ -191,6 +192,9 @@ def main() -> None:
     parser.add_argument("--watch", type=int, metavar="SECONDS",
                         help="Keep polling this often instead of running once")
     args = parser.parse_args()
+    if args.watch and os.environ.get("GITHUB_ACTIONS"):
+        # A polling loop on Actions got the old repo blocked (2026-11-23): one pass per cron only.
+        parser.error("--watch is not allowed on GitHub Actions; run one pass per cron")
 
     load_dotenv(HERE / ".env")
     cfg = common.load_config(args.profile)

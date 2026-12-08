@@ -241,10 +241,7 @@ def main() -> None:
 
     urls = []
     for p in paths:
-        url = make_poster.public_url(cfg, p)
-        if url and not args.dry_run:
-            daily_posts.commit_poster(p)
-        urls.append(url)
+        urls.append(make_poster.public_url(cfg, p))
 
     failures = 0
     for platform in platform_list:

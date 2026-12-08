@@ -16,6 +16,10 @@ on:
         required: true
         type: string
 
+env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
 permissions:
   contents: write   # to commit the posting history
 
@@ -43,13 +47,14 @@ jobs:
         run: |
           python - <<'EOF'
           import os, re, sys
-          import common, platforms, tiktok_guard
+          import common, make_poster, platforms, tiktok_guard
 
           name = os.environ["NAME"]
           if not re.fullmatch(r"[a-z0-9-]+", name):
               sys.exit(f"bad carousel name: {name!r}")
           cfg = common.load_config("senang-homes")
-          P, base = common.POSTERS_DIR, cfg["poster"]["public_base_url"]
+          P = common.POSTERS_DIR
+          url = lambda p: make_poster.public_url(cfg, p) or sys.exit(f"could not upload {p.name} to R2")
           num = lambda p: int(p.stem.rsplit("-", 1)[1])
           slides = sorted(P.glob(f"senang-homes-{name}-[0-9]*.png"), key=num)
           tiktok = sorted(P.glob(f"senang-homes-tiktok-{name}-[0-9]*.jpg"), key=num)
@@ -65,7 +70,7 @@ jobs:
               if platform in done:
                   print(f"{platform}: already posted, skipping"); continue
               try:
-                  post_id = publish(cfg, caption(platform), [f"{base}/{s.name}" for s in slides])
+                  post_id = publish(cfg, caption(platform), [url(s) for s in slides])
                   common.mark_posted(cfg, REF, platform, post_id)
                   print(f"{platform}: posted {post_id}")
               except Exception as exc:
@@ -79,7 +84,7 @@ jobs:
                   if found:
                       raise RuntimeError("held back by tiktok_guard: " + "; ".join(found))
                   link = platforms.tiktok_publish_carousel(
-                      cfg, tt, [f"{base}/{m.name}" for m in tiktok], title=tt.splitlines()[0])
+                      cfg, tt, [url(m) for m in tiktok], title=tt.splitlines()[0])
                   # appended without touching last_posted, as tiktok_backlog.py does
                   state = common.read_state(cfg, "posted")
                   state["listings"].setdefault(REF, {}).setdefault("posts", []).append(

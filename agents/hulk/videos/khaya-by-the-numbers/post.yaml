@@ -1,7 +1,7 @@
 # Post copy for "Khaya Residences by the numbers". Every number is from campaigns/khaya.yaml (developer brief);
 # no prices anywhere (they live in the listings sheet, and the owner's rule keeps prices off TikTok).
 # Served from raw.githubusercontent (no redirect) so Buffer/TikTok can fetch it too; Meta takes it as well.
-video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-khaya-by-the-numbers.mp4
+video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-khaya-by-the-numbers.mp4
 cover: senang-homes-video-khaya-by-the-numbers-cover.png
 captions:
   threads: |-

@@ -2,7 +2,7 @@
 # Fact-check 2026-12-01 (web: EdgeProp, Newswav, iProperty, PropertyGuru): SPA price is the price in the agreement; rebates give
 # the nett price; banks lend on the nett price; legal fees and stamp duty follow the SPA price, so an inflated SPA price with a
 # bigger rebate raises fees. Example is relative (100 -> 90), no ringgit. No prices anywhere (TikTok rule).
-video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-nett-vs-spa-price.mp4
+video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-nett-vs-spa-price.mp4
 cover: senang-homes-video-nett-vs-spa-price-cover.png
 captions:
   threads: |-

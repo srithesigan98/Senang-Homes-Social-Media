@@ -5,7 +5,7 @@
 # - 5 targeted KL property hashtags on Instagram
 #
 # NOTE: Replace `your-cdn-or-r2-base` once asset hosting is migrated off the disabled GitHub repo.
-video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-same-salary-two-buyers.mp4
+video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-same-salary-two-buyers.mp4
 cover: senang-homes-video-same-salary-two-buyers-cover.png
 append_whatsapp_cta: false
 captions:

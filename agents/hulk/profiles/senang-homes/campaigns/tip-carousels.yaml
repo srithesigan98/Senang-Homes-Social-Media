@@ -1,0 +1,578 @@
+# The seven buyer-tip topics of tips.yaml as 6-slide carousels (tip carousels ran 9.1x the account
+# median vs 3.5x for single tip reels, learnings.md 2026-12-08). Built by scripts/tip_carousels.py
+# (drawn cover + diagram per topic, no property photos), posted from the PC by
+# post_carousel_local.py tip-<key>, which records carousel-tip-<key> in posted.json.
+# Rules: general and true for Malaysian property; no bank rates, legal promises or predictions;
+# no money amounts on slides or TikTok captions (they also go to TikTok). IG/Threads may show RM examples.
+series: Buyer's guide
+location: Kuala Lumpur
+
+topics:
+  airbnb-check:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Short stays"
+        headline: "Planning an"
+        italic: "Airbnb unit?"
+        subtitle: "Not every building allows short stays. Check these before you buy for one."
+        sticker: "Boleh Airbnb?"
+      - layout: statement
+        label: "The first question"
+        headline: "Are short stays"
+        italic: "allowed here?"
+        body: "Some buildings welcome short-stay guests. Others restrict them through house rules, and some councils have rules of their own. Find out before you buy, not after you furnish."
+        number: "?"
+        takeaway: "The answer can differ from one building to the next."
+      - layout: photo
+        photo: diagram.png
+        label: "Where to check"
+        headline: "Three places"
+        italic: "to ask first"
+        takeaway: "Get the management's answer in writing."
+      - layout: list
+        label: "Before you buy"
+        headline: "Three checks,"
+        italic: "plus the costs"
+        items:
+          - {title: "Building rules", line: "Check that short stays are allowed."}
+          - {title: "Title and by-laws", line: "Read the land title and the strata by-laws."}
+          - {title: "Guest management", line: "Ask how the management handles guests."}
+          - {title: "Running costs", line: "Cleaning, furnishing and platform fees add up."}
+        takeaway: "A great unit in the wrong building can't take guests."
+      - layout: compare
+        label: "Two ways to rent"
+        headline: "Long-term tenant"
+        italic: "or short stays?"
+        compare:
+          - {label: "Long-term", value: "Steady", lines: ["One tenant, one contract", "Predictable monthly rent", "Little day-to-day work"]}
+          - {label: "Short stays", value: "Flexible", lines: ["Income moves with the season", "Cleaning after every guest", "Needs the building's approval"]}
+        takeaway: "Pick the one the building, and your time, can support."
+      - layout: checklist
+        label: "Ask the management"
+        headline: "Four questions"
+        italic: "before you book"
+        items:
+          - "Are short stays allowed in this building?"
+          - "How are guests registered?"
+          - "How many access cards does a unit get?"
+          - "Any extra fees for short-stay units?"
+        cta: "Buying for Airbnb? Comment GUIDE"
+        takeaway: "Rules can change, so ask again before you sign."
+    captions:
+      instagram: |
+        Planning to buy a unit for Airbnb? 🧳 Check the building before you check the view.
+
+        Not every building allows short stays, and finding out after you've furnished is an expensive lesson.
+
+        Three checks before you buy:
+        • Building rules: ask the management if short stays are allowed
+        • Title and by-laws: read the land title and the strata by-laws
+        • Guest management: how are guests registered, and how many access cards does each unit get?
+
+        Then add up the running costs: cleaning, furnishing and platform fees.
+
+        Long-term tenant or short stays? Pick the one the building, and your time, can support.
+
+        Save this for your next viewing, and comment GUIDE if you'd like help checking a building 👇
+
+        #PropertyMalaysia #KLproperty #AirbnbMalaysia #PropertyInvestment #BeliRumah #ShortStay
+      threads: |
+        Buying a unit to run as an Airbnb? Check the building first: are short stays allowed, what do the strata by-laws say, and how does the management handle guests?
+
+        A great unit in the wrong building can't take guests.
+
+        Have you run into building rules on short stays? 👇
+      tiktok: |
+        Boleh Airbnb ke unit ni? 🧳 Not every building allows short stays. Swipe for 3 checks before you buy a unit for Airbnb, and 4 questions to ask the management.
+
+        #propertymalaysia #airbnbmalaysia #klproperty #belirumah #propertyinvestment
+
+  location-checks:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Neighbourhood"
+        headline: "Three location"
+        italic: "checks"
+        subtitle: "You can renovate a kitchen. You can't move a neighbourhood."
+        sticker: "Lokasi, lokasi!"
+      - layout: statement
+        label: "Why it matters"
+        headline: "The unit can change."
+        italic: "The area can't."
+        body: "Finishes, furniture and even layouts can be redone later. Transport, amenities and what gets built nearby are fixed the day you buy."
+        number: "Fixed."
+        takeaway: "Location also decides who will want to rent it."
+      - layout: photo
+        photo: diagram.png
+        label: "Try this"
+        headline: "Draw a 10-minute"
+        italic: "walk around it"
+        takeaway: "Time the walk on a map app, not from the brochure."
+      - layout: list
+        label: "The checks"
+        headline: "Before you"
+        italic: "view the unit"
+        items:
+          - {title: "Transport", line: "An LRT or MRT station within walking distance?"}
+          - {title: "Daily needs", line: "Hospitals, schools and groceries nearby."}
+          - {title: "What's coming", line: "New developments planned around it."}
+          - {title: "Rush hour", line: "Drive the route at 8am, not on a Sunday."}
+        takeaway: "Visit twice: once on a weekday morning, once at night."
+      - layout: compare
+        label: "Brochure vs reality"
+        headline: "What it says,"
+        italic: "what to check"
+        compare:
+          - {label: "The brochure", value: "Claims", lines: ["'Minutes to the MRT'", "'Near top schools'", "'Upcoming township'"]}
+          - {label: "You", value: "Proof", lines: ["Walk it with a map app", "Check the distances yourself", "Read the council's local plan"]}
+        takeaway: "The local plan shows what nearby land is zoned for."
+      - layout: checklist
+        label: "Your location checklist"
+        headline: "Tick these"
+        italic: "before you book"
+        items:
+          - "Walking time to the nearest LRT or MRT"
+          - "Clinic, school and groceries nearby"
+          - "The drive at rush hour"
+          - "Any flooding history in the area"
+          - "What's planned on empty land nearby"
+        cta: "Comparing areas? Comment GUIDE"
+        takeaway: "Ask the neighbours and the guard too. They know."
+    captions:
+      instagram: |
+        You can renovate a kitchen. You can't move a neighbourhood. 📍
+
+        Three location checks before you view any unit:
+        • Transport: is there an LRT or MRT station within walking distance?
+        • Daily needs: hospitals, schools and groceries nearby
+        • What's coming: new developments planned around it
+
+        Try this: draw a 10-minute walk around the unit on a map app. What falls inside that circle is your daily life.
+
+        And visit twice, once on a weekday morning and once at night. Drive the route at rush hour, ask about flooding, and look up what the empty land nearby is zoned for in the council's local plan.
+
+        Save this for your next viewing, and comment GUIDE if you're comparing areas 👇
+
+        #PropertyMalaysia #KLproperty #FirstHomeBuyer #BeliRumah #RumahPertama #LRT #MRT
+      threads: |
+        Before you fall for the unit, check the location: walking time to the LRT or MRT, clinics, schools and groceries nearby, and what's planned on the empty land next door.
+
+        You can renovate a kitchen. You can't move a neighbourhood.
+
+        What's your non-negotiable location check? 👇
+      tiktok: |
+        Lokasi, lokasi, lokasi! 📍 You can renovate a kitchen, but you can't move a neighbourhood. Swipe for the location checks to do before you view a unit.
+
+        #propertymalaysia #klproperty #belirumah #rumahpertama #firsthomebuyer
+
+  hidden-costs:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Budgeting"
+        headline: "Costs on top"
+        italic: "of the price"
+        subtitle: "Budget for these before you book, so the keys don't come with surprises."
+        sticker: "Bukan harga je!"
+      - layout: statement
+        label: "The cash you need"
+        headline: "It's more than"
+        italic: "the down payment"
+        body: "Most buyers plan for the 10% down payment. Legal fees, stamp duty and moving-in costs come on top, and many are paid in cash."
+        number: "10% +"
+        takeaway: "Plan the whole amount before you pay any booking fee."
+      - layout: photo
+        photo: diagram.png
+        label: "What sits on top"
+        headline: "The price is"
+        italic: "just the base"
+        takeaway: "Not to scale. Ask your lawyer for a quote on your price."
+      - layout: list
+        label: "On top of the price"
+        headline: "Five costs"
+        italic: "to plan for"
+        items:
+          - {title: "Legal fees", line: "For the sale agreement and the loan agreement."}
+          - {title: "Stamp duty", line: "On the transfer and on the loan agreement."}
+          - {title: "Valuation", line: "Banks value subsale units before they lend."}
+          - {title: "Moving in", line: "Utility deposits, furnishing and renovation."}
+          - {title: "Monthly fees", line: "Maintenance and sinking fund from handover."}
+        takeaway: "Some new launches cover legal fees, so ask what's included."
+      - layout: compare
+        label: "New launch vs subsale"
+        headline: "Who pays"
+        italic: "for what?"
+        compare:
+          - {label: "New launch", value: "Packages", lines: ["Some cover legal fees", "Rebates can lower the nett price", "Furnishing is usually on you"]}
+          - {label: "Subsale", value: "Full costs", lines: ["Legal fees and stamp duty are on you", "The bank values the unit first", "The agent fee is usually the seller's"]}
+        takeaway: "Compare the total cash you need, not just the price."
+      - layout: checklist
+        label: "Ask before you book"
+        headline: "Five questions"
+        italic: "about costs"
+        items:
+          - "Are SPA and loan legal fees included?"
+          - "Do I qualify for a stamp duty exemption?"
+          - "What are the maintenance and sinking fund?"
+          - "What deposits are due at handover?"
+          - "How much cash do I need in total?"
+        cta: "Planning your budget? Comment GUIDE"
+        takeaway: "First-home buyers may qualify for exemptions. Check the current rules."
+    captions:
+      instagram: |
+        The price isn't the whole bill. 🧾 Most buyers plan for the 10% down payment, then get surprised by the rest.
+
+        Costs on top of the price:
+        • Legal fees for the sale agreement (SPA) and the loan agreement
+        • Stamp duty on the transfer and on the loan agreement
+        • Valuation, for most subsale loans
+        • Moving in: utility deposits, furnishing and renovation
+        • From handover: maintenance fees and the sinking fund
+
+        Some new launches cover legal fees, and first-home buyers may qualify for stamp duty exemptions, so ask what applies to you. Compare the total cash you need, not just the price.
+
+        Save this before your next booking, and comment GUIDE for help planning your budget 👇
+
+        #PropertyMalaysia #KLproperty #FirstHomeBuyer #BeliRumah #RumahPertama #StampDuty #HomeLoanMalaysia
+      threads: |
+        The 10% down payment isn't the only cash you need. Legal fees, stamp duty, utility deposits, furnishing and maintenance fees all come on top.
+
+        Some new launches cover legal fees, so ask what's included before you book.
+
+        Which cost caught you by surprise? 👇
+      tiktok: |
+        Bukan harga je! 🧾 The price isn't the whole bill. Swipe for the costs on top: legal fees, stamp duty, moving in and monthly fees, plus 5 questions to ask before you book.
+
+        #propertymalaysia #rumahpertama #belirumah #firsthomebuyer #klproperty
+
+  dsr:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Home loans"
+        headline: "Why banks reject"
+        italic: "home loans"
+        subtitle: "Often it isn't your salary. It's your DSR."
+        sticker: "Loan lulus ke?"
+      - layout: statement
+        label: "What DSR means"
+        headline: "Your debts"
+        italic: "over your income"
+        body: "Debt service ratio: everything you repay each month, divided by your net monthly income, times 100."
+        number: "DSR"
+        takeaway: "Each bank sets its own limit, and it can differ by income."
+      - layout: photo
+        photo: diagram.png
+        label: "How banks see it"
+        headline: "The new loan"
+        italic: "counts too"
+        takeaway: "Your DSR includes the instalment of the loan you're applying for."
+      - layout: list
+        label: "What counts as debt"
+        headline: "Every monthly"
+        italic: "commitment"
+        items:
+          - {title: "Car loan", line: "The monthly instalment."}
+          - {title: "PTPTN and personal loans", line: "Every monthly repayment."}
+          - {title: "Credit cards", line: "Banks count part of what you owe."}
+          - {title: "The new home loan", line: "Its instalment is added to the rest."}
+        takeaway: "Lower is better: a lower DSR improves your approval odds."
+      - layout: compare
+        label: "Same salary"
+        headline: "Two buyers,"
+        italic: "two answers"
+        compare:
+          - {label: "Buyer A", value: "Low DSR", lines: ["No car loan", "Cards paid in full", "Room for a bigger loan"]}
+          - {label: "Buyer B", value: "High DSR", lines: ["Car loan + personal loan", "Card balance carried over", "A smaller loan, or a no"]}
+        takeaway: "The bank looks at what you owe, not just what you earn."
+      - layout: checklist
+        label: "Before you book a unit"
+        headline: "Check your"
+        italic: "number first"
+        items:
+          - "Work out your DSR with the new instalment"
+          - "Clear small debts if you can"
+          - "Pay cards and loans on time"
+          - "Check your CCRIS record"
+          - "Get a loan check before any booking fee"
+        cta: "Want your DSR checked? Comment GUIDE"
+        takeaway: "Know your number before you book, not after."
+    captions:
+      instagram: |
+        Why do banks reject home loans? 🏦 Often it isn't your salary. It's your DSR.
+
+        DSR (debt service ratio) = everything you repay each month ÷ your net monthly income × 100.
+
+        What counts:
+        • Car loan instalments
+        • PTPTN and personal loans
+        • Credit cards: banks count part of what you owe
+        • The new home loan itself: its instalment is added in
+
+        Same salary, two answers. A buyer with no car loan and cards paid in full has room for a bigger loan. A buyer with a car loan and a carried card balance may get a smaller loan, or a no.
+
+        Lower is better. Work out your number, clear small debts if you can, pay on time and check your CCRIS record before you book a unit.
+
+        Save this, and comment GUIDE if you'd like your DSR checked 👇
+
+        #PropertyMalaysia #HomeLoanMalaysia #DSR #FirstHomeBuyer #BeliRumah #RumahPertama #KLproperty
+      threads: |
+        Same salary, different loan answer. Banks look at your DSR: all your monthly repayments divided by your net income, and the new home loan's instalment counts too.
+
+        Car loan, PTPTN, credit cards: it all goes in. Know your number before you book a unit.
+
+        Did your DSR ever surprise you? 👇
+      tiktok: |
+        Loan lulus ke tak? 🏦 Often it isn't your salary, it's your DSR. Swipe for what counts as debt and 5 checks before you book a unit.
+
+        #propertymalaysia #homeloanmalaysia #rumahpertama #belirumah #firsthomebuyer
+
+  price-per-sqft:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Comparing homes"
+        headline: "Which unit is"
+        italic: "really cheaper?"
+        subtitle: "The lower price isn't always the better deal. Compare by price per square foot."
+        sticker: "Murah ke?"
+      - layout: statement
+        label: "The formula"
+        headline: "Price divided by"
+        italic: "built-up size"
+        body: "Divide the price by the built-up area in square feet. Now a small unit and a big one can be compared fairly."
+        number: "psf"
+        takeaway: "Use the nett price after rebates, not the list price."
+      - layout: photo
+        photo: diagram.png
+        label: "An example"
+        headline: "Pricier, yet"
+        italic: "cheaper per sqft"
+        takeaway: "Unit B costs 20% more but is 40% bigger, so it's about 14% less per sqft."
+      - layout: list
+        label: "Like with like"
+        headline: "Compare units"
+        italic: "that match"
+        items:
+          - {title: "Same area", line: "City-centre and suburban psf aren't comparable."}
+          - {title: "Same type", line: "Condo with condo, landed with landed."}
+          - {title: "Similar age", line: "New and older buildings price differently."}
+          - {title: "Same tenure", line: "Freehold and leasehold differ in value."}
+        takeaway: "Bigger units often cost less per sqft."
+      - layout: compare
+        label: "Two ways to shop"
+        headline: "Lowest price"
+        italic: "or lowest psf?"
+        compare:
+          - {label: "Lowest price", value: "Smaller", lines: ["Less cash upfront", "Often more per sqft", "Fits a tighter budget"]}
+          - {label: "Lowest psf", value: "Bigger", lines: ["More space for the money", "A higher total price", "Suits a growing family"]}
+        takeaway: "Decide what you need first, then compare psf."
+      - layout: checklist
+        label: "When you compare"
+        headline: "Five checks"
+        italic: "per sqft"
+        items:
+          - "Divide the nett price by built-up size"
+          - "Compare within the same area"
+          - "Match type, age and tenure"
+          - "Check the layout, not just the size"
+          - "Ask what's included, like parking"
+        cta: "Comparing two units? Comment GUIDE"
+        takeaway: "A fair comparison beats a cheap headline price."
+    captions:
+      instagram: |
+        Which unit is really cheaper? 📐 The lower price isn't always the better deal.
+
+        Price per sqft = price ÷ built-up size. It lets you compare a small unit and a big one fairly.
+
+        Example: Unit B costs 20% more than Unit A but is 40% bigger. Per sqft, B is about 14% cheaper. In ringgit: RM500,000 for 800 sqft is RM625 psf, while RM600,000 for 1,120 sqft is about RM536 psf.
+
+        Compare like with like:
+        • Same area: city-centre and suburban prices per sqft aren't comparable
+        • Same type: condo with condo, landed with landed
+        • Similar age, and the same tenure
+
+        Use the nett price after rebates, check the layout (not just the size), and ask what's included.
+
+        Save this, and comment GUIDE if you're comparing two units 👇
+
+        #PropertyMalaysia #KLproperty #FirstHomeBuyer #BeliRumah #RumahPertama #PropertyInvestment
+      threads: |
+        A lower price doesn't always mean a cheaper home. Divide the price by the built-up size: a unit that costs 20% more but is 40% bigger works out about 14% less per sqft.
+
+        Just compare like with like: same area, same type, similar age.
+
+        Do you check psf before you view? 👇
+      tiktok: |
+        Murah ke? 📐 The lower price isn't always the better deal. Swipe to compare units by price per sqft, with a worked example and 5 checks.
+
+        #propertymalaysia #klproperty #belirumah #rumahpertama #propertyinvestment
+
+  rental-yield:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Investor basics"
+        headline: "Rental yield,"
+        italic: "in one line"
+        subtitle: "The number investors check before they buy, and how to work it out."
+        sticker: "Berbaloi?"
+      - layout: statement
+        label: "The formula"
+        headline: "Yearly rent ÷ price"
+        italic: "× 100"
+        body: "Add up 12 months of rent, divide by the price you paid, then multiply by 100. That's the gross rental yield."
+        number: "%"
+        takeaway: "Compare projects on yield, not on price alone."
+      - layout: photo
+        photo: diagram.png
+        label: "A quick example"
+        headline: "Rent of 0.5% a month"
+        italic: "is 6% a year"
+        takeaway: "Monthly rent of 0.5% of the price, times 12 months, is a 6% gross yield."
+      - layout: list
+        label: "Gross isn't net"
+        headline: "What comes"
+        italic: "off the yield"
+        items:
+          - {title: "Maintenance and sinking fund", line: "Paid every month, tenant or not."}
+          - {title: "Quit rent and assessment", line: "Yearly land and council taxes."}
+          - {title: "Empty months", line: "Time between tenants earns nothing."}
+          - {title: "Repairs and insurance", line: "Wear and tear adds up."}
+        takeaway: "Take these off the rent and you get the net yield."
+      - layout: compare
+        label: "Two numbers"
+        headline: "Gross yield"
+        italic: "vs net yield"
+        compare:
+          - {label: "Gross", value: "Headline", lines: ["Rent ÷ price × 100", "Easy to compare", "Before any costs"]}
+          - {label: "Net", value: "Real", lines: ["Rent minus costs, ÷ price", "What you actually keep", "Always lower"]}
+        takeaway: "Ask which one a brochure is quoting."
+      - layout: checklist
+        label: "Before you trust a yield"
+        headline: "Ask these"
+        italic: "four questions"
+        items:
+          - "Is it gross or net?"
+          - "Is the rent from real listings nearby?"
+          - "Is the price the nett price after rebates?"
+          - "How long might it sit empty?"
+        cta: "Want yields for a project? Comment GUIDE"
+        takeaway: "Use real rents in the area, not an estimate."
+    captions:
+      instagram: |
+        Rental yield, in one line 📈
+
+        Gross yield = yearly rent ÷ price × 100
+
+        Example: RM2,500 a month on a RM500,000 unit is RM30,000 a year, so 6% gross.
+
+        But gross isn't what you keep. Take off maintenance and the sinking fund, quit rent and assessment, empty months between tenants, repairs and insurance, and you get the net yield, which is always lower.
+
+        Before you trust a yield figure, ask: is it gross or net? Is the rent from real listings nearby? Is the price the nett price after rebates?
+
+        Compare projects on yield, not on price alone.
+
+        Save this, and comment GUIDE if you'd like yields for a project 👇
+
+        #PropertyMalaysia #RentalYield #PropertyInvestment #KLproperty #BeliRumah #PelaburanHartanah
+      threads: |
+        Rental yield = yearly rent ÷ price × 100. RM2,500 a month on a RM500,000 unit is 6% gross.
+
+        Then take off maintenance, quit rent, assessment and empty months to get the net yield, which is what you actually keep.
+
+        Gross or net: which one do you check first? 👇
+      tiktok: |
+        Berbaloi ke? 📈 Rental yield in one line: yearly rent ÷ price × 100. Swipe for a quick example, gross vs net, and 4 questions to ask before you trust a yield figure.
+
+        #propertymalaysia #rentalyield #propertyinvestment #klproperty #belirumah
+
+  offplan-vs-completed:
+    slides:
+      - layout: cover
+        photo: cover.png
+        label: "Buyer's guide · Choosing well"
+        headline: "Off-plan"
+        italic: "or completed?"
+        subtitle: "Same kind of home, two ways to buy it. The right one depends on when you need the keys."
+        sticker: "Tunggu atau terus?"
+      - layout: compare
+        label: "Side by side"
+        headline: "Wait for it,"
+        italic: "or move in now?"
+        compare:
+          - {label: "Off-plan", value: "Later", lines: ["Pay as it is built", "Rebates and packages", "Keys in a few years", "Choose from a floor plan"]}
+          - {label: "Completed", value: "Now", lines: ["See the actual unit", "Move in or rent out sooner", "Full instalments start at once", "What you see is what you get"]}
+        takeaway: "Neither is better. It depends on your timing."
+      - layout: photo
+        photo: diagram.png
+        label: "How the loan is released"
+        headline: "Stage by stage,"
+        italic: "or all at once"
+        takeaway: "Off-plan, you pay interest only on what's been released so far."
+      - layout: list
+        label: "Buying off-plan"
+        headline: "Watch"
+        italic: "for these"
+        items:
+          - {title: "The developer's track record", line: "How were their past projects delivered?"}
+          - {title: "The completion date", line: "Note the vacant possession date in the SPA."}
+          - {title: "Late delivery", line: "The SPA sets compensation if it's late."}
+          - {title: "The nett price", line: "Compare prices after rebates."}
+        takeaway: "Visit the developer's finished projects if you can."
+      - layout: list
+        label: "Buying completed"
+        headline: "Watch"
+        italic: "for these"
+        items:
+          - {title: "The unit's condition", line: "Inspect it before you sign."}
+          - {title: "The building's upkeep", line: "Lifts, lobby and common areas."}
+          - {title: "Rental demand", line: "How many similar units are up for rent?"}
+          - {title: "Upfront costs", line: "Legal fees and stamp duty, paid now."}
+        takeaway: "A completed unit shows you exactly what you're buying."
+      - layout: checklist
+        label: "Choose by"
+        headline: "Four questions"
+        italic: "to decide"
+        items:
+          - "When do you need the keys?"
+          - "How much cash do you have today?"
+          - "Can you wait for rental income?"
+          - "How much construction risk is OK?"
+        cta: "Not sure which? Comment GUIDE"
+        takeaway: "Tell us your timing and budget, and we'll help you choose."
+    captions:
+      instagram: |
+        Off-plan or completed? 🏗️🔑 Same kind of home, two ways to buy it.
+
+        Off-plan:
+        • You pay as it's built, with interest only on what's been released
+        • Rebates and packages
+        • Keys in a few years
+
+        Completed:
+        • See the actual unit before you buy
+        • Move in or rent it out sooner
+        • Full instalments start at once
+
+        Buying off-plan? Check the developer's track record, the vacant possession date, late delivery compensation in the SPA, and the nett price after rebates.
+
+        Buying completed? Inspect the unit, the building's upkeep and rental demand nearby, and budget for legal fees and stamp duty upfront.
+
+        Neither is better. Choose by when you need the keys.
+
+        Save this, and comment GUIDE if you're deciding between the two 👇
+
+        #PropertyMalaysia #KLproperty #OffPlan #FirstHomeBuyer #BeliRumah #RumahPertama #NewLaunch
+      threads: |
+        Off-plan: pay as it's built, rebates, keys in a few years. Completed: see the actual unit, move in or rent it out sooner.
+
+        Neither is better. It comes down to when you need the keys and how much cash you have today.
+
+        Which would you pick right now? 👇
+      tiktok: |
+        Tunggu atau terus? 🏗️🔑 Off-plan or completed: swipe for a side-by-side, what to watch for in each, and 4 questions to decide.
+
+        #propertymalaysia #offplan #klproperty #belirumah #rumahpertama

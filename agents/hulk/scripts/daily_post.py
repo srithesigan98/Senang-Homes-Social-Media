@@ -115,7 +115,7 @@ STRIKER_ZONES_CTA_LINK = "https://t.me/strikerzonesadmin_bot"
 STRIKER_ZONE_EVERY_N_DAYS = 3   # rule 3: 1 out of every 3 days
 STRIKER_ZONE_SLOT = 0          # on a Striker Zones day, the first of the 3 daily posts carries it
 
-GITHUB_OWNER_REPO = "srithesigan98/SocialMediaAgents"
+GITHUB_OWNER_REPO = "srithesigan98/Senang-Homes-Social-Media"
 POST_LOG_PATH = HERE / "metrics" / "post_log.jsonl"
 
 

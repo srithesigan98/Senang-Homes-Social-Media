@@ -10,6 +10,7 @@ brand brief and live in editorial.py so every post type stays one consistent ser
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import zlib
 from pathlib import Path
@@ -18,6 +19,7 @@ from dotenv import load_dotenv
 
 import common
 import editorial
+import media
 
 
 def group_digits(value: str) -> str:
@@ -203,9 +205,19 @@ def render_area(cfg: dict, stat: dict, photo_url: str, out_path: Path | None = N
 
 
 def public_url(cfg: dict, path: Path) -> str | None:
-    """Turn a rendered poster into the public URL the Meta APIs require, if one is configured."""
+    """Public URL the Meta/Buffer APIs fetch this file from. The repo is private, so when the file
+    is on disk and R2 keys are set it is uploaded to the public R2 bucket first (media.py).
+    None when no public_base_url is configured or the upload fails (callers post without it)."""
     base = (cfg.get("poster", {}).get("public_base_url") or "").rstrip("/")
-    return f"{base}/{path.name}" if base else None
+    if not base:
+        return None
+    if path.exists() and os.environ.get("R2_ACCESS_KEY_ID"):
+        try:
+            media.upload(path)
+        except Exception as exc:
+            print(f"  ! could not upload {path.name} to R2: {exc}")
+            return None
+    return f"{base}/{path.name}"
 
 
 def main() -> None:

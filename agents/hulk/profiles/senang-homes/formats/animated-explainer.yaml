@@ -98,7 +98,7 @@ publish:                       # auto-approved by the user 2026-11-11: no review
   render: "npx hyperframes render -q delivery --keyframe-interval 2 --max-bitrate 10M; then ffmpeg loudnorm I=-15 TP=-1.5"
   cover: "scripts/video_cover.py --title <topic> --hook <hook> --frame <still of the full stage> -> posters/<profile>-video-<slug>-cover.png (topic title, brand theme, inside the 3:4 grid band)"
   first_frame: "reel_covers.prepend_cover(cover, video) — 0.5 s cover at the start so Threads shows the topic too"
-  host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = its raw.githubusercontent URL. Not a GitHub release link: it 302-redirects and Buffer/TikTok reject redirects"
+  host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/<that file name>. post_video.py uploads it to the public R2 bucket at posting time (media.py); the repo is private, so raw.githubusercontent links no longer work"
   post_copy: "videos/<slug>/post.yaml: video_url, cover, captions.threads (<=500 with CTA) and captions.instagram, incl. any required disclaimer; TikTok gets captions.tiktok: the Instagram caption with every money amount removed (owner rule 2026-11-19: no amounts in TikTok captions; on-screen educational figures are fine, real property prices/instalments never go to TikTok)"
   caption_formula: >-          # IG/TikTok caption shape @vickyvaswani_ uses on every post (2026-11-16)
     1) emoji + ALL-CAPS line that repeats the video's puzzle; 2) three short "❌" pains the buyer recognises;

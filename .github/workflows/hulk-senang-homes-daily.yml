@@ -24,6 +24,10 @@ on:
         options: [both, threads, instagram]
         default: both
 
+env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
 permissions:
   contents: write   # needed to commit/push each post's poster (see commit_poster())
 

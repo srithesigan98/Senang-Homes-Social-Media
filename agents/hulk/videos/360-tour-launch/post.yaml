@@ -2,7 +2,7 @@
 # senanghomes.com/tours/khaya/units.json lists 12 Khaya layouts (Types A to L) whose 360° stations add up to 87;
 # each layout has a 3D dollhouse (tour_meta.json "dolls") and a Guided 360° Tour button. No prices anywhere (TikTok rule).
 # Opens on a 2 s real-room hook with a question (learnings.md 2026-12-04: frame 0 = real moment + question, not a logo).
-video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-360-tour-launch.mp4
+video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-360-tour-launch.mp4
 cover: senang-homes-video-360-tour-launch-cover.png
 cta_title: "Khaya Residences"
 captions:

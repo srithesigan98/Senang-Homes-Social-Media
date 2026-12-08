@@ -67,6 +67,9 @@ def main() -> None:
     post = yaml.safe_load((HERE.parent / entry["project"] / "post.yaml").read_text(encoding="utf-8"))
     ref = f"video-{entry['slug']}"
     cover = make_poster.public_url(cfg, common.POSTERS_DIR / post["cover"])
+    post["video_url"] = make_poster.public_url(cfg, common.POSTERS_DIR / Path(post["video_url"]).name)
+    if not post["video_url"]:
+        sys.exit("Could not upload the video to R2; nothing posted.")
     use_cta = post.get("append_whatsapp_cta", True)
     cta = common.cta_line(cfg, {"title": post.get("cta_title", "a property"), "ref": ""}) if use_cta else ""
     print(f"Video: {entry['title']} ({entry['date']})\n  video {post['video_url']}\n  cover {cover}")

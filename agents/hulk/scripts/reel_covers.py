@@ -25,7 +25,6 @@ import yaml
 from PIL import Image
 
 import common
-import daily_posts
 import magazine
 
 COVER_SECONDS = 0.5
@@ -126,7 +125,6 @@ def main() -> None:
             out = tmp / covered_file(reel)
             prepend_cover(png, src, out, has_audio)
             subprocess.run(["gh", "release", "upload", tag, str(out), "--clobber"], check=True)
-            daily_posts.commit_poster(png)
             print(f"{reel['file']}: cover {png.name}, uploaded {out.name}")
 
 

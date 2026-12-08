@@ -10,8 +10,10 @@ name: Black Panther daily post
 #   local file uploads (same constraint Hulk has for Threads).
 
 on:
-  schedule:
-    - cron: "0 13 * * *"  # 13:00 UTC = 9:00pm Malaysia (UTC+8)
+  # schedule:
+    # Paused 2026-12-08 on the move to the private repo: its posters still use raw.githubusercontent
+    # links (private now) and its IG/Threads secrets were not on the PC to copy. Port to media.py first.
+    # - cron: "0 13 * * *"  # 13:00 UTC = 9:00pm Malaysia (UTC+8)
   workflow_dispatch: {}   # manual "Run workflow" button, for testing
 
 permissions:

@@ -2,7 +2,7 @@
 # Facts: listings sheet row aetas-taman-desa-3-380 + the video's own room-by-room script. No prices (TikTok rule;
 # the sheet's figure is exactly RM1,000 psf on every Aetas Taman Desa row, so it reads like a placeholder).
 # The 67 MB mp4 is gitignored and posted from this PC via catbox (post_video_local.py) while GitHub is blocked.
-video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-aetas-taman-desa-tour.mp4
+video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-aetas-taman-desa-tour.mp4
 cover: senang-homes-video-aetas-taman-desa-tour-cover.png
 cta_title: Aetas Taman Desa
 captions:
