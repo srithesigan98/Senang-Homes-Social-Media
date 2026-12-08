@@ -52,7 +52,7 @@ calendar:
        note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: ready}
     - {date: 2026-12-08, slug: offplan-vs-completed, type: education, angle: before-after,
        title: "Off-plan or completed?", project: videos/offplan-vs-completed,
-       note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: ready}
+       note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: posted}
     - {date: 2026-12-09, slug: show-unit-vs-handover, type: education, angle: reality-check,
        title: "Show unit vs. real keys.", object: "Three.js 3D condo cutaway peeling from furnished show unit to bare shell with 3 defect pins",
        project: videos/show-unit-vs-handover, note: "3D WebGL + Kokoro + reused BGM, no WhatsApp footer (Comment KEYS DM)", status: ready}
