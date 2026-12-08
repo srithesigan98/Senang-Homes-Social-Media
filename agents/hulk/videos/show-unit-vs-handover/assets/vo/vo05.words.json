@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.03,
+  "end": 0.435
+ },
+ {
+  "id": "w1",
+  "text": "\"KEYS\",",
+  "start": 0.435,
+  "end": 0.79
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 1.07,
+  "end": 1.269
+ },
+ {
+  "id": "w3",
+  "text": "we'll",
+  "start": 1.269,
+  "end": 1.518
+ },
+ {
+  "id": "w4",
+  "text": "send",
+  "start": 1.518,
+  "end": 1.767
+ },
+ {
+  "id": "w5",
+  "text": "our",
+  "start": 1.767,
+  "end": 1.966
+ },
+ {
+  "id": "w6",
+  "text": "one-page",
+  "start": 1.966,
+  "end": 2.414
+ },
+ {
+  "id": "w7",
+  "text": "defect",
+  "start": 2.414,
+  "end": 2.812
+ },
+ {
+  "id": "w8",
+  "text": "checklist.",
+  "start": 2.812,
+  "end": 3.26
+ }
+]

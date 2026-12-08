@@ -1,0 +1,781 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 48%, #142E2B 0%, #0B1A16 78%);
+    }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+
+    #s3d-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .scrim-top {
+      position: absolute;
+      left: 0; right: 0; top: 0; height: 530px;
+      background: linear-gradient(180deg, rgba(11,26,22,0.96) 0%, rgba(11,26,22,0.88) 72%, rgba(11,26,22,0) 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .scrim-bot {
+      position: absolute;
+      left: 0; right: 0; bottom: 0; height: 865px;
+      background: linear-gradient(0deg, rgba(11,26,22,0.98) 0%, rgba(11,26,22,0.92) 86%, rgba(11,26,22,0) 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .hud {
+      position: absolute;
+      left: 118px;
+      width: 650px;
+      top: 968px;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .state-pill {
+      position: absolute;
+      left: 118px;
+      top: 472px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      background: rgba(11, 26, 22, 0.94);
+      border: 2px solid rgba(255, 170, 120, 0.55);
+      font: 600 28px/1.1 Outfit;
+      color: #F3F0E7;
+      letter-spacing: 0.04em;
+    }
+    .state-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #F87947;
+      display: inline-block;
+    }
+    .pins-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pin-chip {
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: rgba(11, 26, 22, 0.96);
+      border: 2px solid #F87947;
+      font: 600 28px/1.15 Outfit;
+      color: #F3F0E7;
+      opacity: 0;
+    }
+    .pin-chip span { color: #FFAA78; margin-right: 6px; }
+    .dlp-card {
+      position: absolute;
+      left: 118px;
+      width: 650px;
+      top: 966px;
+      z-index: 6;
+      padding: 10px 16px;
+      border-radius: 6px;
+      background: rgba(11, 26, 22, 0.96);
+      border-left: 6px solid #F87947;
+      font: 500 28px/1.22 Outfit;
+      color: #F3F0E7;
+      opacity: 0;
+    }
+    .dlp-card b { color: #FFAA78; font-weight: 600; }
+  </style>
+  <div id="root" data-composition-id="stage3d" data-width="1080" data-height="1920">
+    <canvas id="s3d-canvas" width="1080" height="1920" data-layout-ignore></canvas>
+    <div class="scrim-top"></div>
+    <div class="scrim-bot"></div>
+    <!--
+  Grain Overlay — animated film grain texture.
+
+  Usage: paste this snippet into your composition's HTML.
+  The overlay covers the full viewport with pointer-events: none
+  so it sits on top of all content without blocking interaction.
+
+  Customize:
+  - opacity: adjust .grain-texture opacity (default 0.15)
+  - speed: change animation duration (default 0.5s)
+  - texture: swap the background URL for a different pattern
+  - z-index: adjust #grain-overlay z-index to layer correctly
+-->
+
+<div
+  id="grain-overlay"
+  style="
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+  "
+>
+  <div class="grain-texture"></div>
+</div>
+
+<style>
+  @keyframes hf-grain-noise {
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+    10% {
+      transform: translate(-5%, -5%);
+    }
+    20% {
+      transform: translate(-10%, 5%);
+    }
+    30% {
+      transform: translate(5%, -10%);
+    }
+    40% {
+      transform: translate(-5%, 15%);
+    }
+    50% {
+      transform: translate(-10%, 5%);
+    }
+    60% {
+      transform: translate(15%, 0);
+    }
+    70% {
+      transform: translate(0, 10%);
+    }
+    80% {
+      transform: translate(-15%, 0);
+    }
+    90% {
+      transform: translate(10%, 5%);
+    }
+  }
+
+  #grain-overlay .grain-texture {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.08;
+    animation: hf-grain-noise 0.5s steps(1) 43 both;
+  }
+</style>
+
+
+    <div class="state-pill" id="hud-mode">
+      <span class="state-dot" id="hud-dot"></span>
+      <span id="hud-mode-txt">SHOW UNIT · FINISHED</span>
+    </div>
+
+    <div class="clip" id="hud-pins-wrap" data-start="10.43" data-duration="6.02" data-track-index="0" style="position:absolute;inset:0;pointer-events:none;">
+      <div class="hud">
+        <div class="pins-row">
+          <div class="pin-chip" id="chip-1"><span>1</span>Hollow tiles</div>
+          <div class="pin-chip" id="chip-2"><span>2</span>Water seals</div>
+          <div class="pin-chip" id="chip-3"><span>3</span>Door latches</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clip" id="hud-dlp-wrap" data-start="16.45" data-duration="5.06" data-track-index="0" style="position:absolute;inset:0;pointer-events:none;">
+      <div class="dlp-card" id="hud-dlp">
+        <b>Guide only:</b> Inspect defects before drilling — check your SPA first.
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__hf = window.__hf || {};
+    window.__hf.buildReady = window.__hf.buildReady || {};
+
+    window.__hf.buildReady["stage3d"] = (async () => {
+      const THREE = await import("./assets/lib/three.module.js");
+      const W_PX = 1080, H_PX = 1920;
+      const DUR = 21.51;
+
+      // Deterministic PRNG (mulberry32) — zero Math.random()
+      function mulberry32(a) {
+        return function() {
+          let t = a += 0x6D2B79F5;
+          t = Math.imul(t ^ t >>> 15, t | 1);
+          t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+          return ((t ^ t >>> 14) >>> 0) / 4294967296;
+        };
+      }
+      const rand = mulberry32(20261203);
+
+      // Helper utilities
+      const clamp01 = (x) => Math.max(0, Math.min(1, x));
+      const smooth = (t0, t1, t) => {
+        const x = clamp01((t - t0) / Math.max(1e-4, t1 - t0));
+        return x * x * (3 - 2 * x);
+      };
+      const lerp = (a, b, k) => a + (b - a) * k;
+
+      // Procedural seeded CanvasTextures so concrete, oak timber, and tiles feel rich & matte
+      function makeNoiseTex(baseHex, grainDelta, gridPx, gridHex) {
+        const c = document.createElement("canvas");
+        c.width = 512; c.height = 512;
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = baseHex;
+        ctx.fillRect(0, 0, 512, 512);
+        for (let i = 0; i < 4200; i++) {
+          const x = rand() * 512, y = rand() * 512;
+          const v = rand() > 0.5 ? 255 : 0;
+          ctx.fillStyle = `rgba(${v},${v},${v},${(rand() * grainDelta).toFixed(3)})`;
+          ctx.fillRect(x, y, 2 + rand() * 4, 2 + rand() * 4);
+        }
+        if (gridPx > 0) {
+          ctx.strokeStyle = gridHex;
+          ctx.lineWidth = 3;
+          for (let p = 0; p <= 512; p += gridPx) {
+            ctx.beginPath(); ctx.moveTo(p, 0); ctx.lineTo(p, 512); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(0, p); ctx.lineTo(512, p); ctx.stroke();
+          }
+        }
+        const tex = new THREE.CanvasTexture(c);
+        tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+        tex.colorSpace = THREE.SRGBColorSpace;
+        return tex;
+      }
+
+      function makeWoodPlankTex() {
+        const c = document.createElement("canvas");
+        c.width = 512; c.height = 512;
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = "#B5835A";
+        ctx.fillRect(0, 0, 512, 512);
+        const plankH = 64;
+        for (let row = 0; row < 8; row++) {
+          const y = row * plankH;
+          const tone = 165 + Math.floor((rand() - 0.5) * 24);
+          ctx.fillStyle = `rgb(${tone + 15}, ${tone - 25}, ${tone - 65})`;
+          ctx.fillRect(0, y + 1, 512, plankH - 2);
+          ctx.fillStyle = "rgba(40,22,12,0.18)";
+          for (let g = 0; g < 18; g++) {
+            ctx.fillRect(0, y + rand() * plankH, 512, 1.5);
+          }
+          ctx.fillRect(0, y, 512, 2);
+          const jointX = ((row * 173) % 420) + 45;
+          ctx.fillRect(jointX, y, 2, plankH);
+        }
+        const tex = new THREE.CanvasTexture(c);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        return tex;
+      }
+
+      const canvas = document.getElementById("s3d-canvas");
+      const renderer = new THREE.WebGLRenderer({
+        canvas,
+        antialias: true,
+        alpha: true,
+        preserveDrawingBuffer: true,
+      });
+      renderer.setPixelRatio(1);
+      renderer.setSize(W_PX, H_PX, false);
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFShadowMap;
+
+      const scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0x0B1A16, 0.025);
+
+      // Offset view downward in screen-space (+180px shifts projected diorama neatly between y=515..1025)
+      const camera = new THREE.PerspectiveCamera(38, W_PX / H_PX, 0.1, 60);
+      camera.setViewOffset(W_PX, H_PX, 0, 175, W_PX, H_PX);
+
+      // Lighting rig: warm key, cool architectural rim, subtle hemisphere fill + interior cove light
+      const hemi = new THREE.HemisphereLight(0x9EE6D2, 0x0B1A16, 0.65);
+      scene.add(hemi);
+
+      const keyLight = new THREE.DirectionalLight(0xFFE2C4, 2.1);
+      keyLight.position.set(5.5, 8.5, 5.5);
+      keyLight.castShadow = true;
+      keyLight.shadow.mapSize.set(1024, 1024);
+      keyLight.shadow.bias = -0.0008;
+      scene.add(keyLight);
+
+      const rimLight = new THREE.DirectionalLight(0x5CD6B8, 1.35);
+      rimLight.position.set(-6.0, 4.2, -5.0);
+      scene.add(rimLight);
+
+      const coveLight = new THREE.PointLight(0xFFA85C, 4.2, 8.5, 1.4);
+      coveLight.position.set(0.0, 2.25, -0.3);
+      scene.add(coveLight);
+
+      const bareBulbLight = new THREE.PointLight(0xE8F4EE, 0.0, 7.5, 1.6);
+      bareBulbLight.position.set(0.0, 1.95, 0.0);
+      scene.add(bareBulbLight);
+
+      // Root Diorama Assembly (scaled smoothly to nest cleanly inside safe portrait viewport)
+      const world = new THREE.Group();
+      world.scale.setScalar(0.76);
+      scene.add(world);
+
+      // Soft studio contact shadow plinth
+      const shadowDisc = new THREE.Mesh(
+        new THREE.CircleGeometry(4.4, 48),
+        new THREE.MeshBasicMaterial({ color: 0x050D0B, transparent: true, opacity: 0.58 })
+      );
+      shadowDisc.rotation.x = -Math.PI / 2;
+      shadowDisc.position.y = -0.26;
+      world.add(shadowDisc);
+
+      // Materials
+      const concreteWallMat = new THREE.MeshStandardMaterial({
+        map: makeNoiseTex("#7A827E", 0.09, 0, ""),
+        roughness: 0.92,
+        metalness: 0.02,
+      });
+      const screedFloorMat = new THREE.MeshStandardMaterial({
+        map: makeNoiseTex("#59605D", 0.12, 0, ""),
+        roughness: 0.95,
+        metalness: 0.02,
+      });
+      const balconyTileMat = new THREE.MeshStandardMaterial({
+        map: makeNoiseTex("#D8D0C2", 0.04, 128, "rgba(70,78,74,0.35)"),
+        roughness: 0.62,
+        metalness: 0.04,
+      });
+      const oakFloorMat = new THREE.MeshStandardMaterial({
+        map: makeWoodPlankTex(),
+        roughness: 0.55,
+        metalness: 0.05,
+        transparent: true,
+        opacity: 1,
+      });
+      const plasterWarmMat = new THREE.MeshStandardMaterial({
+        color: 0xEAE3D5,
+        roughness: 0.78,
+        transparent: true,
+        opacity: 1,
+      });
+      const walnutMat = new THREE.MeshStandardMaterial({
+        color: 0x6B442A,
+        roughness: 0.6,
+        metalness: 0.05,
+        transparent: true,
+        opacity: 1,
+      });
+      const linenSofaMat = new THREE.MeshStandardMaterial({
+        color: 0xEDE7DA,
+        roughness: 0.88,
+        transparent: true,
+        opacity: 1,
+      });
+      const coralMat = new THREE.MeshStandardMaterial({
+        color: 0xF87947,
+        roughness: 0.45,
+        emissive: 0x4A1805,
+        transparent: true,
+        opacity: 1,
+      });
+      const travertineMat = new THREE.MeshStandardMaterial({
+        color: 0xDFD5C3,
+        roughness: 0.65,
+        transparent: true,
+        opacity: 1,
+      });
+      const darkMetalMat = new THREE.MeshStandardMaterial({
+        color: 0x1A2220,
+        roughness: 0.48,
+        metalness: 0.65,
+      });
+      const brassMat = new THREE.MeshStandardMaterial({
+        color: 0xD9A441,
+        roughness: 0.46,
+        metalness: 0.72,
+      });
+      const mirrorMat = new THREE.MeshStandardMaterial({
+        color: 0xB8D4CD,
+        roughness: 0.25,
+        metalness: 0.75,
+        emissive: 0x1A2E29,
+        transparent: true,
+        opacity: 0.92,
+      });
+      const glassMat = new THREE.MeshPhysicalMaterial({
+        color: 0x72ACA0,
+        roughness: 0.15,
+        metalness: 0.1,
+        transparent: true,
+        opacity: 0.28,
+      });
+      const coveStripMat = new THREE.MeshStandardMaterial({
+        color: 0xFFE3B8,
+        emissive: 0xFFA247,
+        emissiveIntensity: 2.0,
+        roughness: 0.3,
+        transparent: true,
+        opacity: 1,
+      });
+
+      // 1. Concrete Structural Plinth & Balcony Slab (stays permanently)
+      const slab = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.34, 3.8), screedFloorMat);
+      slab.position.set(0, -0.17, 0);
+      slab.receiveShadow = true;
+      world.add(slab);
+
+      // Tiled balcony inspection zone on front-right quadrant
+      const tilePatch = new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.04, 1.55), balconyTileMat);
+      tilePatch.position.set(1.22, 0.02, 1.02);
+      tilePatch.receiveShadow = true;
+      world.add(tilePatch);
+
+      // Raised slightly hollow tile (pops subtly for Pin 1!)
+      const hollowTile = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.05, 0.42), balconyTileMat.clone());
+      hollowTile.position.set(1.05, 0.025, 0.92);
+      hollowTile.castShadow = true;
+      world.add(hollowTile);
+
+      // Exposed bare concrete back wall (z = -1.78) & left wall (x = -2.08)
+      const backWall = new THREE.Mesh(new THREE.BoxGeometry(4.4, 2.65, 0.24), concreteWallMat);
+      backWall.position.set(0, 1.32, -1.78);
+      backWall.receiveShadow = true;
+      backWall.castShadow = true;
+      world.add(backWall);
+
+      const leftWall = new THREE.Mesh(new THREE.BoxGeometry(0.24, 2.65, 3.8), concreteWallMat);
+      leftWall.position.set(-2.08, 1.32, 0);
+      leftWall.receiveShadow = true;
+      leftWall.castShadow = true;
+      world.add(leftWall);
+
+      // Raw concrete perimeter cutaway beam (open front ceiling lets camera look cleanly into bare unit!)
+      const bareCeilingBack = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.16, 1.05), concreteWallMat);
+      bareCeilingBack.position.set(0, 2.72, -1.38);
+      const bareCeilingLeft = new THREE.Mesh(new THREE.BoxGeometry(1.05, 0.16, 2.75), concreteWallMat);
+      bareCeilingLeft.position.set(-1.68, 2.72, 0.52);
+      const bulbBar = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.08, 2.2), concreteWallMat);
+      bulbBar.position.set(0.0, 2.74, -0.35);
+      world.add(bareCeilingBack, bareCeilingLeft, bulbBar);
+
+      const bulbGroup = new THREE.Group();
+      const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.58, 8), darkMetalMat);
+      cord.position.set(0, 2.40, -0.35);
+      const socket = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.045, 0.09, 12), darkMetalMat);
+      socket.position.set(0, 2.09, -0.35);
+      const bareBulbMat = new THREE.MeshStandardMaterial({
+        color: 0xFFF3D4, emissive: 0xFFD98E, emissiveIntensity: 0.6, roughness: 0.2,
+      });
+      const bareBulb = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 16), bareBulbMat);
+      bareBulb.position.set(0, 1.99, -0.35);
+      bulbGroup.add(cord, socket, bareBulb);
+      bulbGroup.visible = false;
+      world.add(bulbGroup);
+
+      // 2. Balcony Aluminum Sliding Doors + Track + Latch (Right Edge x = +2.08)
+      const doorFrame = new THREE.Group();
+      const trackTop = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.1, 3.55), darkMetalMat);
+      trackTop.position.set(2.08, 2.55, 0.02);
+      const trackBot = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.08, 3.55), darkMetalMat);
+      trackBot.position.set(2.08, 0.05, 0.02);
+      doorFrame.add(trackTop, trackBot);
+      for (const zPos of [-1.7, -0.02, 1.72]) {
+        const mullion = new THREE.Mesh(new THREE.BoxGeometry(0.12, 2.52, 0.09), darkMetalMat);
+        mullion.position.set(2.08, 1.3, zPos);
+        mullion.castShadow = true;
+        doorFrame.add(mullion);
+      }
+      const slidingGlass = new THREE.Mesh(new THREE.BoxGeometry(0.03, 2.46, 3.4), glassMat);
+      slidingGlass.position.set(2.08, 1.3, 0.01);
+      doorFrame.add(slidingGlass);
+
+      // Brass sliding door latch handle (target for Pin 3!)
+      const latchHandle = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.34, 0.07), brassMat);
+      latchHandle.position.set(2.04, 1.15, 0.12);
+      doorFrame.add(latchHandle);
+      world.add(doorFrame);
+
+      // Subtle KL city skyline silhouettes framed cleanly behind balcony glass
+      const skylineGroup = new THREE.Group();
+      const skyMat = new THREE.MeshStandardMaterial({ color: 0x183832, emissive: 0x0E2420, roughness: 0.85 });
+      const towers = [[3.1, 1.35, -1.2, 0.5, 2.8, 0.5], [3.4, 1.55, -0.1, 0.55, 3.3, 0.55], [3.0, 1.15, 0.95, 0.45, 2.4, 0.45]];
+      for (const [x, y, z, w, h, d] of towers) {
+        const tMesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), skyMat);
+        tMesh.position.set(x, y - 0.5, z);
+        skylineGroup.add(tMesh);
+      }
+      world.add(skylineGroup);
+
+      // 3. Removable Show-Unit Layers ("The Extras Stay Behind")
+      // 3a. Engineered oak overlay floor
+      const oakOverlay = new THREE.Mesh(new THREE.BoxGeometry(4.12, 0.045, 3.55), oakFloorMat);
+      oakOverlay.position.set(-0.02, 0.03, 0);
+      oakOverlay.receiveShadow = true;
+      world.add(oakOverlay);
+
+      // 3b. Framed Mirror Wall on Left Wall
+      const mirrorGroup = new THREE.Group();
+      const mirrorGlass = new THREE.Mesh(new THREE.BoxGeometry(0.05, 1.9, 2.15), mirrorMat);
+      mirrorGlass.position.set(-1.92, 1.32, 0.15);
+      const mirrorFrame = new THREE.Mesh(new THREE.BoxGeometry(0.07, 2.02, 2.27), brassMat);
+      mirrorFrame.position.set(-1.93, 1.32, 0.15);
+      mirrorGroup.add(mirrorFrame, mirrorGlass);
+      world.add(mirrorGroup);
+
+      // 3c. Cove Ceiling Soffit + Glowing Amber LED perimeter
+      const coveGroup = new THREE.Group();
+      const soffit = new THREE.Mesh(new THREE.BoxGeometry(3.95, 0.18, 3.35), plasterWarmMat);
+      soffit.position.set(-0.02, 2.52, -0.05);
+      const ledStrip = new THREE.Mesh(new THREE.BoxGeometry(4.02, 0.05, 3.42), coveStripMat);
+      ledStrip.position.set(-0.02, 2.46, -0.05);
+      coveGroup.add(soffit, ledStrip);
+      world.add(coveGroup);
+
+      // 3d. Built-in Wardrobe + Walnut Fluted Feature Slats on Back Wall
+      const wardrobeGroup = new THREE.Group();
+      const cab = new THREE.Mesh(new THREE.BoxGeometry(1.18, 2.25, 0.62), plasterWarmMat);
+      cab.position.set(1.28, 1.15, -1.32);
+      cab.castShadow = true;
+      const cabSeam = new THREE.Mesh(new THREE.BoxGeometry(0.02, 2.22, 0.64), darkMetalMat);
+      cabSeam.position.set(1.28, 1.15, -1.31);
+      wardrobeGroup.add(cab, cabSeam);
+      for (let s = 0; s < 14; s++) {
+        const slat = new THREE.Mesh(new THREE.BoxGeometry(0.07, 2.26, 0.08), walnutMat);
+        slat.position.set(-1.72 + s * 0.16, 1.15, -1.62);
+        slat.castShadow = true;
+        wardrobeGroup.add(slat);
+      }
+      world.add(wardrobeGroup);
+
+      // 3e. Designer Sofa + Cushions + Coffee Table + Rug
+      const furnitureGroup = new THREE.Group();
+      const rug = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.02, 1.75), travertineMat);
+      rug.position.set(-0.15, 0.06, 0.35);
+      rug.receiveShadow = true;
+      furnitureGroup.add(rug);
+
+      const sofaBase = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.34, 0.88), linenSofaMat);
+      sofaBase.position.set(-0.62, 0.25, -0.58);
+      sofaBase.castShadow = true;
+      const sofaBack = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.44, 0.22), linenSofaMat);
+      sofaBack.position.set(-0.62, 0.56, -0.92);
+      sofaBack.castShadow = true;
+      const armL = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.38, 0.88), linenSofaMat);
+      armL.position.set(-1.45, 0.42, -0.58);
+      const armR = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.38, 0.88), linenSofaMat);
+      armR.position.set(0.21, 0.42, -0.58);
+      const pill1 = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.28, 0.12), coralMat);
+      pill1.position.set(-1.05, 0.54, -0.72); pill1.rotation.z = 0.12;
+      const pill2 = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.28, 0.12), coralMat);
+      pill2.position.set(-0.18, 0.54, -0.72); pill2.rotation.z = -0.1;
+      const coffeeTable = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.42, 0.34, 24), travertineMat);
+      coffeeTable.position.set(-0.22, 0.24, 0.48);
+      coffeeTable.castShadow = true;
+      furnitureGroup.add(sofaBase, sofaBack, armL, armR, pill1, pill2, coffeeTable);
+      world.add(furnitureGroup);
+
+      // 4. Inspection 3D Beacons (Beat 3)
+      function makeBeacon(colorHex, pos) {
+        const g = new THREE.Group();
+        const pinMat = new THREE.MeshStandardMaterial({
+          color: colorHex, emissive: colorHex, emissiveIntensity: 0.8, roughness: 0.35,
+          transparent: true, opacity: 1,
+        });
+        const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.015, 0.55, 12), pinMat);
+        stem.position.y = 0.32;
+        const head = new THREE.Mesh(new THREE.OctahedronGeometry(0.14, 0), pinMat);
+        head.position.y = 0.68;
+        const ring = new THREE.Mesh(
+          new THREE.RingGeometry(0.18, 0.28, 24),
+          new THREE.MeshBasicMaterial({ color: colorHex, side: THREE.DoubleSide, transparent: true, opacity: 0.85 })
+        );
+        ring.rotation.x = -Math.PI / 2;
+        ring.position.y = 0.05;
+        g.add(stem, head, ring);
+        g.position.copy(pos);
+        g.visible = false;
+        world.add(g);
+        return { g, head, ring, pinMat };
+      }
+
+      const pin1 = makeBeacon(0xF87947, new THREE.Vector3(0.88, 0.05, 0.92));   // hollow floor tile
+      const pin2 = makeBeacon(0x8FD9B6, new THREE.Vector3(1.72, 0.28, 0.58));   // balcony water seal
+      const pin3 = makeBeacon(0xFFAA78, new THREE.Vector3(1.80, 0.82, -0.12));  // door latch
+
+      // 5. Bold Coral Drill/Hack Warning Frame + Crossbars on Back Concrete Wall (Beat 4)
+      const hazardBox = new THREE.Group();
+      const hazMat = new THREE.MeshStandardMaterial({
+        color: 0xF87947, emissive: 0xF87947, emissiveIntensity: 0.95, roughness: 0.35, transparent: true, opacity: 0.95,
+      });
+      const hbTop = new THREE.Mesh(new THREE.BoxGeometry(1.65, 0.06, 0.06), hazMat); hbTop.position.set(0, 0.62, 0);
+      const hbBot = new THREE.Mesh(new THREE.BoxGeometry(1.65, 0.06, 0.06), hazMat); hbBot.position.set(0, -0.62, 0);
+      const hbL = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.30, 0.06), hazMat); hbL.position.set(-0.80, 0, 0);
+      const hbR = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.30, 0.06), hazMat); hbR.position.set(0.80, 0, 0);
+      const hbX1 = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.05, 0.05), hazMat); hbX1.rotation.z = 0.64;
+      const hbX2 = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.05, 0.05), hazMat); hbX2.rotation.z = -0.64;
+      hazardBox.add(hbTop, hbBot, hbL, hbR, hbX1, hbX2);
+      hazardBox.position.set(-0.35, 1.25, -1.62);
+      hazardBox.visible = false;
+      world.add(hazardBox);
+
+      const hudModeTxt = document.getElementById("hud-mode-txt");
+      const hudDot = document.getElementById("hud-dot");
+
+      function draw(t) {
+        // Camera spline across 4 beats (clean centered cutaway framing)
+        let camX = 5.9, camY = 4.55, camZ = 6.7;
+        let lookX = 0.1, lookY = 0.78, lookZ = 0.05;
+        let rotY = -0.06;
+
+        if (t < 4.52) {
+          const k = smooth(0, 4.52, t);
+          camX = lerp(5.9, 5.45, k);
+          camY = lerp(4.55, 4.15, k);
+          camZ = lerp(6.7, 6.2, k);
+          lookY = lerp(0.78, 0.88, k);
+          rotY = lerp(-0.06, 0.03, k);
+        } else if (t < 10.43) {
+          // Beat 2: Dive inward while show-unit fittings strip away
+          const k = smooth(4.52, 9.54 + 0.35, t);
+          camX = lerp(5.45, 4.75, k);
+          camY = lerp(4.15, 3.65, k);
+          camZ = lerp(6.2, 5.25, k);
+          lookX = lerp(0.1, 0.18, k);
+          lookY = lerp(0.88, 0.92, k);
+          rotY = lerp(0.03, -0.04, k);
+        } else if (t < 16.45) {
+          // Beat 3: Clean corner dive showing ALL 3 pins (tile, seal, latch) vividly above bottom scrim
+          const k = smooth(10.43, 12.78 + 0.65, t);
+          camX = lerp(4.75, 4.95, k);
+          camY = lerp(3.65, 3.62, k);
+          camZ = lerp(5.25, 5.45, k);
+          lookX = lerp(0.18, 0.78, k);
+          lookY = lerp(0.92, 0.68, k);
+          lookZ = lerp(0.05, 0.32, k);
+          rotY = lerp(-0.04, 0.12, k);
+        } else {
+          // Beat 4: Pull back cleanly to reveal bare shell + bright coral wall warning zone
+          const k = smooth(16.45, 19.03 + 0.35, t);
+          camX = lerp(4.95, 5.75, k);
+          camY = lerp(3.62, 4.4, k);
+          camZ = lerp(5.45, 6.5, k);
+          lookX = lerp(0.78, 0.0, k);
+          lookY = lerp(0.68, 0.92, k);
+          lookZ = lerp(0.32, -0.1, k);
+          rotY = lerp(0.12, 0.02, k);
+        }
+
+        // Exit drop right before CLOSE
+        const kExit = smooth(21.15, 21.51, t);
+        world.position.y = lerp(0, -5.5, kExit * kExit);
+        world.rotation.y = rotY;
+        camera.position.set(camX, camY, camZ);
+        camera.lookAt(lookX, lookY, lookZ);
+
+        // Strip-down transitions in Beat 2
+        const kMirror = smooth(4.56, 5.11, t);
+        mirrorGroup.visible = kMirror < 0.98;
+        mirrorGroup.position.y = lerp(0, 1.8, kMirror);
+        mirrorMat.opacity = lerp(0.92, 0, kMirror);
+
+        const kCove = smooth(5.18, 5.78, t);
+        coveGroup.visible = kCove < 0.98;
+        coveGroup.position.y = lerp(0, 1.6, kCove);
+        coveLight.intensity = lerp(4.2, 0.0, kCove);
+        coveStripMat.emissiveIntensity = lerp(2.0, 0.0, kCove);
+        bulbGroup.visible = kCove > 0.25;
+        bareBulbLight.intensity = lerp(0.0, 1.9, smooth(5.38, 9.54, t));
+
+        const kWard = smooth(6.44, 7.09, t);
+        wardrobeGroup.visible = kWard < 0.98;
+        wardrobeGroup.position.y = lerp(0, 2.2, kWard);
+        wardrobeGroup.scale.y = lerp(1, 0.1, kWard);
+
+        const kFurn = smooth(6.59, 9.99, t);
+        furnitureGroup.visible = kFurn < 0.98;
+        furnitureGroup.position.y = lerp(0, 1.8, kFurn);
+        furnitureGroup.scale.setScalar(lerp(1, 0.05, kFurn));
+        oakOverlay.visible = kFurn < 0.95;
+        oakFloorMat.opacity = lerp(1, 0, kFurn);
+
+        // Cool-to-warm key shift when handed over
+        keyLight.intensity = lerp(2.1, 1.55, kCove);
+
+        // Mode indicator text flips right as cove lights strip away
+        if (t < 5.18) {
+          hudModeTxt.textContent = "SHOW UNIT · FINISHED";
+          hudDot.style.background = "#F87947";
+        } else if (t < 10.43) {
+          hudModeTxt.textContent = "VP HANDOVER · BARE SHELL";
+          hudDot.style.background = "#8FD9B6";
+        } else if (t < 16.45) {
+          hudModeTxt.textContent = "DEFECT CHECK · 3 TARGETS";
+          hudDot.style.background = "#F87947";
+        } else {
+          hudModeTxt.textContent = "PROTECT DEFECT WARRANTY";
+          hudDot.style.background = "#FFAA78";
+        }
+
+        // Defect Pins (Beat 3 & Beat 4)
+        const showPins = t >= 12.68 && t < 16.75;
+        function animPin(pin, tOn) {
+          if (!showPins || t < tOn) {
+            pin.g.visible = false;
+            return;
+          }
+          pin.g.visible = true;
+          const k = smooth(tOn, tOn + 0.35, t);
+          pin.g.scale.setScalar(k);
+          pin.head.rotation.y = (t - tOn) * 1.8;
+          const pulse = 1 + 0.18 * Math.sin((t - tOn) * 6.0);
+          pin.ring.scale.setScalar(pulse);
+        }
+        animPin(pin1, 12.78);
+        animPin(pin2, 14.08);
+        animPin(pin3, 15.42);
+        hollowTile.position.y = (showPins && t >= 12.78) ? 0.08 : 0.025;
+
+        // Hazard zone frame in Beat 4
+        const kHaz = smooth(16.48, 16.78, t);
+        if (t >= 16.48 && t < 21.51) {
+          hazardBox.visible = true;
+          hazMat.opacity = 0.92 * kHaz * (0.72 + 0.28 * Math.sin((t - 16.48) * 7));
+        } else {
+          hazardBox.visible = false;
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      // Compile shaders once before readiness so Chrome capture never stalls mid-flight
+      await renderer.compileAsync(scene, camera);
+
+      const tl = gsap.timeline({ paused: true });
+      const driver = { _t: 0 };
+      Object.defineProperty(driver, "t", {
+        get: () => driver._t,
+        set: (v) => {
+          driver._t = v;
+          draw(v);
+        },
+      });
+      tl.to(driver, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+      // Synced HTML HUD chips & DLP banner
+      tl.fromTo("#chip-1", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 12.78);
+      tl.fromTo("#chip-2", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 14.08);
+      tl.fromTo("#chip-3", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 15.42);
+      tl.fromTo("#hud-dlp", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.30, ease: "power2.out" }, 16.48);
+      tl.to("#hud-dlp, #hud-mode", { opacity: 0, duration: 0.20 }, 21.17);
+
+      draw(0);
+      window.__timelines["stage3d"] = tl;
+    })();
+  </script>
+</template>

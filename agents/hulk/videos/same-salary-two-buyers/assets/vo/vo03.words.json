@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Buyer",
+  "start": 0.05,
+  "end": 0.295
+ },
+ {
+  "id": "w1",
+  "text": "A",
+  "start": 0.295,
+  "end": 0.442
+ },
+ {
+  "id": "w2",
+  "text": "pays",
+  "start": 0.442,
+  "end": 0.687
+ },
+ {
+  "id": "w3",
+  "text": "RM1,100",
+  "start": 0.687,
+  "end": 1.423
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.423,
+  "end": 1.668
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.668,
+  "end": 1.815
+ },
+ {
+  "id": "w6",
+  "text": "car,",
+  "start": 1.815,
+  "end": 2.06
+ },
+ {
+  "id": "w7",
+  "text": "plus",
+  "start": 2.22,
+  "end": 2.477
+ },
+ {
+  "id": "w8",
+  "text": "RM350",
+  "start": 2.477,
+  "end": 3.043
+ },
+ {
+  "id": "w9",
+  "text": "on",
+  "start": 3.043,
+  "end": 3.197
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.197,
+  "end": 3.351
+ },
+ {
+  "id": "w11",
+  "text": "card.",
+  "start": 3.351,
+  "end": 3.66
+ },
+ {
+  "id": "w12",
+  "text": "Total",
+  "start": 4.13,
+  "end": 4.512
+ },
+ {
+  "id": "w13",
+  "text": "debt",
+  "start": 4.512,
+  "end": 4.73
+ },
+ {
+  "id": "w14",
+  "text": "hits",
+  "start": 4.73,
+  "end": 5.003
+ },
+ {
+  "id": "w15",
+  "text": "72%.",
+  "start": 5.003,
+  "end": 6.04
+ },
+ {
+  "id": "w16",
+  "text": "Rejected.",
+  "start": 6.42,
+  "end": 6.99
+ }
+]

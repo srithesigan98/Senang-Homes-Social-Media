@@ -1,0 +1,138 @@
+{
+  "audio": "assets/vo/vo04.wav",
+  "language": "en",
+  "words": [
+    {
+      "text": "Myth",
+      "start": 0.08,
+      "end": 0.26,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "two:",
+      "start": 0.36,
+      "end": 0.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Your",
+      "start": 0.72,
+      "end": 0.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cover",
+      "start": 0.92,
+      "end": 1.14,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "stays",
+      "start": 1.24,
+      "end": 1.52,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "the",
+      "start": 1.58,
+      "end": 1.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "same.",
+      "start": 1.72,
+      "end": 2.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "In",
+      "start": 2.48,
+      "end": 2.58,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "fact,",
+      "start": 2.64,
+      "end": 2.92,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MRTA",
+      "start": 3.26,
+      "end": 3.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cover",
+      "start": 3.92,
+      "end": 4.16,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "shrinks",
+      "start": 4.28,
+      "end": 4.58,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "on",
+      "start": 4.62,
+      "end": 4.68,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "a",
+      "start": 4.72,
+      "end": 4.78,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "schedule",
+      "start": 4.84,
+      "end": 5.2,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "set",
+      "start": 5.3,
+      "end": 5.46,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "when",
+      "start": 5.5,
+      "end": 5.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "you",
+      "start": 5.62,
+      "end": 5.72,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "sign.",
+      "start": 5.78,
+      "end": 6.1,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MLTA",
+      "start": 6.8,
+      "end": 7.36,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "stays",
+      "start": 7.46,
+      "end": 7.72,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "level",
+      "start": 7.78,
+      "end": 8.039,
+      "speaker": "speaker_0"
+    }
+  ]
+}

@@ -287,7 +287,9 @@ def tiktok_publish_carousel(cfg: dict, caption: str, image_urls: list[str], titl
     Buffer exposes no music option for photo posts, so these go out without a sound."""
     if not 1 <= len(image_urls) <= 35:
         raise ValueError(f"TikTok carousels take 1-35 images, got {len(image_urls)}")
-    return _tiktok_publish(cfg, caption, [{"image": {"url": u}} for u in image_urls], {"title": title[:90]})
+    while len(title.encode("utf-16-le")) > 180:  # Buffer counts 90 UTF-16 units: an emoji is 2
+        title = title[:-1]
+    return _tiktok_publish(cfg, caption, [{"image": {"url": u}} for u in image_urls], {"title": title})
 
 
 def _tiktok_publish(cfg: dict, caption: str, assets: list[dict], tiktok_meta: dict) -> str:

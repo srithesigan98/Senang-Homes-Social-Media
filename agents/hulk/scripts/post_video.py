@@ -67,7 +67,8 @@ def main() -> None:
     post = yaml.safe_load((HERE.parent / entry["project"] / "post.yaml").read_text(encoding="utf-8"))
     ref = f"video-{entry['slug']}"
     cover = make_poster.public_url(cfg, common.POSTERS_DIR / post["cover"])
-    cta = common.cta_line(cfg, {"title": post.get("cta_title", "a property"), "ref": ""})
+    use_cta = post.get("append_whatsapp_cta", True)
+    cta = common.cta_line(cfg, {"title": post.get("cta_title", "a property"), "ref": ""}) if use_cta else ""
     print(f"Video: {entry['title']} ({entry['date']})\n  video {post['video_url']}\n  cover {cover}")
 
     failures, done = 0, 0
@@ -79,7 +80,7 @@ def main() -> None:
         caption = post["captions"].get(platform) or post["captions"]["instagram"]  # TikTok reuses IG's
         if platform == "tiktok":
             caption = tiktok_guard.clean_caption(caption)   # owner's rule: no money amounts in TikTok captions
-        text = caption.rstrip() + "\n\n" + cta
+        text = caption.rstrip() + ("\n\n" + cta if cta else "")
         print(f"--- {platform} ({len(text)} chars) ---\n{text}\n")
         if args.dry_run or (not args.yes and input(f"Publish to {platform}? [y/N] ").strip().lower() != "y"):
             continue

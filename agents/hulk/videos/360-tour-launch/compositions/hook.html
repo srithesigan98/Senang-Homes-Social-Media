@@ -1,0 +1,29 @@
+<template>
+  <style>
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+    #root { position: absolute; inset: 0; background: #000; font-family: Outfit; overflow: hidden; }
+    #hw { position: absolute; inset: 0; }
+    #hr { position: absolute; left: 0; top: -340px; width: 10400px; height: 2600px; }
+    #hr img { position: absolute; top: 0; width: 5200px; height: 2600px; }
+    #hr img + img { left: 5200px; }
+    #hq { position: absolute; left: 120px; right: 120px; top: 330px; text-align: center; font-weight: 600; font-size: 84px; line-height: 1.08; color: #fff; letter-spacing: -0.03em;
+      text-shadow: 0 4px 28px rgba(0,0,0,.55), 0 2px 6px rgba(0,0,0,.4); }
+    #hb { position: absolute; left: 0; right: 0; top: 580px; text-align: center; }
+    #hb span { display: inline-block; padding: 18px 38px; border-radius: 999px; background: #1f3d31; color: #f6efe6; font-weight: 600; font-size: 40px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hw">
+      <div id="hr" data-layout-allow-overflow><img src="assets/panos/pano-03.jpg" alt="Balcony 360 view over KL"><img src="assets/panos/pano-03.jpg" alt=""></div>
+      <div id="hq" data-var-text="hook-q">Walk through this condo from your sofa?</div>
+      <div id="hb"><span>360°</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // already turning on frame 0: the balcony's city view sweeps past
+    tl.fromTo("#hr", { x: -4900 }, { x: -6500, duration: 2.1, ease: "none" }, 0);
+    tl.fromTo("#hb", { scale: 0.85 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 0.15);
+    tl.to("#hw", { opacity: 0, duration: 0.25, ease: "power2.in" }, 1.85);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.03,
+  "end": 0.38
+ },
+ {
+  "id": "w1",
+  "text": "income.",
+  "start": 0.38,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "Same",
+  "start": 1.05,
+  "end": 1.37
+ },
+ {
+  "id": "w3",
+  "text": "home.",
+  "start": 1.37,
+  "end": 1.69
+ },
+ {
+  "id": "w4",
+  "text": "Your",
+  "start": 1.99,
+  "end": 2.198
+ },
+ {
+  "id": "w5",
+  "text": "existing",
+  "start": 2.198,
+  "end": 2.668
+ },
+ {
+  "id": "w6",
+  "text": "debt",
+  "start": 2.668,
+  "end": 2.876
+ },
+ {
+  "id": "w7",
+  "text": "decides",
+  "start": 2.876,
+  "end": 3.293
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 3.293,
+  "end": 3.449
+ },
+ {
+  "id": "w9",
+  "text": "loan.",
+  "start": 3.449,
+  "end": 3.71
+ }
+]

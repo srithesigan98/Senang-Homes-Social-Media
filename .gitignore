@@ -53,6 +53,7 @@ agents/black-panther/scripts/drafts/*
 agents/hulk/videos/*/.hyperframes/
 agents/hulk/videos/*/snaps/
 agents/hulk/videos/*/renders/
+node_modules/
 
 # Tool state (claude-flow / ruflo) and review contact sheets from the Seedance trial — not project files.
 .claude-flow/

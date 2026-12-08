@@ -86,7 +86,7 @@ def generate(listing: dict, framework: str | None, platform: str, cfg: dict) -> 
     if not api_key:
         sys.exit("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and fill it in.")
 
-    persona = common.profile_path(cfg, cfg["persona"]).read_text(encoding="utf-8")
+    persona = common.persona(cfg)
     cta = common.cta_line(cfg, listing)
 
     # Plain copywriting, not reasoning — extended thinking ate an unpredictable share of the

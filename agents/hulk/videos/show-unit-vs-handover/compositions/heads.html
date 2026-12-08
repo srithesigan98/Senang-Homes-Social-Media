@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+
+    .hw { display: inline-block; }
+    .hg { position: absolute; left: 120px; top: 292px; width: 740px; }
+    .label { font: 500 28px Outfit; letter-spacing: .12em; color: #FFAA78; text-transform: uppercase; }
+    .a { margin-top: 6px; font: 600 58px/1.05 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 48px/1.12 Gelasio; color: #FFAA78; margin-top: 4px; }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="hg clip" id="h0" data-start="0.00" data-duration="4.52" data-track-index="0"><div class="label">SALES GALLERY · 3D VIEW</div><div class="a"><span class="hw">The</span> <span class="hw">show</span> <span class="hw">unit</span> <span class="hw">looks</span> <span class="hw">huge.</span></div><div class="b"><span class="hw">now</span> <span class="hw">strip</span> <span class="hw">the</span> <span class="hw">extras</span></div></div><div class="hg clip" id="h1" data-start="4.52" data-duration="5.91" data-track-index="0"><div class="label">AT KEY HANDOVER</div><div class="a"><span class="hw">The</span> <span class="hw">extras</span> <span class="hw">stay</span> <span class="hw">behind.</span></div><div class="b"><span class="hw">you</span> <span class="hw">get</span> <span class="hw">bare</span> <span class="hw">cement</span></div></div><div class="hg clip" id="h2" data-start="10.43" data-duration="6.02" data-track-index="0"><div class="label">INSPECT BEFORE RENOVATION</div><div class="a"><span class="hw">Check</span> <span class="hw">3</span> <span class="hw">spots</span> <span class="hw">first.</span></div><div class="b"><span class="hw">before</span> <span class="hw">calling</span> <span class="hw">contractors</span></div></div><div class="hg clip" id="h3" data-start="16.45" data-duration="5.06" data-track-index="0"><div class="label">DEFECT LIABILITY PERIOD</div><div class="a"><span class="hw">Drill</span> <span class="hw">or</span> <span class="hw">hack</span> <span class="hw">too</span> <span class="hw">early</span></div><div class="b"><span class="hw">and</span> <span class="hw">claims</span> <span class="hw">get</span> <span class="hw">tricky</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.06) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: gap }, t);
+        words("#h1", 4.56);
+    words("#h2", 10.47);
+    words("#h3", 16.49);
+    window.__timelines["heads"] = tl;
+  </script>
+</template>

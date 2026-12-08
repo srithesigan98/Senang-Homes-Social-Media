@@ -123,6 +123,8 @@ replies:
   skip_own_comments: true
   # Only look at posts from the last N days (Instagram private replies expire after 7 days).
   lookback_days: 7
+  # Posts never auto-answered (posted-history refs): a sales reply under a tribute is tone-deaf.
+  skip_refs: ["carousel-rip-warren-buffett"]
   # Keyword → reply intent. First match wins; `default` is used when nothing matches.
   intents:
     price:

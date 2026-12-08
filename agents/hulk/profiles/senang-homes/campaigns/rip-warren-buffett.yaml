@@ -1,0 +1,111 @@
+# Tribute carousel: Warren Buffett (died 1 Dec 2026, aged 96, per Berkshire Hathaway / Fox Business).
+# Rendered and posted by hand, never by the scheduler. Every figure is sourced:
+#   - Omaha home, "third best investment", wedding rings, "nightmare" line: Berkshire 2010 letter
+#   - Farm + NYU retail figures and the five rules: Berkshire 2013 letter (published Feb 2014)
+#   - Laguna Beach $150K (1971) -> $7.5M (2018), first listed at $11M: The Real Deal, Bloomberg
+#   - $25B for 1% of US apartment houses vs bitcoin: 2022 annual meeting (Yahoo Finance, Motley Fool)
+#   - 8.7%/yr = (7.5M / 150K) ** (1 / 47) - 1, computed
+# Photos (Wikimedia Commons): portrait.jpg = USA International Trade Administration, public domain;
+# smiling.jpg = Aaron Friedman, CC BY 2.0 (credit kept in the captions).
+series: Buffett on property
+location: Omaha
+
+slides:
+  - layout: cover
+    photo: portrait.jpg
+    label: Rest in peace
+    headline: Warren Buffett
+    italic: 1930 – 2026
+    subtitle: The Oracle of Omaha died on 1 December, aged 96. Here's what he taught us about property.
+  - layout: arch
+    photo: smiling.jpg
+    label: Famous for stocks
+    headline: He owned very
+    italic: little property
+    aside: But each deal he made came with a lesson worth keeping.
+    takeaway: Four real deals. One simple rulebook.
+  - layout: bignumber
+    label: 1958 · Omaha
+    headline: His third best
+    italic: investment ever
+    number: $31,500
+    caption: What he paid for his family home in Omaha. His two best investments? Wedding rings.
+    takeaway: Renting would have made more money, he admitted. He bought for the memories.
+  - layout: bignumber
+    label: 1971 · Laguna Beach
+    headline: A beach house
+    italic: held for 47 years
+    number: 50x
+    caption: Bought for $150,000. Sold in 2018 for $7.5M, after first asking $11M.
+    takeaway: About 8.7% a year. Patience, not a lucky flip.
+  - layout: compare
+    label: 1986 · Nebraska
+    headline: A 400-acre farm,
+    italic: bought from the FDIC
+    compare:
+      - {label: "1986", value: $280K, lines: ["Less than a failed bank had lent on it", "About 10% normal return"]}
+      - {label: "2014", value: 5x+, lines: ["Earnings had tripled", "Worth five times what he paid, or more"]}
+    takeaway: He knew nothing about farming. He knew what it earned.
+  - layout: bignumber
+    label: 1993 · Next to NYU
+    headline: A retail property
+    italic: bought for its rent
+    number: 35%
+    caption: Yearly payouts as a share of the money first put in, by 2014. Bought from a government agency at a 10% yield.
+    takeaway: He still hadn't seen the property 21 years later.
+  - layout: bignumber
+    label: 2022 · Berkshire meeting
+    headline: Rent is
+    italic: the whole point
+    number: $25B
+    caption: What he said he'd pay for 1% of all US apartment houses. All the bitcoin in the world? Not even $25.
+    takeaway: "His reason: apartments produce rent. Value comes from output."
+  - layout: list
+    label: His rulebook · 2013 letter
+    headline: Five rules
+    italic: in his own words
+    items:
+      - {title: "You don't need to be an expert", line: "Know your limits and keep it simple."}
+      - {title: "Focus on what it produces", line: "Rent and yield, not the hoped-for price."}
+      - {title: "Betting on price is speculating", line: "\"It'll go up\" is not a plan."}
+      - {title: "Watch the field, not the scoreboard", line: "Stop checking the price every day."}
+      - {title: "Ignore market forecasts", line: "He called macro predictions a waste of time."}
+  - layout: checklist
+    label: His warning · 2010 letter
+    headline: A house can be a nightmare
+    italic: if your eyes are bigger than your wallet
+    items:
+      - Buy the home you can afford, not the dream
+      - Judge an investment unit by its rent
+      - Buy what you understand
+      - Think in decades, not months
+    cta: Save this for your next buy
+
+# Hand-written captions; the WhatsApp CTA line is appended when the .txt files are built.
+captions:
+  threads: |-
+    Rest in peace, Warren Buffett (1930–2026).
+
+    He paid $31,500 for his Omaha home in 1958 and called it his third best investment. The two best? Wedding rings.
+
+    Farm, shop lot, beach house: he bought each for what it produced, not the price tag.
+  instagram: |-
+    Rest in peace, Warren Buffett (1930–2026).
+
+    The Oracle of Omaha died on 1 December, aged 96. He's famous for stocks, but his few property deals left some of his clearest lessons.
+
+    1958: His Omaha home for $31,500. His "third best investment", after two wedding rings.
+    1971: A Laguna Beach house for $150,000. Sold in 2018 for $7.5M.
+    1986: A 400-acre Nebraska farm for $280,000. Worth five times that or more by 2014.
+    1993: A retail property next to NYU, bought at a 10% yield. Two decades on, he still hadn't seen it.
+
+    His rule: judge an asset by what it produces, not where its price might go.
+
+    His warning, from 2010: "A house can be a nightmare if the buyer's eyes are bigger than his wallet."
+
+    Save this for your next buy.
+
+    Sources: Berkshire Hathaway shareholder letters (2010, 2013), The Real Deal, Yahoo Finance.
+    Photos via Wikimedia Commons: US International Trade Administration (public domain), Aaron Friedman (CC BY 2.0).
+
+    #WarrenBuffett #RIPWarrenBuffett #PropertyMalaysia #KLproperty #PropertyInvestment

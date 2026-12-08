@@ -77,7 +77,7 @@ def generate(stats: list[dict], platform: str, cfg: dict) -> str:
     if not api_key:
         sys.exit("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and fill it in.")
 
-    persona = common.profile_path(cfg, cfg["persona"]).read_text(encoding="utf-8")
+    persona = common.persona(cfg)
     number = re.sub(r"\D", "", str(cfg["whatsapp"]["number"]))
     cta = cfg["whatsapp"]["cta_template"].format(link=f"https://wa.me/{number}")
 

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Both",
+  "start": 0.02,
+  "end": 0.306
+ },
+ {
+  "id": "w1",
+  "text": "want",
+  "start": 0.306,
+  "end": 0.593
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.593,
+  "end": 0.765
+ },
+ {
+  "id": "w3",
+  "text": "same",
+  "start": 0.765,
+  "end": 1.051
+ },
+ {
+  "id": "w4",
+  "text": "illustrative",
+  "start": 1.051,
+  "end": 1.682
+ },
+ {
+  "id": "w5",
+  "text": "condo.",
+  "start": 1.682,
+  "end": 2.14
+ },
+ {
+  "id": "w6",
+  "text": "Roughly",
+  "start": 2.6,
+  "end": 2.905
+ },
+ {
+  "id": "w7",
+  "text": "RM2,130",
+  "start": 2.905,
+  "end": 4.023
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 4.023,
+  "end": 4.176
+ },
+ {
+  "id": "w9",
+  "text": "month.",
+  "start": 4.176,
+  "end": 4.43
+ }
+]

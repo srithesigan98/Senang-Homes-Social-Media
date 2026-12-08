@@ -172,7 +172,9 @@ class Slide:
         while size > 120 and d.textlength(num, font=font(SEMI, size)) > num_w:
             size -= 10
         d.text((M - 8, top - size * 0.12), num, font=font(SEMI, size), fill=t["accent"])
-        cy, f = top + int(size * 0.95), font(REG, 32)
+        # below the drawn glyphs, so a "$" or "," that hangs under the baseline can't hit the caption
+        low = d.textbbox((M - 8, top - size * 0.12), num, font=font(SEMI, size))[3]
+        cy, f = max(top + int(size * 0.95), low + 24), font(REG, 32)
         for line in wrap(d, self.s.get("caption", ""), f, num_w - 20)[:4]:
             d.text((M, cy), line, font=f, fill=t["ink"])
             cy += 42

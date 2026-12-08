@@ -32,13 +32,30 @@ calendar:
   2026-12:
     - {date: 2026-12-01, slug: rental-yield, type: education, angle: by-the-numbers,
        title: "Rental yield in one line", object: "a calculator that works one example", project: videos/rental-yield, status: posted}
-    - {date: 2026-12-04, slug: one-seputeh-by-the-numbers, type: property, angle: by-the-numbers,
+    # Real-footage reels copied from competitor outliers (scan 2026-12-03, videos/outlier-reels/ANALYSIS.md); posted by
+    # Windows scheduled tasks (post_video_local.py --slug) while GitHub is blocked. Compare views/follows vs the animated ones.
+    - {date: 2026-12-03, slug: khaya-airbnb-allowed, type: property, angle: outlier-curiosity-walkin,
+       title: "Condo Bangsar yang boleh Airbnb?", project: videos/outlier-reels/khaya-airbnb-allowed, status: posted}
+    - {date: 2026-12-04, slug: 360-tour-launch, type: launch, angle: apple-reveal,
+       title: "360° Home Tours, now live on senanghomes.com", project: videos/360-tour-launch,
+       note: "HyperFrames Apple-style launch; real Khaya Type B panoramas + live tour UI; 2 s real-room hook; no prices", status: posted}
+    - {date: 2026-12-05, slug: show-unit-pov, type: education, angle: outlier-pov-loop,
+       title: "POV: 5th show unit this weekend", project: videos/outlier-reels/show-unit-pov, status: posted}
+    - {date: 2026-12-06, slug: aetas-landed-swap, type: property, angle: outlier-rarity-debate,
+       title: "Would you swap your landed house for this?", project: videos/outlier-reels/aetas-landed-swap, status: posted}
+    - {date: 2026-12-07, slug: same-salary-two-buyers, type: education, angle: two-sides-story,
+       title: "Same RM5,000 salary. Two KL buyers.", object: "two buyer columns sharing one RM550K condo sheet while DSR meters climb to 72% vs 54%",
+       project: videos/same-salary-two-buyers, note: "local Kokoro + reused BGM, no WhatsApp footer (Comment BUDGET DM)", status: posted}
+    - {date: 2026-12-10, slug: one-seputeh-by-the-numbers, type: property, angle: by-the-numbers,
        title: "One Seputeh by the numbers", sheet_projects: [One Seputeh Residence],
        campaign: campaigns/oneseputeh.yaml, note: "never imply Airbnb/short stays", project: videos/one-seputeh-by-the-numbers,
        note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: ready}
     - {date: 2026-12-08, slug: offplan-vs-completed, type: education, angle: before-after,
        title: "Off-plan or completed?", project: videos/offplan-vs-completed,
        note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: ready}
+    - {date: 2026-12-09, slug: show-unit-vs-handover, type: education, angle: reality-check,
+       title: "Show unit vs. real keys.", object: "Three.js 3D condo cutaway peeling from furnished show unit to bare shell with 3 defect pins",
+       project: videos/show-unit-vs-handover, note: "3D WebGL + Kokoro + reused BGM, no WhatsApp footer (Comment KEYS DM)", status: ready}
     - {date: 2026-12-11, slug: freehold-homes-kl, type: property, angle: by-the-numbers,
        title: "Three freehold homes in KL",
        sheet_projects: [The Shang Residence, One Seputeh Residence, The Lantern Bangsar], project: videos/freehold-homes-kl,

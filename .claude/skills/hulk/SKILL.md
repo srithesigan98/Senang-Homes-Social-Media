@@ -21,6 +21,25 @@ content. Pass `--profile` on every script call.
 Read the profile's `agents/hulk/profiles/<profile>/profile.yaml`, then the persona and playbook
 it points at.
 
+## Learning loop (senang-homes, owner's standing rule since 2026-12-03)
+
+Every post must learn from the last ones, and from what's winning for other creators.
+
+1. **Before drafting or producing any post, carousel or video:** run `python learn.py` in `scripts/`
+   (about 1 min, no Claude cost), then read `profiles/senang-homes/learnings.md`. Apply its "What our
+   own data says" rules and the competitor lessons: make more of the MAKE MORE formats, fix or drop
+   CUT OR FIX ones, and fix every HOOK PROBLEM in frame 0. The facts rules always win over a lesson.
+   The scripted drafters get the file automatically (`common.persona`).
+2. **Competitor watch** at least weekly, and before any new video batch:
+   - Scan the reels tab of each creator in `profiles/senang-homes/competitors.yaml` (logged-in Chrome).
+   - For each organic outlier at 3× or more their norm that isn't in `reviewed:`, run **the-watcher** skill on it.
+     Use the property reading of its rubric (credibility = real footage or a real person, not charts).
+   - Save the batch review in `agents/the-watcher/reviews/` and add 3–6 new lessons, newest on top,
+     to the "Competitor lessons" section of `learnings.md`.
+   - Update `reviewed:`, `last_scan` and the norms.
+3. **After a batch posts:** when it's 48 h old, run `learn.py`, compare its verdicts against the
+   previous batch, and tell the user which format won and what changes next.
+
 ## Drafting a property post by hand
 
 Load the listing row, pick a framework from `profiles/senang-homes/templates/`, follow

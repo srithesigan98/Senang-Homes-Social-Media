@@ -1,0 +1,120 @@
+{
+  "audio": "assets/vo/vo07.wav",
+  "language": "en",
+  "words": [
+    {
+      "text": "Myth",
+      "start": 0.08,
+      "end": 0.26,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "four:",
+      "start": 0.34,
+      "end": 0.58,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MRTA",
+      "start": 0.88,
+      "end": 1.68,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "is",
+      "start": 1.74,
+      "end": 1.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "required",
+      "start": 1.88,
+      "end": 2.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "by",
+      "start": 2.38,
+      "end": 2.52,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "law.",
+      "start": 2.58,
+      "end": 2.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "It",
+      "start": 3.44,
+      "end": 3.52,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "isn't,",
+      "start": 3.58,
+      "end": 3.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "but",
+      "start": 4.24,
+      "end": 4.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "your",
+      "start": 4.38,
+      "end": 4.52,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "bank",
+      "start": 4.56,
+      "end": 4.8,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "can",
+      "start": 4.86,
+      "end": 4.96,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "make",
+      "start": 5,
+      "end": 5.16,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "mortgage",
+      "start": 5.22,
+      "end": 5.62,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "cover",
+      "start": 5.72,
+      "end": 5.94,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "a",
+      "start": 6,
+      "end": 6.04,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "loan",
+      "start": 6.1,
+      "end": 6.32,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "condition",
+      "start": 6.38,
+      "end": 6.88,
+      "speaker": "speaker_0"
+    }
+  ]
+}

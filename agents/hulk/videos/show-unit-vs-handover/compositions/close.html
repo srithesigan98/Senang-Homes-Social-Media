@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+
+    .ground { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, #142E2B 0%, #0B1A16 82%); }
+    .hw { display: inline-block; }
+    .label { position: absolute; left: 120px; top: 292px; font: 500 28px Outfit; letter-spacing: .12em; color: #FFAA78; text-transform: uppercase; }
+    .head { position: absolute; left: 120px; top: 340px; width: 740px; }
+    .a { font: 600 62px/1.04 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 50px/1.12 Gelasio; color: #FFAA78; margin-top: 6px; }
+    .bullets { position: absolute; left: 120px; top: 530px; width: 740px; font: 500 32px/1.55 Outfit; color: #F3F0E7; }
+    .li-1 { color: #F87947; }
+    .li-2 { color: #8FD9B6; }
+    .li-3 { color: #FFAA78; }
+    .li-note { color: #B8C7C1; margin-top: 6px; font-size: 28px; }
+    .cta-box { position: absolute; left: 120px; top: 775px; width: 740px; height: 146px; background: #F87947;
+                border-radius: 6px; padding: 18px 28px; display: flex; flex-direction: column; justify-content: center;
+                clip-path: inset(-10% 100% -10% 0); }
+    .cta-main { font: 600 52px/1.05 Outfit; color: #142E2B; }
+    .cta-sub { font: 500 28px/1.2 Outfit; color: #142E2B; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="close" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="label">BEFORE YOUR KEYS</div>
+    <div class="head" id="c-head">
+      <div class="a">Inspect before you drill.</div>
+      <div class="b"><span class="hw">Protect</span> <span class="hw">your</span> <span class="hw">defect</span> <span class="hw">window.</span></div>
+    </div>
+    <div class="bullets">
+      <div class="li li-1">1. Tap hollow floor tiles corner to corner</div>
+      <div class="li li-2">2. Test balcony track and water seals</div>
+      <div class="li li-3">3. Check window, door, and latch alignment</div>
+      <div class="li li-note">Guide only · Check your SPA defect terms</div>
+    </div>
+    <div class="cta-box" id="c-cta">
+      <div class="cta-main" id="c-ctat">Comment "KEYS"</div>
+      <div class="cta-sub">Get our 1-page defect checklist</div>
+    </div>
+    <img id="c-logo" src="assets/horizontal-reverse.svg" style="position:absolute;left:120px;top:960px;width:420px;height:84px;opacity:0" alt="Senang Homes"/>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.06) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: gap }, t);
+    const reveal = (sel, t, d = 0.40) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" },
+      { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut" }, t);
+    const pulse = (sel, t, s = 1.07) => tl.fromTo(sel, { scale: 1 },
+      { keyframes: [{ scale: s, duration: 0.13, ease: "power2.out" }, { scale: 1, duration: 0.28, ease: "power2.inOut" }], immediateRender: false }, t);
+
+    words("#c-head .b", 0.04);
+    tl.fromTo(".bullets .li", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "expo.out", stagger: 0.12 }, 0.18);
+    reveal("#c-cta", 0.38, 0.36);
+    pulse("#c-ctat", 0.78, 1.07);
+    tl.fromTo("#c-logo", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.42, ease: "expo.out" }, 1.23);
+    window.__timelines["close"] = tl;
+  </script>
+</template>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; background: #000; }
+    </style>
+  </head>
+  <body>
+    <!-- Senang Homes: 360° Home Tours launch. 0-2 s cold open (learnings.md: frame 0 = real moment + question). Apple-reveal style, 9:16 for Reels/TikTok. -->
+    <div data-hf-id="hf-k5n0" id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="2.1" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:6"></div>
+      <div data-hf-id="hf-5vr2" id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="2" data-duration="4.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div data-hf-id="hf-5bnr" id="tour" data-composition-id="tour" data-composition-src="compositions/tour.html" data-start="6.8" data-duration="11.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div data-hf-id="hf-n5ui" id="doll" data-composition-id="doll" data-composition-src="compositions/doll.html" data-start="18.4" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div data-hf-id="hf-tkkl" id="nums" data-composition-id="nums" data-composition-src="compositions/nums.html" data-start="23.4" data-duration="4.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:4"></div>
+      <div data-hf-id="hf-1np7" id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="28" data-duration="5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+
+      <audio data-hf-id="hf-72ks" id="bgm" class="clip" src="assets/bgm.mp3" data-start="0" data-duration="33" data-track-index="10" data-volume="0.45" data-fade-in="0.6" data-fade-out="1.6"></audio>
+      <audio data-hf-id="hf-mxj8" id="sx01" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="4.05" data-duration="1.2" data-track-index="20" data-volume="0.35"></audio>
+      <audio data-hf-id="hf-m8n1" id="sx02" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="6.95" data-duration="1.4" data-track-index="21" data-volume="0.28"></audio>
+      <audio data-hf-id="hf-x909" id="sx03" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="10.6" data-duration="0.57" data-track-index="22" data-volume="0.22"></audio>
+      <audio data-hf-id="hf-b3aw" id="sx04" class="clip" src="assets/sfx/click-soft.mp3" data-start="12" data-duration="0.36" data-track-index="23" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-1j4t" id="sx05" class="clip" src="assets/sfx/click-soft.mp3" data-start="13.6" data-duration="0.36" data-track-index="24" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-qaql" id="sx06" class="clip" src="assets/sfx/click-soft.mp3" data-start="15.2" data-duration="0.36" data-track-index="25" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-ec7m" id="sx07" class="clip" src="assets/sfx/click-soft.mp3" data-start="16.8" data-duration="0.36" data-track-index="26" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-wyjk" id="sx08" class="clip" src="assets/sfx/click-soft.mp3" data-start="17.9" data-duration="0.36" data-track-index="27" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-3sy7" id="sx09" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="18.38" data-duration="0.57" data-track-index="28" data-volume="0.24"></audio>
+      <audio data-hf-id="hf-izuw" id="sx10" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="23.6" data-duration="1.2" data-track-index="29" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-f4mo" id="sx11" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="28.1" data-duration="1.4" data-track-index="30" data-volume="0.26"></audio>
+      <audio data-hf-id="hf-aipc" id="sx12" class="clip" src="assets/sfx/click-soft.mp3" data-start="31.6" data-duration="0.36" data-track-index="31" data-volume="0.32"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

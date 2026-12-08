@@ -1,0 +1,89 @@
+<template>
+  <style>
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+    #root { position: absolute; inset: 0; background: #000; font-family: Outfit; overflow: hidden; }
+    #h1 { position: absolute; left: 0; right: 0; top: 250px; text-align: center; font-weight: 600; font-size: 128px; color: #f5f5f7; letter-spacing: -0.035em; }
+    #h2 { position: absolute; left: 0; right: 0; top: 425px; text-align: center; font-weight: 500; font-size: 46px; color: #86868b; }
+    /* device: the 1080x1920 screen, shown at 0.6 with a bezel, then pushed to full frame */
+    #dev { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 50%; }
+    #bez { position: absolute; left: -34px; top: -34px; right: -34px; bottom: -34px; border-radius: 164px; background: linear-gradient(145deg, #3a3a3c, #0d0d0e 42%, #2c2c2e); }
+    #scr { position: absolute; inset: 0; border-radius: 130px; overflow: hidden; background: #141a17; }
+    .rm { position: absolute; left: 0; top: -340px; width: 10400px; height: 2600px; opacity: 0; }
+    .rm img { position: absolute; top: 0; width: 5200px; height: 2600px; }
+    .rm img + img { left: 5200px; }
+    #r1 { opacity: 1; }
+    #tb { position: absolute; left: 38px; top: 39px; width: 252px; height: 95px; }
+    .tbb { position: absolute; top: 31px; width: 97px; height: 97px; }
+    #strip { position: absolute; left: 38px; top: 1440px; width: 1004px; height: 111px; border-radius: 999px; background: rgba(20,31,26,.72); box-shadow: 0 22px 77px rgba(0,0,0,.32); overflow: hidden; }
+    #row { position: absolute; left: 0; top: 0; height: 111px; width: 1504px; }
+    .rp { position: absolute; top: 16px; height: 79px; line-height: 79px; border-radius: 999px; text-align: center; font-weight: 600; font-size: 34px; color: #e9e2d6; white-space: nowrap; }
+    #p1 { left: 16px; width: 278px; background: #f6efe6; color: #1f3d31; }
+    #p2 { left: 310px; width: 371px; }
+    #p3 { left: 697px; width: 203px; }
+    #p4 { left: 916px; width: 334px; }
+    #p5 { left: 1266px; width: 222px; }
+    #tap { position: absolute; left: -60px; top: -60px; width: 120px; height: 120px; border-radius: 50%; border: 7px solid #fff; background: rgba(255,255,255,.28); opacity: 0; }
+  </style>
+  <div data-hf-id="hf-e8ul" id="root" data-composition-id="tour" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-iy19" id="h1" data-var-text="tour-h1">Step inside.</div>
+    <div data-hf-id="hf-lqdb" id="h2" data-var-text="tour-h2">Walk through every room, in 360°.</div>
+    <div data-hf-id="hf-d91p" id="dev" data-layout-allow-overflow>
+      <div data-hf-id="hf-b1lo" id="bez"></div>
+      <div data-hf-id="hf-1q3g" id="scr" data-layout-allow-overflow>
+        <div data-hf-id="hf-aovr" class="rm" id="r1" data-layout-allow-overflow><img data-hf-id="hf-hh9s" src="assets/panos/pano-01.jpg" alt="Living room 360"><img data-hf-id="hf-ske5" src="assets/panos/pano-01.jpg" alt=""></div>
+        <div data-hf-id="hf-20zw" class="rm" id="r2" data-layout-allow-overflow><img data-hf-id="hf-mgs5" src="assets/panos/pano-02.jpg" alt="Dining and kitchen 360"><img data-hf-id="hf-5zgi" src="assets/panos/pano-02.jpg" alt=""></div>
+        <div data-hf-id="hf-2snp" class="rm" id="r3" data-layout-allow-overflow><img data-hf-id="hf-tgny" src="assets/panos/pano-03.jpg" alt="Balcony 360"><img data-hf-id="hf-it5r" src="assets/panos/pano-03.jpg" alt=""></div>
+        <div data-hf-id="hf-lkde" class="rm" id="r4" data-layout-allow-overflow><img data-hf-id="hf-g03d" src="assets/panos/pano-04.jpg" alt="Master bedroom 360"><img data-hf-id="hf-uwx8" src="assets/panos/pano-04.jpg" alt=""></div>
+        <div data-hf-id="hf-pihf" class="rm" id="r5" data-layout-allow-overflow><img data-hf-id="hf-42l8" src="assets/panos/pano-05.jpg" alt="Bathroom 360"><img data-hf-id="hf-ezwh" src="assets/panos/pano-05.jpg" alt=""></div>
+        <img data-hf-id="hf-8x8w" id="tb" src="assets/ui/pill-typeb.png" alt="Type B">
+        <img data-hf-id="hf-43jt" class="tbb" style="left:466px" src="assets/ui/btn-play.png" alt="">
+        <img data-hf-id="hf-tjk6" class="tbb" style="left:587px" src="assets/ui/btn-rotate.png" alt="">
+        <img data-hf-id="hf-bwy7" class="tbb" id="bdoll" style="left:708px" src="assets/ui/btn-doll.png" alt="Dollhouse">
+        <img data-hf-id="hf-7xyd" class="tbb" style="left:829px" src="assets/ui/btn-music.png" alt="">
+        <img data-hf-id="hf-uhnw" class="tbb" style="left:950px" src="assets/ui/btn-full.png" alt="">
+        <div data-hf-id="hf-odh6" id="strip" data-layout-allow-overflow><div data-hf-id="hf-kln3" id="row">
+          <div data-hf-id="hf-zswr" class="rp" id="p1">Living Room</div>
+          <div data-hf-id="hf-z81x" class="rp" id="p2">Dining &amp; Kitchen</div>
+          <div data-hf-id="hf-2zit" class="rp" id="p3">Balcony</div>
+          <div data-hf-id="hf-jbgm" class="rp" id="p4">Master Bedroom</div>
+          <div data-hf-id="hf-pfbj" class="rp" id="p5">Bathroom</div>
+        </div></div>
+        <div data-hf-id="hf-u8x4" id="tap"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const ON = { backgroundColor: "#f6efe6", color: "#1f3d31" }, OFF = { backgroundColor: "rgba(0,0,0,0)", color: "#e9e2d6" };
+    // phone rises, holds, then pushes in until the screen is the frame
+    tl.set("#dev", { scale: 0.6, y: 1500 }, 0);
+    tl.to("#dev", { y: 200, duration: 1.3, ease: "expo.out" }, 0.2);
+    tl.from("#h1", { opacity: 0, y: 30, duration: 0.7, ease: "power3.out" }, 0.35);
+    tl.from("#h2", { opacity: 0, y: 20, duration: 0.7, ease: "power3.out" }, 0.75);
+    tl.to(["#h1", "#h2"], { opacity: 0, y: -40, duration: 0.45, ease: "power2.in" }, 3.55);
+    tl.to("#dev", { scale: 1, y: 0, duration: 0.9, ease: "power3.inOut" }, 3.8);
+    tl.to("#scr", { borderRadius: 0, duration: 0.9, ease: "power3.inOut" }, 3.8);
+    // living room turns from the window toward the kitchen
+    tl.fromTo("#r1", { x: -800 }, { x: -3300, duration: 5.6, ease: "none" }, 0);
+    // tap a room in the strip; the room changes on that tap
+    function room(t, pill, prev, el, x0, x1, dur) {
+      tl.set("#tap", { x: pill.x, y: 1495, scale: 0.55, opacity: 1 }, t);
+      tl.to("#tap", { scale: 1.5, opacity: 0, duration: 0.45, ease: "power2.out" }, t);
+      tl.set(prev, OFF, t + 0.05); tl.set(pill.id, ON, t + 0.05);
+      tl.fromTo(el, { opacity: 0, x: x0 }, { opacity: 1, x: x0 - 60, duration: 0.25, ease: "none" }, t + 0.05);
+      tl.to(el, { x: x1, duration: dur, ease: "none" }, t + 0.3);
+    }
+    room(5.2, { id: "#p2", x: 534 }, "#p1", "#r2", -882, -2700, 1.6);
+    room(6.8, { id: "#p3", x: 837 }, "#p2", "#r3", -5167, -6350, 1.6);
+    tl.to("#row", { x: -300, duration: 0.45, ease: "power2.inOut" }, 7.85);
+    room(8.4, { id: "#p4", x: 821 }, "#p3", "#r4", -882, -2150, 1.6);
+    tl.to("#row", { x: -500, duration: 0.45, ease: "power2.inOut" }, 9.45);
+    room(10.0, { id: "#p5", x: 915 }, "#p4", "#r5", -3116, -4300, 1.4);
+    // tap the dollhouse button
+    tl.set("#tap", { x: 756, y: 80, scale: 0.55, opacity: 1 }, 11.1);
+    tl.to("#tap", { scale: 1.5, opacity: 0, duration: 0.45, ease: "power2.out" }, 11.1);
+    tl.to("#bdoll", { scale: 0.88, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 11.1);
+    window.__timelines["tour"] = tl;
+  </script>
+</template>

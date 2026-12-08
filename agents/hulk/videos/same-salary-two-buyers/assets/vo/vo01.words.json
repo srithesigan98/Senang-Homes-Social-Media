@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.04,
+  "end": 0.323
+ },
+ {
+  "id": "w1",
+  "text": "RM5,000",
+  "start": 0.323,
+  "end": 1.513
+ },
+ {
+  "id": "w2",
+  "text": "salary.",
+  "start": 1.513,
+  "end": 1.91
+ },
+ {
+  "id": "w3",
+  "text": "Two",
+  "start": 2.26,
+  "end": 2.552
+ },
+ {
+  "id": "w4",
+  "text": "KL",
+  "start": 2.552,
+  "end": 3.062
+ },
+ {
+  "id": "w5",
+  "text": "buyers.",
+  "start": 3.062,
+  "end": 3.5
+ },
+ {
+  "id": "w6",
+  "text": "Only",
+  "start": 3.79,
+  "end": 4.111
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 4.111,
+  "end": 4.325
+ },
+ {
+  "id": "w8",
+  "text": "gets",
+  "start": 4.325,
+  "end": 4.592
+ },
+ {
+  "id": "w9",
+  "text": "approved.",
+  "start": 4.592,
+  "end": 5.02
+ }
+]

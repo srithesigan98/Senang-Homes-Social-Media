@@ -51,7 +51,7 @@ def tip_caption(cfg: dict, topic: dict, platform: str) -> str:
         f"Aim for about {int(budget * 0.8)} characters (hard maximum {budget}). Do NOT write a "
         "WhatsApp link or phone number — it's appended automatically.",
     ])
-    persona = common.profile_path(cfg, cfg["persona"]).read_text(encoding="utf-8")
+    persona = common.persona(cfg)
     resp = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"]).messages.create(
         model=drafter.MODEL, max_tokens=800, thinking={"type": "disabled"}, system=persona,
         messages=[{"role": "user", "content": prompt}],

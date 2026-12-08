@@ -1,0 +1,16 @@
+# Creators The Watcher learns from (hulk skill, "Learning loop"). An outlier = a reel at 3x+ the creator's norm.
+# norm = rough median views of their last ~25 reels; refresh it when you rescan. Paid/sponsored spikes (likes < 0.5% of
+# views, a developer/portal campaign) are not lessons; skip them.
+last_scan: 2026-12-03
+creators:
+  - {handle: azzamridzwan, followers: 12.9K, norm: 4600, lang: ms, why: "Malay subsale walk-ins, humour"}
+  - {handle: hartanahgirl, followers: 65.8K, norm: 3500, lang: ms, why: "Malay agent, selfie walkthroughs, price in caption"}
+  - {handle: iherng, followers: 160K, norm: 55000, lang: en, why: "investor education, real DMs, POV skits"}
+  - {handle: junnn.w, followers: 285K, norm: 60000, lang: zh/en, why: "KL launches, high production"}
+  - {handle: vickyvaswani_, followers: 3.3K, norm: 2000, lang: en, why: "SG realtor marketer, animated two-sides story"}
+reviewed:   # outliers already through The Watcher; don't redo them
+  - {id: DBBfepmvOcC, handle: azzamridzwan, views: 1.2M, review: agents/the-watcher/reviews/2026-12-03-property-outliers.md}
+  - {id: Da6cp3PhMYM, handle: hartanahgirl, views: 101K, review: agents/the-watcher/reviews/2026-12-03-property-outliers.md}
+  - {id: Df3XVQCzpLl, handle: iherng, views: 120K, review: agents/the-watcher/reviews/2026-12-03-property-outliers.md}
+  - {id: DgJ-x_IToxT, handle: iherng, views: 124K, review: agents/the-watcher/reviews/2026-12-03-property-outliers.md}
+skipped_paid: [DfG_rS2PSb7, DeGpsETzJGZ]

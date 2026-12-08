@@ -1,0 +1,36 @@
+<template>
+  <style>
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+    #root { position: absolute; inset: 0; background: #000; font-family: Outfit; overflow: hidden; }
+    #ng { position: absolute; inset: 0; }
+    .n { position: absolute; left: 0; right: 0; text-align: center; font-weight: 600; font-size: 300px; line-height: 1; letter-spacing: -0.04em;
+      background: linear-gradient(100deg, #7d5f35 0%, #b28b53 25%, #f6e4bd 48%, #b28b53 70%, #7d5f35 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .l { position: absolute; left: 0; right: 0; text-align: center; font-weight: 600; font-size: 64px; color: #f5f5f7; letter-spacing: -0.02em; }
+    #n1 { top: 290px; } #l1 { top: 605px; }
+    #n2 { top: 760px; } #l2 { top: 1075px; }
+    #fine { position: absolute; left: 0; right: 0; top: 1175px; text-align: center; font-weight: 500; font-size: 42px; color: #86868b; }
+  </style>
+  <div data-hf-id="hf-in8q" id="root" data-composition-id="nums" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-bp38" id="ng">
+      <div data-hf-id="hf-kyi8" class="n" id="n1">12</div><div data-hf-id="hf-nym2" class="l" id="l1">unit layouts</div>
+      <div data-hf-id="hf-trq9" class="n" id="n2">87</div><div data-hf-id="hf-74bc" class="l" id="l2">rooms in 360°</div>
+      <div data-hf-id="hf-l35d" id="fine" data-var-text="nums-fine">Khaya Residences · Types A to L</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const c1 = { v: 1 }, c2 = { v: 1 };
+    const e1 = document.querySelector("#n1"), e2 = document.querySelector("#n2");
+    tl.from("#n1", { opacity: 0, y: 40, duration: 0.6, ease: "expo.out" }, 0.15);
+    tl.to(c1, { v: 12, duration: 0.8, ease: "power2.out", onUpdate: () => { e1.textContent = Math.round(c1.v); } }, 0.15);
+    tl.from("#l1", { opacity: 0, y: 20, duration: 0.5, ease: "power3.out" }, 0.45);
+    tl.from("#n2", { opacity: 0, y: 40, duration: 0.6, ease: "expo.out" }, 1.15);
+    tl.to(c2, { v: 87, duration: 1.0, ease: "power2.out", onUpdate: () => { e2.textContent = Math.round(c2.v); } }, 1.15);
+    tl.from("#l2", { opacity: 0, y: 20, duration: 0.5, ease: "power3.out" }, 1.45);
+    tl.from("#fine", { opacity: 0, duration: 0.6, ease: "power1.out" }, 2.3);
+    tl.to("#ng", { opacity: 0, duration: 0.35, ease: "power2.in" }, 4.2);
+    window.__timelines["nums"] = tl;
+  </script>
+</template>

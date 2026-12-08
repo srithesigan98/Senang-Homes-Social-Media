@@ -1,0 +1,106 @@
+# Buyer-education carousel: KPKT's Option to Purchase (OTP), the up-to-5% deposit before the SPA.
+# Rendered and posted by hand (scripts/otp_carousel.py, then post_carousel_local.py), never by the scheduler.
+# Sources, all checked 2026-12-07:
+#   - Announced by Housing Minister Nga Kor Ming, 2 Dec 2026, effective 1 Jan 2027 via a special
+#     AP OTP permit while the Real Property Development Act is drafted; deposit of up to 5% into an
+#     audited HDA secures the price; full refund + 4% annual interest if the project is cancelled;
+#     eSPA mandatory from 1 Jan 2027; quarterly naming of developers and banks; build-to-order then
+#     build-then-sell (EdgeProp 2 Dec, The Edge 2 Dec, Penang Property Talk 3 Dec).
+#   - Studied since Oct 2026: indicative prices can change before launch, buyers risk losing booking
+#     money (EdgeProp 16 Oct). Earlier proposal: buyers who withdraw may pay admin charges (RinggitPlus 12 Aug).
+#   - Today's ban: Regulation 11(2), Housing Development (Control and Licensing) Regulations 1989,
+#     read by the Federal Court as an absolute bar on payment before the SPA (PJD Regency).
+#   - NOT announced, so only ever framed as open questions: option period length, whether the 5% counts
+#     toward the 10% SPA deposit, walk-away charges.
+# No RM amounts on the slides (they also go to TikTok). Diagrams drawn by scripts/otp_carousel.py.
+series: Buyer's guide
+location: Kuala Lumpur
+trigger_word: OTP
+
+slides:
+  - layout: cover
+    photo: cover.png
+    label: New from 1 Jan 2027 · Buyer's guide
+    headline: 5% before the SPA?
+    italic: Meet the Option to Purchase
+    subtitle: "KPKT's new way to book a new home: how it works, the pros and the catches."
+    sticker: Booking fee jadi legal?
+  - layout: statement
+    label: What KPKT announced · 2 Dec 2026
+    headline: Pay up to 5%,
+    italic: lock in the price
+    body: Before you sign the SPA, you can secure a new unit with a deposit of up to 5%. It goes into an audited Housing Development Account (HDA), and the price stays fixed during the option period.
+    number: 5%
+    takeaway: Runs on a special KPKT permit (AP OTP) while the new development law is drafted.
+  - layout: compare
+    label: Booking a new launch
+    headline: Today vs
+    italic: from 1 Jan 2027
+    compare:
+      - {label: Today, value: Grey area, lines: ["Rules say no payment before the SPA", "Yet booking fees are common", "The price can change at launch", "Refunds depend on the developer"]}
+      - {label: With OTP, value: Up to 5%, lines: ["A regulated option deposit", "Paid into an audited HDA", "Price fixed in the option period", "Full refund + 4% a year if cancelled"]}
+    takeaway: "Today's rule: Regulation 11(2), Housing Development Regulations 1989."
+  - layout: photo
+    photo: flow.png
+    label: How it works
+    headline: Four steps
+    italic: before you sign
+    takeaway: How long the option lasts hasn't been announced yet.
+  - layout: bignumber
+    photo: refund.png
+    label: If the project is cancelled
+    headline: Your money back,
+    italic: plus interest
+    number: +4%
+    caption: A year, on top of a full refund of your deposit, if the developer cancels the project.
+    takeaway: Until now, a cancelled launch could cost buyers their booking money.
+  - layout: list
+    label: The good
+    headline: Pros for
+    italic: buyers
+    items:
+      - {title: "The price is locked", line: "No surprise price change at launch."}
+      - {title: "Your deposit is ring-fenced", line: "It sits in an audited HDA, not with an agent."}
+      - {title: "Refund + 4% a year", line: "If the developer cancels the project."}
+      - {title: "Aims to cut abandoned projects", line: "Developers test real demand before they build."}
+    takeaway: Fewer stalled projects is KPKT's stated goal.
+  - layout: list
+    label: The catches
+    headline: What to
+    italic: watch out for
+    items:
+      - {title: "More cash upfront", line: "Up to 5% of the price, before any SPA."}
+      - {title: "Option period not set", line: "KPKT hasn't said how long it lasts."}
+      - {title: "Part of the 10% deposit?", line: "Not yet clear if the 5% counts toward it."}
+      - {title: "Walk-away terms unclear", line: "Earlier proposals mentioned admin charges."}
+      - {title: "Still being finalised", line: "The full law (RPDA) is still being drafted."}
+  - layout: compare
+    label: Who gets what
+    headline: Buyers and
+    italic: developers both gain
+    compare:
+      - {label: Buyer, value: Certainty, lines: ["A fixed price", "A protected deposit", "Refund + 4% if cancelled"]}
+      - {label: Developer, value: Real demand, lines: ["Tests demand before building", "A clearer case for bank financing", "Less unsold stock"]}
+    takeaway: "KPKT's longer plan: build-to-order, then build-then-sell."
+  - layout: checklist
+    label: Before you pay any 5%
+    headline: Ask these
+    italic: six questions
+    items:
+      - Does the developer hold an AP OTP permit?
+      - Is the deposit going into the project's HDA?
+      - How long is the option period?
+      - Does the 5% count toward the 10% SPA deposit?
+      - What do I lose if I walk away?
+      - Can I get every answer in writing?
+    takeaway: No permit and no HDA? Think twice before you pay.
+  - layout: checklist
+    label: Also from 1 Jan 2027
+    headline: eSPA goes
+    italic: mandatory too
+    items:
+      - Digital SPAs (eSPA) for new housing sales
+      - Option deposits capped at 5%, in an audited HDA
+      - Rule-breaking developers and banks named quarterly
+    cta: Buying in 2027? Comment OTP
+    takeaway: "Source: KPKT, 2 Dec 2026. Details may still change."

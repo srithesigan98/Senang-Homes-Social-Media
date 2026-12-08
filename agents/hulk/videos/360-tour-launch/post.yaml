@@ -1,0 +1,47 @@
+# Post copy for "360° Home Tours, now live" (launch reel). Every fact is from the live site, checked 2026-12-04:
+# senanghomes.com/tours/khaya/units.json lists 12 Khaya layouts (Types A to L) whose 360° stations add up to 87;
+# each layout has a 3D dollhouse (tour_meta.json "dolls") and a Guided 360° Tour button. No prices anywhere (TikTok rule).
+# Opens on a 2 s real-room hook with a question (learnings.md 2026-12-04: frame 0 = real moment + question, not a logo).
+video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-360-tour-launch.mp4
+cover: senang-homes-video-360-tour-launch-cover.png
+cta_title: "Khaya Residences"
+captions:
+  threads: |-
+    Walk through a KL condo from your sofa? 👀
+
+    360° home tours are now live on senanghomes.com. First up: Khaya Residences, Bangsar.
+    • All 12 layouts, Types A to L
+    • 87 rooms in 360°
+    • A 3D dollhouse of each home
+
+    Try it: senanghomes.com/tours/khaya/
+  instagram: |-
+    🏠 360° HOME TOURS ARE NOW LIVE ON SENANGHOMES.COM
+
+    Walk through a condo from your sofa. Tap a room, look all the way around, then switch layouts.
+
+    First up: Khaya Residences, Jalan Bangsar.
+    • All 12 layouts, Types A to L
+    • 87 rooms in 360°
+    • A 3D dollhouse of every home, built from the developer's floor plans
+    • A guided tour if you'd rather sit back
+
+    Try it at senanghomes.com/tours/khaya/.
+    Furniture and finishes in the renders are indicative; the SPA sets the final specs.
+
+    Comment "360" and we'll DM you about the units still available.
+    🎯 Save this for your next house hunt.
+
+    #360tour #virtualtour #khayaresidences #bangsar #klcondo #propertymalaysia #senanghomes
+  tiktok: |-
+    Walk through a KL condo from your sofa? 👀
+
+    360° home tours are now live on senanghomes.com. First up: Khaya Residences, Bangsar.
+    • All 12 layouts, Types A to L
+    • 87 rooms in 360°
+    • A 3D dollhouse of every home
+
+    Renders are indicative; the SPA sets the final specs.
+    Try it at senanghomes.com.
+
+    #360tour #virtualtour #bangsar #klcondo #propertymalaysia #senanghomes

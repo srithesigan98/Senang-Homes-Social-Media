@@ -158,6 +158,11 @@ isn't automated — there's no secret-rotation script in this repo yet.
 
 ## Getting Threads credentials (`THREADS_USER_ID`, `THREADS_ACCESS_TOKEN`)
 
+**Existing apps (found 2026-12-03):** Senang Homes IG + Threads = Meta app **"Senang Homes"** (first named
+"Hulk"), App ID `1982140702440810`, in development mode, under the business portfolio **Profits Diary**:
+https://developers.facebook.com/apps/1982140702440810/dashboard/. The finance account uses **"Blue Hulk"**
+(`1533340631027008`). If the app list looks empty, switch the portfolio filter to Profits Diary or "All apps".
+
 One-time setup at [developers.facebook.com](https://developers.facebook.com). The Threads API is
 **free** — posting costs nothing (only `generate_draft.py`'s `ANTHROPIC_API_KEY` is a paid,
 separate service). Meta relabels dashboard menus often; the **token endpoints below are stable**,

@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+    .ground { position: absolute; inset: 0; background: var(--color-ground, #142E2B); }
+    .hw { display: inline-block; }
+    .label { position: absolute; left: 120px; top: 292px; font: 500 28px Outfit; letter-spacing: .12em; color: #FFAA78; text-transform: uppercase; }
+    .head { position: absolute; left: 120px; top: 340px; width: 740px; }
+    .a { font: 600 64px/1.04 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 52px/1.12 Gelasio; color: #FFAA78; margin-top: 6px; }
+    .bullets { position: absolute; left: 120px; top: 545px; width: 740px; font: 500 32px/1.55 Outfit; color: #F3F0E7; }
+    .li-bad { color: #F87947; }
+    .li-good { color: #8FD9B6; }
+    .cta-box { position: absolute; left: 120px; top: 765px; width: 740px; height: 146px; background: #F87947;
+                border-radius: 6px; padding: 18px 28px; display: flex; flex-direction: column; justify-content: center;
+                clip-path: inset(-10% 100% -10% 0); }
+    .cta-main { font: 600 52px/1.05 Outfit; color: #142E2B; }
+    .cta-sub { font: 500 28px/1.2 Outfit; color: #142E2B; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="close" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="label">CHECK BEFORE YOU BOOK</div>
+    <div class="head" id="c-head">
+      <div class="a">Same RM5,000 pay.</div>
+      <div class="b"><span class="hw">Debt</span> <span class="hw">decides</span> <span class="hw">the</span> <span class="hw">keys.</span></div>
+    </div>
+    <div class="bullets">
+      <div class="li li-bad">✗ High car + card debt cuts loans</div>
+      <div class="li li-good">✓ Lean commitments keep options open</div>
+      <div class="li">Illustration only · Banks assess differently</div>
+    </div>
+    <div class="cta-box" id="c-cta">
+      <div class="cta-main" id="c-ctat">Comment "BUDGET"</div>
+      <div class="cta-sub">Get KL condos that fit your salary</div>
+    </div>
+    <img id="c-logo" src="assets/horizontal-reverse.svg" style="position:absolute;left:120px;top:955px;width:420px;height:84px;opacity:0" alt="Senang Homes"/>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.06) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: gap }, t);
+    const pop = (sel, t, s = 0.06) => tl.fromTo(sel, { opacity: 0, scale: 0.35 },
+      { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(2.0)", stagger: s, immediateRender: false }, t);
+    const drop = (sel, t) => tl.fromTo(sel, { y: -48, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.38, ease: "back.out(1.3)", immediateRender: false }, t);
+    const stamp = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 1.7, rotation: -22 },
+      { opacity: 1, scale: 1, rotation: -8, duration: 0.22, ease: "power4.out", immediateRender: false }, t);
+    const reveal = (sel, t, d = 0.42) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" },
+      { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut" }, t);
+    const pulse = (sel, t, s = 1.07) => tl.fromTo(sel, { scale: 1 },
+      { keyframes: [{ scale: s, duration: 0.13, ease: "power2.out" }, { scale: 1, duration: 0.28, ease: "power2.inOut" }], immediateRender: false }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from },
+      { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const noteIn = (sel, t) => tl.fromTo(sel, { y: -120, rotation: 14, opacity: 0 },
+      { y: 0, rotation: 4, opacity: 1, duration: 0.44, ease: "back.out(1.3)" }, t);
+
+    words("#c-head .b", 0.04);
+    tl.fromTo(".bullets .li", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out", stagger: 0.14 }, 0.2);
+    reveal("#c-cta", 0.38, 0.38);
+    pulse("#c-ctat", 0.74, 1.07);
+    tl.fromTo("#c-logo", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 1.29);
+    window.__timelines["close"] = tl;
+  </script>
+</template>

@@ -1,0 +1,56 @@
+# Post copy for "Same RM5,000 salary. Two KL buyers."
+# Built with our growth-audit fixes:
+# - NO unclickable api.whatsapp.com URL in IG/Threads captions (comment trigger feeds reply_bot private DM!)
+# - Short 35s two-sides hook + clear ILLUSTRATION disclosures (passes TikTok rules cleanly)
+# - 5 targeted KL property hashtags on Instagram
+#
+# NOTE: Replace `your-cdn-or-r2-base` once asset hosting is migrated off the disabled GitHub repo.
+video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-same-salary-two-buyers.mp4
+cover: senang-homes-video-same-salary-two-buyers-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Same RM5,000 net salary. Two KL buyers. Only one gets approved.
+
+    Buyer A: RM1,100 car + RM350 card -> 72% DSR -> rejected.
+    Buyer B: RM550 car + RM0 card -> 54% DSR -> approved.
+
+    Illustration only. Comment "BUDGET" for KL condos that fit your salary.
+  instagram: |-
+    💸 SAME RM5,000 SALARY. ONE APPROVED, ONE REJECTED.
+
+    ❌ You think your monthly salary decides your home loan
+    ❌ You upgrade your car first before applying
+    ❌ You keep unused credit cards open "just in case"
+
+    Here's what banks actually look at...
+
+    It isn't just your salary — it's your EXISTING COMMITMENTS + new loan (your DSR).
+
+    🎥 Watch the 35-sec breakdown of how RM5,000 net pay goes from 72% (rejected) to 54% (approved).
+
+    Illustration only; each bank sets its own limit and this isn't a loan approval.
+
+    Comment "BUDGET" and I'll DM you KL condos under RM600K + a quick DSR check 👇
+    🎯 Save this before you sign a car loan!
+
+    #klcondo #propertymalaysia #rumahpertama #beliRumah #senanghomes
+  tiktok: |-
+    💸 SAME SALARY. ONE APPROVED, ONE REJECTED.
+
+    ❌ You think your monthly salary decides your home loan
+    ❌ You upgrade your car first before applying
+    ❌ You keep unused credit cards open "just in case"
+
+    Here's what banks actually look at...
+
+    It isn't just your salary — it's your EXISTING COMMITMENTS plus the new loan.
+
+    🎥 Watch how two buyers on the exact same salary get completely opposite bank answers.
+
+    Illustration only; each bank sets its own limit and this isn't a loan approval.
+
+    Comment "BUDGET" and we'll send KL homes that fit your monthly numbers 👇
+    🎯 Save this before you sign a car loan!
+
+    #belirumahpertama #klcondo #propertymalaysia #tipshartanah #senanghomes

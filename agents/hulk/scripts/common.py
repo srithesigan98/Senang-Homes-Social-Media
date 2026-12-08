@@ -64,6 +64,17 @@ def profile_path(cfg: dict, raw: str) -> Path:
     return path if path.is_absolute() else (cfg["_dir"] / path).resolve()
 
 
+def persona(cfg: dict) -> str:
+    """The profile's system prompt plus learnings.md (scripts/learn.py + The Watcher), so every draft
+    is written knowing which of our formats and hooks are working."""
+    text = profile_path(cfg, cfg["persona"]).read_text(encoding="utf-8")
+    learned = cfg["_dir"] / "learnings.md"
+    if learned.exists():
+        text += ("\n\n---\n\n# What our analytics and competitor reviews say (apply it; facts rules above still win)\n\n"
+                 + learned.read_text(encoding="utf-8"))
+    return text
+
+
 def credential(cfg: dict, key: str) -> str:
     """Read a credential this profile names, e.g. credential(cfg, "threads_access_token").
 

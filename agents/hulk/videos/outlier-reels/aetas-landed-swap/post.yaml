@@ -1,0 +1,28 @@
+# Outlier pattern: rarity + debate hook on a real walkthrough (@hartanahgirl, 101K vs ~3.5K norm). Build: ../build.py.
+# Facts: videos/aetas-taman-desa-tour/post.yaml (listings row aetas-taman-desa-3-380). No prices (TikTok rule).
+video_url: https://raw.githubusercontent.com/srithesigan98/SocialMediaAgents/main/agents/hulk/scripts/posters/senang-homes-video-aetas-landed-swap.mp4
+cover: senang-homes-video-aetas-landed-swap-cover.png
+cta_title: Aetas Taman Desa
+captions:
+  threads: |-
+    Would you swap your landed house for this?
+    3,380 sq ft. Freehold. Taman Desa, KL.
+    Private lift lobby, 4+1 rooms, every bedroom en-suite.
+    Landed or this? Tell us below 👇
+  instagram: |-
+    Would you swap your landed house for this?
+
+    3,380 sq ft. Freehold. Taman Desa, KL.
+
+    • Your own private lift lobby opens into the foyer.
+    • Living and dining side by side, out to a balcony big enough to dine on.
+    • Island counter up front, enclosed kitchen behind it for heavy cooking.
+    • 4+1 rooms, and every bedroom has its own bathroom.
+    • Master suite: walk-in wardrobe, freestanding tub, twin basins.
+
+    Aetas Taman Desa, by Avaland. VP est. 2031. This is the show unit; furnishing is for display.
+
+    Landed or this? Tell us below 👇 Or comment "AETAS" for the floor plan.
+  tiktok: |-
+    Would you swap your landed house for this? 3,380 sq ft, freehold, Taman Desa KL. Private lift lobby, 4+1 rooms with every bedroom en-suite, and a master bath with a freestanding tub. Landed or this?
+    #TamanDesa #KLproperty #hometour #condotour

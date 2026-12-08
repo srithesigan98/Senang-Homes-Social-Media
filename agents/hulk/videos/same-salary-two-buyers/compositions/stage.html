@@ -1,0 +1,235 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+
+    .ground { position: absolute; inset: 0; background: var(--color-ground, #142E2B); }
+    .sheet-wrap { position: absolute; left: 120px; top: 472px; width: 740px; height: 598px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B;
+              box-shadow: 0 24px 48px rgba(0,0,0,0.35); border-radius: 4px; }
+
+    /* Top bar: condo & salary (all inside x: 120..860) */
+    .topbar { position: absolute; left: 24px; right: 24px; top: 12px; height: 82px; display: flex; align-items: center; justify-content: space-between; }
+    .condo-box { display: flex; align-items: center; gap: 12px; }
+    .condo-meta .ct { font: 600 28px/1.1 Outfit; color: #142E2B; }
+    .condo-meta .cs { font: 500 28px/1.15 Outfit; color: #5B6B66; margin-top: 2px; }
+    .sal-pill { background: #FFAA78; color: #142E2B; padding: 8px 16px; border-radius: 4px; text-align: right; }
+    .sal-pill .sl { font: 600 28px/1 Outfit; letter-spacing: 0.06em; }
+    .sal-pill .sv { font: 600 34px/1.15 Outfit; }
+    .rule { position: absolute; left: 24px; right: 24px; top: 102px; height: 0; border-top: 3px dotted #B9B2A3; }
+
+    /* Two columns (col width = 332px; gap = 28px; total = 692px) */
+    .vrule { position: absolute; left: 369px; top: 114px; width: 0; height: 430px; border-left: 3px dotted #B9B2A3; }
+    .col { position: absolute; top: 112px; width: 332px; height: 432px; }
+    #col-a { left: 24px; }
+    #col-b { left: 384px; }
+
+    .who { display: flex; align-items: center; gap: 10px; height: 68px; }
+    .who-tag { font: 600 28px/1.1 Outfit; color: #142E2B; }
+    .who-sub { font: 500 28px/1.1 Outfit; color: #5B6B66; margin-top: 2px; }
+
+    /* Commitment stack */
+    .stack { position: absolute; left: 0; right: 0; top: 74px; height: 152px; }
+    .blk { position: absolute; left: 0; right: 0; height: 46px; border-radius: 4px; padding: 0 12px;
+            display: flex; align-items: center; justify-content: space-between; font: 600 28px Outfit; }
+    .blk.car-a { top: 0px; background: #F87947; color: #142E2B; }
+    .blk.card-a { top: 52px; background: #FFD0B8; color: #142E2B; border: 2px solid #F87947; }
+    .blk.home { top: 104px; background: #142E2B; color: #F3F0E7; }
+    .blk.car-b { top: 0px; background: #8FD9B6; color: #142E2B; }
+    .blk.card-b { top: 52px; background: #E5DED0; color: #5B6B66; border: 3px dashed #145A40; }
+
+    /* DSR readout + bar + dedicated verdict row (zero overlap) */
+    .tot { position: absolute; left: 0; right: 0; top: 236px; font: 500 28px/1.15 Outfit; color: #5B6B66; }
+    .tot b { color: #142E2B; font-weight: 600; }
+    .dsr-row { position: absolute; left: 0; right: 0; top: 272px; display: flex; align-items: baseline; gap: 10px; }
+    .dsr-num { font: 600 54px/1 Outfit; letter-spacing: -0.02em; }
+    .dsr-lbl { font: 600 28px Outfit; color: #5B6B66; }
+    #dsr-a { color: #9A3418; }
+    #dsr-b { color: #145A40; }
+
+    .meter { position: absolute; left: 0; right: 0; top: 336px; height: 18px; background: #E5DED0; border-radius: 4px; overflow: hidden; }
+    .mfill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; transform-origin: 0% 50%; border-radius: 4px; }
+    #mfill-a { background: #F87947; }
+    #mfill-b { background: #145A40; }
+
+    /* Verdict stamps in dedicated bottom slot of each column */
+    .stamp { position: absolute; left: 0; top: 366px; padding: 7px 16px; border-radius: 6px; font: 600 28px/1.1 Outfit;
+              letter-spacing: 0.05em; transform: rotate(-3deg); display: inline-block; }
+    #st-a { border: 4px solid #9A3418; color: #9A3418; background: #F3F0E7; }
+    #st-b { border: 4px solid #145A40; color: #145A40; background: #E3F6EE; }
+
+    .foot { position: absolute; left: 24px; bottom: 12px; text-align: left;
+             font: 500 28px Outfit; letter-spacing: 0.02em; color: #5B6B66; }
+
+    /* Sticky note for rule beat: sits cleanly above Buyer B, clear of heads and col-b */
+    .note-wrap { position: absolute; left: 522px; top: 432px; width: 330px; height: 132px; z-index: 6; opacity: 0; }
+    .note { position: absolute; inset: 0; background: #FFAA78; color: #142E2B; padding: 8px 16px;
+             box-shadow: 0 12px 24px rgba(0,0,0,0.28); font: 600 31px/1.28 Caveat; }
+  </style>
+  <div id="root" data-composition-id="stage" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper">
+      <div class="sheet">
+        <div class="topbar">
+          <div class="condo-box" id="condo-box">
+            <svg viewBox="0 0 90 90" width="58" height="58">
+      <rect x="18" y="14" width="38" height="66" rx="3" fill="#142E2B" />
+      <rect x="52" y="30" width="22" height="50" rx="2" fill="#F87947" />
+      <rect x="25" y="24" width="8" height="8" fill="#F3F0E7" />
+      <rect x="40" y="24" width="8" height="8" fill="#F3F0E7" />
+      <rect x="25" y="40" width="8" height="8" fill="#F3F0E7" />
+      <rect x="40" y="40" width="8" height="8" fill="#F3F0E7" />
+      <rect x="25" y="56" width="8" height="8" fill="#F3F0E7" />
+      <rect x="40" y="56" width="8" height="8" fill="#F3F0E7" />
+      <rect x="58" y="40" width="9" height="8" fill="#142E2B" />
+      <rect x="58" y="54" width="9" height="8" fill="#142E2B" />
+      <line x1="8" y1="80" x2="82" y2="80" stroke="#142E2B" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+            <div class="condo-meta">
+              <div class="ct">KL Condo · RM550K</div>
+              <div class="cs" id="condo-mth">~RM2,130/mo loan</div>
+            </div>
+          </div>
+          <div class="sal-pill" id="sal-pill" data-layout-allow-occlusion data-layout-allow-overlap>
+            <div class="sl" data-layout-allow-occlusion data-layout-allow-overlap>NET PAY</div>
+            <div class="sv" data-layout-allow-occlusion data-layout-allow-overlap>RM5,000</div>
+          </div>
+        </div>
+        <div class="rule"></div>
+        <div class="vrule"></div>
+
+        <!-- BUYER A -->
+        <div class="col" id="col-a">
+          <div class="who">
+            <svg id="a-fig" viewBox="0 0 80 110" width="52" height="72">
+          <circle cx="40" cy="22" r="14" fill="none" stroke="#B5531C" stroke-width="5"/>
+          <path d="M40 36 V72 M18 52 L40 44 L62 52 M40 72 L24 104 M40 72 L56 104" fill="none" stroke="#B5531C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+            <div>
+              <div class="who-tag">Buyer A</div>
+              <div class="who-sub">Big car + card</div>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="blk car-a" id="a-car"><span>Car loan</span><span>RM1,100</span></div>
+            <div class="blk card-a" id="a-card"><span>Credit card</span><span>RM350</span></div>
+            <div class="blk home" id="a-home"><span>Condo loan</span><span>RM2,130</span></div>
+          </div>
+          <div class="tot" id="tot-a">Debts: <b>RM<span id="ta-n">3,580</span>/mo</b></div>
+          <div class="dsr-row"><span class="dsr-num" id="dsr-a"><span id="pa-n">72</span>%</span><span class="dsr-lbl">DSR</span></div>
+          <div class="meter"><div class="mfill" id="mfill-a"></div></div>
+          <div class="stamp" id="st-a">✗ REJECTED</div>
+        </div>
+
+        <!-- BUYER B -->
+        <div class="col" id="col-b">
+          <div class="who">
+            <svg id="b-fig" viewBox="0 0 80 110" width="52" height="72">
+          <circle cx="40" cy="22" r="14" fill="none" stroke="#145A40" stroke-width="5"/>
+          <path d="M40 36 V72 M18 52 L40 44 L62 52 M40 72 L24 104 M40 72 L56 104" fill="none" stroke="#145A40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+            <div>
+              <div class="who-tag">Buyer B</div>
+              <div class="who-sub">Lean debt</div>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="blk car-b" id="b-car"><span>Car loan</span><span>RM550</span></div>
+            <div class="blk card-b" id="b-card"><span>Card debt</span><span>RM0 ✓</span></div>
+            <div class="blk home" id="b-home"><span>Condo loan</span><span>RM2,130</span></div>
+          </div>
+          <div class="tot" id="tot-b">Debts: <b>RM<span id="tb-n">2,680</span>/mo</b></div>
+          <div class="dsr-row"><span class="dsr-num" id="dsr-b"><span id="pb-n">54</span>%</span><span class="dsr-lbl">DSR</span></div>
+          <div class="meter"><div class="mfill" id="mfill-b"></div></div>
+          <div class="stamp" id="st-b">✓ APPROVED</div>
+        </div>
+
+        <div class="foot">ILLUSTRATION · GUIDE ONLY</div>
+      </div>
+    </div>
+
+    <div class="clip" id="rule-note" data-start="26.62" data-duration="2.40" data-track-index="0" style="position:absolute;inset:0;pointer-events:none;">
+      <div class="note-wrap" id="n-wrap" data-layout-allow-occlusion data-layout-allow-overlap>
+        <div class="note">Same RM5,000 pay.<br/>Existing debt<br/>decides the keys.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.06) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: gap }, t);
+    const pop = (sel, t, s = 0.06) => tl.fromTo(sel, { opacity: 0, scale: 0.35 },
+      { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(2.0)", stagger: s, immediateRender: false }, t);
+    const drop = (sel, t) => tl.fromTo(sel, { y: -48, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.38, ease: "back.out(1.3)", immediateRender: false }, t);
+    const stamp = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 1.7, rotation: -22 },
+      { opacity: 1, scale: 1, rotation: -8, duration: 0.22, ease: "power4.out", immediateRender: false }, t);
+    const reveal = (sel, t, d = 0.42) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" },
+      { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut" }, t);
+    const pulse = (sel, t, s = 1.07) => tl.fromTo(sel, { scale: 1 },
+      { keyframes: [{ scale: s, duration: 0.13, ease: "power2.out" }, { scale: 1, duration: 0.28, ease: "power2.inOut" }], immediateRender: false }, t);
+    const count = (sel, from, to, t, d) => tl.fromTo(sel, { textContent: from },
+      { textContent: to, duration: d, ease: "power2.out", snap: { textContent: 1 }, immediateRender: false }, t);
+    const noteIn = (sel, t) => tl.fromTo(sel, { y: -120, rotation: 14, opacity: 0 },
+      { y: 0, rotation: 4, opacity: 1, duration: 0.44, ease: "back.out(1.3)" }, t);
+
+    // Frame 0 holds the complete hook comparison already visible (72% X vs 54% ✓)
+    gsap.set("#mfill-a", { scaleX: 0.72 });
+    gsap.set("#mfill-b", { scaleX: 0.54 });
+
+    // Beat 1: Hook pulses
+    pulse("#sal-pill", 0.57, 1.07);
+    pulse("#col-a", 2.51, 1.03);
+    pulse("#st-b", 4.84, 1.12);
+
+    // Beat 2: Condo stake — highlight condo + reset both stacks cleanly to 43% (condo only)
+    pulse("#condo-box", 6.65, 1.06);
+    pulse("#condo-mth", 8.5, 1.1);
+    tl.to("#a-car, #a-card, #b-car, #b-card, #st-a, #st-b", { opacity: 0, duration: 0.25 }, 6.65);
+    tl.to("#mfill-a, #mfill-b", { scaleX: 0.43, duration: 0.35, ease: "power2.out" }, 6.65);
+    tl.set("#pa-n", { textContent: "43" }, 6.75);
+    tl.set("#pb-n", { textContent: "43" }, 6.75);
+    tl.set("#ta-n", { textContent: "2,130" }, 6.75);
+    tl.set("#tb-n", { textContent: "2,130" }, 6.75);
+
+    // Beat 3: Buyer A breakdown — sync DSR % & bar incrementally with every debt dropped
+    tl.to("#col-b", { opacity: 0.68, duration: 0.3 }, 10.48);
+    drop("#a-car", 11.17);
+    tl.set("#ta-n", { textContent: "3,230" }, 11.27);
+    count("#pa-n", 43, 65, 11.17, 0.35);
+    tl.to("#mfill-a", { scaleX: 0.65, duration: 0.35, ease: "power2.out" }, 11.22);
+    drop("#a-card", 12.96);
+    tl.set("#ta-n", { textContent: "3,580" }, 13.06);
+    count("#pa-n", 65, 72, 12.96, 0.35);
+    tl.to("#mfill-a", { scaleX: 0.72, duration: 0.35, ease: "power2.out" }, 13.010000000000002);
+    pulse("#tot-a", 14.61, 1.07);
+    pulse("#dsr-a", 15.48, 1.12);
+    stamp("#st-a", 16.9);
+
+    // Beat 4: Buyer B breakdown — sync DSR % & bar immediately when car drops
+    tl.to("#col-a", { opacity: 0.68, duration: 0.3 }, 17.83);
+    tl.to("#col-b", { opacity: 1, duration: 0.3 }, 17.83);
+    drop("#b-car", 19.35);
+    tl.set("#tb-n", { textContent: "2,680" }, 19.450000000000003);
+    count("#pb-n", 43, 54, 19.35, 0.4);
+    tl.to("#mfill-b", { scaleX: 0.54, duration: 0.4, ease: "power2.out" }, 19.400000000000002);
+    pop("#b-card", 20.24);
+    pulse("#dsr-b", 22.33, 1.12);
+    stamp("#st-b", 23.52);
+
+    // Beat 5: Contrast both back at 100% + sticky note
+    tl.to("#col-a, #col-b", { opacity: 1, duration: 0.25 }, 24.42);
+    noteIn("#n-wrap", 26.62);
+
+    // Exit vertically before end card cuts in (no right-rail smear)
+    tl.to("#s-paper, #n-wrap", { y: 1500, rotation: 6, duration: 0.36, ease: "power3.in" }, 28.64);
+
+    window.__timelines["stage"] = tl;
+  </script>
+</template>

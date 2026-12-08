@@ -1,0 +1,96 @@
+{
+  "audio": "assets/vo/vo08.wav",
+  "language": "en",
+  "words": [
+    {
+      "text": "Ta",
+      "start": 0.06,
+      "end": 0.18,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Kaful",
+      "start": 0.26,
+      "end": 0.66,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "versions",
+      "start": 0.74,
+      "end": 1.2,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "are",
+      "start": 1.24,
+      "end": 1.34,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "called",
+      "start": 1.4,
+      "end": 1.7,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MRTT",
+      "start": 1.8,
+      "end": 2.6,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "and",
+      "start": 2.76,
+      "end": 2.84,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MLTT.",
+      "start": 2.96,
+      "end": 3.58,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "Comment",
+      "start": 4.22,
+      "end": 4.56,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "MRTA",
+      "start": 4.76,
+      "end": 5.44,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "and",
+      "start": 5.78,
+      "end": 5.86,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "we'll",
+      "start": 5.9,
+      "end": 6.02,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "help",
+      "start": 6.06,
+      "end": 6.24,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "you",
+      "start": 6.28,
+      "end": 6.36,
+      "speaker": "speaker_0"
+    },
+    {
+      "text": "compare",
+      "start": 6.4,
+      "end": 6.86,
+      "speaker": "speaker_0"
+    }
+  ]
+}
