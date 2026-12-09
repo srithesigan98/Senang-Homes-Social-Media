@@ -55,7 +55,7 @@ calendar:
        note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: posted}
     - {date: 2026-12-09, slug: show-unit-vs-handover, type: education, angle: reality-check,
        title: "Show unit vs. real keys.", object: "Three.js 3D condo cutaway peeling from furnished show unit to bare shell with 3 defect pins",
-       project: videos/show-unit-vs-handover, note: "3D WebGL + Kokoro + reused BGM, no WhatsApp footer (Comment KEYS DM)", status: ready}
+       project: videos/show-unit-vs-handover, note: "3D WebGL + Kokoro + reused BGM, no WhatsApp footer (Comment KEYS DM)", status: posted}
     - {date: 2026-12-11, slug: freehold-homes-kl, type: property, angle: by-the-numbers,
        title: "Three freehold homes in KL",
        sheet_projects: [The Shang Residence, One Seputeh Residence, The Lantern Bangsar], project: videos/freehold-homes-kl,
