@@ -12,6 +12,7 @@ brand's token. Which .env variables a profile uses is declared in its profile.ya
 """
 from __future__ import annotations
 
+import re
 import time
 
 import requests
@@ -20,6 +21,13 @@ import common
 
 THREADS_BASE = "https://graph.threads.net/v1.0"
 IG_BASE = "https://graph.instagram.com/v23.0"
+
+_LINK = re.compile(r"https?://\S+|\b(?:wa\.me|api\.whatsapp\.com)/\S*")
+
+
+def ig_caption(caption: str) -> str:
+    """Links in Instagram captions aren't clickable (owner's rule, 2026-12-09): each becomes "link in bio"."""
+    return _LINK.sub("link in bio", caption)
 
 PUBLISH_DELAY_SECONDS = 5  # both APIs want a beat between container creation and publish
 
@@ -154,6 +162,7 @@ def threads_me(cfg: dict) -> dict:
 
 def instagram_publish(cfg: dict, caption: str, image_url: str) -> str:
     """Instagram requires media — a caption alone cannot be published."""
+    caption = ig_caption(caption)
     user_id, token = _ig(cfg)
     creation_id = _check(requests.post(
         f"{IG_BASE}/{user_id}/media",
@@ -169,6 +178,7 @@ def instagram_publish(cfg: dict, caption: str, image_url: str) -> str:
 def instagram_publish_carousel(cfg: dict, caption: str, image_urls: list[str]) -> str:
     """Multi-image carousel post — 2-10 images. Same container-then-publish flow as
     instagram_publish, except each image is created as a captionless carousel item first."""
+    caption = ig_caption(caption)
     if not 2 <= len(image_urls) <= 10:
         raise ValueError(f"Instagram carousels need 2-10 images, got {len(image_urls)}")
     user_id, token = _ig(cfg)
@@ -197,6 +207,7 @@ def instagram_publish_carousel(cfg: dict, caption: str, image_urls: list[str]) -
 def instagram_publish_reel(cfg: dict, caption: str, video_url: str, cover_url: str | None = None) -> str:
     """Reel (also shared to the main feed). Needs a publicly fetchable MP4 URL. `cover_url` is
     the themed cover image shown on the grid and before play — always pass one."""
+    caption = ig_caption(caption)
     user_id, token = _ig(cfg)
     params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
               "share_to_feed": "true", "access_token": token}
