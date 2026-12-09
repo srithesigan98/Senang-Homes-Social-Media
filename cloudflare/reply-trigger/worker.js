@@ -4,8 +4,32 @@
 // blocked (2026-11-23). Real push webhooks need Meta App Review (Advanced Access); swap in when granted.
 const IG = "https://graph.instagram.com/v23.0";
 const TH = "https://graph.threads.net/v1.0";
-const DISPATCH =
-  "https://api.github.com/repos/srithesigan98/Senang-Homes-Social-Media/actions/workflows/hulk-senang-homes-replies.yml/dispatches";
+const WORKFLOWS = "https://api.github.com/repos/srithesigan98/Senang-Homes-Social-Media/actions/workflows";
+
+// Timed posts (cron in UTC -> workflows). GitHub's own schedule ran these ~11 h late, so they have
+// no GitHub cron any more; each workflow posts only what is due, so a manual extra run is harmless.
+const POSTING = {
+  "30 11 * * *": () => ["hulk-senang-homes-daily.yml"], // 19:30 MYT daily post
+  "30 12 * * *": () => [
+    "hulk-senang-homes-videos.yml", // 20:30 MYT, posts only when video_plan has a ready video due
+    ...([0, 1, 3, 4, 6].includes(new Date().getUTCDay()) ? ["hulk-senang-homes-tiktok.yml"] : []),
+  ],
+  "30 4 * * 4": () => ["hulk-senang-homes-carousel.yml"], // Thu 12:30 MYT tip carousel
+};
+
+async function dispatch(env, workflow) {
+  const r = await fetch(`${WORKFLOWS}/${workflow}/dispatches`, {
+    method: "POST",
+    headers: {
+      authorization: `Bearer ${env.GH_TOKEN}`,
+      accept: "application/vnd.github+json",
+      "user-agent": "senang-reply-trigger",
+    },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (!r.ok) throw new Error(`GitHub dispatch ${workflow} -> ${r.status} ${await r.text()}`);
+  console.log(`started ${workflow}`);
+}
 
 async function get(url) {
   const r = await fetch(url);
@@ -35,23 +59,16 @@ async function tokens(env) {
 }
 
 export default {
-  async scheduled(_event, env) {
+  async scheduled(event, env) {
+    if (POSTING[event.cron]) {
+      for (const wf of POSTING[event.cron]()) await dispatch(env, wf);
+      return;
+    }
     const now = await tokens(env);
     const before = (await env.STATE.get("tokens")) ?? "";
     const seen = new Set(before.split(","));
-    if (now.some((t) => !seen.has(t))) {
-      const r = await fetch(DISPATCH, {
-        method: "POST",
-        headers: {
-          authorization: `Bearer ${env.GH_TOKEN}`,
-          accept: "application/vnd.github+json",
-          "user-agent": "senang-reply-trigger",
-        },
-        body: JSON.stringify({ ref: "main" }),
-      });
-      if (!r.ok) throw new Error(`GitHub dispatch -> ${r.status} ${await r.text()}`); // state not saved: retried next tick
-      console.log(`new comment(s): started the replies workflow`);
-    }
+    // New comment: one GitHub pass answers it. On failure the state isn't saved, so the next tick retries.
+    if (now.some((t) => !seen.has(t))) await dispatch(env, "hulk-senang-homes-replies.yml");
     if (now.join(",") !== before) await env.STATE.put("tokens", now.join(","));
   },
 };

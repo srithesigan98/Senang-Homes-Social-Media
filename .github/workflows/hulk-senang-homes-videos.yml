@@ -7,8 +7,8 @@ name: Hulk (Senang Homes) animated videos
 # user (2026-11-11): no review step. Manual "Run workflow" posts the next due video now.
 
 on:
-  schedule:
-    - cron: "30 12 * * *"   # one short run a day; posts only when video_plan.yaml has a ready video due
+  # Started at the exact time by the Cloudflare Worker (cloudflare/reply-trigger/worker.js, workflow_dispatch):
+  # GitHub's own cron ran these ~11 h late on 2026-12-08. Don't add a schedule back, or posts double up.
   workflow_dispatch:
 
 env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private

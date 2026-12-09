@@ -9,8 +9,8 @@ name: Hulk (Senang Homes) daily post
 # carousel now (optionally to one platform only — e.g. to finish a post that failed on one side).
 
 on:
-  schedule:
-    - cron: "30 11 * * *"   # GitHub may start scheduled runs a few minutes late under load
+  # Started at the exact time by the Cloudflare Worker (cloudflare/reply-trigger/worker.js, workflow_dispatch):
+  # GitHub's own cron ran these ~11 h late on 2026-12-08. Don't add a schedule back, or posts double up.
   workflow_dispatch:
     inputs:
       campaign:

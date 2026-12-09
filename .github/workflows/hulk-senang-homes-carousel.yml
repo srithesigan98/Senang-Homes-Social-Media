@@ -9,10 +9,8 @@ name: Hulk (Senang Homes) post a carousel now
 # fills in whichever side failed.
 
 on:
-  schedule:
-    # Thursday 12:30 MYT: the next unposted tip carousel (campaigns/tip-carousels.yaml order); once all
-    # are posted, the single tip poster (weekly_posts.py --tip). Thursday's daily run skips its tip.
-    - cron: "30 4 * * 4"
+  # Started at the exact time by the Cloudflare Worker (cloudflare/reply-trigger/worker.js, workflow_dispatch):
+  # GitHub's own cron ran these ~11 h late on 2026-12-08. Don't add a schedule back, or posts double up.
   workflow_dispatch:
     inputs:
       name:

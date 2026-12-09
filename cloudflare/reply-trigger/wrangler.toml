@@ -1,4 +1,5 @@
-# Starts the GitHub replies workflow within ~3 minutes of a new comment (worker.js). Deploy:
+# Starts the GitHub replies workflow within ~3 minutes of a new comment, and the timed posting
+# workflows at their exact times (worker.js). Deploy:
 #   cd cloudflare/reply-trigger && npx wrangler deploy
 # Secrets (wrangler secret put): IG_TOKEN, THREADS_TOKEN (same as SENANG_*_ACCESS_TOKEN: renew both
 # here and in GitHub), GH_TOKEN (fine-grained PAT, Actions read/write on Senang-Homes-Social-Media).
@@ -8,7 +9,9 @@ compatibility_date = "2026-12-01"
 workers_dev = false   # no HTTP surface, cron only
 
 [triggers]
-crons = ["*/3 * * * *"]
+# UTC. */3 = comment check; the rest start the timed posting workflows (MYT = UTC+8), because
+# GitHub's own cron ran them ~11 h late (2026-12-08). Keep in sync with POSTING in worker.js.
+crons = ["*/3 * * * *", "30 11 * * *", "30 12 * * *", "30 4 * * 4"]
 
 [[kv_namespaces]]
 binding = "STATE"
