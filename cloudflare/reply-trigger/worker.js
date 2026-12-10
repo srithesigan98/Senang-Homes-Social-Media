@@ -1,8 +1,7 @@
-// Every 3 minutes: look for new comments on Senang Homes' last 7 days of Instagram/Threads posts and,
+// Every 3 minutes: look for new replies on Senang Homes' last 7 days of Threads posts and,
 // when there are any, start the GitHub replies workflow (one ~30 s pass that answers them).
 // This polls Meta from Cloudflare, never from GitHub Actions: a polling Actions job got the old repo
 // blocked (2026-11-23). Real push webhooks need Meta App Review (Advanced Access); swap in when granted.
-const IG = "https://graph.instagram.com/v23.0";
 const TH = "https://graph.threads.net/v1.0";
 const WORKFLOWS = "https://api.github.com/repos/srithesigan98/Senang-Homes-Social-Media/actions/workflows";
 
@@ -43,13 +42,10 @@ const recent = (posts) => {
   return posts.filter((p) => Date.parse(p.timestamp.replace(/([+-]\d\d)(\d\d)$/, "$1:$2")) > since);
 };
 
-// One token per comment state: "ig:<post>:<count>" and "th:<reply id>". A token we haven't seen = new comment.
-// ponytail: an Instagram count also rises when the bot posts its own public reply, so each answered
-// IG comment costs one extra no-op GitHub run; per-comment IG reads would avoid it at ~15 calls a tick.
+// One token per Threads reply ("th:<reply id>"); a token we haven't seen = new comment. Instagram
+// comments are answered by LinkDM (2026-12-10), so Instagram isn't checked here.
 async function tokens(env) {
-  const out = recent(await get(`${IG}/me/media?fields=id,timestamp,comments_count&limit=30&access_token=${env.IG_TOKEN}`))
-    .filter((p) => p.comments_count > 0)
-    .map((p) => `ig:${p.id}:${p.comments_count}`);
+  const out = [];
   const threads = await get(`${TH}/me/threads?fields=id,timestamp&limit=30&access_token=${env.THREADS_TOKEN}`);
   for (const p of recent(threads)) {
     const replies = await get(`${TH}/${p.id}/replies?fields=id,username&access_token=${env.THREADS_TOKEN}`);

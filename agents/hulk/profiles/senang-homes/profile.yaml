@@ -116,8 +116,10 @@ replies:
   enabled: true
   # Threads has no public DM API, so Threads replies are public (the wa.me link is in the reply).
   # Instagram supports a real private DM reply — that's the ManyChat-style behaviour.
-  instagram_private_reply: true
-  instagram_public_reply: true
+  # Off since 2026-12-10: LinkDM (Meta-approved third-party app) answers Instagram comments by DM;
+  # our Meta app is in dev mode and can't see other people's comments. Turn back on only if LinkDM goes.
+  instagram_private_reply: false
+  instagram_public_reply: false
   threads_public_reply: true
   # Never reply twice to the same comment; never reply to your own comments.
   skip_own_comments: true

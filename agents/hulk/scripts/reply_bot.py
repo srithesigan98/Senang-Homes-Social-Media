@@ -148,6 +148,9 @@ def run_once(cfg: dict, dry_run: bool) -> int:
         platform, post_id = post["platform"], post["post_id"]
         if platform not in ("threads", "instagram"):  # TikTok has no comment-reply API for us
             continue
+        rc = cfg["replies"]
+        if platform == "instagram" and not (rc.get("instagram_private_reply") or rc.get("instagram_public_reply")):
+            continue  # Instagram comments are answered by LinkDM (profile.yaml replies)
         if post["ref"] in cfg["replies"].get("skip_refs", []):
             continue
         try:
