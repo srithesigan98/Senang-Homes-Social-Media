@@ -49,7 +49,7 @@ calendar:
     - {date: 2026-12-10, slug: one-seputeh-by-the-numbers, type: property, angle: by-the-numbers,
        title: "One Seputeh by the numbers", sheet_projects: [One Seputeh Residence],
        campaign: campaigns/oneseputeh.yaml, note: "never imply Airbnb/short stays", project: videos/one-seputeh-by-the-numbers,
-       note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: ready}
+       note2: "more-motion variant: drawn mascot presenter (audio-driven mouth) + number badge; whisper word timings", status: posted}
     - {date: 2026-12-08, slug: offplan-vs-completed, type: education, angle: before-after,
        title: "Off-plan or completed?", project: videos/offplan-vs-completed,
        note: "trial: HyperFrames mascot style, 0 Higgsfield credits", status: posted}
