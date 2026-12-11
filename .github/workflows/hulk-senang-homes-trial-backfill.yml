@@ -1,0 +1,48 @@
+name: Hulk (Senang Homes) old reels as trial reels
+
+# Re-posts the Instagram reels from before 2026-12-11 as trial reels (trial_backfill.py), 3 a day,
+# oldest first, so the old videos get tested on non-followers without a burst. Runs in seconds once
+# all are done — delete this file then. Exact timing doesn't matter here, so GitHub's cron is fine.
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 11:00 MYT
+  workflow_dispatch:
+
+concurrency: trial-backfill   # two runs at once could re-post the same reel
+
+env:
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
+permissions:
+  contents: write   # commit which reels are done
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r agents/hulk/scripts/requirements.txt
+      - name: Re-post the next old reels as trials
+        env:
+          SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
+          SENANG_IG_ACCESS_TOKEN: ${{ secrets.SENANG_IG_ACCESS_TOKEN }}
+          SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
+        run: |
+          cd agents/hulk/scripts
+          python trial_backfill.py --profile senang-homes --limit 3
+      - name: Save which reels are done
+        if: always()
+        run: |
+          git config user.name "hulk-bot"
+          git config user.email "hulk-bot@users.noreply.github.com"
+          git add agents/hulk/scripts/state/senang-homes-trial_backfill.json
+          git diff --cached --quiet && exit 0
+          git commit -m "hulk: senang-homes old reels re-posted as trials"
+          git pull --rebase origin main
+          git push origin HEAD:main
