@@ -25,6 +25,8 @@ agents/hulk/scripts/state/*
 !agents/hulk/scripts/state/*-posted.json
 # Same for comments already answered — otherwise the scheduled reply bot re-replies every run.
 !agents/hulk/scripts/state/*-replied.json
+# And old reels already re-posted as trial reels (trial_backfill.py), or each run re-posts them.
+!agents/hulk/scripts/state/*-trial_backfill.json
 # posters/ is intentionally NOT gitignored — daily_posts.py commits each rendered poster so
 # Threads/Instagram can fetch it from its raw.githubusercontent.com URL (same pattern as the
 # old hulk-daily.yml's posted_assets/). The global *.mp4 / *.jpg rules above (Watcher scratch)
