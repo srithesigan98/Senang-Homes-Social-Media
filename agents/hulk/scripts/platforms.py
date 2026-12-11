@@ -12,7 +12,9 @@ brand's token. Which .env variables a profile uses is declared in its profile.ya
 """
 from __future__ import annotations
 
+import json
 import re
+import sys
 import time
 
 import requests
@@ -205,19 +207,22 @@ def instagram_publish_carousel(cfg: dict, caption: str, image_urls: list[str]) -
 
 
 def instagram_publish_reel(cfg: dict, caption: str, video_url: str, cover_url: str | None = None) -> str:
-    """Reel (also shared to the main feed). Needs a publicly fetchable MP4 URL. `cover_url` is
-    the themed cover image shown on the grid and before play — always pass one."""
+    """Trial reel (owner's rule, 2026-12-11): shown to non-followers first, and Instagram shares it
+    with followers on its own if it performs well (SS_PERFORMANCE). Needs a publicly fetchable MP4
+    URL. `cover_url` is the themed cover shown before play — always pass one. If Meta refuses the
+    trial (account not eligible), it goes out as a normal reel shared to the feed so no slot is lost."""
     caption = ig_caption(caption)
     user_id, token = _ig(cfg)
-    params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
-              "share_to_feed": "true", "access_token": token}
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "access_token": token,
+              "trial_params": json.dumps({"graduation_strategy": "SS_PERFORMANCE"})}
     if cover_url:
         params["cover_url"] = cover_url
-    container = _check(requests.post(
-        f"{IG_BASE}/{user_id}/media",
-        params=params,
-        timeout=60,
-    ))["id"]
+    resp = requests.post(f"{IG_BASE}/{user_id}/media", params=params, timeout=60)
+    if not resp.ok:
+        print(f"Instagram refused the trial reel, posting a normal reel instead: {resp.text}", file=sys.stderr)
+        params.pop("trial_params")
+        resp = requests.post(f"{IG_BASE}/{user_id}/media", params={**params, "share_to_feed": "true"}, timeout=60)
+    container = _check(resp)["id"]
     _wait_until_ready(f"{IG_BASE}/{container}", token, "status_code")
     return _check(requests.post(
         f"{IG_BASE}/{user_id}/media_publish",
