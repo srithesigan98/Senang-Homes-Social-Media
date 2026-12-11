@@ -59,7 +59,7 @@ calendar:
     - {date: 2026-12-11, slug: freehold-homes-kl, type: property, angle: by-the-numbers,
        title: "Three freehold homes in KL",
        sheet_projects: [The Shang Residence, One Seputeh Residence, The Lantern Bangsar], project: videos/freehold-homes-kl,
-       note: "trial: Seedance 2.0 Mini 3D clips (30 Higgsfield credits) + HyperFrames; retitled, no prices (TikTok)", status: ready}
+       note: "trial: Seedance 2.0 Mini 3D clips (30 Higgsfield credits) + HyperFrames; retitled, no prices (TikTok)", status: posted}
     - {date: 2026-12-15, slug: first-buyer-mistakes, type: education, angle: mistakes-to-avoid,
        title: "5 mistakes first-time buyers make", project: videos/first-buyer-mistakes,
        note: "trial: Seedance 2.0 Mini 3D clips (30 Higgsfield credits) + HyperFrames", status: ready}
