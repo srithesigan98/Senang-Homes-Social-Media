@@ -54,7 +54,11 @@ def main() -> None:
     args = ap.parse_args()
     cfg = common.load_config(args.profile)
     done = common.read_state(cfg, "trial_backfill")
-    todo = [m for m in old_reels(common.credential(cfg, "ig_access_token")) if m["id"] not in done]
+    reels = [m for m in old_reels(common.credential(cfg, "ig_access_token")) if m["id"] not in done]
+    # Meta withholds media_url for some reels (e.g. licensed audio); skip them or the oldest-first queue stalls.
+    todo = [m for m in reels if m.get("media_url")]
+    if len(todo) < len(reels):
+        print(f"Skipping {len(reels) - len(todo)} old reel(s) Instagram won't hand the video file for.")
     print(f"{len(todo)} old reels not yet re-posted as trials; doing {min(len(todo), args.limit)}.")
     for m in todo[:args.limit]:
         video = to_r2(cfg, m["media_url"], f"trial-{m['id']}.mp4")

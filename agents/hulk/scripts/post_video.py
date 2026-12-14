@@ -83,10 +83,7 @@ def main() -> None:
         caption = post["captions"].get(platform) or post["captions"]["instagram"]  # TikTok reuses IG's
         if platform == "tiktok":
             caption = tiktok_guard.clean_caption(caption)   # owner's rule: no money amounts in TikTok captions
-        text = caption.rstrip() + ("\n\n" + cta if cta else "")
-        if platform == "threads" and len(text) > 500:   # Threads API limit; keep the CTA, cut the caption
-            room = 500 - (len(text) - len(caption.rstrip()))
-            text = caption.rstrip()[:room].rsplit("\n", 1)[0].rstrip() + ("\n\n" + cta if cta else "")
+        text = caption.rstrip() + ("\n\n" + cta if cta else "")   # Threads over 500 chars is chained as replies
         print(f"--- {platform} ({len(text)} chars) ---\n{text}\n")
         if args.dry_run or (not args.yes and input(f"Publish to {platform}? [y/N] ").strip().lower() != "y"):
             continue

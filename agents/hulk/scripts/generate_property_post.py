@@ -115,7 +115,7 @@ def generate(listing: dict, framework: str | None, platform: str, cfg: dict) -> 
     # "unchanged" was unreliable: it would sometimes write its own close paraphrase of the
     # link instead, which didn't string-match and produced a duplicated CTA in the final post.
     text = f"{text}\n\n{cta}"
-    if len(text) > LIMITS[platform]:
+    if platform != "threads" and len(text) > LIMITS[platform]:   # Threads overflow is chained (platforms.threads_split)
         raise ValueError(f"Draft is {len(text)} chars, over the {platform} limit of {LIMITS[platform]}.")
     return text
 

@@ -50,7 +50,54 @@ def _check(resp: requests.Response) -> dict:
 
 # --------------------------------------------------------------------------- Threads
 
+THREADS_LIMIT = 500  # characters per post
+
+
+def _tlen(s: str) -> int:
+    # ponytail: counts emoji (non-BMP) as 4, Meta's stated byte-length rule; others as 1. Splits a little
+    # early on emoji-heavy text; recalibrate here if Threads ever rejects a chunk.
+    return len(s) + sum(3 for c in s if ord(c) > 0xFFFF)
+
+
+def threads_split(text: str, limit: int = THREADS_LIMIT) -> list[str]:
+    """Cut text over the Threads limit into a chain: whole paragraphs first, then lines/words."""
+    chunks, cur = [], ""
+    for para in text.strip().split("\n\n"):
+        cand = f"{cur}\n\n{para}" if cur else para
+        if _tlen(cand) <= limit:
+            cur = cand
+            continue
+        if cur:
+            chunks.append(cur)
+        while _tlen(para) > limit:   # one paragraph alone is too long: cut at the last space/newline that fits
+            n = limit
+            while _tlen(para[:n]) > limit:
+                n -= 1
+            cut = max(para.rfind(" ", 0, n), para.rfind("\n", 0, n))
+            cut = cut if cut > 0 else n
+            chunks.append(para[:cut].rstrip())
+            para = para[cut:].lstrip()
+        cur = para
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def _threads_chain(cfg: dict, first_id: str, rest: list[str]) -> str:
+    """Post the overflow as replies under our own post, each under the last ("add to thread").
+    A failed continuation only warns: the main post is live, so the caller must not repost it."""
+    prev = first_id
+    for chunk in rest:
+        try:
+            prev = threads_reply(cfg, prev, chunk)
+        except Exception as exc:
+            print(f"  ! Threads continuation failed under {first_id}: {exc}", file=sys.stderr)
+            break
+    return first_id
+
+
 def threads_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
+    text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
     params = {"text": text, "access_token": token,
               "media_type": "IMAGE" if image_url else "TEXT"}
@@ -59,10 +106,10 @@ def threads_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
 
     creation_id = _check(requests.post(f"{THREADS_BASE}/{user_id}/threads", params=params, timeout=30))["id"]
     time.sleep(PUBLISH_DELAY_SECONDS)
-    return _check(requests.post(
+    return _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": creation_id, "access_token": token}, timeout=30,
-    ))["id"]
+    ))["id"], rest)
 
 
 def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str:
@@ -71,6 +118,7 @@ def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str
     container carrying the caption, then published like any other post."""
     if not 2 <= len(image_urls) <= 10:
         raise ValueError(f"Threads carousels need 2-10 images, got {len(image_urls)}")
+    text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
 
     item_ids = []
@@ -93,10 +141,10 @@ def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str
         timeout=30,
     ))["id"]
     time.sleep(PUBLISH_DELAY_SECONDS)
-    return _check(requests.post(
+    return _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": carousel_id, "access_token": token}, timeout=30,
-    ))["id"]
+    ))["id"], rest)
 
 
 def _wait_until_ready(url: str, token: str, field: str, timeout: int = 600) -> None:
@@ -115,6 +163,7 @@ def _wait_until_ready(url: str, token: str, field: str, timeout: int = 600) -> N
 
 
 def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
+    text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
     container = _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads",
@@ -122,10 +171,10 @@ def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
         timeout=60,
     ))["id"]
     _wait_until_ready(f"{THREADS_BASE}/{container}", token, "status")
-    return _check(requests.post(
+    return _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": container, "access_token": token}, timeout=60,
-    ))["id"]
+    ))["id"], rest)
 
 
 def threads_replies(cfg: dict, media_id: str) -> list[dict]:

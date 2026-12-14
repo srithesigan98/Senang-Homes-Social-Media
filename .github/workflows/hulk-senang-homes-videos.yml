@@ -51,5 +51,5 @@ jobs:
           git add agents/hulk/scripts/state/senang-homes-posted.json agents/hulk/profiles/senang-homes/video_plan.yaml
           git diff --cached --quiet && exit 0
           git commit -m "hulk: senang-homes video posted"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main

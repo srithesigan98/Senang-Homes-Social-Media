@@ -109,7 +109,7 @@ def caption(cfg: dict, camp: dict, data: dict, rows: list[dict], platform: str,
     if len(text) < 100:
         raise ValueError(f"Caption came back too short ({len(text)} chars).")
     text = f"{text}\n\n{cta}"
-    if len(text) > drafter.LIMITS[platform]:
+    if platform != "threads" and len(text) > drafter.LIMITS[platform]:   # Threads overflow is chained
         raise ValueError(f"Caption is {len(text)} chars, over the {platform} limit.")
     return text
 

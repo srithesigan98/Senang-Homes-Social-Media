@@ -99,7 +99,7 @@ def generate(stats: list[dict], platform: str, cfg: dict) -> str:
 
     # Always appended in code — see generate_property_post.py's generate() for why.
     text = f"{text}\n\n{cta}"
-    if len(text) > drafter.LIMITS[platform]:
+    if platform != "threads" and len(text) > drafter.LIMITS[platform]:   # Threads overflow is chained
         raise ValueError(f"Draft is {len(text)} chars, over the {platform} limit of {drafter.LIMITS[platform]}.")
     return text
 
