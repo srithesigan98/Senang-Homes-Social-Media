@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install ffmpeg (animated posters -> Instagram trial reels; Ubuntu 26.04 runners lack it)
+      - name: Install ffmpeg (tip-poster fallback + TikTok guard media checks; Ubuntu 26.04 runners lack it)
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Install dependencies
         run: pip install -r agents/hulk/scripts/requirements.txt

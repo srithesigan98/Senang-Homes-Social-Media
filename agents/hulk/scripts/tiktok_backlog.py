@@ -29,6 +29,21 @@ import platforms
 import tiktok_guard
 
 HERE = Path(__file__).resolve().parent
+SUPERSEDED = {"kl-2013-vs-2026"}   # older draft of kl-gta-2013-vs-2026: never post both
+
+
+def ready_carousels() -> list[dict]:
+    """Photo carousels with TikTok slides (senang-homes-tiktok-<name>-N.jpg) and a TikTok caption
+    (senang-homes-<name>-tiktok.txt), as queue items. Keyed carousel-<name>, the same key the carousel
+    workflow records, so a carousel reaches TikTok once whichever job gets there first."""
+    P, items = common.POSTERS_DIR, []
+    for txt in sorted(P.glob("senang-homes-*-tiktok.txt")):
+        name = txt.name[len("senang-homes-"):-len("-tiktok.txt")]
+        jpgs = sorted(P.glob(f"senang-homes-tiktok-{name}-[0-9]*.jpg"), key=lambda p: int(p.stem.rsplit("-", 1)[1]))
+        if name not in SUPERSEDED and len(jpgs) >= 2:
+            items.append({"ref": f"carousel-{name}", "images": [j.name for j in jpgs],
+                          "caption": txt.read_text(encoding="utf-8")})
+    return items
 
 
 def main() -> None:
@@ -40,6 +55,7 @@ def main() -> None:
     load_dotenv(HERE / ".env")
     cfg = common.load_config(args.profile)
     queue = yaml.safe_load(common.profile_path(cfg, "tiktok_queue.yaml").read_text(encoding="utf-8")) or []
+    queue += ready_carousels()   # once the old-post backlog runs out, the slot goes to photo carousels
     state = common.read_state(cfg, "posted")
     history = state.setdefault("listings", {})
 
