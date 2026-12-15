@@ -66,8 +66,9 @@ calendar:
     - {date: 2026-12-18, slug: nett-vs-spa-price, type: education, angle: how-to-steps,
        title: "Nett price vs SPA price: how rebates work", project: videos/nett-vs-spa-price,
        note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + reused bank clip + HyperFrames", status: ready}
-    - {date: 2026-12-22, slug: vp-and-dlp, type: education, angle: how-to-steps,
-       title: "Getting your keys: VP and the defect liability period", status: planned}
+    - {date: 2026-12-22, slug: vp-and-dlp, type: education, angle: town-story,
+       title: "Getting your keys: VP and the defect liability period", project: videos/vp-and-dlp,
+       note: "first town-story test (Town Story Engine, painted Senang cast, local render); compare views with how-to-steps", status: ready}
     - {date: 2026-12-25, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}

@@ -1,84 +1,50 @@
-# Getting your keys: VP and the defect liability period
+# The Clock Over Your House
+length: 25 s | words: 99 | format: town-story (first test, 2026-12-15) | engine clip: `C:\Users\User\town-story-engine\bounce\clips\vp_and_dlp`
+rule: moving in (vacant possession) starts a 24-month clock; at zero every crack becomes your problem
+loophole: report defects in writing before zero -> the developer must repair them at its own cost within 30 days
+cast: I (`sh_buyer`), my sister (`sh_partner`), the developer's rep (`sh_dev`, the helper, not a villain), the neighbour (`dad`, painted)
+villain: the Clock (a sign over each house)
 
-Slot: 2026-12-22 (`video_plan.yaml` → `vp-and-dlp`), education, how-to-steps. First avatar video.
-Written 2026-12-14 with `/ig-reel` + `/ig-caption`. Status: **planned**. The adversarial fact-check
-has not run yet (see Facts). Make `post.yaml` at render time, when there is a `video_url`.
+## Script
+In this town, moving in starts a clock over your house. When it hits zero, every crack becomes your problem. Ask my
+neighbour. I moved in with my sister. Twenty-four months on the clock. Month three, her foot went through the bedroom
+floor. Month five, the kitchen started leaking. Then I learned the secret nobody tells you. Report it in writing before
+zero. The developer then has thirty days to fix it. Free. So I wrote everything down. Photos too. Thirty days later,
+our home was fixed. And when my clock hit zero? Nothing left for me to fix.
 
-## Spoken script (~26.6 s at 165 wpm, 9 beats)
+## Pictures
+| beat | place | what happens |
+|---|---|---|
+| hook | driveway | I run home; a "24 MONTHS" sign slams above me |
+| zero | driveway | the neighbour's sign reads "0 MONTHS"; the floor cracks and he drops in to the waist |
+| me | driveway | me + sister in front of the house, "24 MONTHS"; the neighbour still stuck behind |
+| month 3 | bedroom | her foot goes through the floor (cracked pit) |
+| month 5 | dining room | a puddle grows on the floor |
+| secret | dining room | close on me, smug |
+| report | dining room | phone in hand |
+| 30 days | driveway | the developer's rep walks up, "30 DAYS" sign; I hop on "Free" |
+| photos | bedroom | phone, two photo flashes of her stuck foot |
+| fixed | bedroom | she pops out of the floor, we celebrate |
+| callback | driveway | my sign hits "0 MONTHS", we hop; the neighbour is still stuck |
 
-Hook: #3 Nobody Tells You, hookscore 81.4 STRONG (beat #19 Deadline 63.8, #11 Numbered 50.4).
+## Fact check (2026-12-15)
+- **24 months from vacant possession:** post-2015 standard sale and purchase agreements (Schedule G landed, Schedule H
+  strata) under the Housing Development (Control and Licensing) Regulations 1989. Supported by Halim Hong & Quek
+  (31 Dec 2024: stakeholder 2.5% released 8 months after VP, balance at 24 months), iProperty, Superhomes, Joey Ng.
+  The older 2002 text (HBA copy) says 18 months, so the video says 24 and the caption says "standard SPAs".
+- **Repair at the developer's cost within 30 days of written notice:** Schedule H clause 30(1) (HBA copy) — defects
+  that appear within the period "shall be repaired and made good by the Vendor at its own cost ... within thirty (30)
+  days of its having received written notice thereof from the Purchaser". Same 30 days in every secondary source.
+- **"Every crack becomes your problem" after zero:** simplified. New defects after the period are generally the
+  owner's to fix; latent-defect claims in court still exist, so the caption avoids saying "never".
+- Left out on purpose: the purchaser's own-repair route (notify cost, developer gets 14 days, recover from the
+  stakeholder sum) and deemed delivery 14 days after the VP notice: true in the 2002 text, not re-verified for 2015.
+- Applies to new homes bought from a licensed developer (Schedule G/H SPAs). Not subsale.
 
-```
-Nobody tells you the 24-month clock starts at keys.
-After that, repairs usually come out of your pocket.
-Day one, walk every room before you move in.
-Check all 4: taps, sockets, windows, doors.
-Photograph every crack and leak, with the date.
-Send the full list to your developer in writing.
-Follow your SPA, not just a WhatsApp.
-They then have 30 days to fix it.
-Save this. Your clock starts at keys.
-```
-
-beats.py flags left on purpose: hook is 3.3 s (the 8-word version scored 52; card 1 shows "24 MONTHS"
-from frame 0), and beats 5–7 have no number (adding one would mean inventing it).
-
-## On-screen cards (≤ 6 words, inside the 1080×1920 safe zone: y 230–1440, right 230 px clear)
-
-| time | card |
-|---|---|
-| 0:00 | 24 MONTHS. FROM KEY DAY. |
-| 0:03 | AFTER THAT: YOUR WALLET |
-| 0:07 | DAY 1: EVERY ROOM |
-| 0:10 | TAPS · SOCKETS · WINDOWS · DOORS |
-| 0:12 | PHOTO + DATE |
-| 0:15 | LIST TO DEVELOPER, IN WRITING |
-| 0:19 | NOT JUST WHATSAPP |
-| 0:21 | 30 DAYS TO FIX |
-| 0:24 | SAVE FOR KEY DAY |
-
-Visual: frame 0 = real footage of a hand unlocking a condo door with card 1 already up (every
-competitor outlier opened on a person or a real moment). HeyGen avatar in the bottom third from 0:03.
-Burn in captions for the body. AI-generated label on when posting.
-
-## Instagram caption (caption.py: READY · 103/125 visible · 1 ask · 5 tags)
-
-```
-Save this for key day. Your 24-month defect clock starts at vacant possession, not the day you move in.
-
-Under the standard SPA for a new condo, the developer repairs defects at its own cost for 24 months after vacant possession. That's the defect liability period (DLP).
-
-Day one:
-- Walk every room before the movers come.
-- Check taps, sockets, windows and doors.
-- Photograph every crack and leak, with the date.
-
-Then send the full list to your developer in writing, the way your SPA's notice clause says. Not just a WhatsApp. The developer then has 30 days to fix it.
-
-Keep a copy of everything you send.
-
-General info only, not legal advice. Check the defect clause in your own SPA.
-
-#DefectLiabilityPeriod #PropertyMalaysia #KLproperty #FirstHomeMalaysia #NewCondo
-```
-
-Still to write at render time: Threads caption (≤ 500 chars) and the TikTok caption (no prices).
-
-## Facts (verify in the fact-check before shooting)
-
-- **24 months after vacant possession**: the defect liability period under the standard Schedule G
-  (landed) / H (strata) SPA. All sources agree.
-- **30 days to repair after the buyer's written notice**: only one source states it. Check against
-  the gazetted Schedule H text.
-- Left out on purpose (sources conflict): exact clause numbers; "VP deemed delivered 30 days after
-  notice"; the 5% retention sum and its release dates.
-- "Repairs usually come out of your pocket" after the DLP is hedged on purpose: buyers may still
-  have claims for hidden defects after it ends.
-
-Sources:
-- https://www.edgeprop.my/guides/buying/malaysian-property-buyers-guide-defect-liability-period-and-developer-accountability
-- https://www.edgeprop.my/guides/buying/comprehensive-overview-defect-liability-period
-- https://www.iproperty.com.my/guides/home-defects-dlp
-- https://www.propertyguru.com.my/property-guides/defect-liability-period-malaysian-homeowner-guide-9584
-- https://zagdim.com/en/malaysia/malaysia-defect-liability-period-start-date/
-- https://mail.planningmalaysia.org/index.php/pmj/article/download/1682/1361/2570
+## Sources
+- Schedule H text (2002 version): https://www.hba.org.my/laws/housing_reg/2002/schedule_h.htm
+- Halim Hong & Quek, stakeholder sums and the defect period (2024): https://hhq.com.my/?p=38375
+- iProperty, buyer rights under the HDA: https://www.iproperty.com.my/guides/malaysia-housing-buyer-rights-under-hda-can-save-you-money-pjx-101845
+- Superhomes, claiming defects: https://www.superhomes.my/resources/claim-defects-developer-malaysia
+- Joey Ng Property, SPA/VP/DLP terms: https://joeyngproperty.com/guides/new-launch-property-terms-spa-vp-dlp-apdl-explained.html
+- PropertyGenie, filing a defect report: https://www.propertygenie.com.my/insider-guide/how-to-file-a-house-defect-report-to-your-developer-in-malaysia-jgEeEghp55iEMGBgTkwpD3
