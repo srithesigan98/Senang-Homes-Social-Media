@@ -83,6 +83,10 @@ calendar:
        title: "Khaya Residences: The Rain Button", sheet_projects: [Khaya Residences],
        project: videos/khaya-rain-button, campaign: campaigns/khaya.yaml,
        note: "Planned covered walks to Abdullah Hukum and Kerinchi, price-free cut with a half-second cover", status: ready}
+    - {date: 2027-01-08, slug: one-seputeh-two-front-doors, type: property, angle: town-story,
+       title: "One Seputeh Residence: One Address, Two Front Doors", sheet_projects: [One Seputeh Residence],
+       project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
+       note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", status: ready}
 
 backlog:   # pull from here when a slot frees up or for January
   education:
