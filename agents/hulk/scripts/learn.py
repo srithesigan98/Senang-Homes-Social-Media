@@ -23,7 +23,7 @@ if sys.stdout is None:  # pythonw (scheduled task): log instead of a console
 load_dotenv(HERE / ".env")
 import common  # noqa: E402
 
-IG, TH = "https://graph.instagram.com/v23.0", "https://graph.threads.net/v1.0"
+IG, TH = "https://graph.facebook.com/v23.0", "https://graph.threads.net/v1.0"
 MYT = timezone(timedelta(hours=8))
 START, END = "<!-- AUTO:START -->", "<!-- AUTO:END -->"
 
@@ -60,7 +60,7 @@ def topics(cfg: dict) -> dict:
 def ig_posts(cfg: dict, fmt: dict):
     uid, tok = common.credential(cfg, "ig_user_id"), common.credential(cfg, "ig_access_token")
     rows = []
-    for m in get(f"{IG}/me/media", fields="id,caption,media_type,media_product_type,timestamp", limit=50, access_token=tok).get("data", []):
+    for m in get(f"{IG}/{uid}/media", fields="id,caption,media_type,media_product_type,timestamp", limit=50, access_token=tok).get("data", []):
         reel = m.get("media_product_type") == "REELS"
         kind = "reel" if reel else {"CAROUSEL_ALBUM": "carousel"}.get(m.get("media_type"), "image")
         i = insights(f"{IG}/{m['id']}/insights", "views,reach,saved,shares" + (",ig_reels_avg_watch_time" if reel else ""), tok)
@@ -69,7 +69,7 @@ def ig_posts(cfg: dict, fmt: dict):
                      "views": i.get("views", 0), "reach": i.get("reach", 0), "saves": i.get("saved", 0), "shares": i.get("shares", 0),
                      "watch": round(i.get("ig_reels_avg_watch_time", 0) / 1000, 1) if reel else None,
                      "age_h": (time.time() - datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).timestamp()) / 3600})
-    followers = get(f"{IG}/me", fields="followers_count", access_token=tok).get("followers_count")
+    followers = get(f"{IG}/{uid}", fields="followers_count", access_token=tok).get("followers_count")
     now = int(time.time())
     daily = get(f"{IG}/{uid}/insights", metric="follower_count", period="day", since=now - 29 * 86400, until=now, access_token=tok)
     vals = [v["value"] for v in (daily.get("data") or [{"values": []}])[0]["values"]]

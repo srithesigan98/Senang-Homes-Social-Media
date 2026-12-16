@@ -22,7 +22,8 @@ import requests
 import common
 
 THREADS_BASE = "https://graph.threads.net/v1.0"
-IG_BASE = "https://graph.instagram.com/v23.0"
+IG_BASE = "https://graph.facebook.com/v23.0"   # Instagram via the Facebook Page token (never expires); was graph.instagram.com + 60-day IG token
+FB_BASE = IG_BASE
 
 _LINK = re.compile(r"https?://\S+|\b(?:wa\.me|api\.whatsapp\.com)/\S*")
 
@@ -97,6 +98,7 @@ def _threads_chain(cfg: dict, first_id: str, rest: list[str]) -> str:
 
 
 def threads_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
+    full = text   # Facebook gets the whole text; Threads gets it split
     text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
     params = {"text": text, "access_token": token,
@@ -106,10 +108,12 @@ def threads_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
 
     creation_id = _check(requests.post(f"{THREADS_BASE}/{user_id}/threads", params=params, timeout=30))["id"]
     time.sleep(PUBLISH_DELAY_SECONDS)
-    return _threads_chain(cfg, _check(requests.post(
+    tid = _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": creation_id, "access_token": token}, timeout=30,
     ))["id"], rest)
+    _mirror_to_facebook(cfg, "text", full, image_url)
+    return tid
 
 
 def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str:
@@ -118,6 +122,7 @@ def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str
     container carrying the caption, then published like any other post."""
     if not 2 <= len(image_urls) <= 10:
         raise ValueError(f"Threads carousels need 2-10 images, got {len(image_urls)}")
+    full = text   # Facebook gets the whole text; Threads gets it split
     text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
 
@@ -141,10 +146,12 @@ def threads_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str
         timeout=30,
     ))["id"]
     time.sleep(PUBLISH_DELAY_SECONDS)
-    return _threads_chain(cfg, _check(requests.post(
+    tid = _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": carousel_id, "access_token": token}, timeout=30,
     ))["id"], rest)
+    _mirror_to_facebook(cfg, "carousel", full, image_urls)
+    return tid
 
 
 def _wait_until_ready(url: str, token: str, field: str, timeout: int = 600) -> None:
@@ -163,6 +170,7 @@ def _wait_until_ready(url: str, token: str, field: str, timeout: int = 600) -> N
 
 
 def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
+    full = text   # Facebook gets the whole text; Threads gets it split
     text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
     container = _check(requests.post(
@@ -171,10 +179,12 @@ def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
         timeout=60,
     ))["id"]
     _wait_until_ready(f"{THREADS_BASE}/{container}", token, "status")
-    return _threads_chain(cfg, _check(requests.post(
+    tid = _threads_chain(cfg, _check(requests.post(
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": container, "access_token": token}, timeout=60,
     ))["id"], rest)
+    _mirror_to_facebook(cfg, "video", full, video_url)
+    return tid
 
 
 def threads_replies(cfg: dict, media_id: str) -> list[dict]:
@@ -317,9 +327,62 @@ def instagram_private_reply(cfg: dict, comment_id: str, text: str) -> str:
 
 
 def instagram_me(cfg: dict) -> dict:
-    _, token = _ig(cfg)
-    return _check(requests.get(f"{IG_BASE}/me",
+    user_id, token = _ig(cfg)   # with a Page token "/me" is the Page, so ask for the IG account by id
+    return _check(requests.get(f"{IG_BASE}/{user_id}",
                                params={"fields": "id,username", "access_token": token}, timeout=30))
+
+
+# --------------------------------------------------------------------------- Facebook Page
+# Posts the same content as Threads (full text, so the clickable WhatsApp link stays) to the brand's
+# Facebook Page. Needs facebook_page_id / facebook_access_token in profile.yaml `credentials`; a
+# profile without them simply skips Facebook.
+
+def _fb(cfg: dict) -> tuple[str, str] | None:
+    try:
+        return common.credential(cfg, "facebook_page_id"), common.credential(cfg, "facebook_access_token")
+    except SystemExit:
+        return None
+
+
+def facebook_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
+    page_id, token = _fb(cfg)
+    if image_url:
+        data = _check(requests.post(f"{FB_BASE}/{page_id}/photos",
+                                    params={"url": image_url, "message": text, "access_token": token}, timeout=60))
+        return data.get("post_id") or data["id"]
+    return _check(requests.post(f"{FB_BASE}/{page_id}/feed",
+                                params={"message": text, "access_token": token}, timeout=60))["id"]
+
+
+def facebook_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str:
+    """Several photos in one post: upload each unpublished, then attach them to a feed post."""
+    page_id, token = _fb(cfg)
+    ids = [_check(requests.post(f"{FB_BASE}/{page_id}/photos",
+                                params={"url": u, "published": "false", "access_token": token}, timeout=60))["id"]
+           for u in image_urls]
+    attached = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
+    return _check(requests.post(f"{FB_BASE}/{page_id}/feed",
+                                params={"message": text, "access_token": token, **attached}, timeout=60))["id"]
+
+
+def facebook_publish_video(cfg: dict, text: str, video_url: str) -> str:
+    page_id, token = _fb(cfg)
+    return _check(requests.post(f"{FB_BASE}/{page_id}/videos",
+                                params={"file_url": video_url, "description": text, "access_token": token},
+                                timeout=300))["id"]
+
+
+def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
+    """Called after a Threads post goes out. Never raises: Facebook must not undo a live post."""
+    if not _fb(cfg):
+        return
+    try:
+        fn = {"text": lambda: facebook_publish(cfg, text, media),
+              "carousel": lambda: facebook_publish_carousel(cfg, text, media),
+              "video": lambda: facebook_publish_video(cfg, text, media)}[kind]
+        print(f"  published to facebook: {fn()}")
+    except Exception as exc:
+        print(f"  ! facebook {kind} failed (Threads post is live): {str(exc)[:300]}", file=sys.stderr)
 
 
 # --------------------------------------------------------------------------- TikTok (via Buffer)

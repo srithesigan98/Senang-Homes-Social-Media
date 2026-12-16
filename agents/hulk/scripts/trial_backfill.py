@@ -24,8 +24,8 @@ import platforms
 CUTOFF = "2026-12-11T14:33:09+0000"  # commit 7d57f7d: every reel after this already posts as a trial
 
 
-def old_reels(token: str) -> list[dict]:
-    url = f"{platforms.IG_BASE}/me/media"
+def old_reels(user_id: str, token: str) -> list[dict]:
+    url = f"{platforms.IG_BASE}/{user_id}/media"
     params = {"fields": "id,caption,media_product_type,timestamp,media_url,thumbnail_url",
               "limit": 100, "access_token": token}
     reels = []
@@ -54,7 +54,7 @@ def main() -> None:
     args = ap.parse_args()
     cfg = common.load_config(args.profile)
     done = common.read_state(cfg, "trial_backfill")
-    reels = [m for m in old_reels(common.credential(cfg, "ig_access_token")) if m["id"] not in done]
+    reels = [m for m in old_reels(common.credential(cfg, "ig_user_id"), common.credential(cfg, "ig_access_token")) if m["id"] not in done]
     # Meta withholds media_url for some reels (e.g. licensed audio); skip them or the oldest-first queue stalls.
     todo = [m for m in reels if m.get("media_url")]
     if len(todo) < len(reels):

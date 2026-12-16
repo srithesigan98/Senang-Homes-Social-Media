@@ -14,7 +14,10 @@ credentials:
   threads_user_id: SENANG_THREADS_USER_ID
   threads_access_token: SENANG_THREADS_ACCESS_TOKEN
   ig_user_id: SENANG_IG_USER_ID
-  ig_access_token: SENANG_IG_ACCESS_TOKEN
+  ig_access_token: SENANG_IG_ACCESS_TOKEN   # now the Facebook Page token (Senang Homes Publisher app), never expires
+  # Facebook Page "Senang Homes Malaysia": every Threads post is mirrored there (platforms._mirror_to_facebook)
+  facebook_page_id: SENANG_FB_PAGE_ID
+  facebook_access_token: SENANG_FB_PAGE_ACCESS_TOKEN
   # TikTok posts go through Buffer (TikTok-audited, so posts are public). One Buffer key per account;
   # the channel id is this brand's TikTok in Buffer (list_channels / Buffer API channels query).
   buffer_api_key: BUFFER_API_KEY
