@@ -79,6 +79,10 @@ calendar:
        title: "Khaya Residences: The Bedroom Test", sheet_projects: [Khaya Residences],
        project: videos/khaya-bedroom-test, campaign: campaigns/khaya.yaml,
        note: "Type C vs Type A study layout, price-free cut with a half-second cover", status: ready}
+    - {date: 2027-01-05, slug: khaya-rain-button, type: property, angle: town-story,
+       title: "Khaya Residences: The Rain Button", sheet_projects: [Khaya Residences],
+       project: videos/khaya-rain-button, campaign: campaigns/khaya.yaml,
+       note: "Planned covered walks to Abdullah Hukum and Kerinchi, price-free cut with a half-second cover", status: ready}
 
 backlog:   # pull from here when a slot frees up or for January
   education:
