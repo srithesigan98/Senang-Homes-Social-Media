@@ -4,6 +4,7 @@
 # at its own cost within 30 days of written notice (Schedule H cl. 30(1)). No money amounts anywhere (TikTok rule).
 video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-vp-and-dlp.mp4
 cover: senang-homes-video-vp-and-dlp-cover.png
+also_normal_reel: true   # post a trial reel AND a normal feed reel on the scheduled date
 captions:
   threads: |-
     Got your keys? A 24-month clock just started 👇

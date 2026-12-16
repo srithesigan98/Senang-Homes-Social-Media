@@ -100,6 +100,10 @@ def main() -> None:
                 pid = platforms.tiktok_publish_video(cfg, text, post["video_url"])
             else:
                 pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover)
+                if post.get("also_normal_reel"):   # owner's request 2026-12-16: trial AND normal feed reel
+                    npid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover, trial=False)
+                    common.mark_posted(cfg, ref, "instagram-normal", npid)
+                    print(f"  published normal reel to instagram: {npid}")
         except Exception as exc:
             failures += 1
             print(f"  ! {platform} failed: {str(exc)[:300]}")

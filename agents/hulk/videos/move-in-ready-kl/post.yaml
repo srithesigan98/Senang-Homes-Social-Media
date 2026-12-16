@@ -3,6 +3,7 @@
 # Buildings in the video are AI illustrations, labelled on screen; availability is not claimed, copy says "ask".
 video_url: https://raw.githubusercontent.com/srithesigan98/Senang-Homes-Social-Media/main/agents/hulk/scripts/posters/senang-homes-video-move-in-ready-kl.mp4
 cover: senang-homes-video-move-in-ready-kl-cover.png
+also_normal_reel: true   # post a trial reel AND a normal feed reel on the scheduled date
 captions:
   threads: |-
     Want your keys now, not in four years? 3 completed homes in KL 👇

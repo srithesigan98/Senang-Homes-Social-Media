@@ -256,20 +256,24 @@ def instagram_publish_carousel(cfg: dict, caption: str, image_urls: list[str]) -
 
 
 def instagram_publish_reel(cfg: dict, caption: str, video_url: str, cover_url: str | None = None,
-                           fallback: bool = True) -> str:
+                           fallback: bool = True, trial: bool = True) -> str:
     """Trial reel (owner's rule, 2026-12-11): shown to non-followers first, and Instagram shares it
     with followers on its own if it performs well (SS_PERFORMANCE). Needs a publicly fetchable MP4
     URL. `cover_url` is the themed cover shown before play — always pass one. If Meta refuses the
     trial (account not eligible), it goes out as a normal reel shared to the feed so no slot is lost,
-    unless `fallback` is False (re-posts of old reels: a refusal must fail, not hit followers' feeds)."""
+    unless `fallback` is False (re-posts of old reels: a refusal must fail, not hit followers' feeds).
+    `trial=False` posts a normal reel shared to the feed (used for `also_normal_reel` videos)."""
     caption = ig_caption(caption)
     user_id, token = _ig(cfg)
-    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "access_token": token,
-              "trial_params": json.dumps({"graduation_strategy": "SS_PERFORMANCE"})}
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "access_token": token}
+    if trial:
+        params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+    else:
+        params["share_to_feed"] = "true"
     if cover_url:
         params["cover_url"] = cover_url
     resp = requests.post(f"{IG_BASE}/{user_id}/media", params=params, timeout=60)
-    if not resp.ok and fallback:
+    if trial and not resp.ok and fallback:
         print(f"Instagram refused the trial reel, posting a normal reel instead: {resp.text}", file=sys.stderr)
         params.pop("trial_params")
         resp = requests.post(f"{IG_BASE}/{user_id}/media", params={**params, "share_to_feed": "true"}, timeout=60)
