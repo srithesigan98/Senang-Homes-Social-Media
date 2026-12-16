@@ -74,6 +74,11 @@ calendar:
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
     - {date: 2026-12-29, slug: flexi-vs-term-loan, type: education, angle: before-after,
        title: "Flexi vs term loan", status: planned}
+  2027-01:
+    - {date: 2027-01-01, slug: khaya-bedroom-test, type: property, angle: town-story,
+       title: "Khaya Residences: The Bedroom Test", sheet_projects: [Khaya Residences],
+       project: videos/khaya-bedroom-test, campaign: campaigns/khaya.yaml,
+       note: "Type C vs Type A study layout, price-free cut with a half-second cover", status: ready}
 
 backlog:   # pull from here when a slot frees up or for January
   education:
