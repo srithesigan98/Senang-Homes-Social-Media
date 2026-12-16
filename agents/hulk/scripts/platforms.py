@@ -376,6 +376,9 @@ def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
     """Called after a Threads post goes out. Never raises: Facebook must not undo a live post."""
     if not _fb(cfg):
         return
+    site = cfg.get("website")
+    if site and site not in text:   # every Facebook post sends people to the website as well as WhatsApp
+        text = f"{text}\n\n🌐 More new condos in Kuala Lumpur & Klang Valley: {site}"
     try:
         fn = {"text": lambda: facebook_publish(cfg, text, media),
               "carousel": lambda: facebook_publish_carousel(cfg, text, media),

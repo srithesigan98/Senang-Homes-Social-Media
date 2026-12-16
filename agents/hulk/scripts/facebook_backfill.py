@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Repost the Instagram history to the brand's Facebook Page, one post a day, newest first.
+
+    python facebook_backfill.py --profile senang-homes --dry-run     # show the next caption, post nothing
+    python facebook_backfill.py --profile senang-homes --limit 1     # what the daily workflow runs
+
+Each Instagram post is re-captioned for Facebook search (keywords up front, area names, a clear CTA)
+and ends with a footer written in code: WhatsApp link + website. Numbers in the new caption must all
+appear in the original caption, so the model can't invent a price. Done posts are kept in
+state/<profile>-facebook_backfill.json, so a rerun never double-posts. Copies of the same caption
+(trial re-posts of old reels) are skipped.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import urllib.parse
+
+import requests
+from anthropic import Anthropic
+from dotenv import load_dotenv
+
+import common
+import generate_property_post as gpp
+import platforms
+from trial_backfill import to_r2
+
+SYSTEM = """You write Facebook posts for Senang Homes, a Malaysian new-condominium agency covering Kuala Lumpur and the Klang Valley.
+You are given the caption of an existing Instagram post. Rewrite it as a Facebook post that ranks in Facebook and Google search and makes people message us on WhatsApp.
+
+Rules:
+- Use ONLY facts in the original caption (prices, sizes, tenure, locations, dates, perks). Never add or change a number, name or claim. If something is missing, leave it out.
+- First line (under 120 characters) carries the main search phrase: project name + area + what it is, e.g. "Khaya Residences, Jalan Bangsar | New condo for sale in Kuala Lumpur, from RM983k". Put the price only if the original has it.
+- Then 2 to 4 short lines or bullets with the concrete facts a buyer searches for (price, size, tenure, completion, location, perks). Use natural keywords such as "condo for sale", "new project", "Kuala Lumpur", "Klang Valley", the area name. No keyword stuffing.
+- Plain, confident, Malaysian-market voice. No brochure words ("nestled", "exquisite", "rare gem"). No guarantees about appreciation, rental or loan approval. No fake scarcity.
+- Senang Homes is the agency that sells these units, never the developer or owner: do not say it built, developed or launched a project.
+- Drop any "DM us", "comment X", "fill the form" or "link in bio" call to action from the original: the reader is sent to WhatsApp by the footer that is added for you. You may end with one plain line inviting questions.
+- Do not copy filler such as "more updates coming soon" unless it is the only content; prefer the concrete facts.
+- At most 2 emoji. Never write "link in bio".
+- 60 to 120 words in total, but if the original holds few facts (a teaser, a name and a slogan) write a short 30 to 50 word post built on what is really there. Never pad, never repeat a claim, never invent phrases like "listing portfolio".
+- Finish with exactly 4 or 5 hashtags on one line (area, project, #KualaLumpur, #PropertyMalaysia, #KlangValley style).
+- Do NOT write any WhatsApp line or website link; they are added for you.
+
+Reply with JSON only: {"kind": "property" if the post is about a specific project or unit, otherwise "guide", "project": "<project name, max 5 words; empty string for a guide>", "caption": "<the post text, hashtags last>"}"""
+
+NUM = re.compile(r"\d[\d,\.]*")
+
+
+def numbers(s: str) -> set[str]:
+    return {n.replace(",", "").rstrip(".") for n in NUM.findall(s) if len(re.sub(r"\D", "", n)) >= 3}
+
+
+def norm(s: str) -> str:
+    return re.sub(r"\W+", " ", s.lower()).strip()[:200]
+
+
+def rewrite(original: str) -> dict:
+    client = Anthropic()
+    last = ""
+    for _ in range(2):
+        resp = client.messages.create(model=gpp.MODEL, max_tokens=700, thinking={"type": "disabled"}, system=SYSTEM,
+                                      messages=[{"role": "user", "content": f"Original Instagram caption:\n\n{original}"}])
+        if resp.stop_reason == "max_tokens":
+            last = "cut off"; continue
+        raw = "".join(b.text for b in resp.content if b.type == "text").strip()
+        raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.M).strip()
+        try:
+            data = json.loads(raw)
+            cap, project, kind = data["caption"].strip(), (data.get("project") or "").strip(), data.get("kind", "property")
+        except (ValueError, KeyError):
+            last = "not JSON"; continue
+        extra = numbers(re.sub(r"#\w+", "", cap)) - numbers(original) - {"2025", "2026", "2027", "2028", "2029"}
+        if extra:
+            last = f"invented numbers {sorted(extra)}"; continue
+        if len(cap) < 120 or "link in bio" in cap.lower():
+            last = "too short / link in bio"; continue
+        return {"caption": cap, "project": project, "kind": kind}
+    raise ValueError(f"caption rejected: {last}")
+
+
+def footer(cfg: dict, project: str, kind: str) -> str:
+    if kind == "property" and project:
+        wa, ask = common.whatsapp_link(cfg, {"title": project}), "Want prices, floor plans or a viewing? WhatsApp us now"
+    else:   # guides and general posts: an advice prefill, not "interested to buy <topic>"
+        number = re.sub(r"\D", "", str(cfg["whatsapp"]["number"]))
+        wa = f"https://api.whatsapp.com/send?phone={number}&text=" + urllib.parse.quote(
+            "Hi Senang Homes, I saw your Facebook post and have a question about buying a condo.")
+        ask = "Buying a condo and need advice? WhatsApp us, it's free"
+    return f"💬 {ask}: {wa}\n🌐 More new condos in Kuala Lumpur & Klang Valley: {cfg['website']}"
+
+
+def build_text(cfg: dict, original: str) -> str:
+    r = rewrite(original)
+    body, _, tags = r["caption"].rpartition("\n")
+    if not tags.strip().startswith("#"):          # hashtags not on their own last line: keep all as body
+        body, tags = r["caption"], ""
+    return f"{body.strip()}\n\n{footer(cfg, r['project'], r['kind'])}" + (f"\n\n{tags.strip()}" if tags else "")
+
+
+def ig_posts(cfg: dict) -> list[dict]:
+    uid, tok = common.credential(cfg, "ig_user_id"), common.credential(cfg, "ig_access_token")
+    url, params, items = f"{platforms.IG_BASE}/{uid}/media", {
+        "fields": "id,caption,media_type,media_product_type,timestamp,media_url,thumbnail_url,children{media_type,media_url}",
+        "limit": 100, "access_token": tok}, []
+    while url:
+        data = platforms._check(requests.get(url, params=params, timeout=60))
+        items += data.get("data", [])
+        url, params = data.get("paging", {}).get("next"), None
+    return items   # the API returns newest first, which is the order we want
+
+
+def publish(cfg: dict, m: dict, text: str) -> str:
+    key = m["id"]
+    if m["media_type"] == "VIDEO":
+        return platforms.facebook_publish_video(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.mp4"))
+    if m["media_type"] == "CAROUSEL_ALBUM":
+        imgs = [c["media_url"] for c in m.get("children", {}).get("data", []) if c["media_type"] == "IMAGE"]
+        urls = [to_r2(cfg, u, f"fb-{key}-{i}.jpg") for i, u in enumerate(imgs)]
+        if len(urls) >= 2:
+            return platforms.facebook_publish_carousel(cfg, text, urls)
+        if len(urls) == 1:
+            return platforms.facebook_publish(cfg, text, urls[0])
+        raise ValueError("carousel has no images")
+    return platforms.facebook_publish(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.jpg"))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--profile", default="senang-homes")
+    ap.add_argument("--limit", type=int, default=1)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+    load_dotenv()
+    cfg = common.load_config(args.profile)
+    state = common.read_state(cfg, "facebook_backfill")
+    seen = {v.get("cap") for v in state.values() if v.get("cap")}
+    done = 0
+    for m in ig_posts(cfg):
+        if done >= args.limit:
+            break
+        if m["id"] in state:
+            continue
+        cap = norm(m.get("caption") or "")
+        if cap in seen:
+            state[m["id"]] = {"skipped": "same caption as an earlier post", "cap": cap}
+            continue
+        if m["media_type"] != "CAROUSEL_ALBUM" and not m.get("media_url"):
+            state[m["id"]] = {"skipped": "Instagram withholds the media file", "cap": cap}
+            continue
+        try:
+            text = build_text(cfg, m.get("caption") or "")
+            print(f"--- {m['timestamp'][:10]} {m['media_type']} {m['id']} ---\n{text}\n")
+            if args.dry_run:
+                done += 1
+                continue
+            fb_id = publish(cfg, m, text)
+        except Exception as exc:
+            state[m["id"]] = {"failed": str(exc)[:300], "cap": cap}
+            common.write_state(cfg, "facebook_backfill", state)
+            sys.exit(f"Facebook backfill failed for {m['id']}: {exc}")
+        state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap}
+        seen.add(cap)
+        common.write_state(cfg, "facebook_backfill", state)
+        print(f"posted to Facebook: {fb_id}")
+        done += 1
+    if not args.dry_run:
+        common.write_state(cfg, "facebook_backfill", state)
+    print(f"done {done}; Instagram posts not yet on Facebook: "
+          f"{sum(1 for m in ig_posts(cfg) if m['id'] not in state) if not args.dry_run else '?'}")
+
+
+if __name__ == "__main__":
+    main()

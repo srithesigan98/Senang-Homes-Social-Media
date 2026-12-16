@@ -103,6 +103,8 @@ schedule:
 # while BUFFER_API_KEY / SENANG_TIKTOK_CHANNEL_ID are unset.
 video_platforms: [threads, instagram, tiktok]
 
+website: "https://senanghomes.com"   # footer link on Facebook posts
+
 whatsapp:
   # Your closing number in full international format, digits only (no +, no spaces).
   # e.g. Malaysia 011-1234 5678 -> 601112345678
