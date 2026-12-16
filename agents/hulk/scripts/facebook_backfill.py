@@ -44,6 +44,8 @@ Rules:
 
 Reply with JSON only: {"kind": "property" if the post is about a specific project or unit, otherwise "guide", "project": "<project name, max 5 words; empty string for a guide>", "caption": "<the post text, hashtags last>"}"""
 
+MIRROR_LIVE = "2026-12-16T11:00:00+0000"   # from here on every post reaches Facebook live (platforms._mirror_to_facebook)
+
 NUM = re.compile(r"\d[\d,\.]*")
 
 
@@ -139,6 +141,9 @@ def main() -> None:
         if m["id"] in state:
             continue
         cap = norm(m.get("caption") or "")
+        if m["timestamp"] >= MIRROR_LIVE:
+            state[m["id"]] = {"skipped": "mirrored to Facebook live", "cap": cap}
+            continue
         if cap in seen:
             state[m["id"]] = {"skipped": "same caption as an earlier post", "cap": cap}
             continue
