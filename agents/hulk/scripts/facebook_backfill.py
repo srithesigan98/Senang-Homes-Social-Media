@@ -13,6 +13,7 @@ state/<profile>-facebook_backfill.json, so a rerun never double-posts. Copies of
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import re
 import sys
@@ -109,19 +110,19 @@ def ig_posts(cfg: dict) -> list[dict]:
     return items   # the API returns newest first, which is the order we want
 
 
-def publish(cfg: dict, m: dict, text: str) -> str:
+def publish(cfg: dict, m: dict, text: str, at: int | None = None) -> str:
     key = m["id"]
     if m["media_type"] == "VIDEO":
-        return platforms.facebook_publish_video(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.mp4"))
+        return platforms.facebook_publish_video(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.mp4"), at=at)
     if m["media_type"] == "CAROUSEL_ALBUM":
         imgs = [c["media_url"] for c in m.get("children", {}).get("data", []) if c["media_type"] == "IMAGE"]
         urls = [to_r2(cfg, u, f"fb-{key}-{i}.jpg") for i, u in enumerate(imgs)]
         if len(urls) >= 2:
-            return platforms.facebook_publish_carousel(cfg, text, urls)
+            return platforms.facebook_publish_carousel(cfg, text, urls, at=at)
         if len(urls) == 1:
-            return platforms.facebook_publish(cfg, text, urls[0])
+            return platforms.facebook_publish(cfg, text, urls[0], at=at)
         raise ValueError("carousel has no images")
-    return platforms.facebook_publish(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.jpg"))
+    return platforms.facebook_publish(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.jpg"), at=at)
 
 
 def main() -> None:
@@ -129,12 +130,24 @@ def main() -> None:
     ap.add_argument("--profile", default="senang-homes")
     ap.add_argument("--limit", type=int, default=1)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--schedule-days", type=int, default=0,
+                    help="Instead of posting now, schedule one post a day at 12:00 MYT on Facebook up to this many days ahead (max 75)")
     args = ap.parse_args()
     load_dotenv()
     cfg = common.load_config(args.profile)
     state = common.read_state(cfg, "facebook_backfill")
     seen = {v.get("cap") for v in state.values() if v.get("cap")}
-    done = 0
+    done, slots = 0, []
+    if args.schedule_days:
+        today = dt.datetime.now(dt.timezone.utc).date()
+        taken = {v["sched"][:10] for v in state.values() if v.get("sched")}
+        d = today + dt.timedelta(days=1)
+        while d <= today + dt.timedelta(days=args.schedule_days):
+            if d.isoformat() not in taken:
+                slots.append(dt.datetime(d.year, d.month, d.day, 4, 0, tzinfo=dt.timezone.utc))   # 04:00 UTC = 12:00 MYT
+            d += dt.timedelta(days=1)
+        args.limit = len(slots)
+        print(f"{len(slots)} free day(s) to fill up to {args.schedule_days} days ahead")
     for m in ig_posts(cfg):
         if done >= args.limit:
             break
@@ -156,15 +169,17 @@ def main() -> None:
             if args.dry_run:
                 done += 1
                 continue
-            fb_id = publish(cfg, m, text)
+            slot = slots[done] if slots else None
+            fb_id = publish(cfg, m, text, at=int(slot.timestamp()) if slot else None)
         except Exception as exc:
             state[m["id"]] = {"failed": str(exc)[:300], "cap": cap}
             common.write_state(cfg, "facebook_backfill", state)
             sys.exit(f"Facebook backfill failed for {m['id']}: {exc}")
-        state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap}
+        state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap,
+                          **({"sched": slot.isoformat()} if slot else {})}
         seen.add(cap)
         common.write_state(cfg, "facebook_backfill", state)
-        print(f"posted to Facebook: {fb_id}")
+        print(f"{'scheduled for ' + slot.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime('%a %d %b %H:%M MYT') if slot else 'posted'} on Facebook: {fb_id}")
         done += 1
     if not args.dry_run:
         common.write_state(cfg, "facebook_backfill", state)

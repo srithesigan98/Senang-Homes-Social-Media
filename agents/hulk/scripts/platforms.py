@@ -344,17 +344,24 @@ def _fb(cfg: dict) -> tuple[str, str] | None:
         return None
 
 
-def facebook_publish(cfg: dict, text: str, image_url: str | None = None) -> str:
+def _sched(at: int | None) -> dict:
+    """`at` = unix time: Facebook holds the post unpublished and publishes it then (10 min to 75 days ahead)."""
+    return {"published": "false", "scheduled_publish_time": str(at)} if at else {}
+
+
+def facebook_publish(cfg: dict, text: str, image_url: str | None = None, at: int | None = None) -> str:
     page_id, token = _fb(cfg)
+    if image_url and at:   # a scheduled photo post is a one-photo feed post
+        return facebook_publish_carousel(cfg, text, [image_url], at=at)
     if image_url:
         data = _check(requests.post(f"{FB_BASE}/{page_id}/photos",
                                     params={"url": image_url, "message": text, "access_token": token}, timeout=60))
         return data.get("post_id") or data["id"]
     return _check(requests.post(f"{FB_BASE}/{page_id}/feed",
-                                params={"message": text, "access_token": token}, timeout=60))["id"]
+                                params={"message": text, "access_token": token, **_sched(at)}, timeout=60))["id"]
 
 
-def facebook_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> str:
+def facebook_publish_carousel(cfg: dict, text: str, image_urls: list[str], at: int | None = None) -> str:
     """Several photos in one post: upload each unpublished, then attach them to a feed post."""
     page_id, token = _fb(cfg)
     ids = [_check(requests.post(f"{FB_BASE}/{page_id}/photos",
@@ -362,13 +369,13 @@ def facebook_publish_carousel(cfg: dict, text: str, image_urls: list[str]) -> st
            for u in image_urls]
     attached = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
     return _check(requests.post(f"{FB_BASE}/{page_id}/feed",
-                                params={"message": text, "access_token": token, **attached}, timeout=60))["id"]
+                                params={"message": text, "access_token": token, **attached, **_sched(at)}, timeout=60))["id"]
 
 
-def facebook_publish_video(cfg: dict, text: str, video_url: str) -> str:
+def facebook_publish_video(cfg: dict, text: str, video_url: str, at: int | None = None) -> str:
     page_id, token = _fb(cfg)
     return _check(requests.post(f"{FB_BASE}/{page_id}/videos",
-                                params={"file_url": video_url, "description": text, "access_token": token},
+                                params={"file_url": video_url, "description": text, "access_token": token, **_sched(at)},
                                 timeout=300))["id"]
 
 

@@ -1,12 +1,13 @@
-name: Hulk (Senang Homes) Instagram history to Facebook
+name: Hulk (Senang Homes) Facebook queue (Instagram history)
 
-# Reposts the Instagram history to the Facebook Page "Senang Homes Malaysia" (facebook_backfill.py),
-# one post a day, newest first, each re-captioned for search with a WhatsApp + website footer.
-# Delete this file once the log says nothing is left. Timing is not exact (GitHub cron can be late), which is fine here.
+# Keeps Facebook's own scheduled queue for "Senang Homes Malaysia" filled 70 days ahead (facebook_backfill.py
+# --schedule-days 70): one Instagram post a day at 12:00 MYT, newest first, each re-captioned for search with a
+# WhatsApp + website footer. Facebook allows scheduling at most 75 days ahead, so this tops the queue up weekly.
+# Edit or delete queued posts in Meta Business Suite > Planner. Delete this file once nothing is left.
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # 12:00 MYT, well away from the 19:30 main post
+    - cron: "0 4 * * 1"   # Mondays 12:00 MYT: top the queue up
   workflow_dispatch:
 
 concurrency: facebook-backfill   # two runs at once could post the same item twice
@@ -21,6 +22,7 @@ permissions:
 jobs:
   backfill:
     runs-on: ubuntu-latest
+    timeout-minutes: 300   # the first run uploads ~70 posts
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +30,7 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r agents/hulk/scripts/requirements.txt
-      - name: Post the next Instagram post to Facebook
+      - name: Schedule the next Instagram posts on Facebook
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
@@ -38,7 +40,7 @@ jobs:
           SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
         run: |
           cd agents/hulk/scripts
-          python facebook_backfill.py --profile senang-homes --limit 1
+          python facebook_backfill.py --profile senang-homes --schedule-days 70
       - name: Save which posts are done
         if: always()
         run: |
