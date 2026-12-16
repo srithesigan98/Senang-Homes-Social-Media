@@ -290,6 +290,15 @@ def whatsapp_link(cfg: dict, listing: dict) -> str:
     return f"https://api.whatsapp.com/send?phone={number}&text={urllib.parse.quote(prefill)}"
 
 
+def short_whatsapp_link(cfg: dict, hint: str = "") -> str:
+    """wa.me/<number>?text=Hi,+<hint>: about a third the length of whatsapp_link(), for Facebook posts
+    (Threads rejects wa.me links, so Threads keeps the long api.whatsapp.com form)."""
+    number = re.sub(r"\D", "", str(cfg["whatsapp"]["number"]))
+    if not number or set(number) == {"0"}:
+        raise SystemExit("Set a real whatsapp.number in profile.yaml.")
+    return f"https://wa.me/{number}" + (f"?text={urllib.parse.quote_plus('Hi, ' + hint, safe=',')}" if hint else "")
+
+
 def cta_line(cfg: dict, listing: dict) -> str:
     return cfg["whatsapp"]["cta_template"].format(link=whatsapp_link(cfg, listing))
 

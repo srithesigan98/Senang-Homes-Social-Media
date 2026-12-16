@@ -16,7 +16,6 @@ import argparse
 import json
 import re
 import sys
-import urllib.parse
 
 import requests
 from anthropic import Anthropic
@@ -82,12 +81,9 @@ def rewrite(original: str) -> dict:
 
 def footer(cfg: dict, project: str, kind: str) -> str:
     if kind == "property" and project:
-        wa, ask = common.whatsapp_link(cfg, {"title": project}), "Want prices, floor plans or a viewing? WhatsApp us now"
+        wa, ask = common.short_whatsapp_link(cfg, project), "Want prices, floor plans or a viewing? WhatsApp us now"
     else:   # guides and general posts: an advice prefill, not "interested to buy <topic>"
-        number = re.sub(r"\D", "", str(cfg["whatsapp"]["number"]))
-        wa = f"https://api.whatsapp.com/send?phone={number}&text=" + urllib.parse.quote(
-            "Hi Senang Homes, I saw your Facebook post and have a question about buying a condo.")
-        ask = "Buying a condo and need advice? WhatsApp us, it's free"
+        wa, ask = common.short_whatsapp_link(cfg, "I have a question about buying a condo"), "Buying a condo and need advice? WhatsApp us, it's free"
     return f"💬 {ask}: {wa}\n🌐 More new condos in Kuala Lumpur & Klang Valley: {cfg['website']}"
 
 

@@ -372,10 +372,23 @@ def facebook_publish_video(cfg: dict, text: str, video_url: str) -> str:
                                 timeout=300))["id"]
 
 
+_LONG_WA = re.compile(r"https://api\.whatsapp\.com/send\?phone=\d+&text=[^\s]+")
+_TITLE = re.compile(r"(?:buy|in|about)\s+(.+?)[.?]\s", re.I)
+
+
+def _short_wa(cfg: dict, m: re.Match) -> str:
+    """api.whatsapp.com/send?phone=..&text=<long prefill>  ->  wa.me/<number>?text=Hi,+<project>"""
+    import urllib.parse as up
+    prefill = up.unquote(m.group(0).split("&text=", 1)[1]) + " "
+    t = _TITLE.search(prefill)
+    return common.short_whatsapp_link(cfg, t.group(1).strip() if t else "")
+
+
 def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
     """Called after a Threads post goes out. Never raises: Facebook must not undo a live post."""
     if not _fb(cfg):
         return
+    text = _LONG_WA.sub(lambda m: _short_wa(cfg, m), text)   # Facebook has no wa.me restriction, so shorten
     site = cfg.get("website")
     if site and site not in text:   # every Facebook post sends people to the website as well as WhatsApp
         text = f"{text}\n\n🌐 More new condos in Kuala Lumpur & Klang Valley: {site}"
