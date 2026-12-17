@@ -73,7 +73,9 @@ def rewrite(original: str) -> dict:
             cap, project, kind = data["caption"].strip(), (data.get("project") or "").strip(), data.get("kind", "property")
         except (ValueError, KeyError):
             last = "not JSON"; continue
-        extra = numbers(re.sub(r"#\w+", "", cap)) - numbers(original) - {"2025", "2026", "2027", "2028", "2029"}
+        orig = numbers(original)
+        known = orig | {n[:-3] for n in orig if n.endswith("000")} | {n + "000" for n in orig}   # 644,000 <-> 644k
+        extra = numbers(re.sub(r"#\w+", "", cap)) - known - {"2025", "2026", "2027", "2028", "2029"}
         if extra:
             last = f"invented numbers {sorted(extra)}"; continue
         if len(cap) < 120 or "link in bio" in cap.lower():
@@ -137,7 +139,7 @@ def main() -> None:
     cfg = common.load_config(args.profile)
     state = common.read_state(cfg, "facebook_backfill")
     seen = {v.get("cap") for v in state.values() if v.get("cap")}
-    done, slots = 0, []
+    done, failures, slots = 0, 0, []
     if args.schedule_days:
         today = dt.datetime.now(dt.timezone.utc).date()
         taken = {v["sched"][:10] for v in state.values() if v.get("sched")}
@@ -151,7 +153,8 @@ def main() -> None:
     for m in ig_posts(cfg):
         if done >= args.limit:
             break
-        if m["id"] in state:
+        prev = state.get(m["id"])
+        if prev and not (prev.get("failed") and prev.get("tries", 1) < 3):
             continue
         cap = norm(m.get("caption") or "")
         if m["timestamp"] >= MIRROR_LIVE:
@@ -172,9 +175,11 @@ def main() -> None:
             slot = slots[done] if slots else None
             fb_id = publish(cfg, m, text, at=int(slot.timestamp()) if slot else None)
         except Exception as exc:
-            state[m["id"]] = {"failed": str(exc)[:300], "cap": cap}
+            state[m["id"]] = {"failed": str(exc)[:300], "cap": cap, "tries": (prev or {}).get("tries", 0) + 1}
             common.write_state(cfg, "facebook_backfill", state)
-            sys.exit(f"Facebook backfill failed for {m['id']}: {exc}")
+            failures += 1
+            print(f"! skipped {m['id']} ({state[m['id']]['tries']}/3): {exc}", file=sys.stderr)
+            continue
         state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap,
                           **({"sched": slot.isoformat()} if slot else {})}
         seen.add(cap)
@@ -183,7 +188,9 @@ def main() -> None:
         done += 1
     if not args.dry_run:
         common.write_state(cfg, "facebook_backfill", state)
-    print(f"done {done}; Instagram posts not yet on Facebook: "
+    if failures and not done:
+        sys.exit(f"nothing posted, {failures} failure(s)")
+    print(f"done {done}, skipped {failures}; Instagram posts not yet on Facebook: "
           f"{sum(1 for m in ig_posts(cfg) if m['id'] not in state) if not args.dry_run else '?'}")
 
 
