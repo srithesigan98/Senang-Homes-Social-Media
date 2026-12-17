@@ -7,39 +7,9 @@
     "cap": "from rm 690 000 tuju residence duta north cheapest luxury condo in kl it is one of the few residential condominiums still below market value in kl the price per square foot is 20 lower than the median",
     "skipped": "same caption as an earlier post"
   },
-  "17880324549318347": {
-    "cap": "rm995k for a freehold condo in klcc s backyard yup skyline embassy is the real deal room dimensions 809 sqft 2r 2b type c decor style luxury condo prime location sky high views here s the flex 950m to",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmCZ6e4hLRngJafFVu3mzc3\"}}",
-    "tries": 1
-  },
-  "17881055925565002": {
-    "cap": "unit c scandinavian zen done right this is one of the airbnb suited layouts in khaya residences type c and type d airbnb allowed near pantai hospital 90 of units have an unblocked view of kl city and ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0cHFOQetvoNfGmL6dE2-dc\"}}",
-    "tries": 1
-  },
-  "17891383506456221": {
-    "cap": "rm2 738 instalment rm3 800 estimated monthly rental that s a rm1 062 gap in your favour based on current listed rents in the area before factoring maintenance and quit rent khaya residences jalan bang",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"APzmt8H3k0NCShVLjbqUjel\"}}",
-    "tries": 1
-  },
-  "17903757201671762": {
-    "cap": "instalment rm2 618 market rent rm3 500 based on estimated rental in the area that s a rm882 gap before any other costs worth running your own numbers on khaya residences jalan bangsar kl type b 630 sq",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGfBJv4R2nvxrl6hRkQCKHi\"}}",
-    "tries": 1
-  },
   "17908248222606914": {
     "cap": "gen starz old klang road from rm 644 000 in kl cheap lrice per square foot low density residence with only 360 units 3 types of layout book an appointment right now to view the house property investme",
     "skipped": "same caption as an earlier post"
-  },
-  "17908348890584567": {
-    "cap": "rm3 587 a month rm4 200 the going rent in the area that s positive carry before you even factor the free spa loan legal fees the atas residences taman desa kl 1 321 sqft type c 4 1 bedrooms 3 baths le",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A52aXZgGjVUjyo_ZDoI6L_M\"}}",
-    "tries": 1
-  },
-  "17910269058669443": {
-    "cap": "instalment rm2 121 market rent rm2 300 in the area that s rm179 a month on the right side before accounting for occupancy and costs lunar residence jalan klang lama seputeh kl 683 sqft type a partly f",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ark2uKXFOYMeITZU1arXiky\"}}",
-    "tries": 1
   },
   "17911694589656343": {
     "at": "2026-12-17T06:38:57.626061+00:00",
@@ -57,11 +27,6 @@
     "cap": "gen starz old klang road from rm 644 000 in kl cheap lrice per square foot low density residence with only 360 units 3 types of layout book an appointment right now to view the house property investme",
     "skipped": "same caption as an earlier post"
   },
-  "17915395005467789": {
-    "cap": "meet the lantern bangsar could this be the place for your next chapter your home search starts with what matters to you the space the surroundings and the way you want to live dm lantern to senanghome",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
   "17916180447668492": {
     "at": "2026-12-16T15:41:59.484119+00:00",
     "cap": "too good to be true this luxury freehold unit in kl city centre is going from rm995k only type c 809 sqft 2r 2b tier 1 cbd address direct link to mrt lrt ampang park 8 units per floor 5 lifts rooftop ",
@@ -74,40 +39,15 @@
     "fb_id": "4608165389329349",
     "sched": "2027-01-11T04:00:00+00:00"
   },
-  "17925648225090456": {
-    "cap": "comment senang to set appointment now another compact luxury stay made for investment and expats wanna look into options in klcc fill out the form in bio let s book a tour in the showroom klproperty r",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "17927946201204771": {
-    "cap": "the price says rm500k here s what goes on top down payment banks usually lend 90 so you bring 10 rm50 000 legal fees sale agreement loan on a fixed scale rm6 250 rm5 625 stamp duty rm9 000 on the tran",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
   "17928904494262381": {
     "at": "2026-12-17T06:37:33.368687+00:00",
     "cap": "from rm 690 000 tuju residence duta north cheapest luxury condo in kl it is one of the few residential condominiums still below market value in kl the price per square foot is 20 lower than the median",
     "fb_id": "1142997571880864",
     "sched": "2027-01-01T04:00:00+00:00"
   },
-  "17931741225041208": {
-    "cap": "sfera residence wangsa maju modern 2 bedroom condos from rm550k near lrt wangsa walk low density partially furnished completion q1 2026 drop a sfera if you want more info klproperty condolaunch wangsa",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AgGxSdei1i8wUcbg0LF54cv\"}}",
-    "tries": 1
-  },
-  "17939154465123955": {
-    "cap": "instalment rm6 376 market rent rm7 200 for similar units in the area that s rental covering the instalment with room left before factoring maintenance and vacancy bangsar hill park tower c talisa ii l",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4JCmA4eySx62a8lyP-A1AJ\"}}",
-    "tries": 1
-  },
   "17942935487842860": {
     "cap": "from rm 690 000 tuju residence duta north cheapest luxury condo in kl it is one of the few residential condominiums still below market value in kl the price per square foot is 20 lower than the median",
     "skipped": "same caption as an earlier post"
-  },
-  "17954185293091265": {
-    "cap": "oriental inspired lifestyle facilities immersive resort style living with sky deck views paw haven pet park landmark garden serenity grove azure pool kid s wading pool co working lounge podcast studio",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMaU79moAbMkJtdSuTuaehx\"}}",
-    "tries": 1
   },
   "17954208887823343": {
     "cap": "newly launched sunway velocity next to trx award winning developer top city location from 721 1076 sqft 2 4 rooms free loan legal fees direct link to 3 mrt 2 lrt mall highways more free branded furnis",
@@ -117,21 +57,11 @@
     "cap": "exclusive luxury living in seputeh discover the epitome of luxury with low density residences in seputeh s most exclusive enclave starting from rm3 3m spacious layouts from 3 520 sqft premium finishes",
     "skipped": "same caption as an earlier post"
   },
-  "17967204890884686": {
-    "cap": "discover hana hills melawati low density living with only 297 units starting from rm550k for 3 4 bedroom partly furnished homes all units come with a balcony and enjoy either forest east or kl city we",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApogxjkuBW4KtmDVkGadcwf\"}}",
-    "tries": 1
-  },
   "17974498947243742": {
     "at": "2026-12-16T15:41:36.040703+00:00",
     "cap": "instalment rm2 508 market rent rm2 800 rm3 300 that gap is why dual key layouts get attention two tenants one title rent collected against a single loan one seputeh residence jalan syed putra 705 sqft",
     "fb_id": "1073154565800027",
     "sched": "2026-12-21T04:00:00+00:00"
-  },
-  "17977073130150478": {
-    "cap": "instalment rm13 465 market rent rm15 000 gap works in your favor based on current listed rents in the area setia sky seputeh seputeh kl freehold 2 379 sqft type b rm3 471 700 at 90 margin loan amount ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHb7eN0ZP7tfpEOg0QOFg2N\"}}",
-    "tries": 1
   },
   "17979782363975089": {
     "cap": "another mid lux condo in jalan pantai bangsar with all essential needs do check out the showroom now and book your home today propertyinvestment kualalumpur",
@@ -143,36 +73,11 @@
     "fb_id": "1203861582325581",
     "sched": "2027-01-03T04:00:00+00:00"
   },
-  "17991830838096039": {
-    "cap": "why consider khaya residences bangsar from nearby lrt access and shopping destinations to a 50 m lap pool sky gym and co working spaces khaya brings city convenience and lifestyle together looking for",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "17996568261111004": {
-    "cap": "this week at senang homes swipe through 1 khaya residences jalan bangsar 6 2 rental yield 2 38 bangsar residensi bangsar utama 5 5 rental yield 3 one seputeh residence seputeh 5 6 rental yield 4 the l",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AprkAoFIC9kv1W08ZmSQryF\"}}",
-    "tries": 1
-  },
   "17997566631070412": {
     "at": "2026-12-17T06:39:33.006170+00:00",
     "cap": "360 home tours are now live on senanghomes com walk through a condo from your sofa tap a room look all the way around then switch layouts first up khaya residences jalan bangsar all 12 layouts types a",
     "fb_id": "2397354101030912",
     "sched": "2027-01-13T04:00:00+00:00"
-  },
-  "18000607872029276": {
-    "cap": "705 sqft dual key ready inside type dkc at one seputeh residence jalan syed putra seputeh freehold thean hou temple 600m tun sambanthan monorail 850m bus stop right at the entrance 23 facilities acros",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "18019227092710154": {
-    "cap": "experience the height of luxury living welcome to skyline embassy kl where elegance meets urban convenience in the heart of kuala lumpur prime location steps from pavilion kl suria klcc bukit bintang ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1TaIElL24WnkWSuahoI0KW\"}}",
-    "tries": 1
-  },
-  "18021890138932044": {
-    "cap": "this week at senang homes swipe through 1 khaya residences jalan bangsar 6 3 rental yield 2 aosis mont kiara mont kiara 5 4 rental yield 3 sutera kl city gateway kampung baru 7 1 rental yield 4 quill ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2t_Tn0L4At7Ell-vnJNan1\"}}",
-    "tries": 1
   },
   "18023384795968763": {
     "at": "2026-12-17T06:38:15.185611+00:00",
@@ -192,49 +97,9 @@
     "cap": "another luxury high rise and one and only cascaded skyscraper in malaysia still in the early phase the rebates and discounts are very high book your appointment now link in bio khaya properties invest",
     "skipped": "Instagram withholds the media file"
   },
-  "18032670563418735": {
-    "cap": "here are 5 compelling reasons why owning a unit in sunway velocity 3 is a smart move whether you re buying for own stay or investment 1 strategic location in kl city located in cheras just minutes fro",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AsNsswQwnaFzOJTMQuTty9k\"}}",
-    "tries": 1
-  },
-  "18035420483665075": {
-    "cap": "instalment rm6 987 estimated market rent rm8 800 gap of rm1 813 month based on current listed rents in the area before factoring vacancy or maintenance one eleven menerung jalan menerung bangsar freeh",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AWoeKWIuf05o_Yh5LECTT2k\"}}",
-    "tries": 1
-  },
-  "18039590621849135": {
-    "cap": "gta v vs gta vi kl property edition gta v came out in 2013 here s what changed in kl while we waited for gta 6 klcc rm1 076 rm1 115 psf bangsar rm746 rm780 psf mont kiara rm635 rm718 psf tallest build",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7mI8dtLOACwaYwIS1J3KP1\"}}",
-    "tries": 1
-  },
-  "18044766437641296": {
-    "cap": "same street two condos one is freehold one is leasehold what changes for you freehold has no end date leasehold is a lease from the state often for 99 years when the lease runs out the land goes back ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQqWHsjlfDronf3bOmBQ56p\"}}",
-    "tries": 1
-  },
   "18050378651113197": {
     "cap": "newly launched sunway velocity next to trx award winning developer top city location from 721 1076 sqft 2 4 rooms free loan legal fees direct link to 3 mrt 2 lrt mall highways more free branded furnis",
     "skipped": "same caption as an earlier post"
-  },
-  "18051401918218234": {
-    "cap": "gen starz old klang road from rm 644 000 3 bedroom 2 bath in kl cheap lrice per square foot low density residence with only 360 units 3 types of layout book an appointment right now to view the house ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AI3zYMMi2hqz0Gpec_CB1Fz\"}}",
-    "tries": 1
-  },
-  "18054207266610382": {
-    "cap": "inside unit b at khaya residences commercial title hta airbnb allowed near pantai hospital type c and type d units are the airbnb suited layouts 90 of units have an unblocked view of kl city and the t",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "18056346935693756": {
-    "cap": "located in jalan pantai bangsar this condo could possibly be the most affordable option in bangsar right now per square foot if you re interested in learning more feel free to fill out the form in my ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AKO6ASrOuMqF7Bsj9oK9vYi\"}}",
-    "tries": 1
-  },
-  "18064380919760634": {
-    "cap": "tuju residence duta north own your dream home affordable stylish and rewarding begin a new chapter in a stunning 2 bedroom 2 bathroom home starting from just rm2 050 month plus enjoy cashbacks making ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANc3Fye6DxFQhQIjRK8aIDs\"}}",
-    "tries": 1
   },
   "18068203424077542": {
     "cap": "skyine embassy klcc this luxury condo sits right in the heart of klcc the most sought after location in kuala lumpur but here s the shocker it s going for less than rm800k this is not just a home it s",
@@ -284,46 +149,11 @@
     "cap": "the first cascading tupe building in malaysia with uninterrupted view khaya residence in jalan pantai bangsar only rm 1000 per sqft which is price from the past for a future completing project propert",
     "skipped": "same caption as an earlier post"
   },
-  "18089241149704351": {
-    "cap": "rm2 307 instalment rm2 600 3 000 estimated monthly rent in the area that gap is the entire pitch here covers the loan with room left over based on current listed rents nearby one seputeh residence jal",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABqKZ7o8Ly-qcJc2-j-10ML\"}}",
-    "tries": 1
-  },
-  "18090244111806846": {
-    "cap": "another luxury high rise and one and only cascaded skyscraper in malaysia still in the early phase the rebates and discounts are very high book your appointment now link in bio khaya properties invest",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJkrB4Ouuo_-As3HgyciuVF\"}}",
-    "tries": 1
-  },
   "18091285535686800": {
     "at": "2026-12-16T15:39:38.076511+00:00",
     "cap": "planning to buy a unit for airbnb check the building before you check the view not every building allows short stays and finding out after you ve furnished is an expensive lesson three checks before y",
     "fb_id": "1561768857010850_122104303473579365",
     "sched": "2026-12-17T04:00:00+00:00"
-  },
-  "18093252350228752": {
-    "cap": "instalment rm2 711 estimated rent rm3 300 that s a rm589 monthly gap in your favour based on current listed rents in the area the shang residence jalan kuchai lama 1 076 sqft type b freehold still und",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALrTLErU2cmMrQ88E0EWL0M\"}}",
-    "tries": 1
-  },
-  "18093308030667462": {
-    "cap": "instalment rm24 275 estimated market rent rm22 000 gap of rm2 275 a month based on current listed rents in the area not guaranteed but worth running your own numbers on aetas seputeh seputeh kl 4 004 ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXFiWa9ztzeYq_y0HxQOpDM\"}}",
-    "tries": 1
-  },
-  "18094903265229997": {
-    "cap": "inside aetas taman desa the 3 380 sq ft type b show unit room by room your own private lift lobby opens into the foyer with a powder room for guests living and dining run side by side about 28 ft out ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVUztO6ecyqeMWumUn0MSr8\"}}",
-    "tries": 1
-  },
-  "18095974748680370": {
-    "cap": "your salary looks fine so why did the bank say no usually it s one number your dsr debt service ratio your monthly debts your net income after epf and tax illustration rm5 000 net a month car loan rm8",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1tumKIuNqyZ8VtF4dmFa8_\"}}",
-    "tries": 1
-  },
-  "18103858184316216": {
-    "cap": "instalment rm3 761 market rent rm4 150 positive gap of rm389 month based on current listed rents in the area before maintenance cappella embassy jalan nipah off jalan ampang kl 1 108 sqft type d 2r2b ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
   },
   "18104054840426854": {
     "at": "2026-12-16T15:42:41.226641+00:00",
@@ -342,11 +172,6 @@
     "fb_id": "1688605322758204",
     "sched": "2027-01-05T04:00:00+00:00"
   },
-  "18107635628206835": {
-    "cap": "unit a tour khaya residences airbnb allowed here near pantai hospital commercial title hta 3 88 acres 61 floors levels 10 to 59 are residential 90 of units get an unblocked view of kl city and the tnb",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
   "18108349967531551": {
     "cap": "7 kl homes between 2 000 and 5 000 sqft and where each one starts cappella embassy rm1 800 000 2 238 sqft aosis mont kiara from rm1 836 300 2 037 3 856 sqft setia sky seputeh from rm3 439 650 2 357 2 ",
     "failed": "caption rejected: not JSON",
@@ -356,42 +181,17 @@
     "cap": "gen starz old klang road from rm 555 000 low density residence with only 360 units 3 types of layout book an appointment right now to view the house property investment residence genstarz",
     "skipped": "same caption as an earlier post"
   },
-  "18110212121611688": {
-    "cap": "why does kl property deserve a closer look business activity rail connections city living explore five reasons to consider kuala lumpur and the numbers to check before buying save this for your next v",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAY5RucLju1RntX54gBDvOb\"}}",
-    "tries": 1
-  },
   "18112944263257687": {
     "at": "2026-12-16T15:41:20.579273+00:00",
     "cap": "newly launched sunway velocity next to trx award winning developer top city location from 721 1076 sqft 2 4 rooms free loan legal fees direct link to 3 mrt 2 lrt mall highways more free branded furnis",
     "fb_id": "1167670482519767",
     "sched": "2026-12-19T04:00:00+00:00"
   },
-  "18113208170047723": {
-    "cap": "200m to lrt 1 stop to klcc sometimes it s not about the size of the property it s about where it puts you sutera kl city gateway near saloma link kampung baru lrt short stay potential a location worth",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
   "18113335969916188": {
     "at": "2026-12-17T06:39:40.977107+00:00",
     "cap": "condo bangsar yang boleh airbnb walked into khaya residences here s what matters if you re buying to rent out airbnb is allowed commercial title hta type c and type d are the layouts suited to short s",
     "fb_id": "1068002553005130",
     "sched": "2027-01-14T04:00:00+00:00"
-  },
-  "18118137205952946": {
-    "cap": "instalment rm3 899 market rent rm6 000 that s over rm2 100 a month before you ve touched the 10 early bird or the 7 bumi rebate if applicable the lantern bangsar jalan abdullah 852 sqft type c freehol",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AnlDFv8J56koUapCPMRXiUy\"}}",
-    "tries": 1
-  },
-  "18119740237733709": {
-    "cap": "instalment rm2 829 market rent rm4 300 in the same area that s a monthly gap of rm1 471 before any other costs worth running your own numbers on the lantern bangsar jalan abdullah 570 sqft type a1 a2 ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5148rnNj9PLw46MBKvkaar\"}}",
-    "tries": 1
-  },
-  "18121091204086501": {
-    "cap": "rm1 824 instalment rm1 900 estimated monthly rental in the area that s a positive gap before you even factor in the 9 7 std 2 special plus 3 5 early bird savings on entry price enlace suites psp panta",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZhdcfiY_3hOU3xX6CLTXlv\"}}",
-    "tries": 1
   },
   "18121356239039059": {
     "cap": "the first cascading tupe building in malaysia with uninterrupted view khaya residence in jalan pantai bangsar only rm 1000 per sqft which is price from the past for a future completing project propert",
@@ -409,51 +209,11 @@
     "fb_id": "1561768857010850_122104307529579365",
     "sched": "2026-12-26T04:00:00+00:00"
   },
-  "18122903950940980": {
-    "cap": "mrta or mlta your banker will ask here s what you re choosing between both settle your home loan if you pass away or become totally and permanently disabled so your family isn t left paying it mrta mo",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AEI0SVSIgXXtxeN9OW6v1oE\"}}",
-    "tries": 1
-  },
   "18123128864121694": {
     "at": "2026-12-16T15:41:43.635820+00:00",
     "cap": "my umbrella picked a kl downpour to hand me its resignation it even packed a tiny suitcase follow it through our animated bangsar to khaya residences the clue is in the project s planned covered walkw",
     "fb_id": "1190185663973430",
     "sched": "2026-12-22T04:00:00+00:00"
-  },
-  "18123269545910842": {
-    "cap": "airbnb allowed at khaya residences near pantai hospital swipe through type c d units built for airbnb commercial title hta near abdullah hukum kerinchi lrt kelana jaya line landscaping by land art sam",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApkEhH3xC59UiOVOqcewPMN\"}}",
-    "tries": 1
-  },
-  "18124861724514346": {
-    "cap": "your next home starts with the right guidance at senang homes we specialise in kuala lumpur real estate helping you discover quality properties that suit your lifestyle and goals message us to find yo",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "18125974642977432": {
-    "cap": "instalment rm25 825 market rent rm28 000 based on current listed rents in the area that s a gap in favor of the landlord before accounting for maintenance and upkeep on a 3 700 sqft freehold bungalow ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6bDJ3DDPtPSH0DQDIipjPQ\"}}",
-    "tries": 1
-  },
-  "18128712020494505": {
-    "cap": "freehold right on jalan syed putra seputeh thean hou temple 600m tun sambanthan monorail 850m 383 units single tower 10 units per floor 6 lifts dkc 705 sqft and dkf 928 sqft are dual key ready 5 penth",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aq5fDsRYBF0a2VczexMHebk\"}}",
-    "tries": 1
-  },
-  "18132972530282913": {
-    "cap": "instalment rm2 856 market rent rm3 400 that s rm544 of monthly buffer based on current listed rents in the area 38 bangsar residensi bangsar utama 720 sqft studio fully furnished kitchen cabinets frid",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AC4uc-qxsl5_SdWUDCHtvVd\"}}",
-    "tries": 1
-  },
-  "18133417678749601": {
-    "cap": "instalment rm4 110 estimated monthly rental rm4 800 that s a rm690 gap on paper based on current listed rents in the area not a guaranteed return parkside residences jalan bangsar setia federal hill t",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6QqybBYA_CyLbafCU9kfOQ\"}}",
-    "tries": 1
-  },
-  "18133601164829187": {
-    "cap": "4 mrta myths most home buyers believe myth mrta pays cash to your family fact mrta mainly pays the bank to reduce or clear your loan with mlta money left after the loan usually goes to you or your nom",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
   },
   "18134295682402585": {
     "cap": "from rm 360 000 tuju residence duta north it is one of the few residential condominiums still below market value in kl the price per square foot is 20 lower than the median price in kl buyers can buy ",
@@ -469,11 +229,6 @@
     "fb_id": "1100116333070221",
     "sched": "2027-01-12T04:00:00+00:00"
   },
-  "18140151073640198": {
-    "cap": "instalment rm2 947 market rent rm4 200 in the area that s rm1 253 a month of headroom before you even count the 14 rebate 5 bumi if applicable khaya residences jalan bangsar 772 sqft type a fully furn",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6WPKGUu1NCMQ_ve5nybCXk\"}}",
-    "tries": 1
-  },
   "18140246905633422": {
     "at": "2026-12-17T06:40:07.842775+00:00",
     "cap": "rest in peace warren buffett 1930 2026 the oracle of omaha died on 1 december aged 96 he s famous for stocks but his few property deals left some of his clearest lessons 1958 his omaha home for 31 500",
@@ -486,47 +241,17 @@
     "fb_id": "1633006038128613",
     "sched": "2026-12-20T04:00:00+00:00"
   },
-  "18145111171733661": {
-    "cap": "type tria 804 sqft 3 bedrooms walking it live one seputeh residence freehold on jalan syed putra seputeh kl single tower 383 units typical floors 10 units served by 6 lifts 3 bedroom tria comes with 2",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AiyKKcy-CMKgjWBZbDb34Ih\"}}",
-    "tries": 1
-  },
-  "18148640866579335": {
-    "cap": "rm2 000 rent on a rm500k condo good deal you divide the rent by the price and stop there you forget maintenance sinking fund and quit rent you count 12 months of rent every year here s what most buyer",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9piax72HbLTMN_3419LWz_\"}}",
-    "tries": 1
-  },
   "18148675156593089": {
     "at": "2026-12-17T06:39:07.476058+00:00",
     "cap": "same rm5 000 salary one approved one rejected you think your monthly salary decides your home loan you upgrade your car first before applying you keep unused credit cards open just in case here s what",
     "fb_id": "2300645753852665",
     "sched": "2027-01-10T04:00:00+00:00"
   },
-  "18151707277519781": {
-    "cap": "instalment rm2 106 market rent rm2 800 in the area gap of rm694 a month before you even count the 5 bumi discount or the rm500 booking entry m aspira taman desa kl type b 3 bedroom 855 sqft fully furn",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ASYugNDEMnae1egljcUxuRv\"}}",
-    "tries": 1
-  },
   "18157627435530952": {
     "at": "2026-12-16T15:41:50.931539+00:00",
     "cap": "skyine embassy klcc this luxury condo sits right in the heart of klcc the most sought after location in kuala lumpur but here s the shocker it s going for less than rm800k this is not just a home it s",
     "fb_id": "1865160794824243",
     "sched": "2026-12-23T04:00:00+00:00"
-  },
-  "18175368808472313": {
-    "cap": "khaya residences in bangsar by the numbers 61 floors on 3 88 acres homes run from level 10 to level 59 10 lifts in total 90 of units have an unblocked view of kl city and the tnb tower ground level 9 ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXrXfI-tevuu3U21K5wZpve\"}}",
-    "tries": 1
-  },
-  "18187248229423965": {
-    "cap": "this week at senang homes swipe through 1 m aspira taman desa 6 2 rental yield 2 the shang residence jalan kuchai lama 5 7 rental yield 3 6 kapas bukit bandaraya 5 0 rental yield 4 khaya residences ja",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6PxZJSqEeTjHs4hEk6J7PC\"}}",
-    "tries": 1
-  },
-  "18221972215341278": {
-    "cap": "beautiful condo bad investment before you fall for the view check the tenant price rent commute upkeep vacancy budget save this before you book klproperty propertyinvestment",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ap537V4TraL3QGowavk0wMN\"}}",
-    "tries": 1
   },
   "18260409304308551": {
     "at": "2026-12-17T06:38:30.624628+00:00",
@@ -538,36 +263,11 @@
     "cap": "too good to be true this luxury freehold unit in kl city centre is going from rm995k only type c 809 sqft 2r 2b tier 1 cbd address direct link to mrt lrt ampang park 8 units per floor 5 lifts rooftop ",
     "skipped": "same caption as an earlier post"
   },
-  "18319286038252570": {
-    "cap": "another dual key unit one house 2 tenants and 2 incomes made for investment located in the heart of kl jalan ampang make appointment right now to view the house property investment residence klpropert",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "18339885736257616": {
-    "cap": "this week at senang homes swipe through 1 bangsar hill park tower c talisa ii bangsar 5 2 rental yield 2 khaya residences jalan bangsar 6 2 rental yield 3 parkside residences jalan bangsar setia feder",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4A3OLR76Zgfrhr4wWu99yI\"}}",
-    "tries": 1
-  },
   "18340728214274796": {
     "at": "2026-12-16T15:42:09.714513+00:00",
     "cap": "sfera residence wangsa maju where city living meets serene comfort 50m to wangsa walk mall 200m to lrt 3 bedrooms 997 sqft from rm700k low density 4 lifts partially furnished ready q1 2026 leasehold 9",
     "fb_id": "4676735069310289",
     "sched": "2026-12-25T04:00:00+00:00"
-  },
-  "18349118545235029": {
-    "cap": "own a dual key unit in heart if the klcc this can be your own stay unit and investment unit as well both at the same time be the proud owner of one of the luxury property in kl condominium malaysia pr",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
-  },
-  "18356761867255376": {
-    "cap": "buying off plan check these four before you sign anything 1 developer s track record how did their past projects actually get delivered on time as promised 2 completion date know the expected vacant p",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVpZOsKauE72mQCCsJVgn0p\"}}",
-    "tries": 1
-  },
-  "18361386037216819": {
-    "cap": "this week at senang homes swipe through 1 setia sky seputeh seputeh 5 2 rental yield 2 one seputeh residence seputeh 5 6 rental yield 3 aetas seputeh seputeh 4 2 rental yield 4 the atas residences tam",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJlng__miOebesnXRO1W51T\"}}",
-    "tries": 1
   },
   "18362703742170998": {
     "cap": "newly launched sunway velocity next to trx award winning developer top city location from 721 1076 sqft 2 4 rooms free loan legal fees direct link to 3 mrt 2 lrt mall highways more free branded furnis",
@@ -578,11 +278,6 @@
     "cap": "three freehold homes in kl freehold means there s no lease counting down on the land the shang residence jalan kuchai lama homes from about 900 to 1 100 sqft keys expected early 2030 one seputeh resid",
     "fb_id": "1035111298983301",
     "sched": "2027-01-04T04:00:00+00:00"
-  },
-  "18415051594088398": {
-    "cap": "instalment rm7 096 estimated monthly rental rm7 500 positive gap on paper based on current listed rents in the area before factoring maintenance and furnishing costs pavilion square jalan raja chulan ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/feed -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Adc1QHwBmS00sUfHU08wJek\"}}",
-    "tries": 1
   },
   "18487968712119152": {
     "cap": "another mid lux condo in jalan pantai bangsar with all essential needs do check out the showroom now and book your home today propertyinvestment kualalumpur",
@@ -597,15 +292,5 @@
   "18547623466056664": {
     "cap": "senang homes back with some luxury condos again wanna feel kaya get a khaya more updates on this residence will be updated soon drop a comment or fill up the form in bio for more information realestat",
     "skipped": "same caption as an earlier post"
-  },
-  "18605952952071889": {
-    "cap": "the pricier home might be the better deal here s the one number that shows it price per square foot price built up size in sqft home a rm600 000 for 800 sqft rm750 psf home b rm720 000 for 1 200 sqft ",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"(#100) The specified scheduled publish time is invalid.\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUbjIhp9_IqhLACV_Yjohgk\"}}",
-    "tries": 1
-  },
-  "18643062109046063": {
-    "cap": "a prime bangsar address never goes out of style strategically positioned in the high demand golden triangle between bangsar mid valley kl eco city kl sentral khaya residences captures the ultimate cor",
-    "failed": "POST https://graph.facebook.com/v23.0/1561768857010850/videos -> 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"",
-    "tries": 1
   }
 }

@@ -132,6 +132,7 @@ def main() -> None:
     ap.add_argument("--profile", default="senang-homes")
     ap.add_argument("--limit", type=int, default=1)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-per-run", type=int, default=0, help="Stop after this many posts (Facebook throttles a new Page that uploads in bulk)")
     ap.add_argument("--schedule-days", type=int, default=0,
                     help="Instead of posting now, schedule one post a day at 12:00 MYT on Facebook up to this many days ahead (max 75)")
     args = ap.parse_args()
@@ -148,7 +149,7 @@ def main() -> None:
             if d.isoformat() not in taken:
                 slots.append(dt.datetime(d.year, d.month, d.day, 4, 0, tzinfo=dt.timezone.utc))   # 04:00 UTC = 12:00 MYT
             d += dt.timedelta(days=1)
-        args.limit = len(slots)
+        args.limit = min(len(slots), args.max_per_run or len(slots))
         print(f"{len(slots)} free day(s) to fill up to {args.schedule_days} days ahead")
     for m in ig_posts(cfg):
         if done >= args.limit:
@@ -168,18 +169,22 @@ def main() -> None:
             continue
         try:
             text = build_text(cfg, m.get("caption") or "")
-            print(f"--- {m['timestamp'][:10]} {m['media_type']} {m['id']} ---\n{text}\n")
-            if args.dry_run:
-                done += 1
-                continue
-            slot = slots[done] if slots else None
-            fb_id = publish(cfg, m, text, at=int(slot.timestamp()) if slot else None)
-        except Exception as exc:
+        except ValueError as exc:   # caption rejected by the guard: skip this post, retry on later runs (3 tries)
             state[m["id"]] = {"failed": str(exc)[:300], "cap": cap, "tries": (prev or {}).get("tries", 0) + 1}
             common.write_state(cfg, "facebook_backfill", state)
             failures += 1
             print(f"! skipped {m['id']} ({state[m['id']]['tries']}/3): {exc}", file=sys.stderr)
             continue
+        print(f"--- {m['timestamp'][:10]} {m['media_type']} {m['id']} ---\n{text}\n")
+        if args.dry_run:
+            done += 1
+            continue
+        slot = slots[done] if slots else None
+        try:
+            fb_id = publish(cfg, m, text, at=int(slot.timestamp()) if slot else None)
+        except Exception as exc:   # Facebook refused (rate limit, outage): not the post's fault; stop and resume next run
+            print(f"! Facebook refused, stopping this run and keeping the post for next time: {str(exc)[:200]}", file=sys.stderr)
+            break
         state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap,
                           **({"sched": slot.isoformat()} if slot else {})}
         seen.add(cap)
