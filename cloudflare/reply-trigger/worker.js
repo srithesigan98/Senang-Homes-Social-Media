@@ -13,7 +13,7 @@ const POSTING = {
     "hulk-senang-homes-videos.yml", // 20:30 MYT, posts only when video_plan has a ready video due
     ...([0, 1, 3, 4, 6].includes(new Date().getUTCDay()) ? ["hulk-senang-homes-tiktok.yml"] : []),
   ],
-  "30 4 * * 4": () => ["hulk-senang-homes-carousel.yml"], // Thu 12:30 MYT tip carousel
+  "30 4 * * 4,5": () => ["hulk-senang-homes-carousel.yml"], // Thu 12:30 MYT tip carousel, Fri 12:30 MYT deal promo
 };
 
 async function dispatch(env, workflow) {

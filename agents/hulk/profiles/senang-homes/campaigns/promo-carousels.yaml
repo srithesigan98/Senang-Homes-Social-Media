@@ -1,0 +1,6 @@
+# Friday 12:30 MYT deal promos, posted in this order by .github/workflows/hulk-senang-homes-carousel.yml
+# (the next name not yet in the posting history whose slides exist). Each name is campaigns/<name>.yaml,
+# rendered by scripts/deal_carousel.py. Add one a week at the Sunday intake; never a project whose
+# video posts the same day or the day before. Deals change: build each one fresh from the sheet.
+queue:
+  - deal-the-lantern-bangsar

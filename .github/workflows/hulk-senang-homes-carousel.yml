@@ -15,7 +15,7 @@ on:
     inputs:
       name:
         description: "Carousel slug, e.g. kl-gta-2013-vs-2026"
-        required: false   # empty on the Thursday schedule
+        required: false   # empty on the Thursday (tip) and Friday (deal promo) schedule
         type: string
 
 env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
@@ -57,10 +57,20 @@ jobs:
           import common, make_poster, platforms, tiktok_guard
 
           name = os.environ.get("NAME", "")
-          if not name:   # Thursday schedule
+          if not name:   # Thursday tip / Friday deal-promo schedule
               import subprocess, yaml
+              from datetime import datetime, timedelta, timezone
               cfg = common.load_config("senang-homes")
               posted = common.read_state(cfg, "posted").get("listings", {})
+              if datetime.now(timezone(timedelta(hours=8))).weekday() == 4:   # Friday MYT
+                  promos = yaml.safe_load((common.AGENT_DIR / "profiles/senang-homes/campaigns/promo-carousels.yaml")
+                                          .read_text(encoding="utf-8"))["queue"]
+                  name = next((n for n in promos if f"carousel-{n}" not in posted
+                               and (common.POSTERS_DIR / f"senang-homes-{n}-1.png").exists()), "")
+                  print(f"Friday deal promo: {name}" if name else "No deal promo ready this Friday; nothing posted.")
+                  if not name:
+                      sys.exit(0)
+          if not name:
               tips = yaml.safe_load((common.AGENT_DIR / "profiles/senang-homes/campaigns/tip-carousels.yaml")
                                     .read_text(encoding="utf-8"))["topics"]
               name = next((f"tip-{k}" for k in tips if f"carousel-tip-{k}" not in posted), "")

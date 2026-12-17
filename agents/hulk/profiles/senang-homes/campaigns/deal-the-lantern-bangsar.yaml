@@ -1,0 +1,78 @@
+# Friday deal promo (spec: docs/superpowers/specs/2026-12-17-daily-content-rotation-design.md).
+# Facts, as of 2026-12-17: senanghomes.com / listings sheet (prices after rebate, included items, VP, units, LRT)
+# + the developer's "Provisional items in actual unit" cards (Foreward Projects/KL (Bangsar)/Lantern Bangsar),
+# which say the SPA has the final specifications. Prices change: re-check the sheet before re-posting.
+# No TikTok copy: deals show prices.
+project: The Lantern Bangsar
+as_of: 2026-12-17
+series: Deal of the week
+location: Bangsar
+
+slides:
+  - layout: cover
+    photo: tower.jpg
+    label: Deal of the week · Bangsar
+    headline: Freehold in Bangsar,
+    italic: legal fees covered
+    subtitle: "The Lantern Bangsar: 180 units, keys due Q4 2026."
+    sticker: Free SPA + loan legal fees
+  - layout: statement
+    label: The price · after rebate
+    headline: From RM704,520
+    italic: for 570 sq ft
+    body: Type A1/A2 after the developer's rebate. About RM2,732 a month on a 90% loan at 3.8% over 35 years.
+    number: RM704K
+    takeaway: SPA and loan legal fees are included in the package.
+  - layout: list
+    label: Three layouts
+    headline: Pick your
+    italic: size
+    items:
+      - {title: "Type A1/A2 · 570 sq ft", line: "RM704,520 after rebate"}
+      - {title: "Type B · 765 sq ft", line: "RM936,000 after rebate"}
+      - {title: "Type C · 852 sq ft", line: "RM1,008,000 after rebate"}
+    takeaway: Prices as of 17 Dec 2026. Availability changes.
+  - layout: list
+    label: What's in the unit
+    headline: Fitted,
+    italic: not bare
+    items:
+      - {title: "Bofi kitchen cabinets", line: "Top and bottom, with a quartz counter top"}
+      - {title: "Häfele hood, hob and sink", line: "Plus the kitchen tap"}
+      - {title: "Villeroy & Boch bathrooms", line: "Basin, WC, with Häfele shower fittings"}
+    takeaway: From the developer's actual-unit list. The SPA has the final specs.
+  - layout: checklist
+    label: Why Bangsar buyers look here
+    headline: Book a viewing
+    italic: this weekend
+    items:
+      - Freehold, only 180 units
+      - LRT Bangsar about 350 m away
+      - Sky lounge and aeroyoga room
+    cta: Viewing this weekend? Comment LANTERN
+    takeaway: Prices after rebate, as of 17 Dec 2026. Confirm availability on WhatsApp.
+
+captions:
+  instagram: |-
+    🏮 FREEHOLD IN BANGSAR, LEGAL FEES COVERED
+
+    The Lantern Bangsar, Jalan Abdullah:
+    💰 From RM704,520 after rebate (Type A1/A2, 570 sq ft)
+    📐 Type B 765 sq ft: RM936,000 · Type C 852 sq ft: RM1,008,000
+    ⚖️ Free SPA and loan legal fees
+    🍳 Bofi kitchen with Häfele hood, hob and sink
+    🛁 Villeroy & Boch bathroom fittings
+    🚆 LRT Bangsar about 350 m away
+    🔑 Freehold, only 180 units, keys due Q4 2026
+
+    About RM2,732 a month for the 570 sq ft layout (90% loan, 3.8%, 35 years).
+
+    Prices after rebate as of 17 Dec 2026; availability changes. Fittings from the developer's actual-unit list, final specs per the SPA.
+
+    Want to see it this weekend? Comment LANTERN 👇
+
+    #TheLanternBangsar #Bangsar #KLProperty #SenangHomes
+  threads: |-
+    Freehold in Bangsar from RM704,520 after rebate, with SPA and loan legal fees covered 👇
+    The Lantern Bangsar: 180 units, keys due Q4 2026, LRT Bangsar about 350 m, Bofi kitchen with Häfele appliances.
+    Prices as of 17 Dec 2026. Want to view it this weekend?
