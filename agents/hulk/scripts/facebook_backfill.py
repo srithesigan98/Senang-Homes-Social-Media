@@ -215,6 +215,19 @@ def main() -> None:
             fb_id = publish(cfg, m, text, at=int(slot.timestamp()) if slot else None)
         except Exception as exc:   # Facebook refused (rate limit, outage): not the post's fault; stop and resume next run
             print(f"! Facebook refused, stopping this run and keeping the post for next time: {str(exc)[:200]}", file=sys.stderr)
+            # Safety net: if Facebook keeps refusing scheduled uploads and the queue is about to run dry,
+            # still get one old post out today, live, so the history keeps moving one a day.
+            last = max((v["sched"][:10] for v in state.values() if v.get("sched")), default="")
+            runway = (dt.date.fromisoformat(last) - dt.datetime.now(dt.timezone.utc).date()).days if last else 0
+            if slot and runway < 7:
+                try:
+                    fb_id = publish(cfg, m, text)
+                    state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap, "live": True}
+                    common.write_state(cfg, "facebook_backfill", state)
+                    print(f"queue has {runway} day(s) left: posted live instead: {fb_id}")
+                    done += 1
+                except Exception as exc2:
+                    print(f"! live post refused too: {str(exc2)[:200]}", file=sys.stderr)
             break
         state[m["id"]] = {"fb_id": fb_id, "at": common.now_utc().isoformat(), "cap": cap,
                           **({"sched": slot.isoformat()} if slot else {})}
