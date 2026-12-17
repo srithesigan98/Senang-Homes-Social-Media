@@ -1,13 +1,14 @@
-# Weekly animated video plan — Senang Homes (format: formats/animated-explainer.yaml)
-# Cadence: 2 videos a week (Tue + Fri, 20:30 MYT) = 8–9 a month, leaving 1–2 of the monthly
-# 10 agent runs as spares for a redo or a timely topic. One agent run = one finished, posted video.
-# Mix per month: ~60% buyer education (drawn diagrams), ~40% property videos built only from the
-# listings sheet (+ the project's own campaign photos where they exist).
-# Every education topic goes through the adversarial fact-check before its script is written.
-# status: planned -> scripted -> approved -> posted
+# Daily video plan — Senang Homes (formats: formats/animated-explainer.yaml, town stories: .claude/skills/senang-town-story)
+# From 2026-12-18 one video a day at 20:30 MYT, rotating by date: education -> property -> town story -> repeat
+# (day index = days since rotation.start, mod 3). Spec: docs/superpowers/specs/2026-12-17-daily-content-rotation-design.md
+# Supply: Codex makes education + property clips into Desktop/SENANG HOMES/Daily Social Content; we make the town
+# stories (Blender, local). A Sunday intake checks facts, adds the Senang cover, rewrites captions and dates only
+# READY videos into the next free slot of their type, keeping >= 7 days queued. A slot with nothing ready posts nothing.
+# Property videos only for projects listed on senanghomes.com; no prices on screen (TikTok). Education facts are checked.
+# status: planned -> scripted -> approved -> ready -> posted
 
-monthly_budget: 10
-cadence: {days: [Tue, Fri], time: "20:30", per_week: 2}   # posted by .github/workflows/hulk-senang-homes-videos.yml
+rotation: {start: 2026-12-18, order: [education, property, town-story]}
+cadence: {daily: true, time: "20:30"}   # posted by .github/workflows/hulk-senang-homes-videos.yml (Worker-triggered daily)
 
 calendar:
   2026-11:
@@ -66,38 +67,62 @@ calendar:
     - {date: 2026-12-18, slug: nett-vs-spa-price, type: education, angle: how-to-steps,
        title: "Nett price vs SPA price: how rebates work", project: videos/nett-vs-spa-price,
        note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + reused bank clip + HyperFrames", status: ready}
+    - {date: 2026-12-19, slug: parkside-amenity-levels, type: property, angle: spotlight,
+       title: "Parkside Residences: three amenity floors", project: videos/parkside-amenity-levels, sheet_projects: [Parkside Residences],
+       note: "Codex clip (Daily Social Content/2026-12-11), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
     - {date: 2026-12-20, slug: aetas-empty-lift, type: property, angle: town-story,
        title: "Aetas Taman Desa: Mum's Empty Lift", sheet_projects: [Aetas Taman Desa],
        project: videos/aetas-empty-lift,
        note: "In this town story, private lift lobby reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3.5 s, 0.3-second cover", status: ready}
-    - {date: 2026-12-22, slug: vp-and-dlp, type: education, angle: town-story,
-       title: "Getting your keys: VP and the defect liability period", project: videos/vp-and-dlp,
-       note: "first town-story test (Town Story Engine, painted Senang cast, local render); compare views with how-to-steps", status: ready}
+    - {date: 2026-12-21, slug: viewing-checklist, type: education, angle: checklist,
+       title: "A condo viewing checklist", project: videos/viewing-checklist,
+       note: "Codex clip (Daily Social Content/2026-12-10), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-22, slug: khaya-investor-checklist, type: property, angle: checklist,
+       title: "Khaya Residences: the investor checklist", project: videos/khaya-investor-checklist, sheet_projects: [Khaya Residences], campaign: campaigns/khaya.yaml,
+       note: "Codex clip (Daily Social Content/2026-12-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-23, slug: one-seputeh-spare-key, type: property, angle: town-story,
+       title: "One Seputeh Residence: The Spare Key That Moved Out", sheet_projects: [One Seputeh Residence],
+       project: videos/one-seputeh-spare-key, campaign: campaigns/oneseputeh.yaml,
+       note: "In this town story, dual-key reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3 s, 0.3-second cover; 12 days before the Jan 4 dual-key story", status: ready}
+    - {date: 2026-12-24, slug: rail-last-mile, type: education, angle: checklist,
+       title: "Near the LRT on the map? Walk the last mile", project: videos/rail-last-mile,
+       note: "Codex clip (Daily Social Content/2026-12-02), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
     - {date: 2026-12-25, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
-    - {date: 2026-12-27, slug: one-seputeh-spare-key, type: property, angle: town-story,
-       title: "One Seputeh Residence: The Spare Key That Moved Out", sheet_projects: [One Seputeh Residence],
-       project: videos/one-seputeh-spare-key, campaign: campaigns/oneseputeh.yaml,
-       note: "In this town story, dual-key reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3 s, 0.3-second cover; 12 days before the Jan 8 dual-key story", status: ready}
-    - {date: 2026-12-29, slug: flexi-vs-term-loan, type: education, angle: before-after,
-       title: "Flexi vs term loan", status: planned}
+    - {date: 2026-12-26, slug: khaya-rain-button, type: property, angle: town-story,
+       title: "Khaya Residences: The Rain Button", sheet_projects: [Khaya Residences],
+       project: videos/khaya-rain-button, campaign: campaigns/khaya.yaml,
+       note: "Planned covered walks to Abdullah Hukum and Kerinchi, price-free cut with a half-second cover", status: ready}
+    - {date: 2026-12-27, slug: daily-routine, type: education, angle: how-to-steps,
+       title: "Choose a home by your week", project: videos/daily-routine,
+       note: "Codex clip (Daily Social Content/2026-12-14), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-28, slug: armani-hallson-soho-sovo, type: property, angle: by-the-numbers,
+       title: "Armani Hallson KLCC: SOHO or SOVO?", project: videos/armani-hallson-soho-sovo, sheet_projects: [Armani Hallson KLCC],
+       note: "Codex clip (Daily Social Content/2026-12-15), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-29, slug: vp-and-dlp, type: education, angle: town-story,
+       title: "Getting your keys: VP and the defect liability period", project: videos/vp-and-dlp,
+       note: "first town-story test (Town Story Engine, painted Senang cast, local render); compare views with how-to-steps", status: ready}
+    - {date: 2026-12-30, slug: condo-layout-fit, type: education, angle: checklist,
+       title: "Will your sofa fit?", project: videos/condo-layout-fit,
+       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    # 2026-12-31 property: filled at the 2026-12-20 Sunday intake
   2027-01:
     - {date: 2027-01-01, slug: khaya-bedroom-test, type: property, angle: town-story,
        title: "Khaya Residences: The Bedroom Test", sheet_projects: [Khaya Residences],
        project: videos/khaya-bedroom-test, campaign: campaigns/khaya.yaml,
        note: "Type C vs Type A study layout, price-free cut with a half-second cover", status: ready}
-    - {date: 2027-01-05, slug: khaya-rain-button, type: property, angle: town-story,
-       title: "Khaya Residences: The Rain Button", sheet_projects: [Khaya Residences],
-       project: videos/khaya-rain-button, campaign: campaigns/khaya.yaml,
-       note: "Planned covered walks to Abdullah Hukum and Kerinchi, price-free cut with a half-second cover", status: ready}
-    - {date: 2027-01-08, slug: one-seputeh-two-front-doors, type: property, angle: town-story,
+    - {date: 2027-01-02, slug: bangsar-south-routine, type: education, angle: neighbourhood,
+       title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
+       note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    # 2027-01-03 property: filled at the 2026-12-20 Sunday intake
+    - {date: 2027-01-04, slug: one-seputeh-two-front-doors, type: property, angle: town-story,
        title: "One Seputeh Residence: One Address, Two Front Doors", sheet_projects: [One Seputeh Residence],
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", status: ready}
-
 backlog:   # pull from here when a slot frees up or for January
   education:
+    - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: lock-in-refinance, title: "Lock-in period and refinancing"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}
