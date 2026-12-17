@@ -408,6 +408,60 @@ def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
         print(f"  ! facebook {kind} failed (Threads post is live): {str(exc)[:300]}", file=sys.stderr)
 
 
+# --------------------------------------------------------------------------- YouTube (Data API v3)
+# Direct upload with the channel owner's OAuth refresh token (credentials youtube_client_id /
+# youtube_client_secret / youtube_refresh_token). Until the Google Cloud project passes YouTube's API
+# audit, Google forces every uploaded video to private regardless of `privacy`.
+
+YT_TOKEN_URL = "https://oauth2.googleapis.com/token"
+YT_UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+
+
+def youtube_configured(cfg: dict) -> bool:
+    try:
+        return all(common.credential(cfg, k) for k in ("youtube_client_id", "youtube_client_secret", "youtube_refresh_token"))
+    except SystemExit:
+        return False
+
+
+def _youtube_access_token(cfg: dict) -> str:
+    resp = requests.post(YT_TOKEN_URL, data={
+        "client_id": common.credential(cfg, "youtube_client_id"),
+        "client_secret": common.credential(cfg, "youtube_client_secret"),
+        "refresh_token": common.credential(cfg, "youtube_refresh_token"),
+        "grant_type": "refresh_token"}, timeout=30)
+    return _check(resp)["access_token"]
+
+
+def youtube_publish_short(cfg: dict, title: str, description: str, video_url: str,
+                          tags: list[str] | None = None, privacy: str = "public") -> str:
+    """Upload a vertical video as a YouTube Short (≤3 min, 9:16, #Shorts in the description). Returns the video id."""
+    import os
+    import tempfile
+    token = _youtube_access_token(cfg)
+    title = re.sub(r"[<>]", "", title).strip()[:100]
+    meta = {"snippet": {"title": title, "description": description[:4900], "tags": (tags or [])[:15], "categoryId": "22"},
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "short.mp4")
+        with requests.get(video_url, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(path, "wb") as f:
+                for chunk in r.iter_content(1 << 20):
+                    f.write(chunk)
+        size = os.path.getsize(path)
+        init = requests.post(YT_UPLOAD_URL, params={"uploadType": "resumable", "part": "snippet,status"}, json=meta,
+                             headers={"Authorization": f"Bearer {token}", "X-Upload-Content-Type": "video/mp4",
+                                      "X-Upload-Content-Length": str(size)}, timeout=60)
+        if not init.ok:
+            raise RuntimeError(f"YouTube upload init -> {init.status_code}: {init.text[:300]}")
+        with open(path, "rb") as f:
+            up = requests.put(init.headers["Location"], data=f, headers={"Content-Type": "video/mp4", "Content-Length": str(size)}, timeout=900)
+        if not up.ok:
+            raise RuntimeError(f"YouTube upload -> {up.status_code}: {up.text[:300]}")
+        return up.json()["id"]
+
+
 # --------------------------------------------------------------------------- TikTok (via Buffer)
 # TikTok's own Content Posting API forces every post from an unaudited app to private (SELF_ONLY)
 # until a multi-week audit passes; Buffer's TikTok integration is already audited, so posts go

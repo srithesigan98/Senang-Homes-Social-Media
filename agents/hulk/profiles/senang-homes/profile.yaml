@@ -18,6 +18,10 @@ credentials:
   # Facebook Page "Senang Homes Malaysia": every Threads post is mirrored there (platforms._mirror_to_facebook)
   facebook_page_id: SENANG_FB_PAGE_ID
   facebook_access_token: SENANG_FB_PAGE_ACCESS_TOKEN
+  # YouTube Shorts (Red Hulk) via the Data API: agents/red-hulk/scripts/youtube_auth.py makes the refresh token
+  youtube_client_id: SENANG_YT_CLIENT_ID
+  youtube_client_secret: SENANG_YT_CLIENT_SECRET
+  youtube_refresh_token: SENANG_YT_REFRESH_TOKEN
   # TikTok posts go through Buffer (TikTok-audited, so posts are public). One Buffer key per account;
   # the channel id is this brand's TikTok in Buffer (list_channels / Buffer API channels query).
   buffer_api_key: BUFFER_API_KEY
@@ -101,7 +105,7 @@ schedule:
 
 # The Tue/Fri animated videos (post_video.py) also go to TikTok. TikTok is skipped, not failed,
 # while BUFFER_API_KEY / SENANG_TIKTOK_CHANNEL_ID are unset.
-video_platforms: [threads, instagram, tiktok]
+video_platforms: [threads, instagram, tiktok, youtube]
 
 website: "https://senanghomes.com"   # footer link on Facebook posts
 

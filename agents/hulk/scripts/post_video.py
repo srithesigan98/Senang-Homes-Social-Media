@@ -7,7 +7,7 @@
 Picks the earliest calendar entry with status "ready" whose date has arrived (Malaysia time) and that
 hasn't been posted, reads its project's post.yaml (video URL, topic cover, captions), publishes to
 the profile's video_platforms (Threads, Instagram Reel with the cover as cover_url, TikTok through
-Buffer) and marks it "posted" in the plan. Producing
+Buffer, YouTube Short through the Data API) and marks it "posted" in the plan. Producing
 the video (script, render, cover, upload) happens earlier — see formats/animated-explainer.yaml.
 """
 from __future__ import annotations
@@ -80,6 +80,9 @@ def main() -> None:
                                             for k in ("buffer_api_key", "tiktok_channel_id")):
             print("--- tiktok skipped: Buffer API key / TikTok channel id not set ---\n")
             continue
+        if platform == "youtube" and not platforms.youtube_configured(cfg):
+            print("--- youtube skipped: YouTube OAuth credentials not set ---\n")
+            continue
         caption = post["captions"].get(platform) or post["captions"]["instagram"]  # TikTok reuses IG's
         if platform == "tiktok":
             caption = tiktok_guard.clean_caption(caption)   # owner's rule: no money amounts in TikTok captions
@@ -90,6 +93,12 @@ def main() -> None:
         try:
             if platform == "threads":
                 pid = platforms.threads_publish_video(cfg, text, post["video_url"])
+            elif platform == "youtube":
+                long_wa = platforms._LONG_WA   # YouTube links are clickable: use the short wa.me form
+                desc = long_wa.sub(lambda m: platforms._short_wa(cfg, m), text) + f"\n\n🌐 {cfg['website']}\n\n#Shorts #KualaLumpur #PropertyMalaysia"
+                pid = platforms.youtube_publish_short(cfg, f"{entry['title']} | Kuala Lumpur condo", desc, post["video_url"],
+                                                      tags=["Shorts", "Kuala Lumpur", "property Malaysia", "condo for sale", "Klang Valley"],
+                                                      privacy=os.environ.get("YOUTUBE_PRIVACY", "public"))
             elif platform == "tiktok":
                 # Owner's rule + TikTok Community Guidelines (tiktok_guard): checked on the committed
                 # copy of the video; a CheckError lands in the except below, so nothing goes up unchecked.
