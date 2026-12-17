@@ -165,7 +165,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--max-per-run", type=int, default=0, help="Stop after this many posts (Facebook throttles a new Page that uploads in bulk)")
     ap.add_argument("--schedule-days", type=int, default=0,
-                    help="Instead of posting now, schedule one post a day at 12:00 MYT on Facebook up to this many days ahead (max 75)")
+                    help="Instead of posting now, schedule one post a day at 12:00 MYT on Facebook up to this many days ahead (Facebook rejects anything past ~30 days)")
     args = ap.parse_args()
     load_dotenv()
     cfg = common.load_config(args.profile)

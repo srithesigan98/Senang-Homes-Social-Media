@@ -1,8 +1,8 @@
 name: Hulk (Senang Homes) Facebook queue (Instagram history)
 
-# Keeps Facebook's own scheduled queue for "Senang Homes Malaysia" filled 70 days ahead (facebook_backfill.py
-# --schedule-days 70 --max-per-run 8): one Instagram post a day at 12:00 MYT, newest first, each re-captioned for search with a
-# WhatsApp + website footer. Facebook allows scheduling at most 75 days ahead and throttles a new Page that uploads in bulk, so each run adds at most 8.
+# Keeps Facebook's own scheduled queue for "Senang Homes Malaysia" filled 29 days ahead (facebook_backfill.py
+# --schedule-days 29 --max-per-run 8): one Instagram post a day at 12:00 MYT, newest first, each re-captioned for search with a
+# WhatsApp + website footer. Facebook only accepts scheduled posts up to ~30 days ahead (tested: day 31 is rejected as an invalid time), so the queue stays one month deep and each daily run adds the next day, one post a day.
 # Edit or delete queued posts in Meta Business Suite > Planner. Delete this file once nothing is left.
 
 on:
@@ -42,7 +42,7 @@ jobs:
           SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
         run: |
           cd agents/hulk/scripts
-          python facebook_backfill.py --profile senang-homes --schedule-days 70 --max-per-run 8
+          python facebook_backfill.py --profile senang-homes --schedule-days 29 --max-per-run 8
       - name: Save which posts are done
         if: always()
         run: |
