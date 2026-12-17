@@ -66,12 +66,20 @@ calendar:
     - {date: 2026-12-18, slug: nett-vs-spa-price, type: education, angle: how-to-steps,
        title: "Nett price vs SPA price: how rebates work", project: videos/nett-vs-spa-price,
        note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + reused bank clip + HyperFrames", status: ready}
+    - {date: 2026-12-20, slug: aetas-empty-lift, type: property, angle: town-story,
+       title: "Aetas Taman Desa: Mum's Empty Lift", sheet_projects: [Aetas Taman Desa],
+       project: videos/aetas-empty-lift,
+       note: "In this town story, private lift lobby reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3.5 s, 0.3-second cover", status: ready}
     - {date: 2026-12-22, slug: vp-and-dlp, type: education, angle: town-story,
        title: "Getting your keys: VP and the defect liability period", project: videos/vp-and-dlp,
        note: "first town-story test (Town Story Engine, painted Senang cast, local render); compare views with how-to-steps", status: ready}
     - {date: 2026-12-25, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
+    - {date: 2026-12-27, slug: one-seputeh-spare-key, type: property, angle: town-story,
+       title: "One Seputeh Residence: The Spare Key That Moved Out", sheet_projects: [One Seputeh Residence],
+       project: videos/one-seputeh-spare-key, campaign: campaigns/oneseputeh.yaml,
+       note: "In this town story, dual-key reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3 s, 0.3-second cover; 12 days before the Jan 8 dual-key story", status: ready}
     - {date: 2026-12-29, slug: flexi-vs-term-loan, type: education, angle: before-after,
        title: "Flexi vs term loan", status: planned}
   2027-01:
@@ -87,14 +95,6 @@ calendar:
        title: "One Seputeh Residence: One Address, Two Front Doors", sheet_projects: [One Seputeh Residence],
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", status: ready}
-    - {date: 2027-01-12, slug: aetas-empty-lift, type: property, angle: town-story,
-       title: "Aetas Taman Desa: Mum's Empty Lift", sheet_projects: [Aetas Taman Desa],
-       project: videos/aetas-empty-lift,
-       note: "In this town story, private lift lobby reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3.5 s, 0.3-second cover", status: ready}
-    - {date: 2027-01-15, slug: one-seputeh-spare-key, type: property, angle: town-story,
-       title: "One Seputeh Residence: The Spare Key That Moved Out", sheet_projects: [One Seputeh Residence],
-       project: videos/one-seputeh-spare-key, campaign: campaigns/oneseputeh.yaml,
-       note: "In this town story, dual-key reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3 s, 0.3-second cover; a week after the Jan 8 dual-key story", status: ready}
 
 backlog:   # pull from here when a slot frees up or for January
   education:
