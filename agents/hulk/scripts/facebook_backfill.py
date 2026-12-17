@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Repost the Instagram history to the brand's Facebook Page, one post a day, newest first.
+"""Repost the Instagram history (plus Threads-only posts) to the brand's Facebook Page, one post a day, newest first.
 
     python facebook_backfill.py --profile senang-homes --dry-run     # show the next caption, post nothing
     python facebook_backfill.py --profile senang-homes --limit 1     # what the daily workflow runs
@@ -112,12 +112,43 @@ def ig_posts(cfg: dict) -> list[dict]:
     return items   # the API returns newest first, which is the order we want
 
 
+def threads_only_posts(cfg: dict, ig: list[dict]) -> list[dict]:
+    """Threads posts with no Instagram post within 3 h. The daily post goes to both with different wording
+    (Threads' 500 characters), so a Threads post near an Instagram one is the same post and is skipped."""
+    uid, tok = platforms._threads(cfg)
+    url, params, out = f"{platforms.THREADS_BASE}/me/threads", {
+        "fields": "id,text,media_type,media_url,timestamp,children{media_type,media_url}", "limit": 100, "access_token": tok}, []
+    while url:
+        data = platforms._check(requests.get(url, params=params, timeout=60))
+        out += data.get("data", [])
+        url, params = data.get("paging", {}).get("next"), None
+    stamp = lambda x: dt.datetime.strptime(x, "%Y-%m-%dT%H:%M:%S%z")
+    ig_times = [stamp(m["timestamp"]) for m in ig]
+    keep = []
+    for t in out:
+        if not t.get("text") or t.get("media_type") == "REPOST_FACADE":
+            continue
+        if min((abs((stamp(t["timestamp"]) - x).total_seconds()) for x in ig_times), default=1e9) <= 3 * 3600:
+            continue
+        keep.append({"id": "th-" + t["id"], "caption": t["text"], "media_type": t["media_type"], "media_url": t.get("media_url"),
+                     "timestamp": t["timestamp"], "children": t.get("children", {})})
+    return keep
+
+
+def all_posts(cfg: dict) -> list[dict]:
+    """Instagram history plus the Threads-only posts, newest first."""
+    ig = ig_posts(cfg)
+    return sorted(ig + threads_only_posts(cfg, ig), key=lambda m: m["timestamp"], reverse=True)
+
+
 def publish(cfg: dict, m: dict, text: str, at: int | None = None) -> str:
     key = m["id"]
+    if m["media_type"] == "TEXT_POST":
+        return platforms.facebook_publish(cfg, text, None, at=at)
     if m["media_type"] == "VIDEO":
         return platforms.facebook_publish_video(cfg, text, to_r2(cfg, m["media_url"], f"fb-{key}.mp4"), at=at)
     if m["media_type"] == "CAROUSEL_ALBUM":
-        imgs = [c["media_url"] for c in m.get("children", {}).get("data", []) if c["media_type"] == "IMAGE"]
+        imgs = [c["media_url"] for c in m.get("children", {}).get("data", []) if c["media_type"] in ("IMAGE", "IMAGE_URL") and c.get("media_url")]
         urls = [to_r2(cfg, u, f"fb-{key}-{i}.jpg") for i, u in enumerate(imgs)]
         if len(urls) >= 2:
             return platforms.facebook_publish_carousel(cfg, text, urls, at=at)
@@ -151,7 +182,7 @@ def main() -> None:
             d += dt.timedelta(days=1)
         args.limit = min(len(slots), args.max_per_run or len(slots))
         print(f"{len(slots)} free day(s) to fill up to {args.schedule_days} days ahead")
-    for m in ig_posts(cfg):
+    for m in all_posts(cfg):
         if done >= args.limit:
             break
         prev = state.get(m["id"])
@@ -164,7 +195,7 @@ def main() -> None:
         if cap in seen:
             state[m["id"]] = {"skipped": "same caption as an earlier post", "cap": cap}
             continue
-        if m["media_type"] != "CAROUSEL_ALBUM" and not m.get("media_url"):
+        if m["media_type"] not in ("CAROUSEL_ALBUM", "TEXT_POST") and not m.get("media_url"):
             state[m["id"]] = {"skipped": "Instagram withholds the media file", "cap": cap}
             continue
         try:
@@ -196,7 +227,7 @@ def main() -> None:
     if failures and not done:
         sys.exit(f"nothing posted, {failures} failure(s)")
     print(f"done {done}, skipped {failures}; Instagram posts not yet on Facebook: "
-          f"{sum(1 for m in ig_posts(cfg) if m['id'] not in state) if not args.dry_run else '?'}")
+          f"{sum(1 for m in all_posts(cfg) if m['id'] not in state) if not args.dry_run else '?'}")
 
 
 if __name__ == "__main__":
