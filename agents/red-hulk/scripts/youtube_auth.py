@@ -12,6 +12,7 @@ The OAuth consent screen must be set to "In production", or Google expires the r
 from __future__ import annotations
 
 import http.server
+import os
 import re
 import secrets
 import threading
@@ -48,11 +49,24 @@ def main() -> None:
     url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
         "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code", "scope": SCOPES,
         "access_type": "offline", "prompt": "consent", "state": state})
-    print("Opening your browser. Sign in as the Senang Homes channel owner and click Allow.")
-    webbrowser.open(url)
-    threading.Thread(target=server.handle_request, daemon=True).start()
-    while "code" not in got and "error" not in got:
-        threading.Event().wait(0.5)
+    out = os.environ.get("YT_AUTH_URL_FILE")   # lets a tool open the link in a chosen, already signed-in browser
+    if out:
+        Path(out).write_text(url, encoding="utf-8")
+        print("Sign-in link written; open it in the browser that is signed in to the channel's account.", flush=True)
+    else:
+        print("Opening your browser. Sign in as the Senang Homes channel owner and click Allow.", flush=True)
+        webbrowser.open(url)
+    # serve until the redirect carrying the code arrives (a favicon or preconnect request must not use up the server)
+    server.timeout = 1
+    deadline = threading.Event()
+    for _ in range(600):
+        server.handle_request()
+        if got.get("state") not in (None, state):   # a redirect from some older sign-in tab: ignore it, keep waiting
+            print("Ignored a redirect from an older sign-in attempt; still waiting for this one.", flush=True)
+            got.clear()
+            continue
+        if "code" in got or "error" in got:
+            break
     server.server_close()
     if got.get("error") or got.get("state") != state:
         raise SystemExit(f"Sign-in was not completed: {got.get('error', 'state mismatch')}")
