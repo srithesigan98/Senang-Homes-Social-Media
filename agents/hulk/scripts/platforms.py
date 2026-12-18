@@ -184,6 +184,7 @@ def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
         params={"creation_id": container, "access_token": token}, timeout=60,
     ))["id"], rest)
     _mirror_to_facebook(cfg, "video", full, video_url)
+    _mirror_to_youtube(cfg, full, video_url)
     return tid
 
 
@@ -460,6 +461,23 @@ def youtube_publish_short(cfg: dict, title: str, description: str, video_url: st
         if not up.ok:
             raise RuntimeError(f"YouTube upload -> {up.status_code}: {up.text[:300]}")
         return up.json()["id"]
+
+
+def _mirror_to_youtube(cfg: dict, text: str, video_url: str) -> None:
+    """Every video that goes to Threads also goes to YouTube as a Short, right away. Never raises."""
+    if not youtube_configured(cfg):
+        return
+    try:
+        first = re.sub(r"https?://\S+", "", text.strip().splitlines()[0]).strip(" -|:·")
+        title = f"{first[:78].rstrip()} | Kuala Lumpur condo" if first else "Senang Homes | Kuala Lumpur condo"
+        body = _LONG_WA.sub(lambda m: _short_wa(cfg, m), text)
+        site = cfg.get("website", "")
+        desc = f"{body}\n\n🌐 {site}\n\n#Shorts #KualaLumpur #PropertyMalaysia"
+        vid = youtube_publish_short(cfg, title, desc, video_url,
+                                    tags=["Shorts", "Kuala Lumpur", "property Malaysia", "condo for sale", "Klang Valley"])
+        print(f"  published to youtube: {vid}")
+    except Exception as exc:
+        print(f"  ! youtube failed (Threads post is live): {str(exc)[:300]}", file=sys.stderr)
 
 
 # --------------------------------------------------------------------------- TikTok (via Buffer)

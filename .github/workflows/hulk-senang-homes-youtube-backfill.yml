@@ -1,0 +1,54 @@
+name: Hulk (Senang Homes) Instagram reels to YouTube
+
+# Uploads the Instagram reel history to the YouTube channel as Shorts (youtube_backfill.py), one a day, newest first,
+# each re-captioned for search with a WhatsApp + website footer. New videos are NOT handled here: they upload the
+# moment they are posted (platforms._mirror_to_youtube). Delete this file once the log says nothing is left.
+# Until Google's YouTube API audit passes, YouTube keeps API uploads private; make them public in Studio.
+
+on:
+  schedule:
+    - cron: "45 3 * * *"   # 11:45 MYT
+  workflow_dispatch:
+
+concurrency: youtube-backfill   # two runs at once could upload the same reel twice
+
+env:
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
+permissions:
+  contents: write   # commit which reels are done
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r agents/hulk/scripts/requirements.txt
+      - name: Upload the next Instagram reel to YouTube
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
+          SENANG_IG_ACCESS_TOKEN: ${{ secrets.SENANG_IG_ACCESS_TOKEN }}
+          SENANG_YT_CLIENT_ID: ${{ secrets.SENANG_YT_CLIENT_ID }}
+          SENANG_YT_CLIENT_SECRET: ${{ secrets.SENANG_YT_CLIENT_SECRET }}
+          SENANG_YT_REFRESH_TOKEN: ${{ secrets.SENANG_YT_REFRESH_TOKEN }}
+          SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
+        run: |
+          cd agents/hulk/scripts
+          python youtube_backfill.py --profile senang-homes --limit 1
+      - name: Save which reels are done
+        if: always()
+        run: |
+          git config user.name "hulk-bot"
+          git config user.email "hulk-bot@users.noreply.github.com"
+          git add agents/hulk/scripts/state/senang-homes-youtube_backfill.json
+          git diff --cached --quiet && exit 0
+          git commit -m "hulk: senang-homes Instagram reel uploaded to YouTube"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

@@ -56,6 +56,9 @@ jobs:
           SENANG_IG_ACCESS_TOKEN: ${{ secrets.SENANG_IG_ACCESS_TOKEN }}
           SENANG_FB_PAGE_ID: ${{ secrets.SENANG_FB_PAGE_ID }}
           SENANG_FB_PAGE_ACCESS_TOKEN: ${{ secrets.SENANG_FB_PAGE_ACCESS_TOKEN }}
+          SENANG_YT_CLIENT_ID: ${{ secrets.SENANG_YT_CLIENT_ID }}
+          SENANG_YT_CLIENT_SECRET: ${{ secrets.SENANG_YT_CLIENT_SECRET }}
+          SENANG_YT_REFRESH_TOKEN: ${{ secrets.SENANG_YT_REFRESH_TOKEN }}
           SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
           CAMPAIGN: ${{ inputs.campaign }}   # via env, never interpolated into the script
           PLATFORM: ${{ inputs.platform }}

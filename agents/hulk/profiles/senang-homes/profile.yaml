@@ -105,7 +105,7 @@ schedule:
 
 # The Tue/Fri animated videos (post_video.py) also go to TikTok. TikTok is skipped, not failed,
 # while BUFFER_API_KEY / SENANG_TIKTOK_CHANNEL_ID are unset.
-video_platforms: [threads, instagram, tiktok, youtube]
+video_platforms: [threads, instagram, tiktok]   # YouTube + Facebook are mirrored from the Threads video post
 
 website: "https://senanghomes.com"   # footer link on Facebook posts
 
