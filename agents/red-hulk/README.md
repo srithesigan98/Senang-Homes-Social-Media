@@ -28,3 +28,5 @@ This folder holds the YouTube-specific setup.
 - A profile without the three `youtube_*` credentials skips YouTube instead of failing.
 - Shorts must be vertical and up to 3 minutes. The Senang Homes videos are 9:16.
 - The daily upload quota is 10,000 units and an upload costs 1,600, so at most 6 uploads a day. We post 2 a week.
+
+- Audit form answers for Google (privacy-policy paragraph to add first): [`AUDIT-FORM.md`](AUDIT-FORM.md).
