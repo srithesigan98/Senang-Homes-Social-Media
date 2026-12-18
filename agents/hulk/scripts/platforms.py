@@ -435,7 +435,7 @@ def _youtube_access_token(cfg: dict) -> str:
 
 
 def youtube_publish_short(cfg: dict, title: str, description: str, video_url: str,
-                          tags: list[str] | None = None, privacy: str = "public") -> str:
+                          tags: list[str] | None = None, privacy: str = "public", publish_at: str | None = None) -> str:
     """Upload a vertical video as a YouTube Short (≤3 min, 9:16, #Shorts in the description). Returns the video id."""
     import os
     import tempfile
@@ -443,6 +443,8 @@ def youtube_publish_short(cfg: dict, title: str, description: str, video_url: st
     title = re.sub(r"[<>]", "", title).strip()[:100]
     meta = {"snippet": {"title": title, "description": description[:4900], "tags": (tags or [])[:15], "categoryId": "22"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+    if publish_at:   # RFC 3339 UTC time: YouTube keeps the video private and makes it public then
+        meta["status"].update({"privacyStatus": "private", "publishAt": publish_at})
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, "short.mp4")
         with requests.get(video_url, stream=True, timeout=120) as r:
