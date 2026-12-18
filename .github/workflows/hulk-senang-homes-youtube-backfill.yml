@@ -1,6 +1,7 @@
 name: Hulk (Senang Homes) Instagram reels to YouTube
 
-# Uploads the Instagram reel history to the YouTube channel as Shorts (youtube_backfill.py), one a day, newest first,
+# Fills YouTube's own scheduled queue with the Instagram reel history as Shorts (youtube_backfill.py --schedule-days 60):
+# one a day at 12:00 MYT, newest first, at most 3 added per run to leave quota for live uploads (queue visible in Studio > Content > Scheduled),
 # each re-captioned for search with a WhatsApp + website footer. New videos are NOT handled here: they upload the
 # moment they are posted (platforms._mirror_to_youtube). Delete this file once the log says nothing is left.
 # Until Google's YouTube API audit passes, YouTube keeps API uploads private; make them public in Studio.
@@ -41,7 +42,7 @@ jobs:
           SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
         run: |
           cd agents/hulk/scripts
-          python youtube_backfill.py --profile senang-homes --limit 1
+          python youtube_backfill.py --profile senang-homes --schedule-days 60 --max-per-run 3
       - name: Save which reels are done
         if: always()
         run: |

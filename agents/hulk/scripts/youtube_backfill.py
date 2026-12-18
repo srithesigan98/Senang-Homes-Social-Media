@@ -13,6 +13,7 @@ state/<profile>-youtube_backfill.json. Until Google's API audit passes, YouTube 
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import re
 import sys
 
@@ -43,6 +44,9 @@ def main() -> None:
     ap.add_argument("--profile", default="senang-homes")
     ap.add_argument("--limit", type=int, default=1)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--schedule-days", type=int, default=0,
+                    help="Schedule one reel a day at 12:00 MYT in YouTube's own queue, up to this many days ahead, instead of uploading now")
+    ap.add_argument("--max-per-run", type=int, default=0, help="Stop after this many (each upload costs 1,600 of the 10,000 daily quota units)")
     args = ap.parse_args()
     load_dotenv()
     cfg = common.load_config(args.profile)
@@ -51,6 +55,16 @@ def main() -> None:
     state = common.read_state(cfg, "youtube_backfill")
     seen = {v.get("cap") for v in state.values() if v.get("cap")}
     done = failures = 0
+    slots: list[dt.datetime] = []
+    if args.schedule_days:
+        today = dt.datetime.now(dt.timezone.utc).date()
+        taken = {v["sched"][:10] for v in state.values() if v.get("sched")}
+        for n in range(1, args.schedule_days + 1):
+            d = today + dt.timedelta(days=n)
+            if d.isoformat() not in taken:
+                slots.append(dt.datetime(d.year, d.month, d.day, 4, 0, tzinfo=dt.timezone.utc))   # 04:00 UTC = 12:00 MYT
+        args.limit = min(len(slots), args.max_per_run or len(slots))
+        print(f"{len(slots)} free day(s) in the next {args.schedule_days}; scheduling up to {args.limit} now")
     for m in fb.ig_posts(cfg):
         if done >= args.limit:
             break
@@ -74,14 +88,16 @@ def main() -> None:
             done += 1
             continue
         try:
-            yt_id = platforms.youtube_publish_short(cfg, title, desc, to_r2(cfg, m["media_url"], f"yt-{m['id']}.mp4"), tags=TAGS)
+            slot = slots[done] if slots else None
+            yt_id = platforms.youtube_publish_short(cfg, title, desc, to_r2(cfg, m["media_url"], f"yt-{m['id']}.mp4"), tags=TAGS,
+                                                    publish_at=slot.strftime("%Y-%m-%dT%H:%M:%SZ") if slot else None)
         except Exception as exc:   # YouTube refused (quota, outage): stop, keep this reel for the next run
             print(f"! YouTube refused, stopping: {str(exc)[:250]}", file=sys.stderr)
             break
-        state[m["id"]] = {"yt_id": yt_id, "at": common.now_utc().isoformat(), "cap": cap}
+        state[m["id"]] = {"yt_id": yt_id, "at": common.now_utc().isoformat(), "cap": cap, **({"sched": slot.isoformat()} if slot else {})}
         seen.add(cap)
         common.write_state(cfg, "youtube_backfill", state)
-        print(f"uploaded to YouTube: {yt_id}")
+        print(f"{'scheduled for ' + slot.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime('%a %d %b %H:%M MYT') if slot else 'uploaded'} on YouTube: {yt_id}")
         done += 1
     if not args.dry_run:
         common.write_state(cfg, "youtube_backfill", state)
