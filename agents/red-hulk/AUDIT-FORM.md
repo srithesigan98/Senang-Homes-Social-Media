@@ -21,7 +21,7 @@ code in this repo really does (`agents/hulk/scripts/platforms.py`, `post_video.p
 - Scopes requested: `youtube.upload` (upload videos), `youtube.readonly` (confirm which channel was connected)
 - Website: https://senanghomes.com
 - Privacy policy: https://senanghomes.com/privacy
-- Contact: senanghomes@gmail.com, [full name], [company name and country: Malaysia]
+- Contact: senanghomes@gmail.com, Sri Thesigan Murugan, Senang Homes (Malaysia)
 
 ## What the application is
 
