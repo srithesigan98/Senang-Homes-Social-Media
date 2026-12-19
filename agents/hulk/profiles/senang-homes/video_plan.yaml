@@ -69,7 +69,7 @@ calendar:
        note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + reused bank clip + HyperFrames", status: posted}
     - {date: 2026-12-19, slug: parkside-amenity-levels, type: property, angle: spotlight,
        title: "Parkside Residences: three amenity floors", project: videos/parkside-amenity-levels, sheet_projects: [Parkside Residences],
-       note: "Codex clip (Daily Social Content/2026-12-11), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+       note: "Codex clip (Daily Social Content/2026-12-11), taken in 2026-12-17: Senang cover + rewritten captions", status: posted}
     - {date: 2026-12-20, slug: aetas-empty-lift, type: property, angle: town-story,
        title: "Aetas Taman Desa: Mum's Empty Lift", sheet_projects: [Aetas Taman Desa],
        project: videos/aetas-empty-lift,

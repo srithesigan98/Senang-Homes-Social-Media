@@ -1761,6 +1761,26 @@
         }
       ]
     },
+    "video-parkside-amenity-levels": {
+      "last_posted": "2026-12-19T12:34:35.525906+00:00",
+      "posts": [
+        {
+          "at": "2026-12-19T12:31:58.324005+00:00",
+          "platform": "threads",
+          "post_id": "18129018577936916"
+        },
+        {
+          "at": "2026-12-19T12:32:41.325967+00:00",
+          "platform": "instagram",
+          "post_id": "17932267728442156"
+        },
+        {
+          "at": "2026-12-19T12:34:35.525921+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7720992123469810950"
+        }
+      ]
+    },
     "video-price-per-sqft": {
       "last_posted": "2026-11-17T21:13:02.349768+00:00",
       "posts": [
