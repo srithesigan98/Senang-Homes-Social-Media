@@ -476,6 +476,15 @@
         }
       ]
     },
+    "carousel-tip-offplan-vs-completed": {
+      "posts": [
+        {
+          "at": "2026-12-20T12:32:03.447504+00:00",
+          "platform": "tiktok_failed",
+          "post_id": "TikTok publish failed: {'message': 'TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue'}"
+        }
+      ]
+    },
     "enlace-suites-psp-474": {
       "last_posted": "2026-11-22T18:38:37.972815+00:00",
       "posts": [
