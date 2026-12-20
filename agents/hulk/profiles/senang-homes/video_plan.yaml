@@ -73,7 +73,7 @@ calendar:
     - {date: 2026-12-20, slug: aetas-empty-lift, type: property, angle: town-story,
        title: "Aetas Taman Desa: Mum's Empty Lift", sheet_projects: [Aetas Taman Desa],
        project: videos/aetas-empty-lift,
-       note: "In this town story, private lift lobby reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3.5 s, 0.3-second cover", status: ready}
+       note: "In this town story, private lift lobby reveal kept out of title/cover/captions; Roger voice, cold-open hook inside 3.5 s, 0.3-second cover", status: posted}
     - {date: 2026-12-21, slug: viewing-checklist, type: education, angle: checklist,
        title: "A condo viewing checklist", project: videos/viewing-checklist,
        note: "Codex clip (Daily Social Content/2026-12-10), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
