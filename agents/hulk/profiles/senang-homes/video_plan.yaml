@@ -81,34 +81,35 @@ calendar:
     - {date: 2026-12-22, slug: khaya-investor-checklist, type: property, angle: checklist,
        title: "Khaya Residences: the investor checklist", project: videos/khaya-investor-checklist, sheet_projects: [Khaya Residences], campaign: campaigns/khaya.yaml,
        note: "Codex clip (Daily Social Content/2026-12-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    - {date: 2026-12-23, slug: daily-routine, type: education, angle: how-to-steps,
-       title: "Choose a home by your week", project: videos/daily-routine,
-       note: "Codex clip (Daily Social Content/2026-12-14), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-23, slug: condo-layout-fit, type: education, angle: checklist,
+       title: "Will your sofa fit?", project: videos/condo-layout-fit,
+       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
-    - {date: 2026-12-25, slug: condo-layout-fit, type: education, angle: checklist,
-       title: "Will your sofa fit?", project: videos/condo-layout-fit,
-       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    - {date: 2026-12-26, slug: armani-hallson-soho-sovo, type: property, angle: by-the-numbers,
-       title: "Armani Hallson KLCC: SOHO or SOVO?", project: videos/armani-hallson-soho-sovo, sheet_projects: [Armani Hallson KLCC],
-       note: "Codex clip (Daily Social Content/2026-12-15), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    - {date: 2026-12-27, slug: bangsar-south-routine, type: education, angle: neighbourhood,
+    - {date: 2026-12-25, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    - {date: 2026-12-28, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
+    - {date: 2026-12-26, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
        campaign: campaigns/eskala.yaml,
        note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices, no rental/yield/short-stay claims", status: ready}
-    - {date: 2026-12-29, slug: rail-last-mile, type: education, angle: checklist,
+    - {date: 2026-12-27, slug: rail-last-mile, type: education, angle: checklist,
        title: "Near the LRT on the map? Walk the last mile", project: videos/rail-last-mile,
        note: "Codex clip (Daily Social Content/2026-12-02), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    - {date: 2026-12-30, slug: golden-crown-by-the-numbers, type: property, angle: by-the-numbers,
+    - {date: 2026-12-28, slug: golden-crown-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Golden Crown Residence by the numbers", project: videos/golden-crown-by-the-numbers,
        sheet_projects: [Golden Crown Residence],
        note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: ready}
-    # 2026-12-31 E, 2027-01-01 P, 01-02 E, 01-03 P, 01-04 E: filled at the Sunday 2026-12-27 intake
+    # 2026-12-29 E, 12-30 P, 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
 backlog:   # pull from here when a slot frees up or for January
+  removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
+    - {slug: daily-routine, type: education, angle: how-to-steps,
+       title: "Choose a home by your week", project: videos/daily-routine,
+       note: "Codex clip (Daily Social Content/2026-12-14), taken in 2026-12-17: Senang cover + rewritten captions", was: 2026-12-23, status: removed}
+    - {slug: armani-hallson-soho-sovo, type: property, angle: by-the-numbers,
+       title: "Armani Hallson KLCC: SOHO or SOVO?", project: videos/armani-hallson-soho-sovo, sheet_projects: [Armani Hallson KLCC],
+       note: "Codex clip (Daily Social Content/2026-12-15), taken in 2026-12-17: Senang cover + rewritten captions", was: 2026-12-26, status: removed}
   town-story:   # paused 2026-12-21 by the owner ("put a pause for the In this town content"); built, give a date + status: ready to restart
     - {slug: one-seputeh-spare-key, type: property, angle: town-story,
        title: "One Seputeh Residence: The Spare Key That Moved Out", sheet_projects: [One Seputeh Residence],
