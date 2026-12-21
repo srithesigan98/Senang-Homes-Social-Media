@@ -1,0 +1,26 @@
+{
+ "rows": [
+  {
+   "platform": "Instagram",
+   "posts": 33
+  },
+  {
+   "platform": "Threads (Senang Homes)",
+   "posts": 31
+  },
+  {
+   "platform": "TikTok",
+   "posts": 23
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "agents/hulk/scripts/state/senang-homes-posted.json, the last 30 days, skipped and failed attempts left out"
+  },
+  {
+   "label": "Generated",
+   "value": "2026-12-21T06:38:30+00:00"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "rows": [
+  {
+   "date": "2026-12-15",
+   "title": "5 mistakes first-time buyers make",
+   "type": "education",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Nett price vs SPA price: how rebates work",
+   "type": "education",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Parkside Residences: three amenity floors",
+   "type": "property",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Aetas Taman Desa: Mum's Empty Lift",
+   "type": "property",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "A condo viewing checklist",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Khaya Residences: the investor checklist",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "One Seputeh Residence: The Spare Key That Moved Out",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Near the LRT on the map? Walk the last mile",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Move-in ready in KL",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Khaya Residences: The Rain Button",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Choose a home by your week",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Armani Hallson KLCC: SOHO or SOVO?",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Getting your keys: VP and the defect liability period",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Will your sofa fit?",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Khaya Residences: The Bedroom Test",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Bangsar South: more than a condo",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "One Seputeh Residence: One Address, Two Front Doors",
+   "type": "property",
+   "status": "ready"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "agents/hulk/profiles/senang-homes/video_plan.yaml, 7 days back to 21 days ahead"
+  },
+  {
+   "label": "Generated",
+   "value": "2026-12-21T06:38:30+00:00"
+  }
+ ]
+}

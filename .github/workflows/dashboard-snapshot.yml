@@ -1,0 +1,58 @@
+name: Dashboard snapshot (Senang Homes)
+
+# Rebuilds dashboard/*.json (platform figures, queues, video plan, agent posts) for the Senang Homes
+# dashboard artifact. A Claude scheduled task uploads them to the dashboard each morning at 9:00 MYT.
+# Read-only against the platforms: it posts nothing.
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 05:00 MYT, hours before the 09:00 upload (GitHub's cron can run late)
+  workflow_dispatch:
+
+concurrency: dashboard-snapshot
+
+permissions:
+  contents: write   # commit the snapshot files
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:   # skip the posters/videos this job never reads
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/agents/hulk/scripts/posters/
+            !/agents/hulk/videos/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r agents/hulk/scripts/requirements.txt
+      - name: Build the snapshot files
+        env:
+          SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
+          SENANG_IG_ACCESS_TOKEN: ${{ secrets.SENANG_IG_ACCESS_TOKEN }}
+          SENANG_THREADS_USER_ID: ${{ secrets.SENANG_THREADS_USER_ID }}
+          SENANG_THREADS_ACCESS_TOKEN: ${{ secrets.SENANG_THREADS_ACCESS_TOKEN }}
+          SENANG_YT_CLIENT_ID: ${{ secrets.SENANG_YT_CLIENT_ID }}
+          SENANG_YT_CLIENT_SECRET: ${{ secrets.SENANG_YT_CLIENT_SECRET }}
+          SENANG_YT_REFRESH_TOKEN: ${{ secrets.SENANG_YT_REFRESH_TOKEN }}
+          SENANG_FB_PAGE_ID: ${{ secrets.SENANG_FB_PAGE_ID }}
+          SENANG_FB_PAGE_ACCESS_TOKEN: ${{ secrets.SENANG_FB_PAGE_ACCESS_TOKEN }}
+          SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
+        run: |
+          cd agents/hulk/scripts
+          python dashboard_snapshot.py --profile senang-homes
+      - name: Commit the snapshot
+        run: |
+          git config user.name "hulk-bot"
+          git config user.email "hulk-bot@users.noreply.github.com"
+          git add dashboard
+          git diff --cached --quiet && exit 0
+          git commit -m "dashboard: daily snapshot"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

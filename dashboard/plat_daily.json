@@ -1,0 +1,182 @@
+{
+ "rows": [
+  {
+   "date": "2026-12-20",
+   "ig_views": 1198,
+   "ig_likes": 8,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 1,
+   "th_views": 41,
+   "th_likes": 2,
+   "th_replies": 1,
+   "th_reposts": 2
+  },
+  {
+   "date": "2026-12-19",
+   "ig_views": 201,
+   "ig_likes": 16,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 82,
+   "th_likes": 1,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-18",
+   "ig_views": 135,
+   "ig_likes": 1,
+   "ig_comments": 0,
+   "ig_shares": 11,
+   "ig_saves": 0,
+   "th_views": 39,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-17",
+   "ig_views": 62,
+   "ig_likes": 1,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 51,
+   "th_likes": 1,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-16",
+   "ig_views": 285,
+   "ig_likes": 13,
+   "ig_comments": 0,
+   "ig_shares": 1,
+   "ig_saves": 1,
+   "th_views": 74,
+   "th_likes": 4,
+   "th_replies": 2,
+   "th_reposts": 1
+  },
+  {
+   "date": "2026-12-15",
+   "ig_views": 154,
+   "ig_likes": 8,
+   "ig_comments": 3,
+   "ig_shares": 0,
+   "ig_saves": 1,
+   "th_views": 50,
+   "th_likes": 1,
+   "th_replies": 0,
+   "th_reposts": 2
+  },
+  {
+   "date": "2026-12-14",
+   "ig_views": 261,
+   "ig_likes": 8,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 19,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 2
+  },
+  {
+   "date": "2026-12-13",
+   "ig_views": 111,
+   "ig_likes": 6,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 30,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-12",
+   "ig_views": 276,
+   "ig_likes": 2,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 19,
+   "th_likes": 1,
+   "th_replies": 0,
+   "th_reposts": 1
+  },
+  {
+   "date": "2026-12-11",
+   "ig_views": 267,
+   "ig_likes": 6,
+   "ig_comments": 0,
+   "ig_shares": 7,
+   "ig_saves": 0,
+   "th_views": 20,
+   "th_likes": 1,
+   "th_replies": 1,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-10",
+   "ig_views": 258,
+   "ig_likes": 2,
+   "ig_comments": 0,
+   "ig_shares": 2,
+   "ig_saves": 0,
+   "th_views": 35,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 1
+  },
+  {
+   "date": "2026-12-09",
+   "ig_views": 341,
+   "ig_likes": 3,
+   "ig_comments": 0,
+   "ig_shares": 0,
+   "ig_saves": 0,
+   "th_views": 29,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-08",
+   "ig_views": 471,
+   "ig_likes": 5,
+   "ig_comments": 3,
+   "ig_shares": 4,
+   "ig_saves": 1,
+   "th_views": 87,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
+   "date": "2026-12-07",
+   "ig_views": 577,
+   "ig_likes": 9,
+   "ig_comments": 0,
+   "ig_shares": 13,
+   "ig_saves": 0,
+   "th_views": 33,
+   "th_likes": 3,
+   "th_replies": 0,
+   "th_reposts": 2
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "Instagram and Threads insights APIs, the 14 days to yesterday (UTC)"
+  },
+  {
+   "label": "Generated",
+   "value": "2026-12-21T06:38:30+00:00"
+  }
+ ]
+}

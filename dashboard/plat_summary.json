@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "platform": "Instagram",
+   "window": "Last 14 days",
+   "posts": 140,
+   "followers": 552,
+   "views": 4597,
+   "likes": 88,
+   "comments": 6,
+   "shares": 38,
+   "saves": 4,
+   "engagement": 136,
+   "eng_rate": 2.96,
+   "note": "88 reels + 52 feed posts overall."
+  },
+  {
+   "platform": "Threads",
+   "window": "Last 14 days",
+   "posts": 197,
+   "followers": 15,
+   "views": 609,
+   "likes": 14,
+   "comments": 4,
+   "shares": 12,
+   "saves": null,
+   "engagement": 30,
+   "eng_rate": 4.93,
+   "note": "Shares = reposts + quotes."
+  },
+  {
+   "platform": "YouTube",
+   "window": "All time",
+   "posts": 30,
+   "followers": 16,
+   "views": 6350,
+   "likes": 47,
+   "comments": 0,
+   "shares": null,
+   "saves": null,
+   "engagement": 47,
+   "eng_rate": 0.74,
+   "note": "Posts include 7 scheduled. Likes and comments are of public videos."
+  },
+  {
+   "platform": "Facebook",
+   "window": "Last 14 days",
+   "posts": 15,
+   "followers": 1,
+   "views": 40,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "saves": null,
+   "engagement": 5,
+   "eng_rate": 12.5,
+   "note": "Views and engagement are the Page's own totals."
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "Instagram, Threads, YouTube and Facebook APIs"
+  },
+  {
+   "label": "Generated",
+   "value": "2026-12-21T06:38:30+00:00"
+  }
+ ]
+}
