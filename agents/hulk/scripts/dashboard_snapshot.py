@@ -5,7 +5,7 @@
 
 Run daily by .github/workflows/dashboard-snapshot.yml; a cloud scheduled task then uploads the files
 to the dashboard. Read-only: it only reads the platform APIs and this repo's state files.
-  plat_summary.json  Instagram, Threads and Facebook over the last 14 days, YouTube all time
+  plat_summary.json  Instagram, Threads, Facebook and TikTok (via Buffer) over the last 14 days, YouTube all time
   plat_daily.json    Instagram and Threads per day, last 14 days, newest first
   plat_youtube.json  every YouTube video with status and counts, newest first
   plat_queue.json    what is queued on each platform
@@ -147,6 +147,24 @@ def facebook(cfg: dict, days: list[dt.date]) -> tuple[dict, int]:
                  note="Views and engagement are the Page's own totals."), len(queued))
 
 
+def tiktok(cfg: dict, days: list[dt.date]) -> dict:
+    """TikTok over the same 14 days, from Buffer's aggregated post metrics for the TikTok channel.
+    Buffer counts only posts sent through Buffer and gives no follower count."""
+    channel = common.credential(cfg, "tiktok_channel_id")
+    org = platforms._buffer(cfg, "query($i: ChannelInput!) { channel(input: $i) { organizationId } }",
+                            {"i": {"id": channel}})["channel"]["organizationId"]
+    at = lambda d: dt.datetime(d.year, d.month, d.day, tzinfo=dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = platforms._buffer(cfg, "query($i: AggregatedPostMetricsInput!) { aggregatedPostMetrics(input: $i) { metrics { type value } } }",
+                          {"i": {"organizationId": org, "channelIds": [channel], "startDateTime": at(days[0]),
+                                 "endDateTime": at(days[-1] + dt.timedelta(days=1))}})
+    m = {x["type"]: x["value"] for x in r["aggregatedPostMetrics"]["metrics"]}
+    n = lambda k: None if m.get(k) is None else int(m[k])
+    eng = sum(n(k) or 0 for k in ("likes", "comments", "shares", "saves"))
+    return dict(platform="TikTok", window="Last 14 days", posts=n("postCount"), followers=None, views=n("views"),
+                likes=n("likes"), comments=n("comments"), shares=n("shares"), saves=n("saves"), engagement=eng,
+                eng_rate=rate(eng, n("views")), note="From Buffer: posts sent through Buffer only, no follower count.")
+
+
 def failed(platform: str, exc: Exception) -> dict:
     return dict(platform=platform, window=None, posts=None, followers=None, views=None, likes=None, comments=None,
                 shares=None, saves=None, engagement=None, eng_rate=None, note=f"Not collected: {safe(exc)}")
@@ -192,6 +210,10 @@ def main() -> None:
         row, fb_queued = facebook(cfg, days); summary.append(row)
     except Exception as exc:
         summary.append(failed("Facebook", exc))
+    try:
+        summary.append(tiktok(cfg, days))
+    except Exception as exc:
+        summary.append(failed("TikTok", exc))
 
     th = {x["date"]: x for x in th_daily}
     daily = [dict(date=x["date"], ig_views=x.get("views"), ig_likes=x.get("likes"), ig_comments=x.get("comments"),
@@ -240,7 +262,7 @@ def main() -> None:
 
     OUT.mkdir(exist_ok=True)
     files = {
-        "plat_summary": (summary, "Instagram, Threads, YouTube and Facebook APIs"),
+        "plat_summary": (summary, "Instagram, Threads, YouTube and Facebook APIs, and Buffer for TikTok"),
         "plat_daily": (daily, "Instagram and Threads insights APIs, the 14 days to yesterday (UTC)"),
         "plat_youtube": (yt_rows, "YouTube Data API, every upload on the channel"),
         "plat_queue": (queue, "video_plan.yaml, the YouTube and Facebook schedules, youtube_backfill state and tiktok_queue.yaml"),
