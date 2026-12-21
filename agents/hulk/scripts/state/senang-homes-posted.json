@@ -1943,6 +1943,26 @@
           "post_id": "https://tiktok.com/@senanghomes/video/7717281468720139572"
         }
       ]
+    },
+    "video-viewing-checklist": {
+      "last_posted": "2026-12-21T12:35:05.547019+00:00",
+      "posts": [
+        {
+          "at": "2026-12-21T12:32:07.582214+00:00",
+          "platform": "threads",
+          "post_id": "17957506299343639"
+        },
+        {
+          "at": "2026-12-21T12:32:49.513759+00:00",
+          "platform": "instagram",
+          "post_id": "18010274580001936"
+        },
+        {
+          "at": "2026-12-21T12:35:05.547036+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7721734375326387477"
+        }
+      ]
     }
   }
 }
