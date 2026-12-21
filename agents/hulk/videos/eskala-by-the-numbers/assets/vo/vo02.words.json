@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "there",
+  "start": 0.24,
+  "end": 0.44
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.44,
+  "end": 0.64
+ },
+ {
+  "id": "w3",
+  "text": "only",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "id": "w4",
+  "text": "166",
+  "start": 0.94,
+  "end": 2.29
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 2.29,
+  "end": 2.44
+ },
+ {
+  "id": "w6",
+  "text": "them.",
+  "start": 2.44,
+  "end": 2.64
+ }
+]

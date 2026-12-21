@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Every",
+  "start": 0.03,
+  "end": 0.322
+ },
+ {
+  "id": "w1",
+  "text": "unit",
+  "start": 0.322,
+  "end": 0.731
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.731,
+  "end": 0.907
+ },
+ {
+  "id": "w3",
+  "text": "between",
+  "start": 0.907,
+  "end": 1.374
+ },
+ {
+  "id": "w4",
+  "text": "1,376",
+  "start": 1.374,
+  "end": 3.245
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 3.245,
+  "end": 3.479
+ },
+ {
+  "id": "w6",
+  "text": "1,560",
+  "start": 3.479,
+  "end": 5.057
+ },
+ {
+  "id": "w7",
+  "text": "square",
+  "start": 5.057,
+  "end": 5.408
+ },
+ {
+  "id": "w8",
+  "text": "feet.",
+  "start": 5.408,
+  "end": 5.7
+ }
+]

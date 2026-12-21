@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.285
+ },
+ {
+  "id": "w1",
+  "text": "sky",
+  "start": 0.285,
+  "end": 0.604
+ },
+ {
+  "id": "w2",
+  "text": "semi-D",
+  "start": 0.604,
+  "end": 1.177
+ },
+ {
+  "id": "w3",
+  "text": "living:",
+  "start": 1.177,
+  "end": 1.56
+ },
+ {
+  "id": "w4",
+  "text": "each",
+  "start": 2.05,
+  "end": 2.338
+ },
+ {
+  "id": "w5",
+  "text": "home",
+  "start": 2.338,
+  "end": 2.626
+ },
+ {
+  "id": "w6",
+  "text": "shares",
+  "start": 2.626,
+  "end": 2.914
+ },
+ {
+  "id": "w7",
+  "text": "just",
+  "start": 2.914,
+  "end": 3.259
+ },
+ {
+  "id": "w8",
+  "text": "1",
+  "start": 3.259,
+  "end": 3.489
+ },
+ {
+  "id": "w9",
+  "text": "party",
+  "start": 3.489,
+  "end": 3.892
+ },
+ {
+  "id": "w10",
+  "text": "wall,",
+  "start": 3.892,
+  "end": 4.18
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 4.5,
+  "end": 4.739
+ },
+ {
+  "id": "w12",
+  "text": "every",
+  "start": 4.739,
+  "end": 5.037
+ },
+ {
+  "id": "w13",
+  "text": "bedroom",
+  "start": 5.037,
+  "end": 5.515
+ },
+ {
+  "id": "w14",
+  "text": "faces",
+  "start": 5.515,
+  "end": 5.933
+ },
+ {
+  "id": "w15",
+  "text": "outside.",
+  "start": 5.933,
+  "end": 6.41
+ }
+]

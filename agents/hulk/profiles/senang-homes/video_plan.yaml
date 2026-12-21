@@ -106,7 +106,10 @@ calendar:
     - {date: 2026-12-30, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    # 2026-12-31 property: filled at the 2026-12-20 Sunday intake
+    - {date: 2026-12-31, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
+       title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
+       campaign: campaigns/eskala.yaml,
+       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices, no rental/yield/short-stay claims", status: ready}
   2027-01:
     - {date: 2027-01-01, slug: khaya-bedroom-test, type: property, angle: town-story,
        title: "Khaya Residences: The Bedroom Test", sheet_projects: [Khaya Residences],
@@ -115,7 +118,10 @@ calendar:
     - {date: 2027-01-02, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    # 2027-01-03 property: filled at the 2026-12-20 Sunday intake
+    - {date: 2027-01-03, slug: golden-crown-by-the-numbers, type: property, angle: by-the-numbers,
+       title: "Golden Crown Residence by the numbers", project: videos/golden-crown-by-the-numbers,
+       sheet_projects: [Golden Crown Residence],
+       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: ready}
     - {date: 2027-01-04, slug: one-seputeh-two-front-doors, type: property, angle: town-story,
        title: "One Seputeh Residence: One Address, Two Front Doors", sheet_projects: [One Seputeh Residence],
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,

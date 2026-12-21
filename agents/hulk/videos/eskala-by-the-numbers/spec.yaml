@@ -1,0 +1,35 @@
+# Eskala Residence by the numbers (Dec 31 property slot). Facts: campaigns/eskala.yaml (developer SaleKit V6 +
+# live sheet). Never: prices, rental income, yields, Airbnb/short stays (campaign rule). Distances developer-listed.
+label: "Eskala Residence · Jalan Klang Lama"
+photo: photo.jpg   # copy of profiles/senang-homes/campaigns/eskala/tower-dusk.jpg (*.jpg is gitignored)
+cta: ESKALA
+lines:
+  - {say: "Eskala Residence, off Jalan Klang Lama, by the numbers. First: every home has four bedrooms and five bathrooms.",
+     show: "Eskala Residence, off Jalan Klang Lama, by the numbers. First: every home has 4 bedrooms and 5 bathrooms.",
+     head: ["Every home here", "has 4 bedrooms"]}
+  - {say: "And there are only one hundred and sixty-six of them.",
+     show: "And there are only 166{4} of them.", head: ["Only 166", "homes in total"]}
+  - {say: "Every unit is between thirteen hundred and seventy-six and fifteen hundred and sixty square feet.",
+     show: "Every unit is between 1,376{4} and 1,560{4} square feet.", head: ["1,376 to 1,560", "square feet"]}
+  - {say: "Most layouts are triple-key: three secure doors, for family, a guest suite or a home office.",
+     show: "Most layouts are triple-key: three secure doors, for family, a guest suite or a home office.", head: ["Triple-key", "layouts"]}
+  - {say: "It's sky semi-dee living: each home shares just one party wall, and every bedroom faces outside.",
+     show: "It's sky semi-D living: each home shares just 1 party wall, and every bedroom faces outside.", head: ["Sky semi-D", "living"]}
+  - {say: "It's freehold, with at least two car parks for every home, plus E V charging.",
+     show: "It's freehold, with at least 2 car parks for every home, plus EV{2} charging.", head: ["Freehold,", "2+ car parks each"]}
+  - {say: "Sri Petaling L R T is about one point eight kilometres away, and Mid Valley Mall nine point five.",
+     show: "Sri Petaling LRT{3} is about 1.8{3} kilometres away, and Mid Valley Mall 9.5.{3}", head: ["Sri Petaling LRT", "about 1.8 km"]}
+  - {say: "Homes run from level nine to level thirty, so ask which way your unit faces when you view.",
+     show: "Homes run from level 9 to level 30, so ask which way your unit faces when you view.", head: ["Ask which way", "your unit faces"]}
+  - {say: "Comment \"Eskala\", and we'll send you the full details and available units.",
+     show: "Comment \"ESKALA\", and we'll send you the full details and available units.", head: ["", ""]}
+rows:
+  - [BEDROOMS, "4 bed · 5 bath", 0, "4"]
+  - [HOMES, "Only 166", 1, "166"]
+  - [SIZE, "1,376–1,560 sq ft", 2, "1,376"]
+  - [LAYOUT, "Triple-key", 3, triple-key]
+  - [PARTY WALL, "Just 1 per home", 4, "1"]
+  - [TENURE, "Freehold", 5, freehold]
+stamp: [TRIPLE-KEY, 3, three]
+close_head: ["Eskala", "at a glance"]
+close: ["4 bed · 5 bath, only 166 homes", "1,376 to 1,560 sq ft, triple-key", "Freehold, 1 shared wall per home", "2+ car parks each, EV charging"]

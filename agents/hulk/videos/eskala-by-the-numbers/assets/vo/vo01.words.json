@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "Eskala",
+  "start": 0.03,
+  "end": 0.524
+ },
+ {
+  "id": "w1",
+  "text": "Residence,",
+  "start": 0.524,
+  "end": 1.08
+ },
+ {
+  "id": "w2",
+  "text": "off",
+  "start": 1.3,
+  "end": 1.482
+ },
+ {
+  "id": "w3",
+  "text": "Jalan",
+  "start": 1.482,
+  "end": 1.906
+ },
+ {
+  "id": "w4",
+  "text": "Klang",
+  "start": 1.906,
+  "end": 2.209
+ },
+ {
+  "id": "w5",
+  "text": "Lama,",
+  "start": 2.209,
+  "end": 2.572
+ },
+ {
+  "id": "w6",
+  "text": "by",
+  "start": 2.572,
+  "end": 2.814
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.814,
+  "end": 2.996
+ },
+ {
+  "id": "w8",
+  "text": "numbers.",
+  "start": 2.996,
+  "end": 3.42
+ },
+ {
+  "id": "w9",
+  "text": "First:",
+  "start": 3.97,
+  "end": 4.42
+ },
+ {
+  "id": "w10",
+  "text": "every",
+  "start": 4.78,
+  "end": 5.073
+ },
+ {
+  "id": "w11",
+  "text": "home",
+  "start": 5.073,
+  "end": 5.367
+ },
+ {
+  "id": "w12",
+  "text": "has",
+  "start": 5.367,
+  "end": 5.602
+ },
+ {
+  "id": "w13",
+  "text": "4",
+  "start": 5.602,
+  "end": 5.895
+ },
+ {
+  "id": "w14",
+  "text": "bedrooms",
+  "start": 5.895,
+  "end": 6.423
+ },
+ {
+  "id": "w15",
+  "text": "and",
+  "start": 6.423,
+  "end": 6.658
+ },
+ {
+  "id": "w16",
+  "text": "5",
+  "start": 6.658,
+  "end": 6.952
+ },
+ {
+  "id": "w17",
+  "text": "bathrooms.",
+  "start": 6.952,
+  "end": 7.48
+ }
+]

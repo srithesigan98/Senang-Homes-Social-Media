@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.227
+ },
+ {
+  "id": "w1",
+  "text": "freehold,",
+  "start": 0.227,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "with",
+  "start": 0.72,
+  "end": 0.918
+ },
+ {
+  "id": "w3",
+  "text": "at",
+  "start": 0.918,
+  "end": 1.066
+ },
+ {
+  "id": "w4",
+  "text": "least",
+  "start": 1.066,
+  "end": 1.361
+ },
+ {
+  "id": "w5",
+  "text": "2",
+  "start": 1.361,
+  "end": 1.559
+ },
+ {
+  "id": "w6",
+  "text": "car",
+  "start": 1.559,
+  "end": 1.805
+ },
+ {
+  "id": "w7",
+  "text": "parks",
+  "start": 1.805,
+  "end": 2.15
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 2.15,
+  "end": 2.397
+ },
+ {
+  "id": "w9",
+  "text": "every",
+  "start": 2.397,
+  "end": 2.643
+ },
+ {
+  "id": "w10",
+  "text": "home,",
+  "start": 2.643,
+  "end": 2.89
+ },
+ {
+  "id": "w11",
+  "text": "plus",
+  "start": 3.22,
+  "end": 3.495
+ },
+ {
+  "id": "w12",
+  "text": "EV",
+  "start": 3.495,
+  "end": 3.88
+ },
+ {
+  "id": "w13",
+  "text": "charging.",
+  "start": 3.88,
+  "end": 4.43
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Most",
+  "start": 0.05,
+  "end": 0.361
+ },
+ {
+  "id": "w1",
+  "text": "layouts",
+  "start": 0.361,
+  "end": 0.775
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.775,
+  "end": 0.982
+ },
+ {
+  "id": "w3",
+  "text": "triple-key:",
+  "start": 0.982,
+  "end": 1.5
+ },
+ {
+  "id": "w4",
+  "text": "three",
+  "start": 1.96,
+  "end": 2.235
+ },
+ {
+  "id": "w5",
+  "text": "secure",
+  "start": 2.235,
+  "end": 2.62
+ },
+ {
+  "id": "w6",
+  "text": "doors,",
+  "start": 2.62,
+  "end": 2.95
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 3.09,
+  "end": 3.348
+ },
+ {
+  "id": "w8",
+  "text": "family,",
+  "start": 3.348,
+  "end": 3.71
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.84,
+  "end": 3.997
+ },
+ {
+  "id": "w10",
+  "text": "guest",
+  "start": 3.997,
+  "end": 4.26
+ },
+ {
+  "id": "w11",
+  "text": "suite",
+  "start": 4.26,
+  "end": 4.575
+ },
+ {
+  "id": "w12",
+  "text": "or",
+  "start": 4.575,
+  "end": 4.785
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 4.785,
+  "end": 4.942
+ },
+ {
+  "id": "w14",
+  "text": "home",
+  "start": 4.942,
+  "end": 5.205
+ },
+ {
+  "id": "w15",
+  "text": "office.",
+  "start": 5.205,
+  "end": 5.52
+ }
+]

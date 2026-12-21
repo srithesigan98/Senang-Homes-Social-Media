@@ -11,7 +11,7 @@ workers_dev = false   # no HTTP surface, cron only
 [triggers]
 # UTC. */3 = comment check; the rest start the timed posting workflows (MYT = UTC+8), because
 # GitHub's own cron ran them ~11 h late (2026-12-08). Keep in sync with POSTING in worker.js.
-crons = ["*/3 * * * *", "30 11 * * *", "30 12 * * *", "30 4 * * 4,5"]
+crons = ["*/3 * * * *", "30 11 * * *", "30 12 * * *", "30 4 * * THU,FRI"]
 
 [[kv_namespaces]]
 binding = "STATE"

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "Homes",
+  "start": 0.06,
+  "end": 0.401
+ },
+ {
+  "id": "w1",
+  "text": "run",
+  "start": 0.401,
+  "end": 0.629
+ },
+ {
+  "id": "w2",
+  "text": "from",
+  "start": 0.629,
+  "end": 0.914
+ },
+ {
+  "id": "w3",
+  "text": "level",
+  "start": 0.914,
+  "end": 1.255
+ },
+ {
+  "id": "w4",
+  "text": "9",
+  "start": 1.255,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.54,
+  "end": 1.767
+ },
+ {
+  "id": "w6",
+  "text": "level",
+  "start": 1.767,
+  "end": 2.109
+ },
+ {
+  "id": "w7",
+  "text": "30,",
+  "start": 2.109,
+  "end": 2.45
+ },
+ {
+  "id": "w8",
+  "text": "so",
+  "start": 2.84,
+  "end": 3.038
+ },
+ {
+  "id": "w9",
+  "text": "ask",
+  "start": 3.038,
+  "end": 3.237
+ },
+ {
+  "id": "w10",
+  "text": "which",
+  "start": 3.237,
+  "end": 3.485
+ },
+ {
+  "id": "w11",
+  "text": "way",
+  "start": 3.485,
+  "end": 3.683
+ },
+ {
+  "id": "w12",
+  "text": "your",
+  "start": 3.683,
+  "end": 3.881
+ },
+ {
+  "id": "w13",
+  "text": "unit",
+  "start": 3.881,
+  "end": 4.228
+ },
+ {
+  "id": "w14",
+  "text": "faces",
+  "start": 4.228,
+  "end": 4.575
+ },
+ {
+  "id": "w15",
+  "text": "when",
+  "start": 4.575,
+  "end": 4.774
+ },
+ {
+  "id": "w16",
+  "text": "you",
+  "start": 4.774,
+  "end": 4.972
+ },
+ {
+  "id": "w17",
+  "text": "view.",
+  "start": 4.972,
+  "end": 5.22
+ }
+]
