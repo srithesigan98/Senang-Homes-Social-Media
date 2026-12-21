@@ -98,20 +98,8 @@ def main() -> None:
                     print("  - tiktok held back by the guideline check:", *found, sep="\n    ")
                     continue
                 pid = platforms.tiktok_publish_video(cfg, text, post["video_url"])
-            else:
-                both = post.get("also_normal_reel")   # owner's request 2026-12-16: trial AND normal feed reel
-                try:   # with a normal reel coming anyway, a refused trial is just skipped (no fallback copy)
-                    pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover, fallback=not both)
-                except Exception as exc:
-                    if not both:
-                        raise
-                    pid = None
-                    print(f"  trial reel not posted (normal reel still goes out): {str(exc)[:300]}")
-                if both:
-                    npid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover, trial=False)
-                    common.mark_posted(cfg, ref, "instagram-normal", npid)
-                    print(f"  published normal reel to instagram: {npid}")
-                    pid = pid or npid
+            else:   # one normal feed reel (owner, 2026-12-21); also_normal_reel in old post.yaml files is ignored
+                pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover)
         except Exception as exc:
             failures += 1
             print(f"  ! {platform} failed: {str(exc)[:300]}")

@@ -63,7 +63,7 @@ def main() -> None:
     for m in todo[:args.limit]:
         video = to_r2(cfg, m["media_url"], f"trial-{m['id']}.mp4")
         cover = to_r2(cfg, m["thumbnail_url"], f"trial-{m['id']}.jpg") if m.get("thumbnail_url") else None
-        new_id = platforms.instagram_publish_reel(cfg, m.get("caption") or "", video, cover_url=cover, fallback=False)
+        new_id = platforms.instagram_publish_reel(cfg, m.get("caption") or "", video, cover_url=cover, trial=True, fallback=False)
         done[m["id"]] = {"trial_id": new_id, "at": common.now_utc().isoformat()}
         common.write_state(cfg, "trial_backfill", done)
         print(f"{m['timestamp'][:10]} reel {m['id']} -> trial {new_id}")
