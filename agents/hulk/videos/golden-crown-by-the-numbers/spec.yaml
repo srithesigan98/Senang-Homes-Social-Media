@@ -1,0 +1,34 @@
+# Golden Crown Residence by the numbers (Jan 3 property slot). Facts: senanghomes.com listing as of 2026-12-17
+# (units, sky pool L59, layouts 624-1,023 sq ft, Type C dual-key, included items, free SPA + loan legal, status).
+# VP was listed as Q3 2026 and status still says under construction, so the video asks for the latest date. No prices.
+label: "Golden Crown Residence · next to TRX"
+photo: photo.jpg   # copy of profiles/senang-homes/photos/golden-crown-residence.jpg (*.jpg is gitignored)
+cta: CROWN
+lines:
+  - {say: "Golden Crown Residence, right next to T R X, by the numbers. First: a sky pool, up on level fifty-nine.",
+     show: "Golden Crown Residence, right next to TRX,{3} by the numbers. First: a sky pool, up on level 59.",
+     head: ["A sky pool", "on level 59"]}
+  - {say: "The project has four hundred and ninety homes, on Jalan Tun Razak.",
+     show: "The project has 490{4} homes, on Jalan Tun Razak.", head: ["490 homes", "on Jalan Tun Razak"]}
+  - {say: "There are four layouts, from six hundred and twenty-four to one thousand and twenty-three square feet.",
+     show: "There are 4 layouts, from 624{4} to 1,023{4} square feet.", head: ["4 layouts", "624 to 1,023 sq ft"]}
+  - {say: "The biggest, Type C, is a dual-key layout.",
+     show: "The biggest, Type C, is a dual-key layout.", head: ["Type C", "is dual-key"]}
+  - {say: "It comes partly furnished: fridge, washer-dryer, oven, wardrobe, air-con, and a digital lock.",
+     show: "It comes partly furnished: fridge, washer-dryer, oven, wardrobe, air-con, and a digital lock.", head: ["Partly", "furnished"]}
+  - {say: "And the package covers your S P A and loan legal fees.",
+     show: "And the package covers your SPA{3} and loan legal fees.", head: ["Legal fees", "covered"]}
+  - {say: "It's still listed as under construction, so ask for the latest handover date when you view.",
+     show: "It's still listed as under construction, so ask for the latest handover date when you view.", head: ["Ask for the latest", "handover date"]}
+  - {say: "Comment \"Crown\", and we'll send you the full details and available units.",
+     show: "Comment \"CROWN\", and we'll send you the full details and available units.", head: ["", ""]}
+rows:
+  - [SKY POOL, "Level 59", 0, "59"]
+  - [HOMES, "490", 1, "490"]
+  - [SIZE, "624–1,023 sq ft", 2, "624"]
+  - [LAYOUT, "Dual-key Type C", 3, dual-key]
+  - [FITTED, "Partly furnished", 4, partly]
+  - [LEGAL FEES, "Covered", 5, covers]
+stamp: [DUAL-KEY, 3, dual-key]
+close_head: ["Golden Crown", "at a glance"]
+close: ["Sky pool on level 59", "490 homes next to TRX", "624–1,023 sq ft, dual-key Type C", "Partly furnished, legal fees covered"]

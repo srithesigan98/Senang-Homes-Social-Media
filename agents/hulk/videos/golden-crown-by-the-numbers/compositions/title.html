@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+
+    .ground { position: absolute; inset: 0; background: #142E2B; }
+    .sheet-wrap { position: absolute; left: 120px; top: 470px; width: 840px; height: 710px; }
+    .sheet { position: absolute; inset: 0; background: #F3F0E7; color: #142E2B; box-shadow: 0 24px 48px rgba(0,0,0,.35); }
+    .hdr { position: absolute; left: 0; right: 0; top: 16px; text-align: center; font: 600 28px Outfit; letter-spacing: .14em; }
+    .rule { position: absolute; left: 40px; right: 40px; top: 58px; border-top: 3px dotted #B9B2A3; }
+    .ph { position: absolute; left: 30px; top: 84px; width: 300px; height: 520px; overflow: hidden; border: 5px solid #142E2B; }
+    .ph img { width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 60%; }
+    .row { position: absolute; left: 360px; width: 450px; height: 72px; }
+    .rl { font: 500 28px/1 Outfit; letter-spacing: .12em; color: #5B6B66; transform-origin: 0% 50%; width: fit-content; }
+    .rv { margin-top: 2px; font: 600 36px/1.1 Outfit; color: #8A8478; white-space: nowrap; width: fit-content; transform-origin: 0% 50%; }
+    #v0 { color: #142E2B; }
+    .cap { position: absolute; left: 30px; top: 616px; width: 300px; font: 500 22px Outfit; color: #5B6B66; text-align: center; }
+    .stamp { position: absolute; left: 390px; top: 590px; padding: 6px 16px; border: 5px solid #B5531C; border-radius: 8px; color: #B5531C;
+              font: 600 40px Outfit; letter-spacing: .06em; white-space: nowrap; transform: rotate(-8deg); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div class="sheet-wrap" id="s-paper"><div class="sheet">
+      <div class="hdr">THE PROJECT · BY THE NUMBERS</div><div class="rule"></div>
+      <div class="ph" id="ph"><img id="phi" src="assets/photo.jpg" alt="Golden Crown Residence · next to TRX"/></div>
+      <div class="cap">Developer's image</div>
+      <div class="row" id="r0" style="top:76px"><div class="rl">SKY POOL</div><div class="rv" id="v0">Level 59</div></div><div class="row" id="r1" style="top:156px"><div class="rl">HOMES</div><div class="rv" id="v1">—</div></div><div class="row" id="r2" style="top:236px"><div class="rl">SIZE</div><div class="rv" id="v2">—</div></div><div class="row" id="r3" style="top:316px"><div class="rl">LAYOUT</div><div class="rv" id="v3">—</div></div><div class="row" id="r4" style="top:396px"><div class="rl">FITTED</div><div class="rv" id="v4">—</div></div><div class="row" id="r5" style="top:476px"><div class="rl">LEGAL FEES</div><div class="rv" id="v5">—</div></div>
+      <div class="stamp" id="stamp">DUAL-KEY</div>
+    </div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+
+    tl.fromTo("#phi", { scale: 1 }, { scale: 1.14, duration: 35.71, ease: "none" }, 0);
+    pulse("#s-paper", 0.37, 1.03);
+        pulse("#v0", 6.83, 1.15);
+    tl.set("#v1", { textContent: "490", color: "#142E2B" }, 8.7); reveal("#v1", 8.7, 0.45);
+    pulse("#r1 .rl", 8.80, 1.1);
+    tl.set("#v2", { textContent: "624\u20131,023 sq ft", color: "#142E2B" }, 13.92); reveal("#v2", 13.92, 0.45);
+    pulse("#r2 .rl", 14.02, 1.1);
+    tl.set("#v3", { textContent: "Dual-key Type C", color: "#142E2B" }, 19.82); reveal("#v3", 19.82, 0.45);
+    pulse("#r3 .rl", 19.92, 1.1);
+    tl.set("#v4", { textContent: "Partly furnished", color: "#142E2B" }, 21.54); reveal("#v4", 21.54, 0.45);
+    pulse("#r4 .rl", 21.64, 1.1);
+    tl.set("#v5", { textContent: "Covered", color: "#142E2B" }, 28.2); reveal("#v5", 28.2, 0.45);
+    pulse("#r5 .rl", 28.30, 1.1);
+    tl.fromTo("#stamp", { opacity: 0, scale: 1.8, rotation: -26 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.2, ease: "power4.out" }, 19.82);
+    tl.to("#s-paper", { keyframes: [{ x: -6, duration: 0.033 }, { x: 5, duration: 0.033 }, { x: 0, duration: 0.033 }] }, 20.02);
+    tl.to(".rv", { keyframes: [{ scale: 1.08, duration: 0.14 }, { scale: 1, duration: 0.3 }], stagger: 0.12 }, 31.33);
+    tl.to("#s-paper", { y: 2000, rotation: 9, duration: 0.45, ease: "power3.in" }, 35.71);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

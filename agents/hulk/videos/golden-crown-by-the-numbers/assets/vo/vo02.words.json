@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.162
+ },
+ {
+  "id": "w1",
+  "text": "project",
+  "start": 0.162,
+  "end": 0.634
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.634,
+  "end": 0.823
+ },
+ {
+  "id": "w3",
+  "text": "490",
+  "start": 0.823,
+  "end": 1.957
+ },
+ {
+  "id": "w4",
+  "text": "homes,",
+  "start": 1.957,
+  "end": 2.24
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 2.57,
+  "end": 2.762
+ },
+ {
+  "id": "w6",
+  "text": "Jalan",
+  "start": 2.762,
+  "end": 3.21
+ },
+ {
+  "id": "w7",
+  "text": "Tun",
+  "start": 3.21,
+  "end": 3.466
+ },
+ {
+  "id": "w8",
+  "text": "Razak.",
+  "start": 3.466,
+  "end": 3.85
+ }
+]

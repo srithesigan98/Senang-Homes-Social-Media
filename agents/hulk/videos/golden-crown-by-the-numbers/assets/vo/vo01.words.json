@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "Golden",
+  "start": 0.07,
+  "end": 0.505
+ },
+ {
+  "id": "w1",
+  "text": "Crown",
+  "start": 0.505,
+  "end": 0.831
+ },
+ {
+  "id": "w2",
+  "text": "Residence,",
+  "start": 0.831,
+  "end": 1.32
+ },
+ {
+  "id": "w3",
+  "text": "right",
+  "start": 1.47,
+  "end": 1.731
+ },
+ {
+  "id": "w4",
+  "text": "next",
+  "start": 1.731,
+  "end": 2.044
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 2.044,
+  "end": 2.253
+ },
+ {
+  "id": "w6",
+  "text": "TRX,",
+  "start": 2.253,
+  "end": 2.879
+ },
+ {
+  "id": "w7",
+  "text": "by",
+  "start": 2.879,
+  "end": 3.088
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 3.088,
+  "end": 3.245
+ },
+ {
+  "id": "w9",
+  "text": "numbers.",
+  "start": 3.245,
+  "end": 3.61
+ },
+ {
+  "id": "w10",
+  "text": "First:",
+  "start": 4.17,
+  "end": 4.62
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 4.99,
+  "end": 5.174
+ },
+ {
+  "id": "w12",
+  "text": "sky",
+  "start": 5.174,
+  "end": 5.481
+ },
+ {
+  "id": "w13",
+  "text": "pool,",
+  "start": 5.481,
+  "end": 5.789
+ },
+ {
+  "id": "w14",
+  "text": "up",
+  "start": 5.789,
+  "end": 5.973
+ },
+ {
+  "id": "w15",
+  "text": "on",
+  "start": 5.973,
+  "end": 6.157
+ },
+ {
+  "id": "w16",
+  "text": "level",
+  "start": 6.157,
+  "end": 6.526
+ },
+ {
+  "id": "w17",
+  "text": "59.",
+  "start": 6.526,
+  "end": 7.14
+ }
+]

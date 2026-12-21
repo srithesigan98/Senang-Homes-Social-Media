@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Gelasio"; src: url("assets/fonts/Gelasio-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+
+    .hw { display: inline-block; }
+    .hg { position: absolute; left: 75px; top: 205px; width: 930px; }
+    .label { font: 500 28px Outfit; letter-spacing: .16em; color: #FFAA78; text-transform: uppercase; }
+    .a { margin-top: 12px; font: 600 84px/1 Outfit; letter-spacing: -0.01em; color: #F3F0E7; }
+    .b { font: italic 500 72px/1.15 Gelasio; color: #FFAA78; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="hg clip" id="h0" data-start="0.0" data-duration="7.88" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">A</span> <span class="hw">sky</span> <span class="hw">pool</span></div><div class="b"><span class="hw">on</span> <span class="hw">level</span> <span class="hw">59</span></div></div><div class="hg clip" id="h1" data-start="7.88" data-duration="4.30" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">490</span> <span class="hw">homes</span></div><div class="b"><span class="hw">on</span> <span class="hw">Jalan</span> <span class="hw">Tun</span> <span class="hw">Razak</span></div></div><div class="hg clip" id="h2" data-start="12.18" data-duration="5.94" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">4</span> <span class="hw">layouts</span></div><div class="b"><span class="hw">624</span> <span class="hw">to</span> <span class="hw">1,023</span> <span class="hw">sq</span> <span class="hw">ft</span></div></div><div class="hg clip" id="h3" data-start="18.12" data-duration="2.97" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">Type</span> <span class="hw">C</span></div><div class="b"><span class="hw">is</span> <span class="hw">dual-key</span></div></div><div class="hg clip" id="h4" data-start="21.09" data-duration="6.24" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">Partly</span></div><div class="b"><span class="hw">furnished</span></div></div><div class="hg clip" id="h5" data-start="27.33" data-duration="3.70" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">Legal</span> <span class="hw">fees</span></div><div class="b"><span class="hw">covered</span></div></div><div class="hg clip" id="h6" data-start="31.03" data-duration="4.68" data-track-index="0"><div class="label">Golden Crown Residence · next to TRX</div><div class="a"><span class="hw">Ask</span> <span class="hw">for</span> <span class="hw">the</span> <span class="hw">latest</span></div><div class="b"><span class="hw">handover</span> <span class="hw">date</span></div></div>
+  </div>
+  <script>
+    
+    const tl = gsap.timeline({ paused: true });
+    const words = (sel, t, gap = 0.07) => tl.fromTo(sel + " .hw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: gap }, t);
+    const reveal = (sel, t, d = 0.6) => tl.fromTo(sel, { clipPath: "inset(-10% 100% -10% 0)" }, { clipPath: "inset(-10% -4% -10% 0)", duration: d, ease: "power2.inOut", immediateRender: false }, t);
+    const pop = (sel, t, s = 0.08) => tl.fromTo(sel, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)", stagger: s }, t);
+    const pulse = (sel, t, s = 1.08) => tl.to(sel, { keyframes: [{ scale: s, duration: 0.14, ease: "power2.out" }, { scale: 1, duration: 0.3, ease: "power2.inOut" }] }, t);
+
+        words("#h1", 7.93);
+    words("#h2", 12.23);
+    words("#h3", 18.17);
+    words("#h4", 21.14);
+    words("#h5", 27.38);
+    words("#h6", 31.08);
+    window.__timelines["heads"] = tl;
+  </script>
+</template>

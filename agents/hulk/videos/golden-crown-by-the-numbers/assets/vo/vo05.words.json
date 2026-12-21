@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.04,
+  "end": 0.193
+ },
+ {
+  "id": "w1",
+  "text": "comes",
+  "start": 0.193,
+  "end": 0.447
+ },
+ {
+  "id": "w2",
+  "text": "partly",
+  "start": 0.447,
+  "end": 0.853
+ },
+ {
+  "id": "w3",
+  "text": "furnished:",
+  "start": 0.853,
+  "end": 1.26
+ },
+ {
+  "id": "w4",
+  "text": "fridge,",
+  "start": 1.66,
+  "end": 2.12
+ },
+ {
+  "id": "w5",
+  "text": "washer-dryer,",
+  "start": 2.26,
+  "end": 3.1
+ },
+ {
+  "id": "w6",
+  "text": "oven,",
+  "start": 3.2,
+  "end": 3.568
+ },
+ {
+  "id": "w7",
+  "text": "wardrobe,",
+  "start": 3.568,
+  "end": 4.305
+ },
+ {
+  "id": "w8",
+  "text": "air-con,",
+  "start": 4.305,
+  "end": 4.82
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 4.92,
+  "end": 5.088
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 5.088,
+  "end": 5.213
+ },
+ {
+  "id": "w11",
+  "text": "digital",
+  "start": 5.213,
+  "end": 5.59
+ },
+ {
+  "id": "w12",
+  "text": "lock.",
+  "start": 5.59,
+  "end": 5.8
+ }
+]

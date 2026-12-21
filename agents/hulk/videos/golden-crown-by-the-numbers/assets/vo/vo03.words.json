@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "There",
+  "start": 0.05,
+  "end": 0.261
+ },
+ {
+  "id": "w1",
+  "text": "are",
+  "start": 0.261,
+  "end": 0.473
+ },
+ {
+  "id": "w2",
+  "text": "4",
+  "start": 0.473,
+  "end": 0.737
+ },
+ {
+  "id": "w3",
+  "text": "layouts,",
+  "start": 0.737,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "from",
+  "start": 1.47,
+  "end": 1.739
+ },
+ {
+  "id": "w5",
+  "text": "624",
+  "start": 1.739,
+  "end": 3.248
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 3.248,
+  "end": 3.463
+ },
+ {
+  "id": "w7",
+  "text": "1,023",
+  "start": 3.463,
+  "end": 4.917
+ },
+ {
+  "id": "w8",
+  "text": "square",
+  "start": 4.917,
+  "end": 5.241
+ },
+ {
+  "id": "w9",
+  "text": "feet.",
+  "start": 5.241,
+  "end": 5.51
+ }
+]

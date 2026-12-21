@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "still",
+  "start": 0.243,
+  "end": 0.51
+ },
+ {
+  "id": "w2",
+  "text": "listed",
+  "start": 0.51,
+  "end": 0.883
+ },
+ {
+  "id": "w3",
+  "text": "as",
+  "start": 0.883,
+  "end": 1.043
+ },
+ {
+  "id": "w4",
+  "text": "under",
+  "start": 1.043,
+  "end": 1.31
+ },
+ {
+  "id": "w5",
+  "text": "construction,",
+  "start": 1.31,
+  "end": 1.95
+ },
+ {
+  "id": "w6",
+  "text": "so",
+  "start": 2.32,
+  "end": 2.519
+ },
+ {
+  "id": "w7",
+  "text": "ask",
+  "start": 2.519,
+  "end": 2.718
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 2.718,
+  "end": 2.967
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.967,
+  "end": 3.117
+ },
+ {
+  "id": "w10",
+  "text": "latest",
+  "start": 3.117,
+  "end": 3.515
+ },
+ {
+  "id": "w11",
+  "text": "handover",
+  "start": 3.515,
+  "end": 3.964
+ },
+ {
+  "id": "w12",
+  "text": "date",
+  "start": 3.964,
+  "end": 4.213
+ },
+ {
+  "id": "w13",
+  "text": "when",
+  "start": 4.213,
+  "end": 4.412
+ },
+ {
+  "id": "w14",
+  "text": "you",
+  "start": 4.412,
+  "end": 4.611
+ },
+ {
+  "id": "w15",
+  "text": "view.",
+  "start": 4.611,
+  "end": 4.86
+ }
+]

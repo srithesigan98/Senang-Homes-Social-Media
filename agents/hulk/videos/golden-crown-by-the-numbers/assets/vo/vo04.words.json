@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.215
+ },
+ {
+  "id": "w1",
+  "text": "biggest,",
+  "start": 0.215,
+  "end": 0.6
+ },
+ {
+  "id": "w2",
+  "text": "Type",
+  "start": 0.7,
+  "end": 1.017
+ },
+ {
+  "id": "w3",
+  "text": "C,",
+  "start": 1.017,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.39,
+  "end": 1.544
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.544,
+  "end": 1.698
+ },
+ {
+  "id": "w6",
+  "text": "dual-key",
+  "start": 1.698,
+  "end": 2.16
+ },
+ {
+  "id": "w7",
+  "text": "layout.",
+  "start": 2.16,
+  "end": 2.52
+ }
+]
