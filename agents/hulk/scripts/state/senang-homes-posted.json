@@ -485,6 +485,15 @@
         }
       ]
     },
+    "carousel-tip-price-per-sqft": {
+      "posts": [
+        {
+          "at": "2026-12-21T12:31:40.069422+00:00",
+          "platform": "tiktok_failed",
+          "post_id": "TikTok publish failed: {'message': 'TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue'}"
+        }
+      ]
+    },
     "enlace-suites-psp-474": {
       "last_posted": "2026-11-22T18:38:37.972815+00:00",
       "posts": [
