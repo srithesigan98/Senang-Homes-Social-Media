@@ -80,7 +80,7 @@ calendar:
        note: "Codex clip (Daily Social Content/2026-12-10), taken in 2026-12-17: Senang cover + rewritten captions", status: posted}
     - {date: 2026-12-22, slug: khaya-investor-checklist, type: property, angle: checklist,
        title: "Khaya Residences: the investor checklist", project: videos/khaya-investor-checklist, sheet_projects: [Khaya Residences], campaign: campaigns/khaya.yaml,
-       note: "Codex clip (Daily Social Content/2026-12-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+       note: "Codex clip (Daily Social Content/2026-12-01), taken in 2026-12-17: Senang cover + rewritten captions", status: posted}
     - {date: 2026-12-23, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
