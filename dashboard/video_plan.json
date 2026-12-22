@@ -28,7 +28,7 @@
    "date": "2026-12-21",
    "title": "A condo viewing checklist",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2026-12-22",
@@ -38,79 +38,37 @@
   },
   {
    "date": "2026-12-23",
-   "title": "One Seputeh Residence: The Spare Key That Moved Out",
-   "type": "property",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Near the LRT on the map? Walk the last mile",
-   "type": "education",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Move-in ready in KL",
-   "type": "property",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Khaya Residences: The Rain Button",
-   "type": "property",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Choose a home by your week",
-   "type": "education",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Armani Hallson KLCC: SOHO or SOVO?",
-   "type": "property",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Getting your keys: VP and the defect liability period",
-   "type": "education",
-   "status": "ready"
-  },
-  {
-   "date": "2026-12-30",
    "title": "Will your sofa fit?",
    "type": "education",
    "status": "ready"
   },
   {
-   "date": "2026-12-31",
-   "title": "Eskala Residence by the numbers",
+   "date": "2026-12-24",
+   "title": "Move-in ready in KL",
    "type": "property",
    "status": "ready"
   },
   {
-   "date": "2027-01-01",
-   "title": "Khaya Residences: The Bedroom Test",
-   "type": "property",
-   "status": "ready"
-  },
-  {
-   "date": "2027-01-02",
+   "date": "2026-12-25",
    "title": "Bangsar South: more than a condo",
    "type": "education",
    "status": "ready"
   },
   {
-   "date": "2027-01-03",
-   "title": "Golden Crown Residence by the numbers",
+   "date": "2026-12-26",
+   "title": "Eskala Residence by the numbers",
    "type": "property",
    "status": "ready"
   },
   {
-   "date": "2027-01-04",
-   "title": "One Seputeh Residence: One Address, Two Front Doors",
+   "date": "2026-12-27",
+   "title": "Near the LRT on the map? Walk the last mile",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Golden Crown Residence by the numbers",
    "type": "property",
    "status": "ready"
   }
@@ -122,7 +80,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-21T06:42:19+00:00"
+   "value": "2026-12-22T02:29:36+00:00"
   }
  ]
 }

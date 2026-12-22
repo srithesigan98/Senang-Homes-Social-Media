@@ -3,68 +3,82 @@
   {
    "platform": "Instagram",
    "window": "Last 14 days",
-   "posts": 140,
+   "posts": 142,
    "followers": 552,
-   "views": 4600,
-   "likes": 88,
+   "views": 4234,
+   "likes": 84,
    "comments": 6,
-   "shares": 38,
+   "shares": 27,
    "saves": 4,
-   "engagement": 136,
-   "eng_rate": 2.96,
-   "note": "88 reels + 52 feed posts overall."
+   "engagement": 121,
+   "eng_rate": 2.86,
+   "note": "89 reels + 53 feed posts overall."
   },
   {
    "platform": "Threads",
    "window": "Last 14 days",
-   "posts": 197,
+   "posts": 199,
    "followers": 15,
-   "views": 609,
-   "likes": 14,
+   "views": 632,
+   "likes": 12,
    "comments": 4,
-   "shares": 12,
+   "shares": 9,
    "saves": null,
-   "engagement": 30,
-   "eng_rate": 4.93,
+   "engagement": 25,
+   "eng_rate": 3.96,
    "note": "Shares = reposts + quotes."
   },
   {
    "platform": "YouTube",
    "window": "All time",
-   "posts": 30,
-   "followers": 16,
-   "views": 6350,
-   "likes": 47,
+   "posts": 34,
+   "followers": 17,
+   "views": 6413,
+   "likes": 67,
    "comments": 0,
    "shares": null,
    "saves": null,
-   "engagement": 47,
-   "eng_rate": 0.74,
-   "note": "Posts include 7 scheduled. Likes and comments are of public videos."
+   "engagement": 67,
+   "eng_rate": 1.04,
+   "note": "Posts include 10 scheduled. Likes and comments are of public videos."
   },
   {
    "platform": "Facebook",
    "window": "Last 14 days",
-   "posts": 15,
+   "posts": 17,
    "followers": 1,
-   "views": 40,
+   "views": 41,
    "likes": null,
    "comments": null,
    "shares": null,
    "saves": null,
    "engagement": 5,
-   "eng_rate": 12.5,
+   "eng_rate": 12.2,
    "note": "Views and engagement are the Page's own totals."
+  },
+  {
+   "platform": "TikTok",
+   "window": "Last 14 days",
+   "posts": 15,
+   "followers": null,
+   "views": 4425,
+   "likes": null,
+   "comments": 0,
+   "shares": 2,
+   "saves": null,
+   "engagement": 2,
+   "eng_rate": 0.05,
+   "note": "From Buffer: posts sent through Buffer only, no follower count."
   }
  ],
  "meta": [
   {
    "label": "Read from",
-   "value": "Instagram, Threads, YouTube and Facebook APIs"
+   "value": "Instagram, Threads, YouTube and Facebook APIs, and Buffer for TikTok"
   },
   {
    "label": "Generated",
-   "value": "2026-12-21T06:42:19+00:00"
+   "value": "2026-12-22T02:29:36+00:00"
   }
  ]
 }

@@ -2,20 +2,20 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 15,
+   "queued": 7,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: A condo viewing checklist (21 Dec), Khaya Residences: the investor checklist (22 Dec), One Seputeh Residence: The Spare Key That Moved Out (23 Dec)."
+   "detail": "One video a day at 20:30 MYT. Next: Khaya Residences: the investor checklist (22 Dec), Will your sofa fit? (23 Dec), Move-in ready in KL (24 Dec)."
   },
   {
    "platform": "YouTube",
    "queued": 31,
-   "not_posted": "7 scheduled, 24 waiting",
+   "not_posted": "10 scheduled, 21 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
    "platform": "Facebook",
-   "queued": 28,
-   "not_posted": "28 scheduled",
+   "queued": 29,
+   "not_posted": "29 scheduled",
    "detail": "Posts held in Facebook's own schedule, one a day at 12:00 MYT."
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-21T06:42:19+00:00"
+   "value": "2026-12-22T02:29:36+00:00"
   }
  ]
 }
