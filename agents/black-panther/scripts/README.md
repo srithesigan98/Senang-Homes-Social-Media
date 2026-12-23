@@ -42,7 +42,7 @@ seconds behind a fresh push).
 
 Preview a poster anytime without touching Instagram or git:
 ```bash
-python render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
+python ../../design/render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
   "Position size kills more accounts than bad ideas." "What's your leverage lesson?"
 ```
 
@@ -56,23 +56,6 @@ python render_poster.py "BTC — testing resistance" "Most traders blow up the s
    - `IG_ACCESS_TOKEN` — a Page access token with the Instagram scopes added (see below)
 3. The workflow needs `contents: write` permission to commit the poster PNG and post log — already set in the workflow file.
 4. Test it immediately via **Actions tab → Black Panther daily post → Run workflow**, then check your Instagram feed.
-
-## `collect_metrics.py` — performance dashboard data
-
-Every `daily_post.py` publish is logged to `metrics/post_log.jsonl` (post id, date, topic hint).
-`collect_metrics.py` reads that log, calls the Graph API for each post's current
-`like_count`/`comments_count` (no extra permission needed beyond publishing) plus best-effort
-impressions/reach/saved via Insights (metric availability varies by account — silently degrades
-to `null` rather than failing), and appends a timestamped snapshot per post to
-`metrics/history.jsonl`, then commits and pushes both files.
-
-```bash
-python collect_metrics.py   # needs IG_ACCESS_TOKEN in .env
-```
-
-Scheduled in the cloud via [`.github/workflows/metrics-collect.yml`](../../../.github/workflows/metrics-collect.yml)
-(runs once daily, after the day's post has had a few hours to accrue engagement) — reuses the
-same `IG_ACCESS_TOKEN` secret already wired for `daily_post.py`, no new secrets needed.
 
 ## Getting Instagram credentials (`IG_USER_ID`, `IG_ACCESS_TOKEN`)
 

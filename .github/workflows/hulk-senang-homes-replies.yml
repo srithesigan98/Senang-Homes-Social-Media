@@ -29,6 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:   # skip the ~400 MB of posters/videos this job never reads
+          ref: main   # the newest answered list, not the commit from when this run was queued
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -52,19 +53,27 @@ jobs:
           SENANG_FB_PAGE_ACCESS_TOKEN: ${{ secrets.SENANG_FB_PAGE_ACCESS_TOKEN }}
           SENANG_HOMES_LISTINGS_URL: ${{ secrets.SENANG_HOMES_LISTINGS_URL }}
         run: |
+          set -o pipefail   # a crash must turn the run red, not hide behind tee
           (cd agents/hulk/scripts && python reply_bot.py --profile senang-homes) 2>&1 \
-            | tee "$RUNNER_TEMP/replies.log" || true
+            | tee "$RUNNER_TEMP/replies.log"
+      - name: Save answered comments
+        if: always()
+        run: |
           git config user.name "hulk-bot"
           git config user.email "hulk-bot@users.noreply.github.com"
           git add agents/hulk/scripts/state/senang-homes-replied.json
           git diff --cached --quiet && exit 0
           git commit -qm "hulk: senang-homes replied comments"
-          git pull -q --rebase origin main && git push -q origin HEAD:main
-      - name: Fail loudly on an expired token
+          bash agents/hulk/scripts/push_main.sh
+      - name: Fail loudly on an expired token or skipped comments
         if: always()
         run: |
           # reply_bot skips posts it can't read, so an expired token used to look like a green run.
           if grep -qi "access token" "$RUNNER_TEMP/replies.log" 2>/dev/null; then
             echo "::error::A Threads/Instagram access token is invalid or expired. Renew the secret."
+            exit 1
+          fi
+          if grep -q "could not look up our threads name" "$RUNNER_TEMP/replies.log" 2>/dev/null; then
+            echo "::error::Threads comments were not answered this run: our own account name could not be read."
             exit 1
           fi

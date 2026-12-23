@@ -59,8 +59,9 @@ saved in the connected Canva account ("High-Contrast Trading Strategy Poster").
 
 ## Daily duty rules (automated)
 
-Blue Hulk posts to Facebook automatically every day via
-[`scripts/daily_post.py`](./scripts/daily_post.py), scheduled by
+Paused: the daily timer was removed on 2026-12-23, so posts go out only from a manual run (the workflow
+file says how to bring the timer back). Each run posts via
+[`scripts/daily_post.py`](./scripts/daily_post.py), started by
 [`.github/workflows/blue-hulk-daily.yml`](../../.github/workflows/blue-hulk-daily.yml). Three
 standing rules, all deterministic by date (no state file needed):
 

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Writes "Nett price vs SPA price": full-bleed Seedance 2.0 Mini clips (assets/bg/s1-s6.mp4, made from
 broll/clip1-6.mp4, see SEEDANCE_PLAN.md) under the brand layer: headline, fact badge, captions, an
-"Illustration" tag, and a dark end card. Reuses timing + headline/caption builders from tools/build.py.
+"Illustration" tag, and a dark end card. Reuses timing + headline/caption builders from ../../offplan-vs-completed/tools/build.py.
 
     python tools/build_v2.py
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "offplan-vs-completed" / "tools"))
 import build as b  # noqa: E402
 
 L, at, CLOSE, FILM, R = b.LINES, b.at, b.CLOSE, b.FILM, b.R

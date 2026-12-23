@@ -177,19 +177,22 @@ def load_listings(cfg: dict) -> list[dict]:
 
 # --------------------------------------------------------------------------- area analytics
 
+_NUM = r"(\d[\d,]*(?:\.\d+)?)(?:\s*(k|m|mil|million)(?![a-z\d]))?"
+_NUMBER = re.compile(rf"{_NUM}(?:\s*[-–—]\s*{_NUM})?", re.I)
+
+
 def parse_number(text: str) -> float | None:
-    """'RM729,600.00' -> 729600.0, '570' -> 570.0, '3,550 - 3,856' (a size range) -> 3703.0
-    (the average — naively stripping non-digits from a range would concatenate both numbers
-    into one bogus value). None if nothing numeric is in there."""
-    # Drop currency text first: "RM 2,600 - RM 3,000" must read as a range (2800), not have its
-    # digits run together into 26,003,000.
-    text = re.sub(r"(?i)rm", "", text or "")
-    range_match = re.match(r"\s*([\d,]+(?:\.\d+)?)\s*-\s*([\d,]+(?:\.\d+)?)\s*$", text)
-    if range_match:
-        lo, hi = (float(g.replace(",", "")) for g in range_match.groups())
-        return (lo + hi) / 2
-    digits = re.sub(r"[^\d.]", "", text)
-    return float(digits) if digits else None
+    """'RM729,600.00' -> 729600.0, '570 sqft' -> 570.0, 'RM1.2M' -> 1200000.0, '3,550 – 3,856' (a size
+    range, any dash) -> 3703.0 (the average). None if nothing numeric is in there."""
+    # Drop currency text first so "RM 2,600 - RM 3,000" reads as a range.
+    match = _NUMBER.search(re.sub(r"(?i)rm", "", text or ""))
+    if not match:
+        return None
+    lo, lo_unit, hi, hi_unit = match.groups()
+    value = lambda n, unit: float(n.replace(",", "")) * {"": 1, "k": 1e3}.get((unit or "").lower(), 1e6)
+    if hi is None:
+        return value(lo, lo_unit)
+    return (value(lo, lo_unit or hi_unit) + value(hi, hi_unit)) / 2   # "650 - 700k": both are thousands
 
 
 def price_per_sqft(listing: dict) -> float | None:
@@ -380,13 +383,28 @@ def mark_posted(cfg: dict, listing_ref: str, platform: str, post_id: str) -> Non
     write_state(cfg, "posted", state)
 
 
-def tiktok_done(entry: dict) -> bool:
-    """True when a post needs no more TikTok tries: it is up, held back by the guideline check, or
-    failed 3 times. Only a clear refusal is retried; after any other error (e.g. Buffer "still
-    sending") the post may be live, so it is never sent again."""
-    posts = [p for p in entry.get("posts", []) if p["platform"].startswith("tiktok")]
-    failed = [p["post_id"] for p in posts if p["platform"] == "tiktok_failed"]
-    refused = [f for f in failed if f.startswith(("TikTok publish failed", "Buffer refused the post"))]
+def mark_not_posted(cfg: dict, ref: str, platform: str, outcome: str, reason: str) -> None:
+    """Record a "failed" or "skipped" (held back) try. last_posted stays as it is: nothing went out."""
+    state = read_state(cfg, "posted")
+    state.setdefault("listings", {}).setdefault(ref, {}).setdefault("posts", []).append(
+        {"platform": f"{platform}_{outcome}", "post_id": reason[:500], "at": now_utc().isoformat()})
+    write_state(cfg, "posted", state)
+
+
+# Errors that mean the platform clearly did not publish. TikTok goes through Buffer, where an HTTP error
+# can also come from checking on a post that is already on its way, so only Buffer's own verdicts count.
+_REFUSED = {"tiktok": r"TikTok publish failed|Buffer refused the post"}
+# Meta: any 4xx, or a 5xx on /threads or /media, which only create a draft (a 5xx on publish may be live).
+_REFUSED_META = r"Video processing failed|Video still processing|(GET|POST) \S+ -> 4\d\d:|POST \S+/(threads|media) -> 5\d\d:"
+
+
+def platform_done(entry: dict, platform: str) -> bool:
+    """True when a post needs no more tries on `platform`: it is up, held back, or refused 3 times. Only
+    a clear refusal is retried; after any other error (a timeout, Buffer "still sending") the post may
+    be live, so it is never sent again."""
+    posts = [p for p in entry.get("posts", []) if p["platform"].startswith(platform)]
+    refused = [p for p in posts if p["platform"] == f"{platform}_failed"
+               and re.match(_REFUSED.get(platform, _REFUSED_META), p["post_id"])]
     return len(posts) > len(refused) or len(refused) >= 3
 
 
@@ -396,7 +414,7 @@ def recent_posts(cfg: dict) -> list[dict]:
     out = []
     for ref, entry in read_state(cfg, "posted").get("listings", {}).items():
         for post in entry.get("posts", []):
-            if datetime.fromisoformat(post["at"]) >= cutoff:
+            if datetime.fromisoformat(post["at"]) >= cutoff and not post["platform"].endswith(("_failed", "_skipped")):
                 out.append({**post, "ref": ref})
     out.sort(key=lambda p: p["at"], reverse=True)
     return out

@@ -6,7 +6,7 @@ day. Grounded in the persona, content playbook, and topic guard.
 
 Duty rules (see agents/hulk/scripts/README.md "Daily duty rules" for the source of truth):
     1. Post 3 times a day, no matter what (see SLOT_HOURS_UTC for the three times).
-    2. Every post carries a poster graphic — rendered locally with Pillow (see render_poster.py),
+    2. Every post carries a poster graphic — rendered locally with Pillow (see ../../design/render_poster.py),
        matching the locked style spec in ../../design/poster-style-guide.md. Unlike Facebook, the
        Threads API requires a publicly reachable image URL (no local file upload), so the poster
        PNG is committed to this repo and posted via its raw.githubusercontent.com URL. If
@@ -51,6 +51,7 @@ import yaml
 from anthropic import Anthropic
 from dotenv import load_dotenv
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "design"))  # shared by the three trading agents
 from render_poster import compute_illustrative_levels, render_poster, render_striker_poster
 
 # Windows consoles default to cp1252; make emoji/curly-quote output safe.
@@ -267,7 +268,7 @@ def push_poster_and_get_url(image_path: Path) -> str | None:
 
 
 def generate_poster(post_text: str, slot_index: int) -> str | None:
-    """Rule 2: render a poster locally with Pillow (see render_poster.py), commit it to the
+    """Rule 2: render a poster locally with Pillow (see ../../design/render_poster.py), commit it to the
     repo, and return its raw GitHub URL. No Canva account/API involved — see
     agents/design/poster-style-guide.md. Every post gets one; if it fails, rule 1 still wins."""
     try:
@@ -343,9 +344,7 @@ def publish(text: str, image_url: str | None = None) -> str:
 
 
 def log_publish(post_id: str, slot_index: int, striker_zone_slot: bool, framework: str | None, had_poster: bool) -> None:
-    """Append this publish to metrics/post_log.jsonl and push it — the metrics-collect
-    workflow reads this log to know which post IDs to fetch engagement numbers for. A logging
-    failure must never fail the run; the post already went out successfully."""
+    """Append this publish to metrics/post_log.jsonl and push it. A logging failure must never fail the run; the post already went out successfully."""
     entry = {
         "date": datetime.date.today().isoformat(),
         "day_index": day_index(),

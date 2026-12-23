@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Renders a Blue Hulk poster locally with Pillow — no Canva account/API needed.
+"""Renders the trading posters of Hulk (tansri-millionaires), Blue Hulk and Black Panther locally with Pillow — no Canva account/API needed.
 
-Matches the locked style spec in ../../design/poster-style-guide.md: dark near-black
-background, a single accent color, a subtle decorative candlestick-chart texture, and four
-text slots (top label / headline / body lines / footer). Produces a PNG file on disk; the
-caller (daily_post.py) uploads that file directly to Facebook — no image hosting required.
+Matches the locked style spec in poster-style-guide.md:
+dark near-black background, a single accent color, a subtle decorative candlestick-chart
+texture, and four text slots (top label / headline / body lines / footer). Produces a PNG file
+on disk; the caller (each agent's daily_post.py) publishes it: Facebook takes the file itself, Threads
+and Instagram need a public URL.
 
 Standalone-testable:
     python render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
@@ -298,6 +299,6 @@ if __name__ == "__main__":
     top_label = args[0] if len(args) > 0 else "Trading Psychology"
     headline = args[1] if len(args) > 1 else "Most traders blow up the same way"
     body = [args[2]] if len(args) > 2 else ["Position size kills more accounts than bad ideas."]
-    footer = args[3] if len(args) > 3 else "What's your leverage lesson? Comment below."
+    footer = args[3] if len(args) > 3 else "What's your leverage lesson?"
     out = render_poster(top_label, headline, body, footer, Path("drafts/poster-preview.png"))
     print(f"Rendered: {out.resolve()}")

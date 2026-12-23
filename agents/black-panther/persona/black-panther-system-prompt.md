@@ -36,7 +36,7 @@ of them:
 
 ## Poster graphic
 
-Every feed post carries a poster, rendered locally with Pillow (see `../scripts/render_poster.py`)
+Every feed post carries a poster, rendered locally with Pillow (see `../../design/render_poster.py`)
 — dark background, electric-green accent, subtle candlestick texture, matching the locked style
 spec in `../../design/poster-style-guide.md` (shared with Hulk/Blue Hulk). The poster's four slots
 (top label / headline / body / footer) should compress the caption's hook and core point — the

@@ -10,7 +10,7 @@ Duty rules (see agents/blue-hulk/README.md "Daily duty rules" for the source of 
        config/striker_zones_topics.yaml — and its CTA must link to
        https://t.me/strikerzonesadmin_bot.
     3. 1 out of every 2 posts carries a poster graphic related to that post — rendered locally
-       with Pillow (see render_poster.py), matching the locked style spec in
+       with Pillow (see ../../design/render_poster.py), matching the locked style spec in
        ../../design/poster-style-guide.md. No Canva account or API involved: Canva's
        Autofill/Brand Template API requires a Canva Enterprise plan, which this account doesn't
        have. If poster generation ever fails for any reason, rule 1 always wins — it falls back
@@ -50,6 +50,7 @@ import yaml
 from anthropic import Anthropic
 from dotenv import load_dotenv
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "design"))  # shared by the three trading agents
 from render_poster import compute_illustrative_levels, render_poster, render_striker_poster
 
 # Windows consoles default to cp1252; make emoji/curly-quote output safe.
@@ -163,7 +164,7 @@ def generate_poster_slots(topic: str, post_text: str) -> dict:
 
 
 def generate_poster(topic: str, post_text: str) -> Path | None:
-    """Rule 3: render a poster locally with Pillow (see render_poster.py) and return its file
+    """Rule 3: render a poster locally with Pillow (see ../../design/render_poster.py) and return its file
     path. No Canva account/API involved — Canva's Autofill/Brand Template API requires a Canva
     Enterprise plan, which this account doesn't have (see agents/design/poster-style-guide.md)."""
     try:
@@ -237,9 +238,7 @@ def publish_photo(text: str, image_path: Path) -> str:
 
 
 def log_publish(post_id: str, striker: bool, poster: bool, topic: str) -> None:
-    """Append this publish to metrics/post_log.jsonl and push it — the metrics-collect
-    workflow reads this log to know which post IDs to fetch engagement numbers for. A logging
-    failure must never fail the run; the post already went out successfully."""
+    """Append this publish to metrics/post_log.jsonl and push it. A logging failure must never fail the run; the post already went out successfully."""
     entry = {
         "date": datetime.date.today().isoformat(),
         "day_index": day_index(),
