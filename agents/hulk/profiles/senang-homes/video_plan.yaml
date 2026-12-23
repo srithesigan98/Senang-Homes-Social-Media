@@ -81,9 +81,10 @@ calendar:
     - {date: 2026-12-22, slug: khaya-investor-checklist, type: property, angle: checklist,
        title: "Khaya Residences: the investor checklist", project: videos/khaya-investor-checklist, sheet_projects: [Khaya Residences], campaign: campaigns/khaya.yaml,
        note: "Codex clip (Daily Social Content/2026-12-01), taken in 2026-12-17: Senang cover + rewritten captions", status: posted}
-    - {date: 2026-12-23, slug: condo-layout-fit, type: education, angle: checklist,
-       title: "Will your sofa fit?", project: videos/condo-layout-fit,
-       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-23, slug: khaya-missing-piece, type: property, angle: curiosity-loop,
+       title: "Khaya Residences: who cut this tower?", sheet_projects: [Khaya Residences],
+       project: videos/khaya-missing-piece, campaign: campaigns/khaya.yaml,
+       note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: ready}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
@@ -101,7 +102,10 @@ calendar:
        title: "Golden Crown Residence by the numbers", project: videos/golden-crown-by-the-numbers,
        sheet_projects: [Golden Crown Residence],
        note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: ready}
-    # 2026-12-29 E, 12-30 P, 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
+    - {date: 2026-12-29, slug: condo-layout-fit, type: education, angle: checklist,
+       title: "Will your sofa fit?", project: videos/condo-layout-fit,
+       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    # 2026-12-30 P, 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
