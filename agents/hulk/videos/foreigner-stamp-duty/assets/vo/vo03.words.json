@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.04,
+  "end": 0.38
+ },
+ {
+  "id": "w1",
+  "text": "floor.",
+  "start": 0.38,
+  "end": 0.789
+ },
+ {
+  "id": "w2",
+  "text": "Same",
+  "start": 0.789,
+  "end": 1.13
+ },
+ {
+  "id": "w3",
+  "text": "view.",
+  "start": 1.13,
+  "end": 1.47
+ },
+ {
+  "id": "w4",
+  "text": "Three",
+  "start": 1.69,
+  "end": 1.982
+ },
+ {
+  "id": "w5",
+  "text": "times",
+  "start": 1.982,
+  "end": 2.332
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.332,
+  "end": 2.507
+ },
+ {
+  "id": "w7",
+  "text": "bill.",
+  "start": 2.507,
+  "end": 2.74
+ }
+]
