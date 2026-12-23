@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Six",
+  "start": 0.04,
+  "end": 0.284
+ },
+ {
+  "id": "w1",
+  "text": "months",
+  "start": 0.284,
+  "end": 0.576
+ },
+ {
+  "id": "w2",
+  "text": "late?",
+  "start": 0.576,
+  "end": 0.82
+ },
+ {
+  "id": "w3",
+  "text": "That's",
+  "start": 1.17,
+  "end": 1.406
+ },
+ {
+  "id": "w4",
+  "text": "almost",
+  "start": 1.406,
+  "end": 1.831
+ },
+ {
+  "id": "w5",
+  "text": "RM30,000.",
+  "start": 1.831,
+  "end": 2.87
+ }
+]

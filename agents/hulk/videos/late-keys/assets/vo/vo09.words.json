@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "that",
+  "start": 0.212,
+  "end": 0.394
+ },
+ {
+  "id": "w2",
+  "text": "little",
+  "start": 0.394,
+  "end": 0.668
+ },
+ {
+  "id": "w3",
+  "text": "booking",
+  "start": 0.668,
+  "end": 0.941
+ },
+ {
+  "id": "w4",
+  "text": "receipt?",
+  "start": 0.941,
+  "end": 1.26
+ },
+ {
+  "id": "w5",
+  "text": "Keep",
+  "start": 1.45,
+  "end": 1.706
+ },
+ {
+  "id": "w6",
+  "text": "it.",
+  "start": 1.706,
+  "end": 1.86
+ }
+]

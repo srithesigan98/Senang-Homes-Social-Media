@@ -1,0 +1,4 @@
+.hyperframes/
+renders/
+# same bed as ../khaya-missing-piece, copied in at build time (SCRIPT.md, Rebuild)
+assets/bgm/

@@ -1,0 +1,85 @@
+<template>
+  <style>
+    @font-face { font-family: "Archivo Black"; src: url("assets/fonts/ArchivoBlack.woff2"); font-weight: 400; }
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .s { position: absolute; filter: drop-shadow(5px 8px 5px rgba(20,36,31,.38)); white-space: nowrap; }
+    .s, #h2x { visibility: hidden; opacity: 0; } #h1a, #h1b { visibility: visible; opacity: 1; }
+    .p { display: block; background: #FBF7EE; color: #14241F; font: 400 100px/1 "Archivo Black"; letter-spacing: -0.02em; padding: 14px 26px 18px; clip-path: polygon(0.6% 5%, 31% 0, 64% 4%, 99.4% 1%, 100% 52%, 99% 97%, 58% 100%, 27% 96%, 0 99%, 0.9% 48%); }
+    .co { background: #C93A20; color: #FFF; } .ink { background: #14241F; color: #FBF7EE; } .su { background: #F5B82E; }
+    .sm { font: 600 30px/1.15 Outfit; letter-spacing: 0; padding: 9px 18px 11px; }
+    .hw { font: 700 92px/1 Caveat; letter-spacing: 0; padding: 12px 34px 20px; }
+    .n { left: 120px; top: 1090px; } #n9 { top: 392px; } .n .p { font: 600 28px/1.15 Outfit; letter-spacing: 0; padding: 8px 18px 10px; }
+    svg { position: absolute; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="s" id="h1a" style="left:120px;top:292px"><span class="p" style="font-size:88px">YOUR KEYS</span></div>
+    <div class="s" id="h1b" style="left:138px;top:398px"><span class="p co" style="font-size:88px">ARE LATE.</span></div>
+    <div class="s" id="h1c" style="left:120px;top:292px"><span class="p" style="font-size:54px">YOUR KEYS ARE LATE.</span></div>
+    <div class="s" id="h1d" style="left:130px;top:370px"><span class="p co" style="font-size:92px">RM164 A DAY</span></div>
+    <div class="s" id="h1e" style="left:144px;top:490px"><span class="p ink sm" style="font-size:30px">if your condo cost RM600,000</span></div>
+    <div class="s" id="h2a" style="left:120px;top:292px"><span class="p" style="font-size:88px">YOU PAY IT</span></div>
+    <div class="s" id="h2b" style="left:120px;top:292px"><span class="p ink" style="font-size:84px">DEVELOPER</span></div>
+    <div class="s" id="h2c" style="left:140px;top:396px"><span class="p su" style="font-size:100px">PAYS YOU</span></div>
+    <div class="s" id="h3a" style="left:120px;top:292px"><span class="p" style="font-size:104px">RM600,000</span></div>
+    <div class="s" id="h3b" style="left:134px;top:412px"><span class="p co" style="font-size:56px">CONDO, OFF THE PLAN</span></div>
+    <div class="s" id="h3c" style="left:120px;top:292px"><span class="p co" style="font-size:100px">36 MONTHS</span></div>
+    <div class="s" id="h3d" style="left:134px;top:412px"><span class="p ink" style="font-size:44px">TO HAND OVER THE KEYS</span></div>
+    <div class="s" id="h4a" style="left:120px;top:292px"><span class="p su" style="font-size:170px">10%</span></div>
+    <div class="s" id="h4b" style="left:136px;top:492px"><span class="p" style="font-size:56px">OF THE PRICE, A YEAR</span></div>
+    <div class="s" id="h4c" style="left:120px;top:292px"><span class="p" style="font-size:52px">RM60,000 ÷ 365 DAYS</span></div>
+    <div class="s" id="h4d" style="left:130px;top:370px"><span class="p co" style="font-size:84px">RM164 A DAY</span></div>
+    <div class="s" id="h5a" style="left:120px;top:292px"><span class="p" style="font-size:66px">6 MONTHS LATE</span></div>
+    <div class="s" id="h5b" style="left:130px;top:386px"><span class="p co" style="font-size:72px">NEARLY RM30,000</span></div>
+    <div class="s" id="h6a" style="left:120px;top:292px"><span class="p" style="font-size:80px">36 MONTHS</span></div>
+    <div class="s" id="h6b" style="left:136px;top:390px"><span class="p co" style="font-size:84px">FROM WHEN?</span></div>
+    <div class="s" id="h7a" style="left:120px;top:292px"><span class="p co" style="font-size:140px">NO.</span></div>
+    <div class="s" id="h7b" style="left:120px;top:292px"><span class="p" style="font-size:58px">THE CLOCK STARTS</span></div>
+    <div class="s" id="h7c" style="left:130px;top:372px"><span class="p co" style="font-size:72px">WHEN YOU BOOK</span></div>
+    <div class="s" id="h8a" style="left:120px;top:292px"><span class="p" style="font-size:60px">3 MONTHS EARLIER</span></div>
+    <div class="s" id="h8b" style="left:120px;top:292px"><span class="p ink" style="font-size:92px">+90 DAYS</span></div>
+    <div class="s" id="h8c" style="left:132px;top:400px"><span class="p co" style="font-size:118px">+RM14,800</span></div>
+    <div class="s" id="h9a" style="left:120px;top:292px"><span class="p" style="font-size:70px">KEEP THE RECEIPT</span></div>
+    <div class="s" id="h9c" style="left:120px;top:1128px"><span class="p co" style="font-size:64px">COMMENT “KEYS”</span></div>
+    <div class="s n" id="n3"><span class="p">Example price, not a listing.</span></div>
+    <div class="s n" id="n3b"><span class="p">Standard condo contract (Schedule H), Peninsular Malaysia</span></div>
+    <div class="s n" id="n5"><span class="p">181 days × RM164.38 = RM29,753 on a RM600,000 condo</span></div>
+    <div class="s n" id="n7"><span class="p">Federal Court, PJD Regency, January 2021</span></div>
+    <div class="s n" id="n8"><span class="p">90 days × RM164.38 = RM14,795 on a RM600,000 condo</span></div>
+    <div class="s n" id="n9"><span class="p">General information, not legal advice.</span></div>
+    <svg id="h2x" style="left:140px;top:300px" width="640" height="120"><path id="h2xp" d="M0 92 L 600 22 M 10 26 L 590 100" stroke="#E4472B" stroke-width="18" /></svg>
+  </div>
+  <script>
+    (() => {
+      const Q = window.CUES, at = (v, i) => Q[v][i][1], end = Q.film, tl = gsap.timeline({ paused: true });
+      // paper is slapped down in three stop-motion poses, and flicked off in two
+      const put = (id, a, b, rot = 0, from = {}) => {
+        const el = "#" + id;
+        if (a > 0) { tl.set(el, { autoAlpha: 1 }, a); tl.fromTo(el, { scale: 1.22, y: -26, rotation: rot + 7, ...(id[0] === "n" ? { scale: 1, y: 0, rotation: 0 } : from) }, { scale: 1, x: 0, y: 0, rotation: rot, duration: 0.25, ease: "steps(3)", immediateRender: false }, a); }
+        else gsap.set(el, { rotation: rot });
+        if (b >= end) return;
+        tl.to(el, { y: -70, x: -60, rotation: rot - 14, duration: 0.14, ease: "steps(2)" }, b - 0.14); tl.set(el, { autoAlpha: 0 }, b);
+      };
+      const slam = { scale: 1.35 }, plan = at("vo03", 0) - 0.3, price = at("vo04", 0) - 0.25, tape = at("vo06", 0) - 0.2, last = at("vo09", 0) - 0.2;
+      put("h1a", 0, at("vo01", 5) - 0.1, -2); put("h1b", 0, at("vo01", 5) - 0.04, 1);
+      put("h1c", at("vo01", 5) - 0.02, at("vo02", 0) - 0.12, -1); put("h1d", at("vo01", 5), at("vo02", 0) - 0.12, 1, slam); put("h1e", at("vo01", 5) + 0.2, at("vo02", 0) - 0.12, -1);
+      put("h2a", at("vo02", 0), at("vo02", 6) - 0.1, -2);
+      tl.set("#h2x", { autoAlpha: 1 }, at("vo02", 2)); const p = document.getElementById("h2xp"), L = p.getTotalLength() + 4;
+      tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.3, ease: "steps(5)", immediateRender: false }, at("vo02", 2)); tl.set("#h2x", { autoAlpha: 0 }, at("vo02", 6) - 0.24);
+      put("h2b", at("vo02", 6), plan, -2); put("h2c", at("vo02", 7), plan, 1.5, slam);
+      const doc = at("vo03", 9);
+      put("h3a", at("vo03", 2), doc, -2); put("h3b", at("vo03", 4), doc, 1); put("n3", at("vo03", 2) + 0.1, doc);
+      put("h3c", at("vo03", 14), price, -2, slam); put("h3d", at("vo03", 14) + 0.25, price, 1); put("n3b", doc + 0.1, price);
+      const flip = at("vo04", 11), six = at("vo05", 0);
+      put("h4a", at("vo04", 5), flip, -3, slam); put("h4b", at("vo04", 5) + 0.35, flip, 1.5); put("h4c", flip, six - 0.05, -1); put("h4d", at("vo04", 12), six - 0.05, 1, slam);
+      put("h5a", six, tape, -1.5); put("h5b", at("vo05", 5), tape, 1, slam); put("n5", at("vo05", 3), tape);
+      const no = at("vo07", 0) + 0.04, slide = at("vo08", 6);
+      put("h6a", at("vo06", 1), no, -1.5); put("h6b", at("vo06", 3), no, 1.5);
+      put("h7a", no, at("vo07", 5), -5, slam); put("h7b", at("vo07", 5) + 0.05, at("vo08", 0) - 0.1, -1); put("h7c", at("vo07", 10), at("vo08", 0) - 0.1, 1.5); put("n7", at("vo07", 3), at("vo08", 0) - 0.1);
+      put("h8a", at("vo08", 1), slide, -1.5); put("h8b", at("vo08", 7), last, -2); put("h8c", at("vo08", 11), last, 1.5, slam); put("n8", at("vo08", 10), last);
+      put("h9a", at("vo09", 3), end, -1.5); put("h9c", Q.vo09.at(-1)[2] + 0.3, end, 1.5, { scale: 1.4 }); put("n9", Q.vo09.at(-1)[2] + 0.5, end);
+      window.__timelines = window.__timelines || {}; window.__timelines["heads"] = tl;
+    })();
+  </script>
+</template>

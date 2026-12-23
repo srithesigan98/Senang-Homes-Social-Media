@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.2,
+  "end": 0.36
+ },
+ {
+  "id": "w2",
+  "text": "don't",
+  "start": 0.36,
+  "end": 0.6
+ },
+ {
+  "id": "w3",
+  "text": "pay",
+  "start": 0.6,
+  "end": 0.76
+ },
+ {
+  "id": "w4",
+  "text": "it.",
+  "start": 0.76,
+  "end": 0.88
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.11,
+  "end": 1.266
+ },
+ {
+  "id": "w6",
+  "text": "developer",
+  "start": 1.266,
+  "end": 1.733
+ },
+ {
+  "id": "w7",
+  "text": "pays",
+  "start": 1.733,
+  "end": 1.992
+ },
+ {
+  "id": "w8",
+  "text": "you.",
+  "start": 1.992,
+  "end": 2.2
+ }
+]
