@@ -1,0 +1,5 @@
+# The Ashbourne: "The Address" (not built yet, waiting for the owner's style pick)
+- Direction: hook "Why do embassies choose this street?", professional tone (owner, 2026-12-23: no cartoons or jokes). Styles: style-options.jpg.
+- `assets/lib/geo.json`: real footprints, roads, water and parks around 204 Jalan Ampang, in metres. Overture Maps 2026-12-16 / © OpenStreetMap contributors (credit needed on screen). Most building heights are estimates, and the gold towers are a simplified stand-in, so keep "Indicative model" on screen.
+- Facts: senanghomes.com/projects/the-ashbourne-u-thant (updated 29 Nov 2026). Renders are the developer's, from the same page: label "Artist's impression".
+- To confirm: exact site position (the marker uses the sales gallery's address, 204); distance to Ampang Park station (site says about 600 m, PropertyGuru 690 m); completion (site Q1 2031, The Star reportedly Q4 2030); embassy addresses (Thailand 206 and China 229 Jalan Ampang come from directories and map data).
