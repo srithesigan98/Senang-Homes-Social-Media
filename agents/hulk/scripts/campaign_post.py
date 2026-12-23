@@ -146,7 +146,9 @@ def reel_url(camp: dict, reel: dict) -> str:
 
 def reachable(url: str) -> bool:
     try:
-        return requests.head(url, allow_redirects=True, timeout=20).ok
+        r = requests.head(url, allow_redirects=True, timeout=20)
+        # A disabled GitHub repo answers 200 with a web page instead of the file.
+        return r.ok and "text/html" not in r.headers.get("content-type", "")
     except requests.RequestException:
         return False
 

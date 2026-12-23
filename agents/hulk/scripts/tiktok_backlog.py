@@ -12,7 +12,8 @@ the other five days, oldest post first.
 Every item must clear tiktok_guard first (no property prices or instalments, captions cleaned of money
 amounts, TikTok Community Guidelines).
 An item that fails is recorded as tiktok_skipped with the reasons and never re-checked; the run moves
-on to the next item. If the check itself can't run, nothing is posted and the run fails (retried later).
+on to the next item. A post TikTok or Buffer refuses is retried on later days, after the untried ones, up to
+3 times (common.tiktok_done). If the check itself can't run, nothing is posted and the run fails (retried later).
 """
 from __future__ import annotations
 
@@ -59,8 +60,8 @@ def main() -> None:
     state = common.read_state(cfg, "posted")
     history = state.setdefault("listings", {})
 
-    def done(ref: str) -> bool:
-        return any(p["platform"].startswith("tiktok") for p in history.get(ref, {}).get("posts", []))
+    def failures(ref: str) -> int:
+        return sum(p["platform"] == "tiktok_failed" for p in history.get(ref, {}).get("posts", []))
 
     def record(ref: str, platform: str, post_id: str) -> None:
         # Appended without touching last_posted (common.mark_posted would), so a TikTok entry doesn't
@@ -69,7 +70,8 @@ def main() -> None:
             {"platform": platform, "post_id": post_id, "at": common.now_utc().isoformat()})
         common.write_state(cfg, "posted", state)
 
-    for item in [i for i in queue if not done(i["ref"])]:
+    todo = [i for i in queue if not common.tiktok_done(history.get(i["ref"], {}))]
+    for item in sorted(todo, key=lambda i: failures(i["ref"])):   # untried first, so one bad item can't block the queue
         media = [common.POSTERS_DIR / f for f in item.get("images") or [item["file"]]]
         caption = tiktok_guard.clean_caption(item["caption"])   # owner's rule: no money amounts in captions
         try:
@@ -95,7 +97,7 @@ def main() -> None:
                     cfg, caption, urls[0], ai_generated=item.get("ai_generated", False))
             platform = "tiktok"
         except Exception as exc:
-            # Recorded anyway so the next run moves on instead of retrying one broken item forever.
+            # Recorded so the next run tries other items first and gives up on this one after 3 failures.
             platform, post_id = "tiktok_failed", str(exc)[:300]
         record(item["ref"], platform, post_id)
         if platform != "tiktok":

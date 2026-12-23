@@ -238,7 +238,7 @@ def main() -> None:
             yt_wait += 1
     queue_file = common.profile_path(cfg, "tiktok_queue.yaml")
     tq = (yaml.safe_load(queue_file.read_text(encoding="utf-8")) if queue_file.exists() else None) or []
-    tt_left = sum(1 for i in tq if not any(p["platform"].startswith("tiktok") for p in posted.get(i["ref"], {}).get("posts", [])))
+    tt_left = sum(1 for i in tq if not common.tiktok_done(posted.get(i["ref"], {})))
     queue = [
         dict(platform="Instagram and Threads", queued=len(ahead), not_posted="Ready videos in the plan",
              detail=f"One video a day at 20:30 MYT. Next: {nxt}."),
