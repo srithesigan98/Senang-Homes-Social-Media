@@ -21,7 +21,8 @@
     .pin { position: absolute; left: 0; top: 0; width: 322px; height: 124px; background: #FBF7EF; padding: 10px 24px 14px 24px; white-space: nowrap; box-shadow: 0 10px 26px rgba(60,45,20,.26); visibility: hidden; opacity: 0; }
     .pin b { display: block; font: 600 66px/.95 "Cormorant Garamond"; color: #9A7434; } .pin span { display: block; font: 500 31px/1.1 Jost; }
     #lines { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; fill: none; } #lines g { opacity: 0; }
-    #logo { width: 330px; left: 104px; }
+    #brand { position: absolute; left: 714px; top: 198px; width: 316px; height: 66px; border-radius: 6px; background: #FBF7EE; box-shadow: 0 3px 14px rgba(20,36,31,.18); overflow: hidden; }   /* owner rule: logo top right on every video */
+    #brand img { position: absolute; left: 0; top: 1px; width: 320px; height: 64px; }
     .h, .b, .pin b { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
   </style>
   <div id="root" data-composition-id="words" data-width="1080" data-height="1920">
@@ -42,7 +43,7 @@
     <div class="t h cr" id="first" style="top:948px;font-size:90px"><span class="ln"><span>The embassies</span></span><span class="ln"><span>found it first.</span></span></div>
     <div class="t h cr" id="turn" style="top:912px;font-size:118px"><span class="ln"><span>Now it’s</span></span><span class="ln"><span>your turn.</span></span></div>
     <div class="t h" id="cta" style="top:300px;font-size:75px"><span class="ln"><span>Comment ASHBOURNE</span></span><span class="ln"><span>for the layouts</span></span></div>
-    <img class="t" id="logo" src="assets/horizontal-primary.svg" alt="Senang Homes" style="top:462px" />
+    <div id="brand"><img src="assets/horizontal-primary.svg" alt="Senang Homes" /></div>
     <div class="note" id="n-model">Indicative model. Map © OpenStreetMap, Overture</div>
     <div class="note" id="n-art">Artist’s impression</div>
   </div>
@@ -59,7 +60,7 @@
       inn("#homes458", 15.72); out("#homes458", 17.6);
       inn("#lift", 18.05); out("#lift", 19.9);
       inn("#first", 20.4); out("#first", 21.45); inn("#turn", 21.8); out("#turn", 23.02);
-      inn("#cta", 24.0); tl.set("#logo", { autoAlpha: 1 }, 24.6); tl.fromTo("#logo", { opacity: 0 }, { opacity: 1, duration: .4, immediateRender: false }, 24.6); out("#cta", 26.45); out("#logo", 26.45);
+      inn("#cta", 24.0); out("#cta", 26.45);
       tl.set("#hook", { autoAlpha: 1, y: 0 }, 26.85); tl.fromTo("#hook .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .5, ease: "power3.out", stagger: .06, immediateRender: false }, 26.85);
       tl.fromTo("#haze", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 11.3); tl.to("#haze", { opacity: 0, duration: .25 }, 15.36);
       tl.fromTo("#dusk", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 15.6); tl.to("#dusk", { opacity: 0, duration: .35 }, 23.0);

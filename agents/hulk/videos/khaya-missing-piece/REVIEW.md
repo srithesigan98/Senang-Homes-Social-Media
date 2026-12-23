@@ -7,3 +7,6 @@
 - **Confirm before posting:** the 11% price gap, if either price list has changed since Dec 2026.
 - **Weakest shot:** the price bars, whose lower third is plain floor (left empty because app buttons cover it).
 - **Kept on purpose:** dense captions track (one lane, word-timed).
+
+## Logo (2026-12-23)
+Owner rule: the Senang Homes logo is top right on every video. It was added to the finished MP4 and cover in `scripts/posters/`, not to `index.html`. After a rebuild, run `scripts/video_logo.py IN OUT --theme plate --y 199` on both.

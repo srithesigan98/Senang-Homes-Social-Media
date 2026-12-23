@@ -4,5 +4,6 @@
 - **Looked at:** one frame per second of the delivery copy, the cuts into and out of the interiors, the loop join, the sky at boosted contrast (banding fixed).
 - **Not done:** nobody has listened to it. Voice is local Kokoro.
 - **Confirm with the developer:** plot position (strong match, not confirmed: SCRIPT.md), and that they are happy with embassies being named.
+- **Logo:** Senang Homes logo top right on every frame (owner rule, 2026-12-23), built into `tools/build.py`.
 - **Before posting:** set up the ASHBOURNE keyword reply; recheck the price in the Instagram caption.
 - **Weakest shot:** the living room, on screen for about a second.

@@ -27,6 +27,7 @@ look:
 
 layout:                        # 1080x1920, platform UI safe
   status_bar_empty: [0, 168]
+  logo: {corner: top right, x: [731, 1005], script: scripts/video_logo.py}   # owner rule 2026-12-23: the Senang Homes logo is top right on EVERY video, first frame to last, and on its cover; must not touch text
   headline: [200, 420]         # max ~12 chars line 1 / ~15 chars line 2 when a note sits right
   stage: [430, 1130]           # the one object that rebuilds (letter / card / chart)
   note: {x: 640, y: 370, w: 340, h: 310}
@@ -74,7 +75,7 @@ motion:                        # something new every 1–2 s, each move keyed to
     typed: "letters on 45ms apart for a value filling a blank"
     exit: "object drops y+2000 rotate 9, 0.45s power3.in"
   continuity: "the stage object never moves between scenes; resting rotations are set by tl.set so cuts never jump"
-  banned: [breathing/floating loops, titles moving after they land, everything fading and sliding up, glow, gradients, numbered 01/04 labels, three cards in a row, logo docked in a corner]
+  banned: [breathing/floating loops, titles moving after they land, everything fading and sliding up, glow, gradients, numbered 01/04 labels, three cards in a row]
 
 audio:
   voice: {engine: kokoro, voice: af_heart, python: "C:/Users/User/.hyperframes/kokoro-venv/Scripts/python.exe",
@@ -98,6 +99,7 @@ publish:                       # auto-approved by the user 2026-11-11: no review
   render: "npx hyperframes render -q delivery --keyframe-interval 2 --max-bitrate 10M; then ffmpeg loudnorm I=-15 TP=-1.5"
   cover: "scripts/video_cover.py --title <topic> --hook <hook> --frame <still of the full stage> -> posters/<profile>-video-<slug>-cover.png (topic title, brand theme, inside the 3:4 grid band)"
   first_frame: "reel_covers.prepend_cover(cover, video) — 0.5 s cover at the start so Threads shows the topic too"
+  logo: "scripts/video_logo.py IN OUT --theme dark|light|plate on the final mp4 AND the cover png, unless the logo is already top right (clips we did not make too, e.g. the Codex ones: --swap-header)"
   host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/<that file name>. post_video.py uploads it to the public R2 bucket at posting time (media.py); the repo is private, so raw.githubusercontent links no longer work"
   post_copy: "videos/<slug>/post.yaml: video_url, cover, captions.threads (<=500 with CTA) and captions.instagram, incl. any required disclaimer; TikTok gets captions.tiktok: the Instagram caption with every money amount removed (owner rule 2026-11-19: no amounts in TikTok captions; on-screen educational figures are fine, real property prices/instalments never go to TikTok)"
   caption_formula: >-          # IG/TikTok caption shape @vickyvaswani_ uses on every post (2026-11-16)
