@@ -84,7 +84,7 @@ calendar:
     - {date: 2026-12-23, slug: khaya-missing-piece, type: property, angle: curiosity-loop,
        title: "Khaya Residences: who cut this tower?", sheet_projects: [Khaya Residences],
        project: videos/khaya-missing-piece, campaign: campaigns/khaya.yaml,
-       note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: ready}
+       note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: posted}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
