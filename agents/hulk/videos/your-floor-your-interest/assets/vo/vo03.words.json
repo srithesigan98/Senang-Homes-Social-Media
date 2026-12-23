@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "While",
+  "start": 0.04,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "it's",
+  "start": 0.23,
+  "end": 0.382
+ },
+ {
+  "id": "w2",
+  "text": "being",
+  "start": 0.382,
+  "end": 0.61
+ },
+ {
+  "id": "w3",
+  "text": "built,",
+  "start": 0.61,
+  "end": 0.8
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 1.1,
+  "end": 1.293
+ },
+ {
+  "id": "w5",
+  "text": "pay",
+  "start": 1.293,
+  "end": 1.486
+ },
+ {
+  "id": "w6",
+  "text": "interest",
+  "start": 1.486,
+  "end": 1.871
+ },
+ {
+  "id": "w7",
+  "text": "only",
+  "start": 1.871,
+  "end": 2.16
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.16,
+  "end": 2.305
+ },
+ {
+  "id": "w9",
+  "text": "what",
+  "start": 2.305,
+  "end": 2.498
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.498,
+  "end": 2.642
+ },
+ {
+  "id": "w11",
+  "text": "bank",
+  "start": 2.642,
+  "end": 2.883
+ },
+ {
+  "id": "w12",
+  "text": "has",
+  "start": 2.883,
+  "end": 3.076
+ },
+ {
+  "id": "w13",
+  "text": "paid",
+  "start": 3.076,
+  "end": 3.317
+ },
+ {
+  "id": "w14",
+  "text": "out.",
+  "start": 3.317,
+  "end": 3.51
+ }
+]

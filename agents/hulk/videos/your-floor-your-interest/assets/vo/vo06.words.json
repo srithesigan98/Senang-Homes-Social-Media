@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "floor",
+  "start": 0.232,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "3",
+  "start": 0.534,
+  "end": 0.787
+ },
+ {
+  "id": "w3",
+  "text": "pays",
+  "start": 0.787,
+  "end": 1.039
+ },
+ {
+  "id": "w4",
+  "text": "about",
+  "start": 1.039,
+  "end": 1.341
+ },
+ {
+  "id": "w5",
+  "text": "RM23,000.",
+  "start": 1.341,
+  "end": 2.35
+ },
+ {
+  "id": "w6",
+  "text": "Floor",
+  "start": 2.79,
+  "end": 3.112
+ },
+ {
+  "id": "w7",
+  "text": "38,",
+  "start": 3.112,
+  "end": 3.65
+ },
+ {
+  "id": "w8",
+  "text": "about",
+  "start": 3.81,
+  "end": 4.118
+ },
+ {
+  "id": "w9",
+  "text": "RM14,000.",
+  "start": 4.118,
+  "end": 4.58
+ }
+]

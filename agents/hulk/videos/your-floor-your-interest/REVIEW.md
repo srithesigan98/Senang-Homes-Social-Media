@@ -1,0 +1,12 @@
+# Review: Your floor changes your interest (paper collage)
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. Buyers are museum clothing photos with lift buttons for heads.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 28.3 s, 21 MB, -15.4 LUFS, peak -1.6 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** labels that cross the apps' safe lines only while they slam in, scenery outside the frame, and the closing return to the lift buttons (0.85 s, it is the loop into the hook).
+- **Looked at:** two frames a second across the final mp4, plus the first, last and one middle frame at full size. The last frame matches the first.
+- **Voice:** a speech recogniser (Whisper base.en) transcribed the finished mix, music and effects included, with every word right. No person has listened to it.
+- **Logo:** top right for the whole film (owner's rule).
+- **Fixed on the way:** vo02 now says "about nine thousand", because the screen shows RM9,100; the comment card holds 2.3 s.
+- **To scale:** the two receipts are drawn at 24 px per RM1,000, so their lengths and the marked difference are true to RM23,100 and RM14,000.
+- **The count-up is an illustration:** only the end totals come from the calculator, not the figures in between.
+- **Render:** the raw file is 79 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption part is clean: no money amounts.

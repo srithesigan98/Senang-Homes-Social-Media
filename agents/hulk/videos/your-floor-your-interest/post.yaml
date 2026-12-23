@@ -1,0 +1,32 @@
+# Post copy for "Your floor changes your interest" (paper collage). Sources for every claim: SCRIPT.md. No money amounts in the TikTok caption.
+# NOT queued in video_plan.yaml: no date set yet. post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-your-floor-your-interest.mp4
+cover: senang-homes-video-your-floor-your-interest-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Same condo price. Same loan. One buyer pays about RM9,100 more interest before getting the keys. 🛗
+    The only difference is the floor. The bank pays the developer in stages, and floor 3 gets billed long before floor 38.
+    High floors can cost more to buy though, so compare both.
+    Which floor would you pick? Comment "FLOOR" for the calculator 👇
+    (Illustration: RM500K condo, 90% loan, 3.8%, 40 floors, 36 months)
+  instagram: |-
+    🛗 SAME PRICE. SAME LOAN. DIFFERENT INTEREST.
+
+    ❌ You compare the view
+    ❌ You compare the price
+    ❌ Nobody tells you the floor changes what you pay before the keys
+
+    While a condo is being built, you pay interest on what the bank has released so far. Lower floors are built first, so they're BILLED first.
+
+    🎥 Watch to see the gap between floor 3 and floor 38.
+
+    Illustration only. The example is a RM500K condo, 90% loan at 3.8%, 40 floors, 36-month build. High floors often have a higher price, so compare the total. Your bank's figures will differ.
+
+    Comment "FLOOR" and we'll send you the calculator.
+    🎯 Save this before you pick a unit.
+
+    #klcondo #propertymalaysia #homeloan #firsthomebuyer #senanghomes
+  tiktok: |-
+    Floor 3 or floor 38? Same price, same loan, but one buyer pays more interest before the keys 🛗 Guess which one, then watch till the end. Illustration only, your bank's figures will differ. Comment FLOOR for the calculator.
+    #klcondo #propertymalaysia #homeloan #firsthomebuyer #belirumah

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.04,
+  "end": 0.369
+ },
+ {
+  "id": "w1",
+  "text": "price,",
+  "start": 0.369,
+  "end": 0.763
+ },
+ {
+  "id": "w2",
+  "text": "same",
+  "start": 0.763,
+  "end": 1.091
+ },
+ {
+  "id": "w3",
+  "text": "loan.",
+  "start": 1.091,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "One",
+  "start": 1.6,
+  "end": 1.805
+ },
+ {
+  "id": "w5",
+  "text": "buyer",
+  "start": 1.805,
+  "end": 2.062
+ },
+ {
+  "id": "w6",
+  "text": "pays",
+  "start": 2.062,
+  "end": 2.318
+ },
+ {
+  "id": "w7",
+  "text": "about",
+  "start": 2.318,
+  "end": 2.626
+ },
+ {
+  "id": "w8",
+  "text": "RM9,000",
+  "start": 2.626,
+  "end": 3.294
+ },
+ {
+  "id": "w9",
+  "text": "more",
+  "start": 3.294,
+  "end": 3.55
+ },
+ {
+  "id": "w10",
+  "text": "before",
+  "start": 3.55,
+  "end": 3.909
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.909,
+  "end": 4.063
+ },
+ {
+  "id": "w12",
+  "text": "keys.",
+  "start": 4.063,
+  "end": 4.32
+ },
+ {
+  "id": "w13",
+  "text": "Which",
+  "start": 4.54,
+  "end": 4.796
+ },
+ {
+  "id": "w14",
+  "text": "one?",
+  "start": 4.796,
+  "end": 5.0
+ }
+]

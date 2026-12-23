@@ -147,7 +147,8 @@ backlog:   # pull from here when a slot frees up or for January
     # Owner 2026-12-23: sold-one-day-early stays as a comic; every video made after it is paper collage, Vox style. Logo top right on all videos.
     - {slug: sold-one-day-early, title: "He sold one day early (RPGT)", angle: two-sides-story, project: videos/sold-one-day-early,
        note: "comic version rendered 2026-12-23, kept as it is by the owner; not dated yet; confirm the one-day cut-off before posting", status: scripted}
-    - {slug: your-floor-your-interest, title: "Your floor changes your interest", angle: two-sides-story, project: videos/your-floor-your-interest, status: scripted}
+    - {slug: your-floor-your-interest, title: "Your floor changes your interest", angle: two-sides-story, project: videos/your-floor-your-interest,
+       note: "paper collage version rendered 2026-12-23; not dated yet", status: scripted}
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "HOLD until the first-home exemption order (up to RM750K) is gazetted; recheck the script against it", status: scripted}
     - {slug: rm600k-biggest-area, title: "Where is RM600K biggest?", angle: by-the-numbers, project: videos/rm600k-biggest-area,

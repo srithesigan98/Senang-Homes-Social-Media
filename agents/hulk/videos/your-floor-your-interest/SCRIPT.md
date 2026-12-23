@@ -13,12 +13,13 @@ Site category: Buyer tools > Mortgage calculator > Condo still being built. Comm
 | id | beat | spoken | on screen | on camera |
 |---|---|---|---|---|
 | vo01 | hook | Your floor changes your interest. | FLOOR 3 OR FLOOR 38? | A finger hovering between two lift buttons |
-| vo02 | open | Same price, same loan. One buyer pays nine thousand more before the keys. Which one? | RM9,100 MORE. WHO? | Two people step into the lift, one presses 3, one presses 38 |
+| vo02 | open | Same price, same loan. One buyer pays about nine thousand more before the keys. Which one? | RM9,100 MORE. WHO? | Two people step into the lift, one presses 3, one presses 38 |
 | vo03 | rule | While it's being built, you pay interest only on what the bank has paid out. | BANK PAYS IN STAGES | Stack coins as a drawn tower rises |
 | vo04 | second loop | So why does the floor matter? | WHY? | Look straight at the camera, doors closing |
 | vo05 | reason | Your unit is billed as the tower reaches it. Floor three comes first. | LOW FLOOR = BILLED FIRST | Tower drawing fills from the bottom, floor 3 lights up |
 | vo06 | close | So floor three pays about twenty three thousand. Floor thirty eight, about fourteen. | FLOOR 3: RM23,100. FLOOR 38: RM14,000 | The two buyers show their totals |
-| vo07 | replay | High floors can cost more to buy, so compare both. Remember... | Comment "FLOOR" | Back to the finger and the two buttons, same framing as frame 0 |
+| vo07 | replay | High floors can cost more to buy, so compare both. | COMPARE BOTH. COMMENT "FLOOR" | Price tag on floor 38, then the comment card |
+| vo08 | loop | Remember... | FLOOR 3 OR FLOOR 38? | Back to the finger and the two buttons, same framing as frame 0 |
 
 Keep "Illustration: RM500K condo, 90% loan, 3.8%, 40 floors, 36 months" on screen from vo02 to vo06.
 

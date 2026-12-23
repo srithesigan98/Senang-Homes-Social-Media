@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "High",
+  "start": 0.06,
+  "end": 0.252
+ },
+ {
+  "id": "w1",
+  "text": "floors",
+  "start": 0.252,
+  "end": 0.587
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.587,
+  "end": 0.778
+ },
+ {
+  "id": "w3",
+  "text": "cost",
+  "start": 0.778,
+  "end": 1.018
+ },
+ {
+  "id": "w4",
+  "text": "more",
+  "start": 1.018,
+  "end": 1.257
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.257,
+  "end": 1.448
+ },
+ {
+  "id": "w6",
+  "text": "buy,",
+  "start": 1.448,
+  "end": 1.64
+ },
+ {
+  "id": "w7",
+  "text": "so",
+  "start": 1.89,
+  "end": 2.11
+ },
+ {
+  "id": "w8",
+  "text": "compare",
+  "start": 2.11,
+  "end": 2.495
+ },
+ {
+  "id": "w9",
+  "text": "both.",
+  "start": 2.495,
+  "end": 2.77
+ }
+]

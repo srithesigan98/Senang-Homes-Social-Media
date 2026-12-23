@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "why",
+  "start": 0.237,
+  "end": 0.434
+ },
+ {
+  "id": "w2",
+  "text": "does",
+  "start": 0.434,
+  "end": 0.631
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.631,
+  "end": 0.778
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 0.778,
+  "end": 1.074
+ },
+ {
+  "id": "w5",
+  "text": "matter?",
+  "start": 1.074,
+  "end": 1.32
+ }
+]

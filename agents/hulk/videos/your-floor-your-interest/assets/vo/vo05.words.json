@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.04,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "unit",
+  "start": 0.236,
+  "end": 0.579
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.579,
+  "end": 0.726
+ },
+ {
+  "id": "w3",
+  "text": "billed",
+  "start": 0.726,
+  "end": 0.971
+ },
+ {
+  "id": "w4",
+  "text": "as",
+  "start": 0.971,
+  "end": 1.119
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.119,
+  "end": 1.266
+ },
+ {
+  "id": "w6",
+  "text": "tower",
+  "start": 1.266,
+  "end": 1.511
+ },
+ {
+  "id": "w7",
+  "text": "reaches",
+  "start": 1.511,
+  "end": 1.903
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 1.903,
+  "end": 2.05
+ },
+ {
+  "id": "w9",
+  "text": "Floor",
+  "start": 2.53,
+  "end": 2.868
+ },
+ {
+  "id": "w10",
+  "text": "3",
+  "start": 2.868,
+  "end": 3.15
+ },
+ {
+  "id": "w11",
+  "text": "comes",
+  "start": 3.15,
+  "end": 3.432
+ },
+ {
+  "id": "w12",
+  "text": "first.",
+  "start": 3.432,
+  "end": 3.77
+ }
+]
