@@ -176,7 +176,7 @@ def plan_rows(cfg: dict, posted: dict, today: dt.date) -> list[dict]:
     for e in (e for month in plan.get("calendar", {}).values() for e in month):
         d = e["date"] if isinstance(e["date"], dt.date) else dt.date.fromisoformat(str(e["date"]))
         if today - dt.timedelta(days=7) <= d <= today + dt.timedelta(days=21):
-            done = e.get("status") == "posted" or f"video-{e['slug']}" in posted
+            done = e.get("status") == "posted" or posted.get(f"video-{e['slug']}", {}).get("last_posted")
             rows.append(dict(date=d.isoformat(), title=e["title"], type=e.get("type"), status="posted" if done else e.get("status")))
     return sorted(rows, key=lambda r: r["date"])
 
@@ -238,7 +238,7 @@ def main() -> None:
             yt_wait += 1
     queue_file = common.profile_path(cfg, "tiktok_queue.yaml")
     tq = (yaml.safe_load(queue_file.read_text(encoding="utf-8")) if queue_file.exists() else None) or []
-    tt_left = sum(1 for i in tq if not common.tiktok_done(posted.get(i["ref"], {})))
+    tt_left = sum(1 for i in tq if not common.platform_done(posted.get(i["ref"], {}), "tiktok"))
     queue = [
         dict(platform="Instagram and Threads", queued=len(ahead), not_posted="Ready videos in the plan",
              detail=f"One video a day at 20:30 MYT. Next: {nxt}."),

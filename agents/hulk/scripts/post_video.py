@@ -5,10 +5,11 @@
     python post_video.py --profile senang-homes --yes        # what the Tue/Fri workflow runs
 
 Picks the earliest calendar entry with status "ready" whose date has arrived (Malaysia time) and that
-hasn't been posted, reads its project's post.yaml (video URL, topic cover, captions), publishes to
-the profile's video_platforms (Threads, Instagram Reel with the cover as cover_url, TikTok through
-Buffer, YouTube Short through the Data API) and marks it "posted" in the plan. Producing
-the video (script, render, cover, upload) happens earlier — see formats/animated-explainer.yaml.
+hasn't been posted, plus any earlier video a platform refused (retried there only, up to 3 times).
+Reads its project's post.yaml (video URL, topic cover, captions), publishes to the profile's
+video_platforms (Threads, Instagram Reel with the cover as cover_url, TikTok through Buffer, YouTube
+Short through the Data API) and marks it "posted" in the plan once no platform is left. Producing the
+video (script, render, cover, upload) happens earlier — see formats/animated-explainer.yaml.
 """
 from __future__ import annotations
 
@@ -31,11 +32,13 @@ HERE = Path(__file__).resolve().parent
 MYT = timezone(timedelta(hours=8))
 
 
-def due_entry(plan: dict, posted: dict, today: str) -> dict | None:
-    entries = [e for month in plan.get("calendar", {}).values() for e in month]
-    ready = [e for e in entries if e.get("status") == "ready" and str(e["date"]) <= today
-             and f"video-{e['slug']}" not in posted]
-    return min(ready, key=lambda e: str(e["date"])) if ready else None
+def due_entries(plan: dict, posted: dict, today: str, targets: list[str]) -> list[dict]:
+    """Earlier videos still missing somewhere, then the one new video of the day."""
+    state = lambda e: posted.get(f"video-{e['slug']}", {})
+    due = sorted((e for month in plan.get("calendar", {}).values() for e in month
+                  if e.get("status") == "ready" and str(e["date"]) <= today
+                  and not all(common.platform_done(state(e), p) for p in targets)), key=lambda e: str(e["date"]))
+    return [e for e in due if state(e).get("last_posted")] + [e for e in due if not state(e).get("last_posted")][:1]
 
 
 def mark_plan_posted(plan_path: Path, slug: str) -> None:
@@ -59,27 +62,36 @@ def main() -> None:
     plan = yaml.safe_load(plan_path.read_text(encoding="utf-8"))
     posted = common.read_state(cfg, "posted").get("listings", {})
     today = datetime.now(MYT).date().isoformat()
-    entry = due_entry(plan, posted, today)
-    if entry is None:
+    targets = list(cfg.get("video_platforms") or cfg["schedule"]["platforms"])
+    if "tiktok" in targets and not all(os.environ.get(cfg["credentials"][k], "").strip()
+                                       for k in ("buffer_api_key", "tiktok_channel_id")):
+        print("--- tiktok skipped: Buffer API key / TikTok channel id not set ---\n")
+        targets.remove("tiktok")
+    entries = due_entries(plan, posted, today, targets)
+    if not entries:
         print(f"No ready video due on or before {today}.")
         return
+    failures = sum(post_entry(cfg, args, plan_path, entry, targets) for entry in entries)
+    if failures:
+        sys.exit(f"Finished with {failures} failure(s).")
 
+
+def post_entry(cfg: dict, args, plan_path: Path, entry: dict, targets: list[str]) -> int:
+    """Publish one video wherever it is still missing. Returns the number of failures."""
     post = yaml.safe_load((HERE.parent / entry["project"] / "post.yaml").read_text(encoding="utf-8"))
     ref = f"video-{entry['slug']}"
     cover = make_poster.public_url(cfg, common.POSTERS_DIR / post["cover"])
     post["video_url"] = make_poster.public_url(cfg, common.POSTERS_DIR / Path(post["video_url"]).name)
     if not post["video_url"]:
-        sys.exit("Could not upload the video to R2; nothing posted.")
+        print("  ! Could not upload the video to R2; nothing posted.")
+        return 1
     use_cta = post.get("append_whatsapp_cta", True)
     cta = common.cta_line(cfg, {"title": post.get("cta_title", "a property"), "ref": ""}) if use_cta else ""
     print(f"Video: {entry['title']} ({entry['date']})\n  video {post['video_url']}\n  cover {cover}")
 
-    failures, done = 0, 0
-    for platform in cfg.get("video_platforms") or cfg["schedule"]["platforms"]:
-        if platform == "tiktok" and not all(os.environ.get(cfg["credentials"][k], "").strip()
-                                            for k in ("buffer_api_key", "tiktok_channel_id")):
-            print("--- tiktok skipped: Buffer API key / TikTok channel id not set ---\n")
-            continue
+    failures = 0
+    state = lambda: common.read_state(cfg, "posted").get("listings", {}).get(ref, {})
+    for platform in [p for p in targets if not common.platform_done(state(), p)]:
         caption = post["captions"].get(platform) or post["captions"]["instagram"]  # TikTok reuses IG's
         if platform == "tiktok":
             caption = tiktok_guard.clean_caption(caption)   # owner's rule: no money amounts in TikTok captions
@@ -96,21 +108,22 @@ def main() -> None:
                 found = tiktok_guard.problems(text, [common.POSTERS_DIR / Path(post["video_url"]).name])
                 if found:
                     print("  - tiktok held back by the guideline check:", *found, sep="\n    ")
+                    common.mark_not_posted(cfg, ref, platform, "skipped", "; ".join(found))
                     continue
                 pid = platforms.tiktok_publish_video(cfg, text, post["video_url"])
             else:   # one normal feed reel (owner, 2026-12-21); also_normal_reel in old post.yaml files is ignored
                 pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover)
         except Exception as exc:
             failures += 1
+            if not isinstance(exc, tiktok_guard.CheckError):   # check unavailable: nothing was tried, so no strike
+                common.mark_not_posted(cfg, ref, platform, "failed", str(exc))
             print(f"  ! {platform} failed: {str(exc)[:300]}")
             continue
         common.mark_posted(cfg, ref, platform, pid)
-        done += 1
         print(f"  published to {platform}: {pid}")
-    if done:  # never post the same video twice, even if one platform failed
+    if not args.dry_run and state().get("last_posted") and all(common.platform_done(state(), p) for p in targets):
         mark_plan_posted(plan_path, entry["slug"])
-    if failures:
-        sys.exit(f"Finished with {failures} failure(s).")
+    return failures
 
 
 if __name__ == "__main__":

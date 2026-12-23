@@ -64,7 +64,7 @@ state file to maintain.
 
 **Rule 3 status — fully automated, no Canva account needed.** `generate_poster()` in
 `daily_post.py` asks Claude to split the day's post into four slots (top label / headline /
-body / footer), then [`render_poster.py`](./render_poster.py) draws the poster locally with
+body / footer), then [`render_poster.py`](../../design/render_poster.py) draws the poster locally with
 Pillow, matching the locked style spec in
 [`../../design/poster-style-guide.md`](../../design/poster-style-guide.md) — dark background,
 accent-color candlestick texture, bold headline. The PNG is uploaded straight to Facebook, no
@@ -73,7 +73,7 @@ back to a text-only post and prints a `NOTE:` line so a missed poster is never s
 
 Preview a poster anytime without touching Facebook:
 ```bash
-python render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
+python ../../design/render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
   "Position size kills more accounts than bad ideas." "What's your leverage lesson?"
 ```
 
@@ -87,15 +87,14 @@ XAU/USD, BTC/USD, EUR/USD, US30) and the poster prints "Illustrative example —
 twice, since this automation has no live market feed and must never present fabricated numbers as
 a real signal.
 
-**Scheduled in the cloud** via [`.github/workflows/blue-hulk-daily.yml`](../../../.github/workflows/blue-hulk-daily.yml)
-(runs daily at 12:30 UTC = 8:30pm Malaysia; change the `cron:` to reschedule). To activate:
+**Run in the cloud** via [`.github/workflows/blue-hulk-daily.yml`](../../../.github/workflows/blue-hulk-daily.yml)
+(manual runs only since 2026-12-23; the workflow file says how to bring the daily timer back). To activate:
 
-1. This workflow only runs the schedule from the repo's **default branch** — merge this branch into `main` first.
-2. Add three **repository secrets** (GitHub → Settings → Secrets and variables → Actions → New repository secret):
+1. Add three **repository secrets** (GitHub → Settings → Secrets and variables → Actions → New repository secret):
    - `ANTHROPIC_API_KEY` — for drafting
    - `FB_PAGE_ID` — `1020053851202106`
    - `FB_PAGE_ACCESS_TOKEN` — your **permanent** Page token
-3. Test it immediately via **Actions tab → Blue Hulk daily post → Run workflow** (the `workflow_dispatch` button), then check your Page.
+2. Test it immediately via **Actions tab → Blue Hulk daily post → Run workflow** (the `workflow_dispatch` button), then check your Page.
 
 Because the Page token is non-expiring, this keeps posting indefinitely with no maintenance.
 
@@ -155,20 +154,3 @@ users' Pages would use the app.
 **Security:** the App Secret and Page token are credentials — keep them only in `.env` (which
 is gitignored), never in committed files or chat logs. If a token leaks, invalidate it in the
 app dashboard and regenerate.
-
-## `collect_metrics.py` — performance dashboard data
-
-Every `daily_post.py` publish is logged to `metrics/post_log.jsonl` (post id, date, striker/
-poster flags, topic). `collect_metrics.py` reads that log, calls the Graph API for each post's
-current likes/comments/shares (plus best-effort impressions/engaged-users via Insights, which
-needs `read_insights` on the Page token — silently degrades to `null` if that scope is missing),
-and appends a timestamped snapshot per post to `metrics/history.jsonl`, then commits and pushes
-both files. This is what the performance dashboard reads.
-
-```bash
-python collect_metrics.py   # needs FB_PAGE_ACCESS_TOKEN in .env
-```
-
-Scheduled in the cloud via [`.github/workflows/metrics-collect.yml`](../../../.github/workflows/metrics-collect.yml)
-(runs once daily, after the day's post has had a few hours to accrue engagement) — reuses the
-same `FB_PAGE_ACCESS_TOKEN` secret already wired for `daily_post.py`, no new secrets needed.

@@ -110,7 +110,7 @@ def main() -> None:
     tag = base.rsplit("/", 1)[1]
     posted = common.read_state(cfg, "posted").get("listings", {})
     for reel in camp.get("reels", []):
-        if f"campaign-{args.campaign}-reel-{reel['file']}" in posted:  # campaign_post.reel_key
+        if posted.get(f"campaign-{args.campaign}-reel-{reel['file']}", {}).get("last_posted"):  # campaign_post.reel_key
             continue
         with tempfile.TemporaryDirectory() as tmp:
             tmp = Path(tmp)

@@ -494,6 +494,15 @@
         }
       ]
     },
+    "carousel-tip-rental-yield": {
+      "posts": [
+        {
+          "at": "2026-12-23T12:37:25.756597+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7722477144953081140"
+        }
+      ]
+    },
     "enlace-suites-psp-474": {
       "last_posted": "2026-11-22T18:38:37.972815+00:00",
       "posts": [
@@ -1801,6 +1810,21 @@
           "at": "2026-12-22T12:35:07.355494+00:00",
           "platform": "tiktok",
           "post_id": "https://tiktok.com/@senanghomes/video/7722105510043946292"
+        }
+      ]
+    },
+    "video-khaya-missing-piece": {
+      "last_posted": "2026-12-23T12:33:20.735584+00:00",
+      "posts": [
+        {
+          "at": "2026-12-23T12:32:37.811008+00:00",
+          "platform": "threads",
+          "post_id": "17932334904196390"
+        },
+        {
+          "at": "2026-12-23T12:33:20.735597+00:00",
+          "platform": "instagram",
+          "post_id": "18121326284112713"
         }
       ]
     },

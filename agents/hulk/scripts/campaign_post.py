@@ -132,11 +132,18 @@ def pick_focus(cfg: dict) -> str:
 
 def last_posted(cfg: dict, keys) -> str:
     posted = common.read_state(cfg, "posted").get("listings", {})
-    return max((posted[k]["last_posted"] for k in keys if k in posted), default="")
+    return max((posted.get(k, {}).get("last_posted", "") for k in keys), default="")
 
 
 def reel_key(name: str, reel: dict) -> str:
     return f"campaign-{name}-reel-{reel['file']}"
+
+
+def next_reel(cfg: dict, name: str, camp: dict, platform_list: list[str]) -> dict | None:
+    """The first reel still missing from one of the platforms."""
+    posted = common.read_state(cfg, "posted").get("listings", {})
+    return next((r for r in camp.get("reels", [])
+                 if not all(common.platform_done(posted.get(reel_key(name, r), {}), p) for p in platform_list)), None)
 
 
 def reel_url(camp: dict, reel: dict) -> str:
@@ -154,8 +161,7 @@ def reachable(url: str) -> bool:
 
 
 def post_reel(cfg, name, camp, data, rows, platform_list, args) -> int:
-    posted = common.read_state(cfg, "posted").get("listings", {})
-    reel = next((r for r in camp["reels"] if reel_key(name, r) not in posted), None)
+    reel = next_reel(cfg, name, camp, platform_list)
     if reel is None:
         print("All reels already posted.")
         return 0
@@ -166,7 +172,8 @@ def post_reel(cfg, name, camp, data, rows, platform_list, args) -> int:
         return 1
     print(f"Reel: {reel['file']} ({url}, cover {cover})")
     failures = 0
-    for platform in platform_list:
+    entry = common.read_state(cfg, "posted").get("listings", {}).get(reel_key(name, reel), {})
+    for platform in [p for p in platform_list if not common.platform_done(entry, p)]:
         try:
             text = daily_posts.draft(caption, cfg, camp, data, rows, platform, reel["angle"])
         except Exception as exc:
@@ -181,6 +188,7 @@ def post_reel(cfg, name, camp, data, rows, platform_list, args) -> int:
                        else platforms.instagram_publish_reel(cfg, text, url, cover_url=cover))
         except Exception as exc:
             failures += 1
+            common.mark_not_posted(cfg, reel_key(name, reel), platform, "failed", str(exc))
             print(f"  ! publish to {platform} failed: {exc}")
             continue
         common.mark_posted(cfg, reel_key(name, reel), platform, post_id)
@@ -191,12 +199,11 @@ def post_reel(cfg, name, camp, data, rows, platform_list, args) -> int:
 def post_next(cfg, name, camp, data, rows, platform_list, args) -> int:
     """The daily focus-project slot: alternate reels and single-unit posts, whichever went out
     less recently; units only once the reels run out."""
-    reels_left = [r for r in camp.get("reels", [])
-                  if reel_key(name, r) not in common.read_state(cfg, "posted").get("listings", {})]
+    reel = next_reel(cfg, name, camp, platform_list)
     last_reel = last_posted(cfg, [reel_key(name, r) for r in camp.get("reels", [])])
     last_unit = last_posted(cfg, [r["ref"] for r in rows])
-    if reels_left and last_reel <= last_unit:
-        url = reel_url(camp, reels_left[0])
+    if reel and last_reel <= last_unit:
+        url = reel_url(camp, reel)
         if reachable(url):
             return post_reel(cfg, name, camp, data, rows, platform_list, args)
         print(f"  ! covered reel not reachable at {url} (run reel_covers.py {name}) — "

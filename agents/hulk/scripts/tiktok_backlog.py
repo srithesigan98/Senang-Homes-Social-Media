@@ -13,7 +13,7 @@ Every item must clear tiktok_guard first (no property prices or instalments, cap
 amounts, TikTok Community Guidelines).
 An item that fails is recorded as tiktok_skipped with the reasons and never re-checked; the run moves
 on to the next item. A post TikTok or Buffer refuses is retried on later days, after the untried ones, up to
-3 times (common.tiktok_done). If the check itself can't run, nothing is posted and the run fails (retried later).
+3 times (common.platform_done). If the check itself can't run, nothing is posted and the run fails (retried later).
 """
 from __future__ import annotations
 
@@ -70,7 +70,7 @@ def main() -> None:
             {"platform": platform, "post_id": post_id, "at": common.now_utc().isoformat()})
         common.write_state(cfg, "posted", state)
 
-    todo = [i for i in queue if not common.tiktok_done(history.get(i["ref"], {}))]
+    todo = [i for i in queue if not common.platform_done(history.get(i["ref"], {}), "tiktok")]
     for item in sorted(todo, key=lambda i: failures(i["ref"])):   # untried first, so one bad item can't block the queue
         media = [common.POSTERS_DIR / f for f in item.get("images") or [item["file"]]]
         caption = tiktok_guard.clean_caption(item["caption"])   # owner's rule: no money amounts in captions

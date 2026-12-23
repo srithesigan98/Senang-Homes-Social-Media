@@ -84,7 +84,7 @@ calendar:
     - {date: 2026-12-23, slug: khaya-missing-piece, type: property, angle: curiosity-loop,
        title: "Khaya Residences: who cut this tower?", sheet_projects: [Khaya Residences],
        project: videos/khaya-missing-piece, campaign: campaigns/khaya.yaml,
-       note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: ready}
+       note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: posted}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
@@ -105,7 +105,11 @@ calendar:
     - {date: 2026-12-29, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
-    # 2026-12-30 P, 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
+    - {date: 2026-12-30, slug: ashbourne-the-address, type: property, angle: curiosity-loop,
+       title: "The Ashbourne: why do embassies choose this street?", sheet_projects: [The Ashbourne],
+       project: videos/ashbourne-the-address,
+       note: "Three.js architect's model of Jalan Ampang, 27.5 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the ASHBOURNE keyword before it posts", status: ready}
+    # 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

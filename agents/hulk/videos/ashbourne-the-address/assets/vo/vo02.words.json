@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Ireland",
+  "start": 0.11,
+  "end": 0.59
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.59,
+  "end": 0.77
+ },
+ {
+  "id": "w2",
+  "text": "here.",
+  "start": 0.77,
+  "end": 1.01
+ },
+ {
+  "id": "w3",
+  "text": "So",
+  "start": 1.29,
+  "end": 1.516
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.516,
+  "end": 1.685
+ },
+ {
+  "id": "w5",
+  "text": "China.",
+  "start": 1.685,
+  "end": 2.08
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.23,
+  "end": 2.453
+ },
+ {
+  "id": "w7",
+  "text": "Thailand.",
+  "start": 2.453,
+  "end": 2.9
+ }
+]

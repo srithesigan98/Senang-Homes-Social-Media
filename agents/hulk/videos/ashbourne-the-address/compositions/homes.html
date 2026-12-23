@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .shot { position: absolute; inset: 0; overflow: hidden; visibility: hidden; opacity: 0; background: #17130f; }
+    .shot img { position: absolute; left: 0; top: -40px; height: 2050px; width: auto; transform-origin: 40% 50%; }
+  </style>
+  <div id="root" data-composition-id="homes" data-width="1080" data-height="1920">
+    <div class="shot" id="s-arrival"><img id="i-arrival" src="assets/img/arrival.jpg" alt="Artist’s render of the arrival court" /></div>
+    <div class="shot" id="s-living"><img id="i-living" src="assets/img/living.jpg" alt="Artist’s render of a living room" /></div>
+    <div class="shot" id="s-lobby"><img id="i-lobby" src="assets/img/lobby.jpg" alt="Artist’s render of a private lift lobby" /></div>
+    <div class="shot" id="s-terrace"><img id="i-terrace" src="assets/img/terrace.jpg" alt="Artist’s render of a terrace above the city" /></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s-arrival",{autoAlpha:1},15.15); tl.fromTo("#s-arrival",{clipPath:"inset(100% 0% 0% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.62,ease:"power3.inOut",immediateRender:false},15.15);
+      tl.fromTo("#i-arrival",{x:0,y:90,scale:1.0},{y:0,duration:.75,ease:"power3.out",immediateRender:false},15.15); tl.fromTo("#i-arrival",{x:0,scale:1.0},{x:-60,scale:1.05,duration:2.20,ease:"none",immediateRender:false},15.15);
+      tl.set("#s-arrival",{autoAlpha:0},17.61);
+      tl.set("#s-living",{autoAlpha:1},16.95); tl.fromTo("#s-living",{clipPath:"inset(100% 0% 0% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.62,ease:"power3.inOut",immediateRender:false},16.95);
+      tl.fromTo("#i-living",{x:-40,y:90,scale:1.0},{y:0,duration:.75,ease:"power3.out",immediateRender:false},16.95); tl.fromTo("#i-living",{x:-40,scale:1.0},{x:-100,scale:1.04,duration:1.35,ease:"none",immediateRender:false},16.95);
+      tl.set("#s-living",{autoAlpha:0},18.51);
+      tl.set("#s-lobby",{autoAlpha:1},17.85); tl.fromTo("#s-lobby",{clipPath:"inset(100% 0% 0% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.62,ease:"power3.inOut",immediateRender:false},17.85);
+      tl.fromTo("#i-lobby",{x:-40,y:90,scale:1.0},{y:0,duration:.75,ease:"power3.out",immediateRender:false},17.85); tl.fromTo("#i-lobby",{x:-40,scale:1.0},{x:-330,scale:1.03,duration:2.65,ease:"none",immediateRender:false},17.85);
+      tl.set("#s-lobby",{autoAlpha:0},20.71);
+      tl.set("#s-terrace",{autoAlpha:1},20.05); tl.fromTo("#s-terrace",{clipPath:"inset(100% 0% 0% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.62,ease:"power3.inOut",immediateRender:false},20.05);
+      tl.fromTo("#i-terrace",{x:-20,y:90,scale:1.03},{y:0,duration:.75,ease:"power3.out",immediateRender:false},20.05); tl.fromTo("#i-terrace",{x:-20,scale:1.03},{x:-120,scale:1.0,duration:3.60,ease:"none",immediateRender:false},20.05);
+      tl.to("#s-terrace",{clipPath:"inset(0% 0% 100% 0%)",duration:.62,ease:"power3.inOut"},23.0); tl.set("#s-terrace",{autoAlpha:0},23.64);
+      window.__timelines = window.__timelines || {}; window.__timelines["homes"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Now,",
+  "start": 0.05,
+  "end": 0.261
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.261,
+  "end": 0.524
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.524,
+  "end": 0.682
+ },
+ {
+  "id": "w3",
+  "text": "freehold",
+  "start": 0.682,
+  "end": 1.209
+ },
+ {
+  "id": "w4",
+  "text": "address",
+  "start": 1.209,
+  "end": 1.526
+ },
+ {
+  "id": "w5",
+  "text": "among",
+  "start": 1.526,
+  "end": 1.789
+ },
+ {
+  "id": "w6",
+  "text": "them.",
+  "start": 1.789,
+  "end": 2.0
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.4,
+  "end": 2.602
+ },
+ {
+  "id": "w8",
+  "text": "Ashbourne.",
+  "start": 2.602,
+  "end": 3.14
+ }
+]
