@@ -2,6 +2,7 @@
 # NOT queued in video_plan.yaml: no date set yet. post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-sold-one-day-early.mp4
 cover: senang-homes-video-sold-one-day-early-cover.png
+append_whatsapp_cta: false
 captions:
   threads: |-
     He sold his condo one day early. His neighbour sold a day later and paid zero tax. 📅
