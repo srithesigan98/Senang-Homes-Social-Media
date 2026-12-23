@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Find",
+  "start": 0.08,
+  "end": 0.321
+ },
+ {
+  "id": "w1",
+  "text": "me",
+  "start": 0.321,
+  "end": 0.482
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.482,
+  "end": 0.603
+ },
+ {
+  "id": "w3",
+  "text": "better",
+  "start": 0.603,
+  "end": 0.804
+ },
+ {
+  "id": "w4",
+  "text": "view",
+  "start": 0.804,
+  "end": 1.005
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.005,
+  "end": 1.206
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.206,
+  "end": 1.327
+ },
+ {
+  "id": "w7",
+  "text": "money",
+  "start": 1.327,
+  "end": 1.528
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 1.528,
+  "end": 1.648
+ },
+ {
+  "id": "w9",
+  "text": "Bangsar.",
+  "start": 1.648,
+  "end": 1.97
+ },
+ {
+  "id": "w10",
+  "text": "Comment",
+  "start": 2.34,
+  "end": 2.746
+ },
+ {
+  "id": "w11",
+  "text": "\"KHAYA\".",
+  "start": 2.746,
+  "end": 3.05
+ }
+]

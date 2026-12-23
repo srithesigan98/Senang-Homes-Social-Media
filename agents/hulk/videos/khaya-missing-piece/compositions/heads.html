@@ -1,0 +1,82 @@
+<template>
+  <style>
+    @font-face { font-family: "Archivo Black"; src: url("assets/fonts/ArchivoBlack.woff2"); font-weight: 400; }
+    @font-face { font-family: "Outfit"; src: url("assets/fonts/Outfit-SemiBold.ttf"); font-weight: 600; }
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .s { position: absolute; filter: drop-shadow(5px 8px 5px rgba(20,36,31,.38)); white-space: nowrap; }
+    .s, #h2w, #h4x { visibility: hidden; opacity: 0; } #h1a, #h1b { visibility: visible; opacity: 1; }
+    .p { display: block; background: #FBF7EE; color: #14241F; font: 400 100px/1 "Archivo Black"; letter-spacing: -0.02em; padding: 14px 26px 18px; clip-path: polygon(0.6% 5%, 31% 0, 64% 4%, 99.4% 1%, 100% 52%, 99% 97%, 58% 100%, 27% 96%, 0 99%, 0.9% 48%); }
+    .co { background: #C93A20; color: #FFF; } .ink { background: #14241F; color: #FBF7EE; } .su { background: #F5B82E; }
+    .sm { font: 600 30px/1.15 Outfit; letter-spacing: 0; padding: 9px 18px 11px; }
+    .hw { font: 700 92px/1 Caveat; letter-spacing: 0; padding: 12px 34px 20px; }
+    svg { position: absolute; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pol { padding: 16px 16px 62px; background: #FBF7EE; }
+    .pol img { display: block; width: 268px; height: 378px; }
+    .pol span { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font: 700 38px/1 Caveat; color: #14241F; }
+    .tape { position: absolute; left: 95px; top: -20px; width: 120px; height: 40px; background: #F2D98C; transform: rotate(-3deg); }
+  </style>
+  <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
+    <div class="s" id="h1a" style="left:128px;top:298px"><span class="p">WHO CUT</span></div>
+    <div class="s" id="h1b" style="left:128px;top:410px"><span class="p co" style="font-size:88px">THIS TOWER?</span></div>
+    <div class="s" id="h1c" style="left:128px;top:316px"><span class="p ink">ON PURPOSE.</span></div>
+
+    <div class="s" id="h2a" style="left:130px;top:302px"><span class="p" style="font-size:150px">KHAYA</span></div>
+    <div class="s" id="h2b" style="left:146px;top:474px"><span class="p co" style="font-size:50px">RESIDENCES, BANGSAR</span></div>
+    <div class="s pol" id="h2p" style="left:136px;top:620px"><img src="assets/img/tower-print.jpg" alt="Developer's render of Khaya Residences" /><span>developer's render</span><i class="tape"></i></div>
+    <div class="s" id="h2n" style="left:136px;top:306px"><span class="p su" style="font-size:270px;padding:14px 34px 26px">61</span></div>
+    <div class="s" id="h2f" style="left:150px;top:606px"><span class="p ink" style="font-size:92px">FLOORS</span></div>
+    <div class="s" id="h2s" style="left:130px;top:304px"><span class="p hw">a staircase in the sky!</span></div>
+    <svg id="h2w" style="left:330px;top:425px" width="260" height="230"><path id="h2wp" d="M20 10 C 10 110, 90 170, 215 190 M165 150 L 218 191 L 158 216" stroke="#FBF7EE" stroke-width="13" /></svg>
+
+    <div class="s" id="h3q" style="left:206px;top:322px"><span class="p co" style="font-size:300px;padding:10px 52px 26px">?</span></div>
+    <div class="s" id="h3s" style="left:130px;top:706px"><span class="p hw" style="font-size:72px">all this space?!</span></div>
+
+    <div class="s" id="h4a" style="left:150px;top:304px"><span class="p">CITY VIEW</span></div>
+    <svg id="h4x" style="left:140px;top:312px" width="640" height="120"><path id="h4xp" d="M0 84 L 600 22 M 10 30 L 590 92" stroke="#E4472B" stroke-width="17" /></svg>
+    <div class="s" id="h4b" style="left:130px;top:438px"><span class="p co" style="font-size:72px">NEIGHBOUR VIEW</span></div>
+
+    <div class="s" id="h5a" style="left:130px;top:298px"><span class="p" style="font-size:76px">PRICE PER SQ FT</span></div>
+    <div class="s" id="h5o" style="left:124px;top:800px"><span class="p sm" style="font-size:32px;text-align:center">Another new<br />launch, same road</span></div>
+    <div class="s" id="h5k" style="left:550px;top:808px"><span class="p ink" style="font-size:52px">KHAYA</span></div>
+    <div class="s" id="h5p" style="left:440px;top:556px"><span class="p co" style="font-size:176px;padding:12px 26px 24px">−11%</span></div>
+    <div class="s" id="h5f" style="left:130px;top:1050px"><span class="p sm" style="font-size:28px">Median listed price per sq ft, after rebate.<br />10 Khaya layouts vs their 5, Dec 2026.</span></div>
+
+    <div class="s" id="h6a" style="left:130px;top:300px"><span class="p" style="font-size:76px">COVERED WALK</span></div>
+    <div class="s" id="h6b" style="left:130px;top:394px"><span class="p co" style="font-size:96px">TO THE LRT</span></div>
+    <div class="s" id="h6c" style="left:150px;top:650px"><span class="p ink" style="font-size:104px">INCLUDED.</span></div>
+
+    <div class="s" id="h7a" style="left:130px;top:300px"><span class="p" style="font-size:66px">THE MISSING PIECE</span></div>
+    <div class="s" id="h7n" style="left:136px;top:302px"><span class="p su" style="font-size:190px;padding:8px 26px 20px">90%</span></div>
+    <div class="s" id="h7v" style="left:150px;top:506px"><span class="p ink" style="font-size:56px">UNBLOCKED VIEWS</span></div>
+    <div class="s" id="h7f" style="left:130px;top:1050px"><span class="p sm" style="font-size:28px">90% of units, per developer's brief.<br />Terrace home: artist's impression.</span></div>
+
+    <div class="s" id="h8a" style="left:130px;top:300px"><span class="p" style="font-size:80px">BEAT THIS VIEW</span></div>
+    <div class="s" id="h8b" style="left:130px;top:398px"><span class="p su" style="font-size:80px">FOR THE MONEY</span></div>
+    <div class="s" id="h8l" style="left:128px;top:880px"><span class="p" style="padding:18px 30px"><img src="assets/horizontal-primary.svg" alt="Senang Homes" style="display:block;width:430px;height:86px" /></span></div>
+    <div class="s" id="h8c" style="left:128px;top:1010px"><span class="p co" style="font-size:60px;padding:20px 24px 24px">COMMENT “KHAYA”</span></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      // paper is slapped down in three stop-motion poses, and flicked off in two
+      const put = (id, a, b, rot = 0, from = {}) => {
+        const el = "#" + id;
+        if (a > 0) { tl.set(el, { autoAlpha: 1 }, a); tl.fromTo(el, { scale: 1.22, y: -26, rotation: rot + 7, ...from }, { scale: 1, x: 0, y: 0, rotation: rot, duration: 0.25, ease: "steps(3)", immediateRender: false }, a); }
+        else gsap.set(el, { rotation: rot });
+        tl.to(el, { y: -70, x: -60, rotation: rot - 14, duration: 0.14, ease: "steps(2)" }, b - 0.14); tl.set(el, { autoAlpha: 0 }, b);
+      };
+      const drawn = (id, pid, a, b, d = 0.35) => { tl.set("#" + id, { autoAlpha: 1 }, a); const p = document.getElementById(pid), L = p.getTotalLength() + 4; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease: "steps(5)", immediateRender: false }, a); tl.set("#" + id, { autoAlpha: 0 }, b); };
+      put("h1a", 0, 2.72, -2); put("h1b", 0, 2.8, 1); put("h1c", 2.92, 3.88, -3);
+      put("h2a", 4.05, 5.6, -2); put("h2b", 4.45, 5.6, 1.2); put("h2p", 4.75, 6.75, -4);
+      put("h2n", 5.74, 7.4, -3); put("h2f", 6.3, 7.4, 2); put("h2s", 8.35, 10.15, -2); drawn("h2w", "h2wp", 8.75, 10.05);
+      put("h3q", 10.5, 12.42, -6); put("h3s", 11.35, 12.42, 2);
+      put("h4a", 12.95, 15.42, -2); drawn("h4x", "h4xp", 14.26, 15.28, 0.3); put("h4b", 14.5, 15.42, 1.5);
+      put("h5a", 17.6, 22.32, -1.2); put("h5o", 18.0, 22.32, -1.5); put("h5k", 18.6, 22.32, 1.5); put("h5p", 19.5, 22.32, -5, { scale: 1.6 }); put("h5f", 18.2, 22.32, 0);
+      put("h6a", 22.5, 24.3, -1.5); put("h6b", 22.85, 24.3, 1); put("h6c", 26.0, 26.84, -5, { scale: 1.5 });
+      put("h7a", 27.15, 29.35, -1.5); put("h7n", 30.5, 32.95, -3, { scale: 1.5 }); put("h7v", 31.2, 32.95, 1); put("h7f", 30.2, 32.95, 0);
+      put("h8a", 33.35, 37.72, -1.5); put("h8b", 33.9, 37.78, 1); put("h8l", 35.0, 37.82, -1); put("h8c", 35.38, 37.88, 1, { scale: 1.4 });
+      window.__timelines = window.__timelines || {}; window.__timelines["heads"] = tl;
+    })();
+  </script>
+</template>

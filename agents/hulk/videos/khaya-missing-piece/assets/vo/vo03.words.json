@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.05,
+  "end": 0.42
+ },
+ {
+  "id": "w1",
+  "text": "who",
+  "start": 0.54,
+  "end": 0.718
+ },
+ {
+  "id": "w2",
+  "text": "throws",
+  "start": 0.718,
+  "end": 0.985
+ },
+ {
+  "id": "w3",
+  "text": "away",
+  "start": 0.985,
+  "end": 1.208
+ },
+ {
+  "id": "w4",
+  "text": "that",
+  "start": 1.208,
+  "end": 1.386
+ },
+ {
+  "id": "w5",
+  "text": "much",
+  "start": 1.386,
+  "end": 1.608
+ },
+ {
+  "id": "w6",
+  "text": "building?",
+  "start": 1.608,
+  "end": 1.92
+ }
+]

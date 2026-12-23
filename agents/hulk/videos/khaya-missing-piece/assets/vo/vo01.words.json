@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Someone",
+  "start": 0.03,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "cut",
+  "start": 0.357,
+  "end": 0.543
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.543,
+  "end": 0.683
+ },
+ {
+  "id": "w3",
+  "text": "giant",
+  "start": 0.683,
+  "end": 1.057
+ },
+ {
+  "id": "w4",
+  "text": "curve",
+  "start": 1.057,
+  "end": 1.29
+ },
+ {
+  "id": "w5",
+  "text": "out",
+  "start": 1.29,
+  "end": 1.477
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 1.477,
+  "end": 1.617
+ },
+ {
+  "id": "w7",
+  "text": "this",
+  "start": 1.617,
+  "end": 1.803
+ },
+ {
+  "id": "w8",
+  "text": "Bangsar",
+  "start": 1.803,
+  "end": 2.177
+ },
+ {
+  "id": "w9",
+  "text": "tower.",
+  "start": 2.177,
+  "end": 2.41
+ },
+ {
+  "id": "w10",
+  "text": "On",
+  "start": 2.81,
+  "end": 3.002
+ },
+ {
+  "id": "w11",
+  "text": "purpose.",
+  "start": 3.002,
+  "end": 3.45
+ }
+]

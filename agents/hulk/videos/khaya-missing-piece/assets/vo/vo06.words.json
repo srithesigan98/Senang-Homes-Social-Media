@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Covered",
+  "start": 0.04,
+  "end": 0.329
+ },
+ {
+  "id": "w1",
+  "text": "walkway",
+  "start": 0.329,
+  "end": 0.714
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.714,
+  "end": 0.906
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.906,
+  "end": 1.051
+ },
+ {
+  "id": "w4",
+  "text": "LRT.",
+  "start": 1.051,
+  "end": 1.58
+ },
+ {
+  "id": "w5",
+  "text": "Kitchen,",
+  "start": 1.99,
+  "end": 2.43
+ },
+ {
+  "id": "w6",
+  "text": "fridge,",
+  "start": 2.53,
+  "end": 2.97
+ },
+ {
+  "id": "w7",
+  "text": "air",
+  "start": 3.06,
+  "end": 3.242
+ },
+ {
+  "id": "w8",
+  "text": "con,",
+  "start": 3.242,
+  "end": 3.544
+ },
+ {
+  "id": "w9",
+  "text": "already",
+  "start": 3.544,
+  "end": 4.028
+ },
+ {
+  "id": "w10",
+  "text": "in.",
+  "start": 4.028,
+  "end": 4.21
+ }
+]
