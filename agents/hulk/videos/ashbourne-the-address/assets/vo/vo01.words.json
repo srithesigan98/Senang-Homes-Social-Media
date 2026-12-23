@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Why",
+  "start": 0.04,
+  "end": 0.244
+ },
+ {
+  "id": "w1",
+  "text": "do",
+  "start": 0.244,
+  "end": 0.447
+ },
+ {
+  "id": "w2",
+  "text": "embassies",
+  "start": 0.447,
+  "end": 0.855
+ },
+ {
+  "id": "w3",
+  "text": "choose",
+  "start": 0.855,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "this",
+  "start": 1.16,
+  "end": 1.364
+ },
+ {
+  "id": "w5",
+  "text": "street?",
+  "start": 1.364,
+  "end": 1.72
+ }
+]

@@ -1,0 +1,82 @@
+<template>
+  <style>
+    @font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant-garamond-latin-500-normal.woff2");font-weight:500}
+    @font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant-garamond-latin-600-normal.woff2");font-weight:600}
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-400-normal.woff2");font-weight:400}
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-500-normal.woff2");font-weight:500}
+    
+    #root { position: absolute; inset: 0; color: #183E35; font-variant-numeric: lining-nums; }
+    .t { position: absolute; left: 120px; white-space: nowrap; visibility: hidden; opacity: 0; }
+    .h { font: 600 98px/1.04 "Cormorant Garamond"; letter-spacing: -.012em; }
+    .cr { text-shadow: 0 2px 22px rgba(16,13,10,.45); }
+    .h .ln { display: block; overflow: hidden; padding-bottom: 14px; margin-bottom: -14px; } .h .ln > span { display: block; }
+    .b { font: 500 34px/1.35 Jost; }
+    .cr { color: #FBF7EF; }
+    #hook { visibility: visible; opacity: 1; }
+    #haze { position: absolute; left: 0; right: 0; top: 0; height: 760px; opacity: 0; background: linear-gradient(#F0EBDE 0%, rgba(240,235,222,.93) 52%, rgba(240,235,222,0) 100%); }
+    #dusk { position: absolute; left: 0; right: 0; bottom: 0; height: 1420px; opacity: 0; background: linear-gradient(rgba(16,13,10,0), rgba(16,13,10,.55) 46%, rgba(16,13,10,.62)); }
+    .note { position: absolute; left: 120px; top: 1196px; font: 500 28px/1 Jost; padding: 11px 16px 13px; border-radius: 3px; white-space: nowrap; }
+    .w { opacity: 0; font-style: normal; }
+    #n-model { background: rgba(251,247,239,.88); color: #183E35; } #n-art { background: rgba(16,13,10,.55); color: #FBF7EF; opacity: 0; }
+    .pin { position: absolute; left: 0; top: 0; width: 322px; height: 124px; background: #FBF7EF; padding: 10px 24px 14px 24px; white-space: nowrap; box-shadow: 0 10px 26px rgba(60,45,20,.26); visibility: hidden; opacity: 0; }
+    .pin b { display: block; font: 600 66px/.95 "Cormorant Garamond"; color: #9A7434; } .pin span { display: block; font: 500 31px/1.1 Jost; }
+    #lines { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; fill: none; } #lines g { opacity: 0; }
+    #brand { position: absolute; left: 714px; top: 198px; width: 316px; height: 66px; border-radius: 6px; background: #FBF7EE; box-shadow: 0 3px 14px rgba(20,36,31,.18); overflow: hidden; }   /* owner rule: logo top right on every video */
+    #brand img { position: absolute; left: 0; top: 1px; width: 320px; height: 64px; }
+    .h, .b, .pin b { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+  </style>
+  <div id="root" data-composition-id="words" data-width="1080" data-height="1920">
+    <div id="haze"></div><div id="dusk"></div>
+    <svg id="lines" viewBox="0 0 1080 1920"><g id="l-ie"><path stroke="#183E35" stroke-width="3" /><circle r="9" fill="#C29A52" stroke="#FBF7EF" stroke-width="4" /></g>
+      <g id="l-cn"><path stroke="#183E35" stroke-width="3" /><circle r="9" fill="#C29A52" stroke="#FBF7EF" stroke-width="4" /></g>
+      <g id="l-th"><path stroke="#183E35" stroke-width="3" /><circle r="9" fill="#C29A52" stroke="#FBF7EF" stroke-width="4" /></g></svg>
+    <div class="pin" id="p-ie"><b>218</b><span>Embassy of Ireland</span></div>
+    <div class="pin" id="p-cn"><b>229</b><span>Embassy of China</span></div>
+    <div class="pin" id="p-th"><b>206</b><span>Royal Thai Embassy</span></div>
+    <div class="t h" id="hook" style="top:302px"><span class="ln"><span>Why do embassies</span></span><span class="ln"><span>choose this street?</span></span></div>
+    <div class="t h" id="quiet" style="top:302px"><span class="ln"><span><i class="w">Quiet.</i> <i class="w">Green.</i></span></span><span class="ln"><span class="w">Minutes from KLCC.</span></span></div>
+    <div class="t h" id="among" style="top:302px"><span class="ln"><span>A freehold address</span></span><span class="ln"><span>among them.</span></span></div>
+    <div class="t h" id="name" style="top:296px;font-size:132px"><span class="ln"><span>The Ashbourne</span></span></div>
+    <div class="t b" id="facts" style="top:450px">Freehold, 41 storeys, Jalan Ampang</div>
+    <div class="t h cr" id="homes458" style="top:968px;font-size:150px"><span class="ln"><span>458 homes</span></span></div>
+    <div class="t h cr" id="lift" style="top:948px;font-size:90px"><span class="ln"><span>Each with its own</span></span><span class="ln"><span>private lift lobby</span></span></div>
+    <div class="t h cr" id="first" style="top:948px;font-size:90px"><span class="ln"><span>The embassies</span></span><span class="ln"><span>found it first.</span></span></div>
+    <div class="t h cr" id="turn" style="top:912px;font-size:118px"><span class="ln"><span>Now it’s</span></span><span class="ln"><span>your turn.</span></span></div>
+    <div class="t h" id="cta" style="top:300px;font-size:75px"><span class="ln"><span>Comment ASHBOURNE</span></span><span class="ln"><span>for the layouts</span></span></div>
+    <div id="brand"><img src="assets/horizontal-primary.svg" alt="Senang Homes" /></div>
+    <div class="note" id="n-model">Indicative model. Map © OpenStreetMap, Overture</div>
+    <div class="note" id="n-art">Artist’s impression</div>
+  </div>
+  <script src="assets/lib/path.js"></script>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true }), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
+      const inn = (id, a, o = {}) => { tl.set(id, { autoAlpha: 1 }, a); tl.fromTo(id + " .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .62, ease: "power3.out", stagger: .09, immediateRender: false, ...o }, a); };
+      const out = (id, b) => { tl.to(id, { opacity: 0, y: -26, duration: .32, ease: "power2.in" }, b); tl.set(id, { autoAlpha: 0 }, b + .33); };
+      out("#hook", 2.05);
+      tl.set("#quiet", { autoAlpha: 1 }, 7.4); [7.5, 8.24, 9.28].forEach((t, i) => tl.fromTo($("#quiet").querySelectorAll(".w")[i], { opacity: 0 }, { opacity: 1, duration: .5, ease: "power1.out", immediateRender: false }, t)); out("#quiet", 10.85);
+      inn("#among", 11.65); out("#among", 13.42);
+      inn("#name", 13.78, { duration: .8 }); tl.set("#facts", { autoAlpha: 1 }, 13.92); tl.fromTo("#facts", { opacity: 0 }, { opacity: 1, duration: .35, immediateRender: false }, 13.92); out("#name", 15.32); out("#facts", 15.32);
+      inn("#homes458", 15.72); out("#homes458", 17.6);
+      inn("#lift", 18.05); out("#lift", 19.9);
+      inn("#first", 20.4); out("#first", 21.45); inn("#turn", 21.8); out("#turn", 23.02);
+      inn("#cta", 24.0); out("#cta", 26.45);
+      tl.set("#hook", { autoAlpha: 1, y: 0 }, 26.85); tl.fromTo("#hook .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .5, ease: "power3.out", stagger: .06, immediateRender: false }, 26.85);
+      tl.fromTo("#haze", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 11.3); tl.to("#haze", { opacity: 0, duration: .25 }, 15.36);
+      tl.fromTo("#dusk", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 15.6); tl.to("#dusk", { opacity: 0, duration: .35 }, 23.0);
+      tl.to("#n-model", { opacity: 0, duration: .2 }, 15.12); tl.to("#n-art", { opacity: 1, duration: .3 }, 15.5); tl.to("#n-art", { opacity: 0, duration: .25 }, 23.0); tl.to("#n-model", { opacity: 1, duration: .25 }, 23.5);
+      // embassy plates follow the camera
+      const PIN = [["ie", [540, 20, -2], 3.15, 4.52, "r"], ["cn", [346, 14, 82], 4.02, 5.48, "l"], ["th", [136, 14, 1], 5.08, 6.6, "m"]], W = {};
+      PIN.forEach(([i]) => { W[i] = { el: $("#p-" + i), g: $("#l-" + i) }; W[i].path = W[i].g.querySelector("path"); W[i].dot = W[i].g.querySelector("circle"); });
+      const cl = (t, a, b) => { const s = Math.max(0, Math.min(1, (t - a) / (b - a))); return s * s * (3 - 2 * s); };
+      const place = t => PIN.forEach(([i, w, a, b, side]) => {
+        const e = W[i], k = cl(t, a, a + .38) * (1 - cl(t, b - .28, b)); e.el.style.visibility = k > .003 ? "visible" : "hidden"; e.el.style.opacity = k; e.g.style.opacity = k; if (k <= .003) return;
+        const q = FILM.project(t, w); if (!q) return; const pw = 322, ph = 124, R = 860, y = q.y - ph - 74 - 16 * (1 - cl(t, a, a + .38));
+        let x = side === "r" ? q.x - pw + 34 : side === "l" ? q.x - 60 : q.x - 34; x = Math.max(120, Math.min((q.y > 900 ? 790 : R) - pw, x));
+        e.el.style.transform = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px)`; const sx = Math.max(x + 20, Math.min(x + pw - 20, q.x)); e.path.setAttribute("d", `M${sx.toFixed(2)} ${(y + ph).toFixed(2)} L${q.x.toFixed(2)} ${q.y.toFixed(2)}`); e.dot.setAttribute("cx", q.x.toFixed(2)); e.dot.setAttribute("cy", q.y.toFixed(2));
+      });
+      const clock = { t: 0 }; tl.fromTo(clock, { t: 0 }, { t: 27.5, duration: 27.5, ease: "none", onUpdate: () => place(clock.t) }, 0);
+      window.__timelines = window.__timelines || {}; window.__timelines["words"] = tl;
+    })();
+  </script>
+</template>
