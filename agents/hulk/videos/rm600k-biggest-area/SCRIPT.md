@@ -1,5 +1,7 @@
 # Where is RM600K biggest? (new condos by area)
 
+**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** The filming notes below are only a guide to what each shot shows. Logo top right for the whole video.
+
 Site category: New condos by area. Comment word: SPACE. Film by taping each size on a car park floor and standing inside it.
 
 - **Hook (0-2 s):** "Where is six hundred K biggest?" BM option: "RM600K paling luas kat mana?"

@@ -1,0 +1,29 @@
+# Post copy for "He Sold One Day Early" (comic). Sources for every claim: SCRIPT.md. No money amounts in the TikTok caption.
+# NOT queued in video_plan.yaml: no date set yet. post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-sold-one-day-early.mp4
+cover: senang-homes-video-sold-one-day-early-cover.png
+captions:
+  threads: |-
+    He sold his condo one day early. His neighbour sold a day later and paid zero tax. 📅
+    Year 5: tax takes 15% of the gain. Year 6: Malaysians pay 0%.
+    And the clock starts the day you SIGNED to buy, not the day you got your keys.
+    Do you know your date? Comment "TAX" for the calculator 👇
+  instagram: |-
+    📅 HE SOLD ONE DAY EARLY.
+
+    Same condo. Same profit. Very different tax bill.
+
+    Malaysians pay RPGT on a gain if they sell within five years. From the sixth year it drops to 0%.
+    The date that counts is the day you SIGNED to buy, not the day you got your keys.
+
+    Selling your own home? Citizens and PRs can also use a once-in-a-lifetime exemption.
+
+    Illustration only. The example is a RM100,000 gain after costs, taxed in year five. If your sale needs state consent, a different date can apply, so check yours with a lawyer or tax agent.
+
+    Comment "TAX" and we'll send you the calculator.
+    🎯 Save this before you sell.
+
+    #RPGT #propertymalaysia #klproperty #jualrumah #senanghomes
+  tiktok: |-
+    He sold one day early. His neighbour sold a day later and paid zero tax 📅 Which day do you count from? Watch till the end. Illustration only, check your own dates. Comment TAX for the calculator.
+    #RPGT #propertymalaysia #klproperty #jualrumah #belirumah

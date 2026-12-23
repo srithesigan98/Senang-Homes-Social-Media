@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.07,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "which",
+  "start": 0.23,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "day",
+  "start": 0.43,
+  "end": 0.59
+ },
+ {
+  "id": "w3",
+  "text": "do",
+  "start": 0.59,
+  "end": 0.75
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 0.75,
+  "end": 0.91
+ },
+ {
+  "id": "w5",
+  "text": "count",
+  "start": 0.91,
+  "end": 1.15
+ },
+ {
+  "id": "w6",
+  "text": "from?",
+  "start": 1.15,
+  "end": 1.35
+ }
+]

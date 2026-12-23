@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.05,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "sold",
+  "start": 0.253,
+  "end": 0.559
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.559,
+  "end": 0.762
+ },
+ {
+  "id": "w3",
+  "text": "day",
+  "start": 0.762,
+  "end": 0.966
+ },
+ {
+  "id": "w4",
+  "text": "early.",
+  "start": 0.966,
+  "end": 1.22
+ }
+]

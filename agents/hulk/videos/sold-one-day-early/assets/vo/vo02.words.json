@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.04,
+  "end": 0.648
+ },
+ {
+  "id": "w1",
+  "text": "condo,",
+  "start": 0.648,
+  "end": 1.62
+ },
+ {
+  "id": "w2",
+  "text": "same",
+  "start": 1.71,
+  "end": 1.841
+ },
+ {
+  "id": "w3",
+  "text": "RM100,000",
+  "start": 1.841,
+  "end": 2.26
+ },
+ {
+  "id": "w4",
+  "text": "profit.",
+  "start": 2.26,
+  "end": 2.47
+ },
+ {
+  "id": "w5",
+  "text": "His",
+  "start": 2.92,
+  "end": 3.138
+ },
+ {
+  "id": "w6",
+  "text": "neighbour",
+  "start": 3.138,
+  "end": 3.464
+ },
+ {
+  "id": "w7",
+  "text": "sold",
+  "start": 3.464,
+  "end": 3.79
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 3.79,
+  "end": 3.954
+ },
+ {
+  "id": "w9",
+  "text": "day",
+  "start": 3.954,
+  "end": 4.171
+ },
+ {
+  "id": "w10",
+  "text": "later",
+  "start": 4.171,
+  "end": 4.498
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 4.498,
+  "end": 4.715
+ },
+ {
+  "id": "w12",
+  "text": "paid",
+  "start": 4.715,
+  "end": 4.987
+ },
+ {
+  "id": "w13",
+  "text": "zero",
+  "start": 4.987,
+  "end": 5.368
+ },
+ {
+  "id": "w14",
+  "text": "tax.",
+  "start": 5.368,
+  "end": 5.64
+ },
+ {
+  "id": "w15",
+  "text": "Why?",
+  "start": 6.04,
+  "end": 6.31
+ }
+]

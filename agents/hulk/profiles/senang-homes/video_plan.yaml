@@ -143,8 +143,10 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: property-myths, title: "Property myths vs facts"}
     - {slug: epf-for-downpayment, title: "Using EPF for your home (FAQ)"}
     - {slug: mistakes-sellers-make, title: "Mistakes sellers make"}
-    # Scripted 2026-12-23 (owner picked 4 of 10 pitched ideas): open/close loop + spoken hook under 2 s, planned with a real person on camera.
-    - {slug: sold-one-day-early, title: "He sold one day early (RPGT)", angle: two-sides-story, project: videos/sold-one-day-early, status: scripted}
+    # Scripted 2026-12-23 (owner picked 4 of 10 pitched ideas): open/close loop + spoken hook under 2 s.
+    # Owner 2026-12-23: sold-one-day-early stays as a comic; every video made after it is paper collage, Vox style. Logo top right on all videos.
+    - {slug: sold-one-day-early, title: "He sold one day early (RPGT)", angle: two-sides-story, project: videos/sold-one-day-early,
+       note: "comic version rendered 2026-12-23, kept as it is by the owner; not dated yet; confirm the one-day cut-off before posting", status: scripted}
     - {slug: your-floor-your-interest, title: "Your floor changes your interest", angle: two-sides-story, project: videos/your-floor-your-interest, status: scripted}
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "HOLD until the first-home exemption order (up to RM750K) is gazetted; recheck the script against it", status: scripted}

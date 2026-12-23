@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "check",
+  "start": 0.234,
+  "end": 0.476
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.476,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "date",
+  "start": 0.67,
+  "end": 0.913
+ },
+ {
+  "id": "w4",
+  "text": "before",
+  "start": 0.913,
+  "end": 1.252
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.252,
+  "end": 1.446
+ },
+ {
+  "id": "w6",
+  "text": "sell.",
+  "start": 1.446,
+  "end": 1.64
+ }
+]

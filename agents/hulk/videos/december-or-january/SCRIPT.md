@@ -2,6 +2,8 @@
 
 > **HOLD. Do not post until the exemption order is gazetted.** On 23 Dec 2026 news reports said LHDN expects it by 31 Dec 2026; we found no gazette. When it is out, check every figure and condition below against the order.
 
+**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** The filming notes below are only a guide to what each shot shows. Logo top right for the whole video.
+
 Site category: Buyer tools > Mortgage calculator > My first home. Comment word: FIRSTHOME. Works in January too: it is told as a story about two buyers.
 
 - **Hook (0-2 s):** "December or January?" BM option: "Sign Disember ke Januari?" The RM13,000 stays on screen, because saying it takes 3.4 s.

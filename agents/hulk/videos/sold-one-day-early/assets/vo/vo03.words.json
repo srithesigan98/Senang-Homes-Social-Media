@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.189,
+  "end": 0.339
+ },
+ {
+  "id": "w2",
+  "text": "fifth",
+  "start": 0.339,
+  "end": 0.588
+ },
+ {
+  "id": "w3",
+  "text": "year,",
+  "start": 0.588,
+  "end": 0.787
+ },
+ {
+  "id": "w4",
+  "text": "tax",
+  "start": 0.787,
+  "end": 1.036
+ },
+ {
+  "id": "w5",
+  "text": "takes",
+  "start": 1.036,
+  "end": 1.335
+ },
+ {
+  "id": "w6",
+  "text": "15%",
+  "start": 1.335,
+  "end": 2.082
+ },
+ {
+  "id": "w7",
+  "text": "of",
+  "start": 2.082,
+  "end": 2.232
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.232,
+  "end": 2.381
+ },
+ {
+  "id": "w9",
+  "text": "gain.",
+  "start": 2.381,
+  "end": 2.63
+ },
+ {
+  "id": "w10",
+  "text": "From",
+  "start": 3.09,
+  "end": 3.329
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.329,
+  "end": 3.473
+ },
+ {
+  "id": "w12",
+  "text": "sixth,",
+  "start": 3.473,
+  "end": 3.76
+ },
+ {
+  "id": "w13",
+  "text": "Malaysians",
+  "start": 3.87,
+  "end": 4.49
+ },
+ {
+  "id": "w14",
+  "text": "pay",
+  "start": 4.49,
+  "end": 4.738
+ },
+ {
+  "id": "w15",
+  "text": "nothing.",
+  "start": 4.738,
+  "end": 5.11
+ }
+]

@@ -1,5 +1,7 @@
 # Your floor changes your interest (progressive interest)
 
+**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** The filming notes below are only a guide to what each shot shows. Logo top right for the whole video.
+
 Site category: Buyer tools > Mortgage calculator > Condo still being built. Comment word: FLOOR. Film in a real lift: the floor numbers are the counter.
 
 - **Hook (0-2 s):** "Your floor changes your interest." BM option: "Tingkat rendah bayar lebih?"
