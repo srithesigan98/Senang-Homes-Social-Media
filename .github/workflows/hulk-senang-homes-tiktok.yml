@@ -14,6 +14,10 @@ env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
+concurrency:   # one posting job at a time: they all save senang-homes-posted.json
+  group: senang-homes-posting
+  cancel-in-progress: false
+
 permissions:
   contents: write   # commit the posting history
 
@@ -22,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest history, not the commit from when this run was queued or first tried
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -45,5 +51,4 @@ jobs:
           git add agents/hulk/scripts/state/senang-homes-posted.json
           git diff --cached --quiet && exit 0
           git commit -m "hulk: senang-homes TikTok backlog post"
-          git pull --rebase --autostash origin main
-          git push origin HEAD:main
+          bash agents/hulk/scripts/push_main.sh

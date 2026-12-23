@@ -314,10 +314,8 @@ def read_state(cfg: dict, name: str) -> dict:
     path = _state_path(cfg, name)
     if not path.exists():
         return {}
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        return {}
+    # A damaged file must stop the run: read as empty, the next save would erase the whole history.
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def write_state(cfg: dict, name: str, data: dict) -> None:
@@ -380,6 +378,16 @@ def mark_posted(cfg: dict, listing_ref: str, platform: str, post_id: str) -> Non
         {"platform": platform, "post_id": post_id, "at": now_utc().isoformat()}
     )
     write_state(cfg, "posted", state)
+
+
+def tiktok_done(entry: dict) -> bool:
+    """True when a post needs no more TikTok tries: it is up, held back by the guideline check, or
+    failed 3 times. Only a clear refusal is retried; after any other error (e.g. Buffer "still
+    sending") the post may be live, so it is never sent again."""
+    posts = [p for p in entry.get("posts", []) if p["platform"].startswith("tiktok")]
+    failed = [p["post_id"] for p in posts if p["platform"] == "tiktok_failed"]
+    refused = [f for f in failed if f.startswith(("TikTok publish failed", "Buffer refused the post"))]
+    return len(posts) > len(refused) or len(refused) >= 3
 
 
 def recent_posts(cfg: dict) -> list[dict]:
