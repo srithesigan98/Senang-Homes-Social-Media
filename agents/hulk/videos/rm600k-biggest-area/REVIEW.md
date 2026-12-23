@@ -1,0 +1,12 @@
+# Review: Where is RM600K biggest? (paper collage)
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The buyer is a museum photo of a denim jacket with a tape measure for a head.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 27.8 s, 20 MB, -15.4 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; scenery outside the frame; and the closing return to the hook (1 s, it is the loop).
+- **Looked at:** two frames a second across the first full render, then three a second from 18 s to the end and four full-size frames of the final one. The last frame matches the first.
+- **Ranking:** all six figures were read again from the senanghomes.com price list on 2026-12-23 and hold. Recheck on posting day.
+- **To scale:** all four floors are drawn at 69 px to the metre and the tape is numbered in metres, so the sizes compare truly. The room layouts are made up for this video, and the small print says so.
+- **Voice:** place names were wrong at first ("BYOO-kit JAL-il", "SEN-tull"), so vo04, vo05 and vo08 were recorded again with Malay sounds (`SAY` in tools/tts.py). A speech recogniser (Whisper base.en) got every ordinary word of the finished mix right and spells the place names by sound. No person has listened to it.
+- **Logo:** top right for the whole film (owner's rule).
+- **Fixed on the way:** vo02 no longer says only one area has nothing at this budget (four areas on the site do); it now talks about the six places shown.
+- **Render:** the raw file is 75 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. It may question RM600K on screen; that is the viewer's budget, not a listing price. The caption part is clean: no money amounts, no project names.

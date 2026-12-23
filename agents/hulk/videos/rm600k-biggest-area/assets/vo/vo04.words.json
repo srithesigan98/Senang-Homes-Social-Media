@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Bangsar,",
+  "start": 0.04,
+  "end": 0.44
+ },
+ {
+  "id": "w1",
+  "text": "still",
+  "start": 0.44,
+  "end": 0.69
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.69,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "studio.",
+  "start": 0.84,
+  "end": 1.29
+ },
+ {
+  "id": "w4",
+  "text": "580.",
+  "start": 1.58,
+  "end": 2.14
+ }
+]

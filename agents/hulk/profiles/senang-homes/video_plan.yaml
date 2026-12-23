@@ -152,7 +152,7 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "HOLD until the first-home exemption order (up to RM750K) is gazetted; recheck the script against it", status: scripted}
     - {slug: rm600k-biggest-area, title: "Where is RM600K biggest?", angle: by-the-numbers, project: videos/rm600k-biggest-area,
-       note: "recheck the ranking against the price list on posting day; overlaps what-rm600k-buys below", status: scripted}
+       note: "paper collage version rendered 2026-12-23; not dated yet; recheck the ranking against the price list on posting day; overlaps what-rm600k-buys below", status: scripted}
   property:
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],

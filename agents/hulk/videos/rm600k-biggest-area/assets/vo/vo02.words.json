@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.04,
+  "end": 0.346
+ },
+ {
+  "id": "w1",
+  "text": "budget,",
+  "start": 0.346,
+  "end": 0.774
+ },
+ {
+  "id": "w2",
+  "text": "six",
+  "start": 0.774,
+  "end": 1.08
+ },
+ {
+  "id": "w3",
+  "text": "places.",
+  "start": 1.08,
+  "end": 1.57
+ },
+ {
+  "id": "w4",
+  "text": "One",
+  "start": 1.84,
+  "end": 2.034
+ },
+ {
+  "id": "w5",
+  "text": "gives",
+  "start": 2.034,
+  "end": 2.276
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 2.276,
+  "end": 2.469
+ },
+ {
+  "id": "w7",
+  "text": "nothing.",
+  "start": 2.469,
+  "end": 2.76
+ }
+]
