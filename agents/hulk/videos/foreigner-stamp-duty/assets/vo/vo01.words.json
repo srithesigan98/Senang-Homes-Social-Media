@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.274
+ },
+ {
+  "id": "w1",
+  "text": "signature",
+  "start": 0.274,
+  "end": 0.824
+ },
+ {
+  "id": "w2",
+  "text": "costs",
+  "start": 0.824,
+  "end": 1.191
+ },
+ {
+  "id": "w3",
+  "text": "RM96,000.",
+  "start": 1.191,
+  "end": 2.84
+ }
+]

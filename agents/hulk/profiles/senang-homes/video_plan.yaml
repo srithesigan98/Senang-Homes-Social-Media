@@ -109,7 +109,11 @@ calendar:
        title: "The Ashbourne: why do embassies choose this street?", sheet_projects: [The Ashbourne],
        project: videos/ashbourne-the-address,
        note: "Three.js architect's model of Jalan Ampang, 27.5 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the ASHBOURNE keyword before it posts", status: ready}
-    # 12-31 E, 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
+    - {date: 2026-12-31, slug: foreigner-stamp-duty, type: education, angle: by-the-numbers,
+       title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
+       project: videos/foreigner-stamp-duty,
+       note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
+    # 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w0",
+  "text": "Malaysians",
+  "start": 0.03,
+  "end": 0.675
+ },
+ {
+  "id": "w1",
+  "text": "climb",
+  "start": 0.675,
+  "end": 1.063
+ },
+ {
+  "id": "w2",
+  "text": "steps.",
+  "start": 1.063,
+  "end": 1.45
+ },
+ {
+  "id": "w3",
+  "text": "1%",
+  "start": 1.76,
+  "end": 2.318
+ },
+ {
+  "id": "w4",
+  "text": "on",
+  "start": 2.318,
+  "end": 2.471
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 2.471,
+  "end": 2.623
+ },
+ {
+  "id": "w6",
+  "text": "first",
+  "start": 2.623,
+  "end": 2.928
+ },
+ {
+  "id": "w7",
+  "text": "RM100K.",
+  "start": 2.928,
+  "end": 3.74
+ },
+ {
+  "id": "w8",
+  "text": "2%,",
+  "start": 4.11,
+  "end": 4.47
+ },
+ {
+  "id": "w9",
+  "text": "up",
+  "start": 4.61,
+  "end": 4.746
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 4.746,
+  "end": 4.927
+ },
+ {
+  "id": "w11",
+  "text": "RM500K.",
+  "start": 4.927,
+  "end": 5.56
+ },
+ {
+  "id": "w12",
+  "text": "3%,",
+  "start": 5.74,
+  "end": 6.22
+ },
+ {
+  "id": "w13",
+  "text": "up",
+  "start": 6.31,
+  "end": 6.416
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 6.416,
+  "end": 6.557
+ },
+ {
+  "id": "w15",
+  "text": "RM1M.",
+  "start": 6.557,
+  "end": 6.91
+ },
+ {
+  "id": "w16",
+  "text": "4%,",
+  "start": 7.17,
+  "end": 7.43
+ },
+ {
+  "id": "w17",
+  "text": "on",
+  "start": 7.53,
+  "end": 7.702
+ },
+ {
+  "id": "w18",
+  "text": "the",
+  "start": 7.702,
+  "end": 7.874
+ },
+ {
+  "id": "w19",
+  "text": "rest.",
+  "start": 7.874,
+  "end": 8.16
+ }
+]

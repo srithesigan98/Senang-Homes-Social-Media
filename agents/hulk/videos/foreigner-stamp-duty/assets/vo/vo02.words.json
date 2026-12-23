@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.213
+ },
+ {
+  "id": "w1",
+  "text": "Malaysian",
+  "start": 0.213,
+  "end": 0.764
+ },
+ {
+  "id": "w2",
+  "text": "next",
+  "start": 0.764,
+  "end": 1.131
+ },
+ {
+  "id": "w3",
+  "text": "door",
+  "start": 1.131,
+  "end": 1.437
+ },
+ {
+  "id": "w4",
+  "text": "paid",
+  "start": 1.437,
+  "end": 1.742
+ },
+ {
+  "id": "w5",
+  "text": "RM32,000",
+  "start": 1.742,
+  "end": 2.782
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 2.782,
+  "end": 3.088
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 3.088,
+  "end": 3.271
+ },
+ {
+  "id": "w8",
+  "text": "same",
+  "start": 3.271,
+  "end": 3.577
+ },
+ {
+  "id": "w9",
+  "text": "RM1.2",
+  "start": 3.577,
+  "end": 4.433
+ },
+ {
+  "id": "w10",
+  "text": "million",
+  "start": 4.433,
+  "end": 5.351
+ },
+ {
+  "id": "w11",
+  "text": "condo.",
+  "start": 5.351,
+  "end": 5.84
+ }
+]

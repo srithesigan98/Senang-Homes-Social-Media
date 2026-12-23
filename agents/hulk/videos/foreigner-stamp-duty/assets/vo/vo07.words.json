@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.246
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.246,
+  "end": 0.401
+ },
+ {
+  "id": "w2",
+  "text": "foreign",
+  "start": 0.401,
+  "end": 0.762
+ },
+ {
+  "id": "w3",
+  "text": "buyer?",
+  "start": 0.762,
+  "end": 1.02
+ },
+ {
+  "id": "w4",
+  "text": "No",
+  "start": 1.18,
+  "end": 1.444
+ },
+ {
+  "id": "w5",
+  "text": "steps.",
+  "start": 1.444,
+  "end": 1.84
+ },
+ {
+  "id": "w6",
+  "text": "8%,",
+  "start": 2.08,
+  "end": 2.648
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 2.648,
+  "end": 2.803
+ },
+ {
+  "id": "w8",
+  "text": "all",
+  "start": 2.803,
+  "end": 3.01
+ },
+ {
+  "id": "w9",
+  "text": "of",
+  "start": 3.01,
+  "end": 3.165
+ },
+ {
+  "id": "w10",
+  "text": "it.",
+  "start": 3.165,
+  "end": 3.32
+ }
+]
