@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "458",
+  "start": 0.07,
+  "end": 1.565
+ },
+ {
+  "id": "w1",
+  "text": "homes.",
+  "start": 1.565,
+  "end": 1.91
+ },
+ {
+  "id": "w2",
+  "text": "Each",
+  "start": 2.37,
+  "end": 2.626
+ },
+ {
+  "id": "w3",
+  "text": "with",
+  "start": 2.626,
+  "end": 2.83
+ },
+ {
+  "id": "w4",
+  "text": "its",
+  "start": 2.83,
+  "end": 3.034
+ },
+ {
+  "id": "w5",
+  "text": "own",
+  "start": 3.034,
+  "end": 3.239
+ },
+ {
+  "id": "w6",
+  "text": "private",
+  "start": 3.239,
+  "end": 3.648
+ },
+ {
+  "id": "w7",
+  "text": "lift",
+  "start": 3.648,
+  "end": 3.903
+ },
+ {
+  "id": "w8",
+  "text": "lobby.",
+  "start": 3.903,
+  "end": 4.21
+ }
+]
