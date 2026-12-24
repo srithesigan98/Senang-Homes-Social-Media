@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.174
+ },
+ {
+  "id": "w1",
+  "text": "tricky",
+  "start": 0.174,
+  "end": 0.442
+ },
+ {
+  "id": "w2",
+  "text": "part?",
+  "start": 0.442,
+  "end": 0.71
+ },
+ {
+  "id": "w3",
+  "text": "Cheras",
+  "start": 0.95,
+  "end": 1.427
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.427,
+  "end": 1.606
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.606,
+  "end": 1.784
+ },
+ {
+  "id": "w6",
+  "text": "both",
+  "start": 1.784,
+  "end": 2.082
+ },
+ {
+  "id": "w7",
+  "text": "sides.",
+  "start": 2.082,
+  "end": 2.44
+ }
+]

@@ -1,0 +1,44 @@
+# Post copy for "Selangor gave up its own capital" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names.
+# Not queued. Best day: 1 Feb 2027 (Federal Territory Day), 20:30 MYT.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-selangor-gave-up-capital.mp4
+cover: senang-homes-video-selangor-gave-up-capital-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Selangor gave up its own capital. ⭐
+    KL was Selangor's capital from 1880. In 1974 it became a federal territory, and Selangor was left with a hole in the middle. That big arch on the Federal Highway? Selangor's goodbye to KL.
+    The line still matters when you buy a home: a different land office, a different council bill. And Cheras is on both sides.
+    So before you sign, check the title: KL or Selangor?
+    Follow Senang Homes for more info.
+  instagram: |-
+    ⭐ SELANGOR GAVE UP ITS OWN CAPITAL
+
+    1880: Kuala Lumpur becomes the capital of Selangor.
+    1974: KL becomes a FEDERAL TERRITORY. Selangor has a hole in the middle.
+    1978: Shah Alam takes over as the new capital.
+    1982: the arch on the Federal Highway opens, right on the border. Selangor's goodbye to KL.
+
+    That line still matters today:
+    🛌 Every 1 February, the KL side has a holiday. The Selangor side goes to work.
+    🏢 Same condo, other side of the line? A different LAND OFFICE and a different COUNCIL BILL.
+    🤯 And Cheras is on BOTH sides.
+
+    🔍 So before you sign, CHECK THE TITLE: KL or Selangor?
+
+    Which side do you live on? Tell us below. 👇
+    Follow Senang Homes for more info.
+
+    Klang filled in as capital from 1974 to 1978. The holiday is Federal Territory Day (KL, Putrajaya and Labuan). The council bill is the assessment tax, cukai taksiran. Buying new, with no title yet? Look for the state in the sale agreement. Map simplified, KL drawn larger.
+
+    #klproperty #selangor #kualalumpur #federalterritoryday #senanghomes
+  tiktok: |-
+    ⭐ Selangor gave up its own capital, and that arch on the Federal Highway was the goodbye.
+
+    The line still matters when you buy a home. Cheras is on both sides! Check the title before you sign: KL or Selangor?
+
+    Follow Senang Homes for more info.
+
+    Map simplified, KL drawn larger. Federal Territory Day is a holiday in KL, Putrajaya and Labuan.
+
+    #klproperty #selangor #kualalumpur #federalterritoryday #senanghomes
