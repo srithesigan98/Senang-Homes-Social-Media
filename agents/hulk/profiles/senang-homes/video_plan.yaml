@@ -132,6 +132,10 @@ calendar:
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
+    - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
+       title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
+       project: videos/trx-vs-merdeka-118,
+       note: "flat-vector science-explainer look, English voice, 32.7 s, follow CTA (no LinkDM keyword); on the day recheck that Merdeka 118 homes are still not on sale, if they are the hook is wrong: set status back to approved", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

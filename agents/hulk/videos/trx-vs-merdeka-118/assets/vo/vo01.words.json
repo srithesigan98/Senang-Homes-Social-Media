@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Only",
+  "start": 0.03,
+  "end": 0.384
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.384,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "of",
+  "start": 0.62,
+  "end": 0.797
+ },
+ {
+  "id": "w3",
+  "text": "these",
+  "start": 0.797,
+  "end": 1.092
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 1.092,
+  "end": 1.328
+ },
+ {
+  "id": "w5",
+  "text": "homes",
+  "start": 1.328,
+  "end": 1.682
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.682,
+  "end": 1.918
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 1.918,
+  "end": 2.154
+ },
+ {
+  "id": "w8",
+  "text": "buy.",
+  "start": 2.154,
+  "end": 2.39
+ }
+]

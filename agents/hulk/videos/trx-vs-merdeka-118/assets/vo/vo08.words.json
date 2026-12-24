@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Merdeka",
+  "start": 0.04,
+  "end": 0.492
+ },
+ {
+  "id": "w1",
+  "text": "118?",
+  "start": 0.492,
+  "end": 1.17
+ },
+ {
+  "id": "w2",
+  "text": "None",
+  "start": 1.38,
+  "end": 1.655
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 1.655,
+  "end": 1.861
+ },
+ {
+  "id": "w4",
+  "text": "sale",
+  "start": 1.861,
+  "end": 2.205
+ },
+ {
+  "id": "w5",
+  "text": "yet.",
+  "start": 2.205,
+  "end": 2.48
+ },
+ {
+  "id": "w6",
+  "text": "Launch",
+  "start": 2.8,
+  "end": 3.159
+ },
+ {
+  "id": "w7",
+  "text": "target:",
+  "start": 3.159,
+  "end": 3.57
+ },
+ {
+  "id": "w8",
+  "text": "2027.",
+  "start": 3.76,
+  "end": 4.73
+ }
+]
