@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "KL's",
+  "start": 0.05,
+  "end": 0.522
+ },
+ {
+  "id": "w1",
+  "text": "skyscrapers.",
+  "start": 0.522,
+  "end": 1.29
+ },
+ {
+  "id": "w2",
+  "text": "More",
+  "start": 1.59,
+  "end": 1.869
+ },
+ {
+  "id": "w3",
+  "text": "offices,",
+  "start": 1.869,
+  "end": 2.314
+ },
+ {
+  "id": "w4",
+  "text": "or",
+  "start": 2.314,
+  "end": 2.537
+ },
+ {
+  "id": "w5",
+  "text": "more",
+  "start": 2.537,
+  "end": 2.816
+ },
+ {
+  "id": "w6",
+  "text": "homes?",
+  "start": 2.816,
+  "end": 3.15
+ }
+]

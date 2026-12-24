@@ -1,0 +1,37 @@
+# Post copy for "Offices or homes?" (flat science-cartoon look). Sources for every claim: ../kl-skyline-tug-of-war/SCRIPT.md. No money amounts, no project names.
+# Queued in video_plan.yaml for 10 Jan 2027, 20:30 MYT. Recount 105, 81, 18 and 178 on the Skyscraper Center page on the day.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-kl-skyline-planet.mp4
+cover: senang-homes-video-kl-skyline-planet-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Imagine every KL skyscraper on one small planet. 204 of them. 🪐
+    Are more of them offices, or homes?
+    Offices and hotels led for over 20 years. Homes passed them in 2023, the year KL finished 22 towers.
+    More towers are coming. Paying extra for a view? Ask what's planned next door first.
+    Follow senanghomes for more information like this.
+    (Towers of 150 m and up, by main use. Homes include serviced apartments and SOHO. Skyscraper Center, Dec 2026.)
+  instagram: |-
+    🪐 EVERY KL SKYSCRAPER ON ONE SMALL PLANET. OFFICES, OR HOMES?
+
+    At the start of 2000 there were 26, and 25 of them were offices or hotels. Today there are 204.
+
+    🎥 Guess the year homes took over, then watch.
+
+    Why it matters when you buy: 22 towers were finished in that ONE YEAR. An empty plot today can be a wall tomorrow. Before you pay extra for a VIEW, ask what's planned NEXT DOOR.
+
+    Follow senanghomes for more information like this.
+    🎯 Send this to someone who is choosing a high floor.
+
+    Towers of 150 m and up, by main use. Homes include serviced apartments and SOHO. Source: Skyscraper Center, December 2026.
+
+    #klproperty #klcondo #klskyline #kualalumpur #senanghomes
+  tiktok: |-
+    🪐 Every KL skyscraper on one small planet. Offices, or homes? Guess the year homes took over.
+
+    Follow senanghomes for more information like this.
+
+    Towers of 150 m and up, by main use. Homes include serviced apartments and SOHO. Skyscraper Center, December 2026.
+
+    #klproperty #klcondo #klskyline #senanghomes

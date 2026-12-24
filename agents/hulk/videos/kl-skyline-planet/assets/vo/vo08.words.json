@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.189,
+  "end": 0.484
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.484,
+  "end": 0.653
+ },
+ {
+  "id": "w3",
+  "text": "pay",
+  "start": 0.653,
+  "end": 0.822
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 0.822,
+  "end": 1.032
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.032,
+  "end": 1.159
+ },
+ {
+  "id": "w6",
+  "text": "view,",
+  "start": 1.159,
+  "end": 1.37
+ },
+ {
+  "id": "w7",
+  "text": "check",
+  "start": 1.6,
+  "end": 1.872
+ },
+ {
+  "id": "w8",
+  "text": "what's",
+  "start": 1.872,
+  "end": 2.144
+ },
+ {
+  "id": "w9",
+  "text": "coming",
+  "start": 2.144,
+  "end": 2.471
+ },
+ {
+  "id": "w10",
+  "text": "next",
+  "start": 2.471,
+  "end": 2.798
+ },
+ {
+  "id": "w11",
+  "text": "door.",
+  "start": 2.798,
+  "end": 3.07
+ }
+]

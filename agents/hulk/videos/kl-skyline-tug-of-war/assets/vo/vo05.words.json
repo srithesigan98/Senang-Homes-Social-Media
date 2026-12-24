@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "when",
+  "start": 0.255,
+  "end": 0.469
+ },
+ {
+  "id": "w2",
+  "text": "did",
+  "start": 0.469,
+  "end": 0.684
+ },
+ {
+  "id": "w3",
+  "text": "homes",
+  "start": 0.684,
+  "end": 1.005
+ },
+ {
+  "id": "w4",
+  "text": "win?",
+  "start": 1.005,
+  "end": 1.22
+ }
+]
