@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Keep",
+  "start": 0.03,
+  "end": 0.297
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.297,
+  "end": 0.457
+ },
+ {
+  "id": "w2",
+  "text": "pieces.",
+  "start": 0.457,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "We\u2019ll",
+  "start": 0.94,
+  "end": 1.151
+ },
+ {
+  "id": "w4",
+  "text": "need",
+  "start": 1.151,
+  "end": 1.361
+ },
+ {
+  "id": "w5",
+  "text": "them.",
+  "start": 1.361,
+  "end": 1.53
+ }
+]

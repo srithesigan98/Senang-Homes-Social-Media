@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Tin",
+  "start": 0.03,
+  "end": 0.241
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.241,
+  "end": 0.453
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.453,
+  "end": 0.664
+ },
+ {
+  "id": "w3",
+  "text": "be",
+  "start": 0.664,
+  "end": 0.876
+ },
+ {
+  "id": "w4",
+  "text": "washed,",
+  "start": 0.876,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.36,
+  "end": 1.508
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.508,
+  "end": 1.657
+ },
+ {
+  "id": "w7",
+  "text": "lot",
+  "start": 1.657,
+  "end": 1.855
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 1.855,
+  "end": 2.003
+ },
+ {
+  "id": "w9",
+  "text": "water.",
+  "start": 2.003,
+  "end": 2.3
+ },
+ {
+  "id": "w10",
+  "text": "So",
+  "start": 2.57,
+  "end": 2.808
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.808,
+  "end": 2.987
+ },
+ {
+  "id": "w12",
+  "text": "miners",
+  "start": 2.987,
+  "end": 3.404
+ },
+ {
+  "id": "w13",
+  "text": "built",
+  "start": 3.404,
+  "end": 3.702
+ },
+ {
+  "id": "w14",
+  "text": "dams.",
+  "start": 3.702,
+  "end": 4.0
+ }
+]

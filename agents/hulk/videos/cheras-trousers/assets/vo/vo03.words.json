@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Suspect",
+  "start": 0.02,
+  "end": 0.34
+ },
+ {
+  "id": "w1",
+  "text": "one,",
+  "start": 0.34,
+  "end": 0.58
+ },
+ {
+  "id": "w2",
+  "text": "rice.",
+  "start": 0.58,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "Paddy",
+  "start": 1.42,
+  "end": 1.62
+ },
+ {
+  "id": "w4",
+  "text": "grew",
+  "start": 1.62,
+  "end": 1.8
+ },
+ {
+  "id": "w5",
+  "text": "here,",
+  "start": 1.8,
+  "end": 2.1
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.3,
+  "end": 2.4
+ },
+ {
+  "id": "w7",
+  "text": "rice",
+  "start": 2.4,
+  "end": 2.62
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.62,
+  "end": 2.8
+ },
+ {
+  "id": "w9",
+  "text": "Malay",
+  "start": 2.8,
+  "end": 3.1
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 3.1,
+  "end": 3.24
+ },
+ {
+  "id": "w11",
+  "text": "beras.",
+  "start": 3.24,
+  "end": 3.74
+ },
+ {
+  "id": "w12",
+  "text": "One",
+  "start": 4.0,
+  "end": 4.22
+ },
+ {
+  "id": "w13",
+  "text": "sound",
+  "start": 4.22,
+  "end": 4.5
+ },
+ {
+  "id": "w14",
+  "text": "off.",
+  "start": 4.5,
+  "end": 4.8
+ }
+]

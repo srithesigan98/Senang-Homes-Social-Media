@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Within",
+  "start": 0.04,
+  "end": 0.31
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.31,
+  "end": 0.445
+ },
+ {
+  "id": "w2",
+  "text": "month,",
+  "start": 0.445,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "most",
+  "start": 0.88,
+  "end": 1.228
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.228,
+  "end": 1.401
+ },
+ {
+  "id": "w5",
+  "text": "them",
+  "start": 1.401,
+  "end": 1.633
+ },
+ {
+  "id": "w6",
+  "text": "had",
+  "start": 1.633,
+  "end": 1.865
+ },
+ {
+  "id": "w7",
+  "text": "died",
+  "start": 1.865,
+  "end": 2.155
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 2.155,
+  "end": 2.329
+ },
+ {
+  "id": "w9",
+  "text": "malaria.",
+  "start": 2.329,
+  "end": 2.85
+ }
+]
