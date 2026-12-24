@@ -1,0 +1,11 @@
+# Review: Same size, same pool, 30% more
+- **Status:** built 24 Dec 2026. Not scheduled, waiting for the owner's date.
+- **Built:** one gold coin per point. Two towers with a longer and a shorter bill, a law book that shoots out coins, a floor plan that turns into 100 coins, then the same coins as a scoreboard through a frozen corridor, a staircase and a parking bay. The bill as a pie, a piggy bank that sinks, and a sales gallery. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No company, project or developer names, no ringgit amounts.
+- **Measured:** 1080x1920, 30 fps, 40.0 s, 7.7 MB, -15.0 LUFS, peak -3.1 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (40 dB).
+- **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** one frame per second of the render, the cover, and every camera move.
+- **Fixed on the way:** clouds under the title, "100 m²" over the birds' heads, stairs drawn through the ceiling, the goose flying over the small print, the word BILL cut off by its roll, and a caption too close to TikTok's buttons.
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The TikTok check runs by itself before posting.
+- **Strongest facts:** the whole formula is quoted from the official text of the Act.
+- **Weakest fact:** the 30% needs its condition (two towers in one project, one with cooled corridors). It is in the small print from the first second, but the voice does not say it.
+- **Weakest shot:** the parking bay is plain and dark.

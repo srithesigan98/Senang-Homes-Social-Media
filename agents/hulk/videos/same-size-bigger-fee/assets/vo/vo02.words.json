@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Why?",
+  "start": 0.04,
+  "end": 0.247
+ },
+ {
+  "id": "w1",
+  "text": "By",
+  "start": 0.247,
+  "end": 0.453
+ },
+ {
+  "id": "w2",
+  "text": "law,",
+  "start": 0.453,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 0.77,
+  "end": 1.054
+ },
+ {
+  "id": "w4",
+  "text": "home",
+  "start": 1.054,
+  "end": 1.338
+ },
+ {
+  "id": "w5",
+  "text": "gets",
+  "start": 1.338,
+  "end": 1.622
+ },
+ {
+  "id": "w6",
+  "text": "points.",
+  "start": 1.622,
+  "end": 2.02
+ },
+ {
+  "id": "w7",
+  "text": "They're",
+  "start": 2.33,
+  "end": 2.606
+ },
+ {
+  "id": "w8",
+  "text": "called",
+  "start": 2.606,
+  "end": 2.937
+ },
+ {
+  "id": "w9",
+  "text": "share",
+  "start": 2.937,
+  "end": 3.158
+ },
+ {
+  "id": "w10",
+  "text": "units.",
+  "start": 3.158,
+  "end": 3.6
+ }
+]

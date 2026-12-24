@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Two",
+  "start": 0.04,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "homes.",
+  "start": 0.272,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "Same",
+  "start": 0.72,
+  "end": 1.135
+ },
+ {
+  "id": "w3",
+  "text": "size.",
+  "start": 1.135,
+  "end": 1.55
+ },
+ {
+  "id": "w4",
+  "text": "Same",
+  "start": 1.79,
+  "end": 2.12
+ },
+ {
+  "id": "w5",
+  "text": "pool.",
+  "start": 2.12,
+  "end": 2.45
+ },
+ {
+  "id": "w6",
+  "text": "One",
+  "start": 2.72,
+  "end": 2.938
+ },
+ {
+  "id": "w7",
+  "text": "pays",
+  "start": 2.938,
+  "end": 3.21
+ },
+ {
+  "id": "w8",
+  "text": "30%",
+  "start": 3.21,
+  "end": 3.918
+ },
+ {
+  "id": "w9",
+  "text": "more.",
+  "start": 3.918,
+  "end": 4.19
+ }
+]

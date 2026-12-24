@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "More",
+  "start": 0.03,
+  "end": 0.309
+ },
+ {
+  "id": "w1",
+  "text": "points?",
+  "start": 0.309,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "Bigger",
+  "start": 0.89,
+  "end": 1.159
+ },
+ {
+  "id": "w3",
+  "text": "slice",
+  "start": 1.159,
+  "end": 1.482
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.482,
+  "end": 1.643
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.643,
+  "end": 1.805
+ },
+ {
+  "id": "w6",
+  "text": "bill.",
+  "start": 1.805,
+  "end": 2.02
+ }
+]
