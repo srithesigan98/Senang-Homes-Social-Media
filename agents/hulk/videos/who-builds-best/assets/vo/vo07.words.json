@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Finished",
+  "start": 0.06,
+  "end": 0.403
+ },
+ {
+  "id": "w1",
+  "text": "buildings",
+  "start": 0.403,
+  "end": 0.796
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.796,
+  "end": 0.992
+ },
+ {
+  "id": "w3",
+  "text": "get",
+  "start": 0.992,
+  "end": 1.188
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.188,
+  "end": 1.336
+ },
+ {
+  "id": "w5",
+  "text": "score.",
+  "start": 1.336,
+  "end": 1.63
+ },
+ {
+  "id": "w6",
+  "text": "It's",
+  "start": 1.89,
+  "end": 2.118
+ },
+ {
+  "id": "w7",
+  "text": "called",
+  "start": 2.118,
+  "end": 2.46
+ },
+ {
+  "id": "w8",
+  "text": "QLASSIC.",
+  "start": 2.46,
+  "end": 3.03
+ }
+]

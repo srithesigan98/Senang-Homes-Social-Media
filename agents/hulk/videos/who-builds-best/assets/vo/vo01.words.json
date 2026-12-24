@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.04,
+  "end": 0.297
+ },
+ {
+  "id": "w1",
+  "text": "builds",
+  "start": 0.297,
+  "end": 0.683
+ },
+ {
+  "id": "w2",
+  "text": "Malaysia's",
+  "start": 0.683,
+  "end": 1.262
+ },
+ {
+  "id": "w3",
+  "text": "best",
+  "start": 1.262,
+  "end": 1.584
+ },
+ {
+  "id": "w4",
+  "text": "homes?",
+  "start": 1.584,
+  "end": 1.97
+ }
+]

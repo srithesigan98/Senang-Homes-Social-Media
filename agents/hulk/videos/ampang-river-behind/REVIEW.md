@@ -1,5 +1,5 @@
 # Review: There's a river behind this word (Ampang)
-- **Not scheduled.** The owner picks the date. It calls itself part 4, so it must go out after Sentul (13 January 2027).
+- **Scheduled:** 19 January 2027, 20:30 (owner, 2026-12-24). It calls itself part 4, so it must go out after Sentul (13 January 2027).
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 34.9 s, 30 MB, -15.5 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warning kept:** the closing return to the hook is on screen 0.5 s. It is the loop.

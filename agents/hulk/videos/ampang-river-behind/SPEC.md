@@ -1,5 +1,5 @@
 GOAL:   Viewers learn that Ampang means dam, watch the leak again once they know why the traffic is there, and comment AMPANG for the homes there.
-STATUS: Rendered 24 Dec 2026. Not scheduled: the owner picks the date. It calls itself part 4, so it must go out after Sentul (13 January 2027).
+STATUS: Rendered 24 Dec 2026. Scheduled for 19 January 2027, 20:30 (owner, 2026-12-24). It calls itself part 4, so it must go out after Sentul (13 January 2027).
 SERIES: How KL got its names. 1 Bangsar, 2 Brickfields, 3 Sentul, 4 Ampang. Same voice, same "... are gone, the name stayed", a series tag top left on the hook.
 OUTPUT: HyperFrames 1080x1920, 30 fps, 34.9 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.

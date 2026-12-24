@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Four",
+  "start": 0.05,
+  "end": 0.35
+ },
+ {
+  "id": "w1",
+  "text": "big",
+  "start": 0.35,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "developers",
+  "start": 0.59,
+  "end": 1.19
+ },
+ {
+  "id": "w3",
+  "text": "average",
+  "start": 1.19,
+  "end": 1.61
+ },
+ {
+  "id": "w4",
+  "text": "78",
+  "start": 1.61,
+  "end": 2.33
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 2.33,
+  "end": 2.57
+ },
+ {
+  "id": "w6",
+  "text": "86.",
+  "start": 2.57,
+  "end": 3.17
+ }
+]
