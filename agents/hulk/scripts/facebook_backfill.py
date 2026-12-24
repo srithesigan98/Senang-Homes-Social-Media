@@ -103,7 +103,7 @@ def build_text(cfg: dict, original: str) -> str:
 def ig_posts(cfg: dict) -> list[dict]:
     uid, tok = common.credential(cfg, "ig_user_id"), common.credential(cfg, "ig_access_token")
     url, params, items = f"{platforms.IG_BASE}/{uid}/media", {
-        "fields": "id,caption,media_type,media_product_type,timestamp,media_url,thumbnail_url,children{media_type,media_url}",
+        "fields": "id,caption,comments_count,media_type,media_product_type,timestamp,media_url,thumbnail_url,children{media_type,media_url}",
         "limit": 100, "access_token": tok}, []
     while url:
         data = platforms._check(requests.get(url, params=params, timeout=60))

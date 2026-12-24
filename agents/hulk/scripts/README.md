@@ -340,16 +340,21 @@ python reply_bot.py               # send once
 python reply_bot.py --watch 300   # poll every 5 minutes
 ```
 
-Reads comments on every post in `state/senang-homes-posted.json` within `replies.lookback_days`,
-picks a template by keyword intent (`price` / `loan` / `viewing` / `availability` / `default` —
+Threads: reads comments on every post in `state/senang-homes-posted.json` within `replies.lookback_days`.
+Instagram: reads comments from the last `replies.lookback_days` days on any post, and answers those that use
+a keyword one of our captions asks for (`Comment "KHAYA"`), name a project in the sheet, or match an intent.
+New posts need no keyword setup: write the word in capitals after "Comment" in the caption. Then it picks a template by keyword intent (`price` / `loan` / `viewing` / `availability` / `default` —
 all editable in `profile.yaml`, and matched on whole words so "rm" doesn't fire on "warm"),
 fills in that property's details and its WhatsApp link, and sends. Answered comments are recorded
 in `state/senang-homes-replied.json`, so nobody gets replied to twice.
 
 ### What each platform actually allows
 
-- **Instagram** — a genuine **DM** to the commenter (Meta's "private reply"), plus an optional
-  public reply. This is the ManyChat behaviour. Meta's limits: one private reply per comment,
+- **Instagram** — a genuine **DM** to the commenter (Meta's "private reply"), plus a
+  public reply pointing to the link in bio. This is the ManyChat behaviour. The Meta app must be
+  **published**: while it isn't, Meta returns no comments from other people and the run turns red saying so.
+  The live token is a Facebook **Page** token with `instagram_manage_comments`,
+  `instagram_manage_messages` and `pages_messaging`. Meta's limits: one private reply per comment,
   and only within **7 days** of that comment.
 - **Threads** — Meta ships **no public DM API** for Threads, so nobody, including ManyChat, can
   auto-DM a Threads commenter. The bot posts a **public reply** under the comment carrying the

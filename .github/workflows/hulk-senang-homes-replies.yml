@@ -1,8 +1,8 @@
 name: Hulk (Senang Homes) comment replies
 
-# Answers every new comment on the last 7 days of Senang Homes posts — the "comment KHAYA for
-# full details" promise on the posters. Threads: public reply with the WhatsApp link (Threads has
-# no DM API). Instagram: private DM + public reply. Already-answered comment ids are committed
+# Answers new comments on Senang Homes posts — the "comment KHAYA for full details" promise on the
+# posters. Threads: every comment on the last 7 days of posts gets a public reply with the WhatsApp link
+# (no DM API). Instagram: keyword comments on any post get a DM + public reply. Already-answered comment ids are committed
 # to state/senang-homes-replied.json so no comment is answered twice.
 #
 # Started within ~3 min of a new comment by the Cloudflare Worker in cloudflare/reply-trigger (it polls
@@ -75,5 +75,9 @@ jobs:
           fi
           if grep -q "could not look up our threads name" "$RUNNER_TEMP/replies.log" 2>/dev/null; then
             echo "::error::Threads comments were not answered this run: our own account name could not be read."
+            exit 1
+          fi
+          if grep -qiE "^ *! .*instagram" "$RUNNER_TEMP/replies.log" 2>/dev/null; then
+            echo "::error::Some Instagram comments did not get their DM or reply. The lines starting with ! above say why; answer those by hand."
             exit 1
           fi

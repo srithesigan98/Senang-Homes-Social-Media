@@ -1,4 +1,6 @@
 """python test_posting_state.py: posting history is never wiped, retries never double-post, numbers and dead links are read right."""
+import contextlib
+import io
 import json
 import tempfile
 from pathlib import Path
@@ -110,6 +112,7 @@ def reply(cfg, comment_id, text):
     answered.append(comment_id)
 
 
+reply_bot.facebook_backfill = SimpleNamespace(ig_posts=lambda c: [])
 reply_bot.platforms = SimpleNamespace(threads_me=lambda c: {"username": "senanghomes"}, instagram_me=lambda c: {"username": "s"},
                                       threads_replies=lambda c, i: comments, threads_reply=reply, instagram_private_reply=None, instagram_reply=None)
 try:
@@ -119,6 +122,44 @@ except KeyboardInterrupt:
 assert answered == ["1"] and common.read_state(cfg, "replied")["comment_ids"] == ["threads:1", "threads:own"]
 reply_bot.platforms.threads_me = lambda c: {}["username"]
 assert reply_bot.run_once(full, False) == 0 and answered == ["1"]
+
+# Instagram: keyword comments on any post get a DM and a public reply without a link, once; the rest get nothing.
+stamp = lambda days: common.days_ago(days).strftime("%Y-%m-%dT%H:%M:%S+0000")
+ig = lambda i, text, user="a", days=1, replies=(): {"id": i, "text": text, "username": user, "timestamp": stamp(days),
+                                                    "replies": {"data": [{"username": r} for r in replies]}}
+posts = [{"id": "old", "comments_count": 9, "caption": 'Comment "DSR" for help'},
+         {"id": "vid", "comments_count": 9, "caption": 'x\nComment "KHAYA" for layouts'},
+         {"id": "none", "comments_count": 0, "caption": "comment if you agree"}]
+inbox = {"old": [ig("1", "dsr please"), ig("2", "cool 😍"), ig("3", "DSR", "SenangHomes"), ig("4", "DSR", days=8), ig("5", "Lantern")],
+         "vid": [ig("6", "Khaya", "b", replies=["senanghomes"]), ig("7", "how much? is it in Bangsar", "c"), ig("8", "khaya", "blocked")]}
+common.STATE_DIR = Path(tempfile.mkdtemp())
+common.load_listings = lambda c: [{"ref": "k", "title": "Khaya Residences", "price": "RM1"}, {"ref": "l", "title": "The Lantern Bangsar"},
+                                  {"ref": "h", "title": "Bangsar Hill Park"}]
+dms, public = {}, {}
+
+
+def dm(cfg, comment_id, text):
+    if comment_id == "8":
+        raise RuntimeError("user can't be messaged")
+    dms[comment_id] = text
+
+
+reply_bot.facebook_backfill = SimpleNamespace(ig_posts=lambda c: posts)
+reply_bot.platforms = SimpleNamespace(threads_me=lambda c: {"username": "senanghomes"}, instagram_me=lambda c: {"username": "senanghomes"}, instagram_comments=lambda c, i: inbox[i],
+                                      instagram_private_reply=dm, instagram_reply=lambda c, i, text: public.update({i: text}))
+assert reply_bot.run_once(full, True) == 5 and not dms and not public              # dry run sends nothing
+assert reply_bot.run_once(full, False) == 5
+assert set(dms) == {"1", "5", "6", "7"} and set(public) == {"1", "5", "7", "8"}, (dms, public)
+assert "wa.me" in dms["1"] and "DSR" in dms["1"] and "Lantern" in dms["5"]
+assert "RM1 for Khaya" in dms["7"]                                                # the post's own project wins
+assert all("http" not in t and "link in our bio" in t for t in public.values())
+assert "DM" in public["1"] and "DM" not in public["8"]                            # never claims a DM that failed
+assert reply_bot.run_once(full, False) == 0                                       # nobody is answered twice
+inbox = {"old": [], "vid": []}
+out = io.StringIO()
+with contextlib.redirect_stdout(out):
+    reply_bot.run_once(full, False)
+assert "! instagram hides all comments" in out.getvalue()                         # unpublished Meta app: say so
 
 # A web page served with status 200 (disabled GitHub repo) is not a reachable video.
 for kind, ok in (("text/html; charset=utf-8", False), ("video/mp4", True), ("application/octet-stream", True)):

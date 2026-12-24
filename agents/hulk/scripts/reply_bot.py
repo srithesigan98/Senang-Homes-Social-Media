@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Auto-respond to every comment on a Hulk Estate post with the WhatsApp closing link.
+"""Auto-respond to comments on a Hulk Estate post with the WhatsApp closing link.
 
     python reply_bot.py --dry-run     # show what it would send
     python reply_bot.py               # send replies once
@@ -8,7 +8,8 @@
 This is the ManyChat replacement, built on the platform APIs directly:
 
   Instagram — a real private DM to the commenter (one per comment, within 7 days of it,
-              per Meta's private-reply rule) plus an optional public reply.
+              per Meta's private-reply rule) plus a public reply. Any post, old or new, but only
+              comments that use a keyword one of our posts asks for, name a project, or ask a question.
   Threads   — a public reply under the comment. Threads has NO public DM API, so a DM is
               not possible there; the wa.me link goes in the visible reply instead.
 
@@ -23,11 +24,14 @@ import os
 import re
 import sys
 import time
+from datetime import datetime
 
 import yaml
 from dotenv import load_dotenv
 
 import common
+import facebook_backfill
+import make_poster
 import platforms
 from common import HERE
 
@@ -89,42 +93,81 @@ def listing_for_post(cfg: dict, ref: str, listings: list[dict]) -> dict:
     return {"title": "our listings", "ref": ""}
 
 
-def fetch_comments(cfg: dict, platform: str, post_id: str) -> list[dict]:
-    if platform == "threads":
-        return [
-            {"id": c["id"], "text": c.get("text", ""), "username": c.get("username", "")}
-            for c in platforms.threads_replies(cfg, post_id)
-        ]
-    return [
-        {"id": c["id"], "text": c.get("text", ""),
-         "username": c.get("username") or (c.get("from") or {}).get("username", "")}
-        for c in platforms.instagram_comments(cfg, post_id)
-    ]
+def send(cfg: dict, label: str, fn, comment_id: str, text: str, dry_run: bool) -> list[str]:
+    """[label] when sent (or would be), [] when it failed: a failed DM must not block the public reply."""
+    try:
+        if not dry_run:
+            fn(cfg, comment_id, text)
+        return [label]
+    except Exception as exc:
+        print(f"  ! {label} failed: {exc}")
+        return []
 
 
-def send(cfg: dict, platform: str, comment_id: str, text: str, dry_run: bool) -> list[str]:
-    """Return a list of human-readable descriptions of what was (or would be) sent."""
+# Our captions' call to action: Comment "KHAYA", komen GUIDE. Capitals tell it from "comment if you...".
+_ASKED = re.compile(r"(?i:comment|komen)\s+[\"\u201c'\u2018]?([A-Z0-9]{2,})\b")
+
+
+def run_instagram(cfg: dict, me: str, listings: list[dict], done: set, save, dry_run: bool) -> int:
     rc = cfg["replies"]
-    if platform == "threads":
-        planned = [("threads public reply", rc.get("threads_public_reply", True), platforms.threads_reply)]
-    else:
-        planned = [
-            ("instagram DM", rc.get("instagram_private_reply", True), platforms.instagram_private_reply),
-            ("instagram public reply", rc.get("instagram_public_reply", True), platforms.instagram_reply),
-        ]
-    actions = []
-    for label, enabled, fn in planned:
-        if not enabled:
-            continue
-        # Each action on its own: a failed DM (e.g. missing messaging permission) must not
-        # block the public reply, or the commenter gets nothing at all.
+    posts = facebook_backfill.ig_posts(cfg)
+    refs = {p["post_id"]: ref for ref, e in common.read_state(cfg, "posted").get("listings", {}).items() for p in e.get("posts", [])}
+    projects = {make_poster.trigger_word(i["title"]): i for i in reversed(listings) if i.get("title")}   # first row wins
+    asked = {w for p in posts for w in _ASKED.findall(p.get("caption") or "")}
+    keywords = sorted(asked | set(projects))
+    cutoff = common.days_ago(int(rc["lookback_days"]))
+    commented = [p for p in posts if p.get("comments_count") and refs.get(p["id"]) not in rc.get("skip_refs", [])]
+    seen = unread = handled = 0
+
+    for post in commented:
         try:
-            if not dry_run:
-                fn(cfg, comment_id, text)
-            actions.append(label)
+            comments = platforms.instagram_comments(cfg, post["id"])
         except Exception as exc:
-            print(f"  ! {label} failed: {exc}")
-    return actions
+            print(f"! could not read comments on instagram {post['id']}: {str(exc)[:300]}")
+            unread += 1
+            continue
+        seen += len(comments)
+        for comment in comments:
+            key, text = f"instagram:{comment['id']}", (comment.get("text") or "").lower()
+            username = comment.get("username") or (comment.get("from") or {}).get("username", "")
+            if key in done or username.lower() == me or \
+                    datetime.strptime(comment["timestamp"], "%Y-%m-%dT%H:%M:%S%z") < cutoff:
+                continue
+            named = [w for w in keywords if _matches(w, text)]
+            intent = pick_intent(cfg, text)
+            if not named and intent["name"] == "default":
+                continue   # "nice", an emoji: no sales DM
+
+            listing = listing_for_post(cfg, refs.get(post["id"], ""), listings)
+            if not listing["ref"]:   # a video or tip: the project its caption asks for, else the one the comment names
+                about = [w for w in _ASKED.findall(post.get("caption") or "") + named if w in projects]
+                listing = projects[about[0]] if about else listing
+            name = f"@{username}" if username else "there"
+            if listing["ref"]:
+                dm = render_reply(cfg, intent, listing, username)
+            else:
+                word = f'"{named[0]}" ' if named else ""
+                dm = rc["instagram_dm"].format(name=name, link=common.short_whatsapp_link(
+                    cfg, f"I commented {word}on your Instagram post. Can you send me the details?"))
+
+            print(f"\n[instagram] comment {comment['id']}: keyword={named} intent={intent['name']}")   # public log: no names or text
+            actions = []
+            if rc.get("instagram_private_reply"):
+                actions += send(cfg, "instagram DM", platforms.instagram_private_reply, comment["id"], dm, dry_run)
+            answered = any(r.get("username", "").lower() == me for r in (comment.get("replies") or {}).get("data", []))
+            if rc.get("instagram_public_reply") and not answered:
+                public = rc["instagram_public_after_dm" if actions else "instagram_public_no_dm"].format(name=name)
+                actions += send(cfg, "instagram public reply", platforms.instagram_reply, comment["id"], public, dry_run)
+            if not actions:
+                continue   # everything failed: the next run retries
+            print(f"  {'would send' if dry_run else 'sent'}: {', '.join(actions)}")
+            handled += 1
+            if not dry_run:
+                save(key)
+
+    if commented and not seen and not unread:
+        print("! instagram hides all comments from our Meta app: it is not published, or lacks access to public comments")
+    return handled
 
 
 def run_once(cfg: dict, dry_run: bool) -> int:
@@ -135,7 +178,7 @@ def run_once(cfg: dict, dry_run: bool) -> int:
     me = {}
     rc = cfg["replies"]
     lookups = {"threads": platforms.threads_me}
-    if rc.get("instagram_private_reply") or rc.get("instagram_public_reply"):   # else LinkDM answers there
+    if rc.get("instagram_private_reply") or rc.get("instagram_public_reply"):
         lookups["instagram"] = platforms.instagram_me
     for platform, fetch_me in lookups.items():
         try:
@@ -149,16 +192,26 @@ def run_once(cfg: dict, dry_run: bool) -> int:
     handled = 0
     listings = common.load_listings(cfg)
 
+    def save(key: str) -> None:   # after every reply: a run that dies later must not answer twice
+        done.add(key)
+        state["comment_ids"] = sorted(done)
+        common.write_state(cfg, "replied", state)
+
+    if "instagram" in me:
+        try:
+            handled += run_instagram(cfg, me["instagram"], listings, done, save, dry_run)
+        except Exception as exc:   # Threads still gets its answers
+            print(f"! instagram comments not answered: {str(exc)[:300]}")
+
     for post in common.recent_posts(cfg):
         platform, post_id = post["platform"], post["post_id"]
-        if platform not in ("threads", "instagram"):  # TikTok has no comment-reply API for us
-            continue
-        if platform not in me:
+        if platform != "threads" or platform not in me:   # TikTok has no comment-reply API for us
             continue
         if post["ref"] in cfg["replies"].get("skip_refs", []):
             continue
         try:
-            comments = fetch_comments(cfg, platform, post_id)
+            comments = [{"id": c["id"], "text": c.get("text", ""), "username": c.get("username", "")}
+                        for c in platforms.threads_replies(cfg, post_id)]
         except Exception as exc:  # e.g. the post was deleted — skip it, keep going
             print(f"! could not read comments on {platform} {post_id}: {str(exc)[:160]}")
             continue
@@ -178,15 +231,15 @@ def run_once(cfg: dict, dry_run: bool) -> int:
             print(f"\n[{platform}] @{comment['username']}: {comment['text'][:80]}")
             print(f"  intent={intent['name']}\n  -> {text}")
 
-            actions = send(cfg, platform, comment["id"], text, dry_run)
+            if not rc.get("threads_public_reply", True):
+                continue
+            actions = send(cfg, "threads public reply", platforms.threads_reply, comment["id"], text, dry_run)
             if not actions:
                 continue  # everything failed — leave it unanswered so the next run retries
             print(f"  {'would send' if dry_run else 'sent'}: {', '.join(actions)}")
             handled += 1
-            if not dry_run:   # saved after every reply: a run that dies later must not answer twice
-                done.add(key)
-                state["comment_ids"] = sorted(done)
-                common.write_state(cfg, "replied", state)
+            if not dry_run:
+                save(key)
 
     return handled
 

@@ -1,8 +1,9 @@
-// Every 3 minutes: look for new replies on Senang Homes' last 7 days of Threads posts and,
-// when there are any, start the GitHub replies workflow (one ~30 s pass that answers them).
+// Every 3 minutes: look for new replies on Senang Homes' last 7 days of Threads posts and new comments on
+// the last 100 Instagram posts and, when there are any, start the GitHub replies workflow (one ~30 s pass that answers them).
 // This polls Meta from Cloudflare, never from GitHub Actions: a polling Actions job got the old repo
 // blocked (2026-11-23). Real push webhooks need Meta App Review (Advanced Access); swap in when granted.
 const TH = "https://graph.threads.net/v1.0";
+const IG = "https://graph.facebook.com/v23.0";
 const WORKFLOWS = "https://api.github.com/repos/srithesigan98/Senang-Homes-Social-Media/actions/workflows";
 
 // Timed posts (cron in UTC -> workflows). GitHub's own schedule ran these ~11 h late, so they have
@@ -36,11 +37,12 @@ async function dispatch(env, workflow, tries = 3) {
   console.log(`started ${workflow}`);
 }
 
-async function get(url) {
+async function getJson(url) {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`${url.split("?")[0]} -> ${r.status} ${(await r.text()).slice(0, 300)}`);
-  return (await r.json()).data || [];
+  return r.json();
 }
+const get = async (url) => (await getJson(url)).data || [];
 
 const recent = (posts) => {
   const since = Date.now() - 7 * 864e5;
@@ -48,10 +50,20 @@ const recent = (posts) => {
   return posts.filter((p) => Date.parse(p.timestamp.replace(/([+-]\d\d)(\d\d)$/, "$1:$2")) > since);
 };
 
-// One token per Threads reply ("th:<reply id>"); a token we haven't seen = new comment. Instagram
-// comments are answered by LinkDM (2026-12-10), so Instagram isn't checked here.
+// "th:<reply id>" per Threads reply and "ig:<post id>:<comment count>" per Instagram post; a token we haven't
+// seen = new comment. Our own public reply raises the count too: one extra run that finds nothing to do.
 async function tokens(env) {
   const out = [];
+  if (env.IG_PAGE_TOKEN) {
+    try {   // an Instagram problem must not stop the Threads answers
+      const fields = encodeURIComponent("instagram_business_account{media.limit(100){id,comments_count}}");
+      const page = await getJson(`${IG}/me?fields=${fields}&access_token=${env.IG_PAGE_TOKEN}`);
+      for (const p of page.instagram_business_account?.media?.data || [])
+        if (p.comments_count) out.push(`ig:${p.id}:${p.comments_count}`);
+    } catch (e) {
+      console.error(`instagram check failed: ${e.message}`);
+    }
+  }
   const threads = await get(`${TH}/me/threads?fields=id,timestamp&limit=30&access_token=${env.THREADS_TOKEN}`);
   for (const p of recent(threads)) {
     const replies = await get(`${TH}/${p.id}/replies?fields=id,username&access_token=${env.THREADS_TOKEN}`);

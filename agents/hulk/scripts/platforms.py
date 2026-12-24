@@ -296,10 +296,11 @@ def instagram_publish_reel(cfg: dict, caption: str, video_url: str, cover_url: s
 
 
 def instagram_comments(cfg: dict, media_id: str) -> list[dict]:
+    # shortcut: the newest 50 comments (Meta's page size), page through "next" if one post gets more between runs
     _, token = _ig(cfg)
     data = _check(requests.get(
         f"{IG_BASE}/{media_id}/comments",
-        params={"fields": "id,text,username,timestamp,from", "access_token": token}, timeout=30,
+        params={"fields": "id,text,username,timestamp,from,replies{username}", "limit": 50, "access_token": token}, timeout=30,
     ))
     return data.get("data", [])
 
@@ -318,9 +319,9 @@ def instagram_private_reply(cfg: dict, comment_id: str, text: str) -> str:
 
     Meta allows exactly one private reply per comment, within 7 days of the comment.
     """
-    user_id, token = _ig(cfg)
+    _, token = _ig(cfg)
     return _check(requests.post(
-        f"{IG_BASE}/{user_id}/messages",
+        f"{IG_BASE}/me/messages",   # "me" is the Page: with a Page token Meta takes DMs there, not on the Instagram id
         json={"recipient": {"comment_id": comment_id}, "message": {"text": text}},
         params={"access_token": token}, timeout=30,
     )).get("message_id", "sent")

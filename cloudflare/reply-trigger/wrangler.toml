@@ -2,7 +2,8 @@
 # workflows at their exact times (worker.js). Deploy:
 #   cd cloudflare/reply-trigger && npx wrangler deploy
 # Secrets (wrangler secret put): THREADS_TOKEN (same as SENANG_THREADS_ACCESS_TOKEN: renew both
-# here and in GitHub), GH_TOKEN (fine-grained PAT, Actions read/write on Senang-Homes-Social-Media).
+# here and in GitHub), IG_PAGE_TOKEN (same as SENANG_IG_ACCESS_TOKEN; without it Instagram waits for the
+# 3x-a-day sweep), GH_TOKEN (fine-grained PAT, Actions read/write on Senang-Homes-Social-Media).
 name = "senang-reply-trigger"
 main = "worker.js"
 compatibility_date = "2026-12-01"
