@@ -1,6 +1,6 @@
 # Where did the other 14 points go? (part 2 of "Who builds Malaysia's best homes?")
 
-**Status: script only, 24 Dec 2026.** Not built, no date, not in `video_plan.yaml`. It has to post after part 1 (`who-builds-best`, 22 Jan 2027).
+**Status: built 24 Dec 2026.** No date yet, not in `video_plan.yaml`. It has to post after part 1 (`who-builds-best`, 22 Jan 2027).
 
 **Style:** same flat, colourful science-cartoon look, voice and birds as part 1, so the two read as a pair. World, characters and copy are our own. Logo top right for the whole video.
 
@@ -19,27 +19,32 @@ About 36 s (33 s of voice, timed with the real voice, plus gaps; 18 bars of musi
 |---|---|---|---|
 | vo01 | This building scored eighty six. So where did the other fourteen go? | WHERE DID 14 POINTS GO? and a sign on the building running 100 down to 86 | Already moving: fourteen little points jump off the sign one after another, run through the front door and slam it. The crown wobbles on the roof |
 | vo02 | Broken doors? No. Nearly all of them work. | BROKEN DOORS? then 98.5% WORKED, 2018 | We dive in after them. The hornbill in the hard hat swings a door open and shut, three times. Nobody behind it |
-| vo03 | Stains and bad paint? Yes. Seven in ten wall checks failed. | STAINS + BAD PAINT, then 7 IN 10 WALL CHECKS FAILED, 2018 | A wall of ten panels. One tiny drip of paint gets one enormous X, then six more panels flip. Runaways peel off the wall like stickers |
-| vo04 | Hollow floors? Yes. More than one in three failed the tap test. | HOLLOW FLOORS, then 37 IN 100 FAILED THE TAP TEST, 2018 | A floor of 100 tiles, seen from above. Tap, tap, tock. The 37 hollow ones light up from below, with runaways holding their ears under them |
-| vo05 | Fixed it later? The score stays the same. | FIXED LATER? SAME SCORE | A painter sprints in and covers the drip, very proud. The sign still says 86. The painter's smile slides off |
-| vo06 | Now the twist. In one condo project, they check six hundred rooms at most. | 600 ROOMS AT MOST | Music drops. We shoot back outside and a tall tower rises, 3,500 dark windows. Exactly 600 light up |
-| vo07 | Yours may not be one of them. | YOURS? | We push in on one dark window. The kingfisher looks out, holding new keys. Quiet |
-| vo08 | So on key day, do their test yourself. Tap the tiles. Open and shut every door, three times. | DO THEIR TEST YOURSELF, then 1 TAP THE TILES, 2 EVERY DOOR, 3 TIMES | The hornbill hands over the hard hat. The kingfisher taps, tock, and pulls a runaway out from under a tile. Door: one, two, three, on the beat |
+| vo03 | Stains and bad paint? Yes. Seven in ten wall checks failed. | STAINS + BAD PAINT, then 7 IN 10 FAILED, wall finish checks, 2018 | A wall of ten painted strips. Seven different faults appear, and each gets its X. Three strips get a tick. Runaways peek over the top |
+| vo04 | Hollow floors? Yes. More than one in three failed the tap test. | HOLLOW FLOORS, then 37 IN 100 FAILED, the floor tap test, 2018 | A floor of 100 tiles. Tap, tap, tock. The 37 hollow ones open up, with eyes in the dark. The neighbour downstairs wakes and bangs back with a broom |
+| vo05 | Fixed it later? The score stays the same. | FIXED LATER? then SAME SCORE, only the first visit counts | A painter covers the stain, very proud. The number tries to roll up to 87, snaps back to 86, and a padlock drops on it. The painter droops |
+| vo06 | Now the twist. In one condo project, they check six hundred rooms at most. | 600 ROOMS AT MOST | Music drops. We pull back into the night and two towers rise, 3,500 dark windows. Exactly 600 light up |
+| vo07 | Yours may not be one of them. | YOURS? | We push in on one dark window. Only the kingfisher's eye shows, and two more under the floor. Quiet |
+| vo08 | So, on key day, do their test yourself. Tap the tiles. Open and shut every door, three times. | DO THEIR TEST YOURSELF, then 1 TAP THE TILES, 2 TEST EVERY DOOR, 3 TIMES | The light goes on. The hornbill throws over a hard hat. The kingfisher taps, tock, and a runaway pops out from under a tile. Door: one, two, three |
 | vo09 | You live in a home, not a score. | A HOME, NOT A SCORE | The crown leaves the roof, shrinks and lands on one small front door. It fits |
 | vo10 | Follow Senang Homes, for more information like this. | Follow senanghomes, for more information like this | We pull back out. The fourteen climb onto the sign again, it ticks up to 100, they look at each other, and jump: first frame |
 
-Small print, one line per scene:
+Small print, as on screen:
 
 - vo01: "Example building. The score is QLASSIC, CIDB's workmanship score out of 100."
-- vo02 to vo04: "Malaysia, 2018, all building types. CIDB report 206, the newest breakdown we found."
-- vo03: "One stain or patchy spot is enough to fail that check."
+- vo02: "All building types, 2018, the newest breakdown we found. Source: CIDB Technical Report 206."
+- vo03: "All building types, 2018 (CIDB). One stain or patchy spot is enough to fail that check."
+- vo04: "All building types, 2018 (CIDB). The test listens for a hollow sound under the floor finish."
 - vo05: "Defects should still be repaired. Only the score does not change."
-- vo06: "CIS 7:2021, inside checks, corridors and lobbies included. Example tower: 500 homes, 7 rooms each."
+- vo06: "CIS 7:2021, inside checks, lobbies and corridors included. Example project: 500 homes with 7 rooms each."
 - vo08: "Tap gently with a knuckle or a coin. Inspectors use a tapping rod."
 
-**Drawn to scale:** 14 runaways, 7 of 10 panels, 37 of 100 tiles, 600 of 3,500 windows.
+**Drawn to scale:** 14 runaways, 3 stuck doors of 200, 7 of 10 strips, 37 of 100 tiles, 600 of 3,500 windows.
 
 Voice: local Kokoro `bm_george`, 1.2x, as in part 1. No QLASSIC in the voice, so no odd sound to teach it.
+
+## Rebuild
+
+From this folder: `python3 tools/build.py` writes the word timings, captions, sounds and `index.html`; `python3 tools/sfx.py` makes the tap and the tock; `python3 tools/music.py bed.wav` then `ffmpeg -i bed.wav -b:a 192k assets/bgm/track.mp3` makes the music; `npm run check`; `npm run render -- -q looks`. The picture is one file, `assets/lib/world.js`: every movement hangs on a spoken word. The counts drawn to scale are constants under "facts, drawn to scale".
 
 ## Where each claim comes from
 

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.238
+ },
+ {
+  "id": "w1",
+  "text": "on",
+  "start": 0.238,
+  "end": 0.393
+ },
+ {
+  "id": "w2",
+  "text": "key",
+  "start": 0.393,
+  "end": 0.601
+ },
+ {
+  "id": "w3",
+  "text": "day,",
+  "start": 0.601,
+  "end": 0.808
+ },
+ {
+  "id": "w4",
+  "text": "do",
+  "start": 0.808,
+  "end": 1.016
+ },
+ {
+  "id": "w5",
+  "text": "their",
+  "start": 1.016,
+  "end": 1.224
+ },
+ {
+  "id": "w6",
+  "text": "test",
+  "start": 1.224,
+  "end": 1.483
+ },
+ {
+  "id": "w7",
+  "text": "yourself.",
+  "start": 1.483,
+  "end": 1.95
+ },
+ {
+  "id": "w8",
+  "text": "Tap",
+  "start": 2.28,
+  "end": 2.523
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.523,
+  "end": 2.705
+ },
+ {
+  "id": "w10",
+  "text": "tiles.",
+  "start": 2.705,
+  "end": 3.07
+ },
+ {
+  "id": "w11",
+  "text": "Open",
+  "start": 3.39,
+  "end": 3.736
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 3.736,
+  "end": 3.967
+ },
+ {
+  "id": "w13",
+  "text": "shut",
+  "start": 3.967,
+  "end": 4.198
+ },
+ {
+  "id": "w14",
+  "text": "every",
+  "start": 4.198,
+  "end": 4.487
+ },
+ {
+  "id": "w15",
+  "text": "door,",
+  "start": 4.487,
+  "end": 4.775
+ },
+ {
+  "id": "w16",
+  "text": "three",
+  "start": 4.775,
+  "end": 5.064
+ },
+ {
+  "id": "w17",
+  "text": "times.",
+  "start": 5.064,
+  "end": 5.41
+ }
+]

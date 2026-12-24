@@ -1,0 +1,45 @@
+# Post copy for "Where did the other 14 points go?" (part 2 of who-builds-best, same flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# NOT scheduled: not in video_plan.yaml. It has to post after part 1 (22 Jan 2027).
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-the-other-14.mp4
+cover: senang-homes-video-the-other-14-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    A building scores 86 out of 100. Where did the other 14 points go? 🏃
+    Not broken doors: 98.5% worked when checked. But 7 in 10 wall finish checks failed, and 37 in 100 floor checks failed the tap test.
+    The twist: in one condo project they check 600 rooms at most. Yours may not be one of them.
+    On key day, tap the tiles. Open and shut every door, three times.
+    Follow senanghomes for more information like this.
+    (QLASSIC score. CIDB figures, 2018, all building types.)
+  instagram: |-
+    🏃 WHERE DID THE OTHER 14 POINTS GO?
+
+    A building scores 86 out of 100. So what went wrong?
+
+    🚪 Broken doors? No. 98.5% WORKED when checked.
+    🎨 Stains and bad paint? Yes. 7 IN 10 wall finish checks FAILED. One stain is enough.
+    👂 Hollow floors? Yes. 37 IN 100 floor checks FAILED the tap test.
+    🔧 Fixed it later? The score STAYS THE SAME.
+
+    Now the twist: in one condo project, inspectors check 600 ROOMS AT MOST. Yours may not be one of them.
+
+    🔑 So on key day, do their test yourself:
+    1. Tap the tiles. A hollow sound means report it.
+    2. Open and shut every door, THREE TIMES.
+
+    Save this for key day. Follow senanghomes for more information like this.
+
+    The score is QLASSIC, CIDB's workmanship score. 86 is an example. Pass and fail figures: Malaysia, 2018, all building types, CIDB Technical Report 206, the newest breakdown we found. 600 is the limit for stratified housing in CIS 7:2021, inside checks, lobbies and corridors included.
+
+    #klproperty #malaysiaproperty #homebuyers #qlassic #senanghomes
+  tiktok: |-
+    🏃 A building scores 86 out of 100. Where are the other 14 points hiding?
+
+    On key day: tap the tiles, then open and shut every door three times.
+
+    Follow senanghomes for more information like this.
+
+    The score is QLASSIC, CIDB's workmanship score. 86 is an example. Figures: Malaysia, 2018, all building types, the newest breakdown we found.
+
+    #klproperty #malaysiaproperty #homebuyers #qlassic #senanghomes
