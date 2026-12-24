@@ -1,0 +1,14 @@
+# Review: Cheras may be named after a pair of trousers
+- **Not scheduled.** The owner picks the date. It calls itself part 5, so it must go out after Ampang (19 January 2027).
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 34.5 s, 28 MB, -15.5 LUFS, peak -1.4 dB, no black stretches. One still moment of 0.8 s at 0:32, on purpose: the empty street before the trousers come back.
+- **`hyperframes check`:** ok, no errors. Warning kept: the closing return to the hook is on screen 0.4 s. It is the loop.
+- **Looked at:** two frames a second across the first full render, 18 larger frames of the final one, and the last and first frames side by side.
+- **Loop:** the last frame is one stride before the first, so the run carries on across the join.
+- **Logo:** top right for the whole film (owner's rule). Titles touch its box only for a moment while they slam in or bounce.
+- **Voice:** a speech recogniser (Whisper base.en) got every English word of the finished mix right. It has no spelling for Cheras, beras, teras, cheroh or Tok Perimbun, so those five need a Malaysian ear. No person has listened to it.
+- **Fixed on the way:** the sound effects made "heart" sound like "hard" and swallowed "paddy"; "Comment Cheras" was misheard as something rude, so the line is "Comment the word Cheras"; the standing trousers floated and looked like a pipe; number cards the same colour as the floor.
+- **Facts:** see the table in SCRIPT.md. All three stories are folklore and none is proven; the film says so aloud and in small print. They rest on search summaries, since the pages are blocked here.
+- **Handled with care:** Tok Perimbun is never drawn, only the trousers. The joke is on the sound, not on a person or an accent.
+- **Before it posts:** the voice says "the home we list there". On 2026-12-24 senanghomes.com listed one project in Cheras (Binastra Cochrane). A second one, or none, makes that line wrong.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names. No CHERAS reply exists in Zernio yet.

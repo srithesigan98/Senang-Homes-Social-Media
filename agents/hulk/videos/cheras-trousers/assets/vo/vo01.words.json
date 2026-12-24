@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Cheras",
+  "start": 0.04,
+  "end": 0.531
+ },
+ {
+  "id": "w1",
+  "text": "may",
+  "start": 0.531,
+  "end": 0.776
+ },
+ {
+  "id": "w2",
+  "text": "be",
+  "start": 0.776,
+  "end": 1.021
+ },
+ {
+  "id": "w3",
+  "text": "named",
+  "start": 1.021,
+  "end": 1.389
+ },
+ {
+  "id": "w4",
+  "text": "after",
+  "start": 1.389,
+  "end": 1.696
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.696,
+  "end": 1.88
+ },
+ {
+  "id": "w6",
+  "text": "pair",
+  "start": 1.88,
+  "end": 2.125
+ },
+ {
+  "id": "w7",
+  "text": "of",
+  "start": 2.125,
+  "end": 2.309
+ },
+ {
+  "id": "w8",
+  "text": "trousers.",
+  "start": 2.309,
+  "end": 2.8
+ }
+]

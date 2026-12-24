@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.08
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.08,
+  "end": 0.16
+ },
+ {
+  "id": "w2",
+  "text": "something",
+  "start": 0.16,
+  "end": 0.42
+ },
+ {
+  "id": "w3",
+  "text": "runs",
+  "start": 0.42,
+  "end": 0.66
+ },
+ {
+  "id": "w4",
+  "text": "past",
+  "start": 0.66,
+  "end": 0.92
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.12,
+  "end": 1.32
+ },
+ {
+  "id": "w6",
+  "text": "tonight,",
+  "start": 1.32,
+  "end": 1.78
+ },
+ {
+  "id": "w7",
+  "text": "listen.",
+  "start": 1.94,
+  "end": 2.4
+ }
+]
