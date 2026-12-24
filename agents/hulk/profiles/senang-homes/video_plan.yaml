@@ -114,7 +114,7 @@ calendar:
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
-  2027-01:   # free slots (01-05 P ...): filled at the Sunday 2026-12-27 intake
+  2027-01:   # free slots (01-08 E, 01-09 P ...): filled at the Sunday 2026-12-27 intake
     - {date: 2027-01-01, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
        title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
        project: videos/pavilion-square-the-fold,
@@ -132,6 +132,10 @@ calendar:
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
+    - {date: 2027-01-05, slug: one-seputeh-dotted-line, type: property, angle: curiosity-loop,
+       title: "One Seputeh Residence: cut your condo in two?", object: "scissors cut a paper flat along the wall between the two sides of the dual-key plan", sheet_projects: [One Seputeh Residence],
+       project: videos/one-seputeh-dotted-line, campaign: campaigns/oneseputeh.yaml,
+       note: "paper collage, Vox style (Three.js), 34.9 s seamless loop, Kokoro voice; no prices on screen, never imply short stays; recheck the two RM prices in the IG caption and the SEPUTEH keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
