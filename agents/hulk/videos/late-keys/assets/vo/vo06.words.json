@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.264
+ },
+ {
+  "id": "w1",
+  "text": "36",
+  "start": 0.264,
+  "end": 0.851
+ },
+ {
+  "id": "w2",
+  "text": "months",
+  "start": 0.851,
+  "end": 1.202
+ },
+ {
+  "id": "w3",
+  "text": "from",
+  "start": 1.202,
+  "end": 1.496
+ },
+ {
+  "id": "w4",
+  "text": "when?",
+  "start": 1.496,
+  "end": 1.73
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.99,
+  "end": 2.145
+ },
+ {
+  "id": "w6",
+  "text": "day",
+  "start": 2.145,
+  "end": 2.352
+ },
+ {
+  "id": "w7",
+  "text": "you",
+  "start": 2.352,
+  "end": 2.559
+ },
+ {
+  "id": "w8",
+  "text": "signed?",
+  "start": 2.559,
+  "end": 2.87
+ }
+]
