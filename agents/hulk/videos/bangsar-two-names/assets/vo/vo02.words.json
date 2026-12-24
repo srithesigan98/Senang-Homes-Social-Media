@@ -1,0 +1,20 @@
+[
+ {
+  "id": "w0",
+  "text": "Both",
+  "start": 0.03,
+  "end": 0.33
+ },
+ {
+  "id": "w1",
+  "text": "from",
+  "start": 0.33,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "Europe.",
+  "start": 0.63,
+  "end": 1.05
+ }
+]

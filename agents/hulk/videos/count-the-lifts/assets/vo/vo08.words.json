@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia",
+  "start": 0.268,
+  "end": 0.724
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.724,
+  "end": 0.952
+ },
+ {
+  "id": "w3",
+  "text": "no",
+  "start": 0.952,
+  "end": 1.18
+ },
+ {
+  "id": "w4",
+  "text": "fixed",
+  "start": 1.18,
+  "end": 1.522
+ },
+ {
+  "id": "w5",
+  "text": "rule",
+  "start": 1.522,
+  "end": 1.807
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.807,
+  "end": 2.092
+ },
+ {
+  "id": "w7",
+  "text": "this.",
+  "start": 2.092,
+  "end": 2.32
+ },
+ {
+  "id": "w8",
+  "text": "So",
+  "start": 2.61,
+  "end": 2.811
+ },
+ {
+  "id": "w9",
+  "text": "nobody",
+  "start": 2.811,
+  "end": 3.264
+ },
+ {
+  "id": "w10",
+  "text": "does",
+  "start": 3.264,
+  "end": 3.465
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.465,
+  "end": 3.616
+ },
+ {
+  "id": "w12",
+  "text": "sum",
+  "start": 3.616,
+  "end": 3.817
+ },
+ {
+  "id": "w13",
+  "text": "for",
+  "start": 3.817,
+  "end": 4.069
+ },
+ {
+  "id": "w14",
+  "text": "you.",
+  "start": 4.069,
+  "end": 4.27
+ }
+]
