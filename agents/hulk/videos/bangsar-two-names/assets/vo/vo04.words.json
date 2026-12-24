@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Two",
+  "start": 0.03,
+  "end": 0.238
+ },
+ {
+  "id": "w1",
+  "text": "names",
+  "start": 0.238,
+  "end": 0.551
+ },
+ {
+  "id": "w2",
+  "text": "on",
+  "start": 0.551,
+  "end": 0.707
+ },
+ {
+  "id": "w3",
+  "text": "its",
+  "start": 0.707,
+  "end": 0.915
+ },
+ {
+  "id": "w4",
+  "text": "first",
+  "start": 0.915,
+  "end": 1.228
+ },
+ {
+  "id": "w5",
+  "text": "board.",
+  "start": 1.228,
+  "end": 1.54
+ },
+ {
+  "id": "w6",
+  "text": "Edouard",
+  "start": 1.88,
+  "end": 2.337
+ },
+ {
+  "id": "w7",
+  "text": "Bunge,",
+  "start": 2.337,
+  "end": 2.68
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.83,
+  "end": 3.043
+ },
+ {
+  "id": "w9",
+  "text": "Alfred",
+  "start": 3.043,
+  "end": 3.415
+ },
+ {
+  "id": "w10",
+  "text": "Grisar.",
+  "start": 3.415,
+  "end": 3.84
+ }
+]

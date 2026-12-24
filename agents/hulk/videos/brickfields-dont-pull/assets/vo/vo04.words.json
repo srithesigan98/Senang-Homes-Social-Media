@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.268,
+  "end": 0.446
+ },
+ {
+  "id": "w2",
+  "text": "order",
+  "start": 0.446,
+  "end": 0.743
+ },
+ {
+  "id": "w3",
+  "text": "came.",
+  "start": 0.743,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "Build",
+  "start": 1.25,
+  "end": 1.558
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.558,
+  "end": 1.742
+ },
+ {
+  "id": "w6",
+  "text": "brick.",
+  "start": 1.742,
+  "end": 2.05
+ }
+]

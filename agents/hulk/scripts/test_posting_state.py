@@ -91,6 +91,42 @@ broken_on.clear()
 assert run("2026-01-06") == (["d", "e", "d-paper"], ["instagram", "threads", "instagram", "trial"])
 assert run("2026-01-07") == ([], []) and plan_path.read_text().count("status: posted") == 3
 
+# `instagram: trial` = the day's normal video on every platform, a trial reel on Instagram; it takes the day's one slot.
+post_video.tiktok_guard.problems = lambda *a: []
+plan_path.write_text("\n".join(f'- {{date: 2026-01-08, slug: {n}, title: "{n}", project: {folder}, {x}status: ready}}' for n, x in (("f", "instagram: trial, "), ("h", ""))))
+assert run("2026-01-08") == (["f"], ["threads", "trial", "tiktok"])
+assert run("2026-01-09") == (["h"], ["threads", "instagram", "tiktok"]) and plan_path.read_text().count("status: posted") == 2
+
+# The real cloud profile targets all five independently. A morning slot cannot consume the daily slot.
+targets = common.load_config("senang-homes")["video_platforms"]
+assert set(targets) == {"threads", "instagram", "tiktok", "facebook", "youtube"}
+assert post_video.entry_targets({"trial": True}, targets) == ["instagram"]
+post_video.platforms._fb = lambda c: ("page", "test")
+post_video.platforms.facebook_caption = lambda c, text: text
+post_video.platforms.facebook_publish_video = publisher("facebook")
+post_video.platforms.youtube_publish_video = publisher("youtube")
+def no_mirror(cfg, text, url, *, mirror):
+    assert not mirror
+    return publisher("threads")(cfg, text, url)
+post_video.platforms.threads_publish_video = no_mirror
+plan_path.write_text(f'- {{date: 2026-01-10, time: "08:00", slug: am, title: promo, project: {folder}, status: ready}}\n'
+                     f'- {{date: 2026-01-10, slug: pm, title: daily, project: {folder}, status: ready}}')
+plan = {"calendar": {"m": yaml.safe_load(plan_path.read_text())}}
+def morning(slot="2026-01-10T08:00"):
+    return post_video.due_entries(plan, common.read_state(cfg, "posted")["listings"], "2026-01-10", targets, slot)
+assert not morning("2026-01-10T08:01") and [e["slug"] for e in morning()] == ["am"]
+broken_on["threads"] = "POST https://graph.threads.net/v1.0/1/threads -> 400: refused"
+sent.clear()
+opts = SimpleNamespace(dry_run=False, yes=True)
+assert post_video.post_entry(cfg, opts, plan_path, morning()[0], targets) == 1
+assert sorted(sent) == ["facebook", "instagram", "tiktok", "youtube"]
+broken_on.clear()
+sent.clear()
+assert post_video.post_entry(cfg, opts, plan_path, morning()[0], targets) == 0
+assert sent == ["threads"] and not morning()
+assert run("2026-01-10") == (["pm"], targets)
+assert run("2026-01-11") == ([], [])
+
 # Sheet numbers.
 for text, value in (("RM729,600.00", 729600), ("570", 570), ("570sqft", 570), ("60 m2", 60), ("1,028 sqft", 1028), ("3,550 - 3,856", 3703), ("3,550 – 3,856 sqft", 3703),
                     ("RM 2,600 - RM 3,000", 2800), ("RM1.2M", 1200000), ("RM 650k", 650000), ("650 - 700k", 675000), ("TBC", None), ("", None)):

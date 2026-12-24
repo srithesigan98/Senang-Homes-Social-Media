@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Offices",
+  "start": 0.02,
+  "end": 0.511
+ },
+ {
+  "id": "w1",
+  "text": "and",
+  "start": 0.511,
+  "end": 0.757
+ },
+ {
+  "id": "w2",
+  "text": "hotels",
+  "start": 0.757,
+  "end": 1.248
+ },
+ {
+  "id": "w3",
+  "text": "still",
+  "start": 1.248,
+  "end": 1.554
+ },
+ {
+  "id": "w4",
+  "text": "led,",
+  "start": 1.554,
+  "end": 1.8
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 2.09,
+  "end": 2.335
+ },
+ {
+  "id": "w6",
+  "text": "over",
+  "start": 2.335,
+  "end": 2.581
+ },
+ {
+  "id": "w7",
+  "text": "20",
+  "start": 2.581,
+  "end": 2.925
+ },
+ {
+  "id": "w8",
+  "text": "years.",
+  "start": 2.925,
+  "end": 3.17
+ }
+]

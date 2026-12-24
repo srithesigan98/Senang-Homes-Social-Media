@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.05,
+  "end": 0.254
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.254,
+  "end": 0.611
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.611,
+  "end": 0.816
+ },
+ {
+  "id": "w3",
+  "text": "book,",
+  "start": 0.816,
+  "end": 1.02
+ },
+ {
+  "id": "w4",
+  "text": "just",
+  "start": 1.02,
+  "end": 1.326
+ },
+ {
+  "id": "w5",
+  "text": "ask...",
+  "start": 1.326,
+  "end": 1.53
+ }
+]

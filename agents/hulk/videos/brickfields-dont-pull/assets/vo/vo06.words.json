@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Kapitan",
+  "start": 0.04,
+  "end": 0.561
+ },
+ {
+  "id": "w1",
+  "text": "Yap",
+  "start": 0.561,
+  "end": 0.821
+ },
+ {
+  "id": "w2",
+  "text": "Ah",
+  "start": 0.821,
+  "end": 1.017
+ },
+ {
+  "id": "w3",
+  "text": "Loy",
+  "start": 1.017,
+  "end": 1.277
+ },
+ {
+  "id": "w4",
+  "text": "bought",
+  "start": 1.277,
+  "end": 1.603
+ },
+ {
+  "id": "w5",
+  "text": "some",
+  "start": 1.603,
+  "end": 1.863
+ },
+ {
+  "id": "w6",
+  "text": "land",
+  "start": 1.863,
+  "end": 2.189
+ },
+ {
+  "id": "w7",
+  "text": "just",
+  "start": 2.189,
+  "end": 2.579
+ },
+ {
+  "id": "w8",
+  "text": "outside,",
+  "start": 2.579,
+  "end": 3.1
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 3.42,
+  "end": 3.618
+ },
+ {
+  "id": "w10",
+  "text": "started",
+  "start": 3.618,
+  "end": 4.015
+ },
+ {
+  "id": "w11",
+  "text": "baking",
+  "start": 4.015,
+  "end": 4.362
+ },
+ {
+  "id": "w12",
+  "text": "them.",
+  "start": 4.362,
+  "end": 4.56
+ }
+]

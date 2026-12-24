@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Sentul",
+  "start": 0.04,
+  "end": 0.471
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.471,
+  "end": 0.656
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.656,
+  "end": 0.841
+ },
+ {
+  "id": "w3",
+  "text": "fruit.",
+  "start": 0.841,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.56,
+  "end": 1.714
+ },
+ {
+  "id": "w5",
+  "text": "tree",
+  "start": 1.714,
+  "end": 1.97
+ },
+ {
+  "id": "w6",
+  "text": "can",
+  "start": 1.97,
+  "end": 2.175
+ },
+ {
+  "id": "w7",
+  "text": "grow",
+  "start": 2.175,
+  "end": 2.432
+ },
+ {
+  "id": "w8",
+  "text": "as",
+  "start": 2.432,
+  "end": 2.586
+ },
+ {
+  "id": "w9",
+  "text": "tall",
+  "start": 2.586,
+  "end": 2.842
+ },
+ {
+  "id": "w10",
+  "text": "as",
+  "start": 2.842,
+  "end": 2.996
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 2.996,
+  "end": 3.15
+ },
+ {
+  "id": "w12",
+  "text": "ten-storey",
+  "start": 3.15,
+  "end": 3.714
+ },
+ {
+  "id": "w13",
+  "text": "block.",
+  "start": 3.714,
+  "end": 3.97
+ }
+]

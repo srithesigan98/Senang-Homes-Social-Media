@@ -169,7 +169,7 @@ def _wait_until_ready(url: str, token: str, field: str, timeout: int = 600) -> N
     raise RuntimeError(f"Video still processing after {timeout}s — not published.")
 
 
-def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
+def threads_publish_video(cfg: dict, text: str, video_url: str, *, mirror: bool = True) -> str:
     full = text   # Facebook gets the whole text; Threads gets it split
     text, *rest = threads_split(text)
     user_id, token = _threads(cfg)
@@ -183,8 +183,9 @@ def threads_publish_video(cfg: dict, text: str, video_url: str) -> str:
         f"{THREADS_BASE}/{user_id}/threads_publish",
         params={"creation_id": container, "access_token": token}, timeout=60,
     ))["id"], rest)
-    _mirror_to_facebook(cfg, "video", full, video_url)
-    _mirror_to_youtube(cfg, full, video_url)
+    if mirror:  # calendar videos track these destinations independently
+        _mirror_to_facebook(cfg, "video", full, video_url)
+        _mirror_to_youtube(cfg, full, video_url)
     return tid
 
 
@@ -391,14 +392,19 @@ def _short_wa(cfg: dict, m: re.Match) -> str:
     return common.short_whatsapp_link(cfg, t.group(1).strip() if t else "")
 
 
-def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
-    """Called after a Threads post goes out. Never raises: Facebook must not undo a live post."""
-    if not _fb(cfg):
-        return
+def facebook_caption(cfg: dict, text: str) -> str:
     text = _LONG_WA.sub(lambda m: _short_wa(cfg, m), text)   # Facebook has no wa.me restriction, so shorten
     site = cfg.get("website")
     if site and site not in text:   # every Facebook post sends people to the website as well as WhatsApp
         text = f"{text}\n\n🌐 More new condos in Kuala Lumpur & Klang Valley: {site}"
+    return text
+
+
+def _mirror_to_facebook(cfg: dict, kind: str, text: str, media) -> None:
+    """Called after a Threads post goes out. Never raises: Facebook must not undo a live post."""
+    if not _fb(cfg):
+        return
+    text = facebook_caption(cfg, text)
     try:
         fn = {"text": lambda: facebook_publish(cfg, text, media),
               "carousel": lambda: facebook_publish_carousel(cfg, text, media),
@@ -464,18 +470,22 @@ def youtube_publish_short(cfg: dict, title: str, description: str, video_url: st
         return up.json()["id"]
 
 
+def youtube_publish_video(cfg: dict, text: str, video_url: str) -> str:
+    first = re.sub(r"https?://\S+", "", text.strip().splitlines()[0]).strip(" -|:·")
+    title = f"{first[:78].rstrip()} | Kuala Lumpur condo" if first else "Senang Homes | Kuala Lumpur condo"
+    body = _LONG_WA.sub(lambda m: _short_wa(cfg, m), text)
+    site = cfg.get("website", "")
+    desc = f"{body}\n\n🌐 {site}\n\n#Shorts #KualaLumpur #PropertyMalaysia"
+    return youtube_publish_short(cfg, title, desc, video_url,
+                                 tags=["Shorts", "Kuala Lumpur", "property Malaysia", "condo for sale", "Klang Valley"])
+
+
 def _mirror_to_youtube(cfg: dict, text: str, video_url: str) -> None:
     """Every video that goes to Threads also goes to YouTube as a Short, right away. Never raises."""
     if not youtube_configured(cfg):
         return
     try:
-        first = re.sub(r"https?://\S+", "", text.strip().splitlines()[0]).strip(" -|:·")
-        title = f"{first[:78].rstrip()} | Kuala Lumpur condo" if first else "Senang Homes | Kuala Lumpur condo"
-        body = _LONG_WA.sub(lambda m: _short_wa(cfg, m), text)
-        site = cfg.get("website", "")
-        desc = f"{body}\n\n🌐 {site}\n\n#Shorts #KualaLumpur #PropertyMalaysia"
-        vid = youtube_publish_short(cfg, title, desc, video_url,
-                                    tags=["Shorts", "Kuala Lumpur", "property Malaysia", "condo for sale", "Klang Valley"])
+        vid = youtube_publish_video(cfg, text, video_url)
         print(f"  published to youtube: {vid}")
     except Exception as exc:
         print(f"  ! youtube failed (Threads post is live): {str(exc)[:300]}", file=sys.stderr)

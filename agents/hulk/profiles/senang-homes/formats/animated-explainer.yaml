@@ -5,7 +5,7 @@
 
 name: animated-explainer
 output: {width: 1080, height: 1920, fps: 30, length_s: [55, 65], aspect: "9:16"}
-platforms: [instagram_reel, threads_video, tiktok]   # TikTok through Buffer (platforms.tiktok_publish_video)
+platforms: [instagram_reel, threads_video, tiktok, facebook, youtube]   # TikTok through Buffer (platforms.tiktok_publish_video)
 
 look:
   ground: "#142E2B"            # forest, flat — never a gradient or a dark void with floating bits
@@ -100,11 +100,21 @@ publish:                       # auto-approved by the user 2026-11-11: no review
   cover: "scripts/video_cover.py --title <topic> --hook <hook> --frame <still of the full stage> -> posters/<profile>-video-<slug>-cover.png (topic title, brand theme, inside the 3:4 grid band)"
   first_frame: "reel_covers.prepend_cover(cover, video) — 0.5 s cover at the start so Threads shows the topic too"
   logo: "scripts/video_logo.py IN OUT --theme dark|light|plate on the final mp4 AND the cover png, unless the logo is already top right (clips we did not make too, e.g. the Codex ones: --swap-header)"
-  host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/<that file name>. post_video.py uploads it to the public R2 bucket at posting time (media.py); the repo is private, so raw.githubusercontent links no longer work"
+  host_video: "copy the final mp4 to scripts/posters/<profile>-video-<slug>.mp4 and commit it (3-8 MB); video_url = https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/<that file name>. post_video.py uploads it to the public R2 bucket at posting time (media.py). Only commit media cleared for public release"
   post_copy: "videos/<slug>/post.yaml: video_url, cover, captions.threads (<=500 with CTA) and captions.instagram, incl. any required disclaimer; TikTok gets captions.tiktok: the Instagram caption with every money amount removed (owner rule 2026-11-19: no amounts in TikTok captions; on-screen educational figures are fine, real property prices/instalments never go to TikTok)"
   caption_formula: >-          # IG/TikTok caption shape @vickyvaswani_ uses on every post (2026-11-16)
     1) emoji + ALL-CAPS line that repeats the video's puzzle; 2) three short "❌" pains the buyer recognises;
     3) pivot "Here's what most buyers don't realise..."; 4) one reframe line with 2-3 key words in CAPS;
     5) "🎥 Watch to see..." (carousels: "👉 Swipe to see..."); 6) our one CTA "Comment <WORD>" + "🎯 Save this before you...";
     7) at most 5 hashtags. Threads: puzzle line + reframe + CTA only.
-  hand_off: "set the slot's status to ready in video_plan.yaml and push; .github/workflows/hulk-senang-homes-videos.yml posts it Tue/Fri 20:30 MYT (post_video.py) to Threads, Instagram and TikTok and marks it posted"
+  hand_off: >-
+    Schedule approved Senang Homes videos in the cloud for Threads, Instagram Reels, TikTok, Facebook
+    and YouTube Shorts. Push the ready entry in video_plan.yaml together with its project and assets.
+    The daily Cloudflare trigger runs hulk-senang-homes-videos.yml at 20:30 MYT. Keep explicit channel
+    restrictions and Instagram-only trials. Do not duplicate a native or Buffer booking.
+  custom_time: >-
+    For an additional slot set time to a quoted 24-hour MYT value such as "08:00" in the ready entry.
+    After it is on main, run npx wrangler workflows trigger senang-video-slot --id YYYY-MM-DD-HHMM
+    from cloudflare/reply-trigger using that local date and time. Check npx wrangler workflows instances
+    describe senang-video-slot YYYY-MM-DD-HHMM. One instance covers every ready entry at that exact slot.
+    Custom slots are excluded from daily runs. Keep time off ordinary daily entries.

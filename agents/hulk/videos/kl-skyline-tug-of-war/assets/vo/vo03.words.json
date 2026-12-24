@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.05,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "came",
+  "start": 0.25,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "178",
+  "start": 0.5,
+  "end": 1.85
+ },
+ {
+  "id": "w3",
+  "text": "more.",
+  "start": 1.85,
+  "end": 2.1
+ }
+]

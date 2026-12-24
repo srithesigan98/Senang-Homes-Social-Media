@@ -1,0 +1,134 @@
+[
+ {
+  "id": "w0",
+  "text": "Now",
+  "start": 0.02,
+  "end": 0.241
+ },
+ {
+  "id": "w1",
+  "text": "take",
+  "start": 0.241,
+  "end": 0.517
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.517,
+  "end": 0.738
+ },
+ {
+  "id": "w3",
+  "text": "lift",
+  "start": 0.738,
+  "end": 1.014
+ },
+ {
+  "id": "w4",
+  "text": "away,",
+  "start": 1.014,
+  "end": 1.29
+ },
+ {
+  "id": "w5",
+  "text": "because",
+  "start": 1.48,
+  "end": 1.753
+ },
+ {
+  "id": "w6",
+  "text": "lifts",
+  "start": 1.753,
+  "end": 2.027
+ },
+ {
+  "id": "w7",
+  "text": "break.",
+  "start": 2.027,
+  "end": 2.3
+ },
+ {
+  "id": "w8",
+  "text": "In",
+  "start": 2.81,
+  "end": 2.985
+ },
+ {
+  "id": "w9",
+  "text": "one",
+  "start": 2.985,
+  "end": 3.217
+ },
+ {
+  "id": "w10",
+  "text": "PJ",
+  "start": 3.217,
+  "end": 3.683
+ },
+ {
+  "id": "w11",
+  "text": "building,",
+  "start": 3.683,
+  "end": 4.09
+ },
+ {
+  "id": "w12",
+  "text": "3",
+  "start": 4.26,
+  "end": 4.513
+ },
+ {
+  "id": "w13",
+  "text": "out",
+  "start": 4.513,
+  "end": 4.716
+ },
+ {
+  "id": "w14",
+  "text": "of",
+  "start": 4.716,
+  "end": 4.868
+ },
+ {
+  "id": "w15",
+  "text": "6",
+  "start": 4.868,
+  "end": 5.121
+ },
+ {
+  "id": "w16",
+  "text": "stopped",
+  "start": 5.121,
+  "end": 5.475
+ },
+ {
+  "id": "w17",
+  "text": "working.",
+  "start": 5.475,
+  "end": 5.83
+ },
+ {
+  "id": "w18",
+  "text": "People",
+  "start": 6.15,
+  "end": 6.526
+ },
+ {
+  "id": "w19",
+  "text": "waited",
+  "start": 6.526,
+  "end": 6.902
+ },
+ {
+  "id": "w20",
+  "text": "30",
+  "start": 6.902,
+  "end": 7.224
+ },
+ {
+  "id": "w21",
+  "text": "minutes.",
+  "start": 7.224,
+  "end": 7.6
+ }
+]

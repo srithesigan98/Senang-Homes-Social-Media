@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Bangsar",
+  "start": 0.04,
+  "end": 0.609
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.609,
+  "end": 0.823
+ },
+ {
+  "id": "w2",
+  "text": "two",
+  "start": 0.823,
+  "end": 1.107
+ },
+ {
+  "id": "w3",
+  "text": "men's",
+  "start": 1.107,
+  "end": 1.463
+ },
+ {
+  "id": "w4",
+  "text": "names.",
+  "start": 1.463,
+  "end": 1.89
+ }
+]

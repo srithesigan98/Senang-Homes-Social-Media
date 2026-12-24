@@ -19,3 +19,9 @@ id = "68c2461ffa834239afe69817e502cdf4"
 
 [vars]
 THREADS_USERNAME = "senanghomes"   # our own replies don't count as new comments
+
+# Custom MYT video runs, independent of the daily cron. Instance ID YYYY-MM-DD-HHMM.
+[[workflows]]
+name = "senang-video-slot"
+binding = "VIDEO_SLOT"
+class_name = "VideoSlot"

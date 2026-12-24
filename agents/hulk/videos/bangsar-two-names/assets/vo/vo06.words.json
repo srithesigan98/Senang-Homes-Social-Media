@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.273
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.273,
+  "end": 0.448
+ },
+ {
+  "id": "w2",
+  "text": "workers",
+  "start": 0.448,
+  "end": 0.856
+ },
+ {
+  "id": "w3",
+  "text": "tapping",
+  "start": 0.856,
+  "end": 1.206
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.206,
+  "end": 1.381
+ },
+ {
+  "id": "w5",
+  "text": "trees",
+  "start": 1.381,
+  "end": 1.731
+ },
+ {
+  "id": "w6",
+  "text": "found",
+  "start": 1.731,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "that",
+  "start": 2.08,
+  "end": 2.314
+ },
+ {
+  "id": "w8",
+  "text": "too",
+  "start": 2.314,
+  "end": 2.547
+ },
+ {
+  "id": "w9",
+  "text": "long.",
+  "start": 2.547,
+  "end": 2.78
+ },
+ {
+  "id": "w10",
+  "text": "They",
+  "start": 3.12,
+  "end": 3.309
+ },
+ {
+  "id": "w11",
+  "text": "cut",
+  "start": 3.309,
+  "end": 3.497
+ },
+ {
+  "id": "w12",
+  "text": "it",
+  "start": 3.497,
+  "end": 3.639
+ },
+ {
+  "id": "w13",
+  "text": "down",
+  "start": 3.639,
+  "end": 3.874
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 3.874,
+  "end": 4.063
+ },
+ {
+  "id": "w15",
+  "text": "Bungsar.",
+  "start": 4.063,
+  "end": 4.44
+ }
+]

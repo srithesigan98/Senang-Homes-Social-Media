@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.299
+ },
+ {
+  "id": "w1",
+  "text": "yellow,",
+  "start": 0.299,
+  "end": 0.687
+ },
+ {
+  "id": "w2",
+  "text": "it's",
+  "start": 0.687,
+  "end": 0.946
+ },
+ {
+  "id": "w3",
+  "text": "sour,",
+  "start": 0.946,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.41,
+  "end": 1.596
+ },
+ {
+  "id": "w5",
+  "text": "it's",
+  "start": 1.596,
+  "end": 1.781
+ },
+ {
+  "id": "w6",
+  "text": "sweet.",
+  "start": 1.781,
+  "end": 2.06
+ }
+]

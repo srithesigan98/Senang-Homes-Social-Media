@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.02,
+  "end": 0.16
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.16,
+  "end": 0.347
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.347,
+  "end": 0.488
+ },
+ {
+  "id": "w3",
+  "text": "99-year",
+  "start": 0.488,
+  "end": 1.236
+ },
+ {
+  "id": "w4",
+  "text": "lease.",
+  "start": 1.236,
+  "end": 1.47
+ },
+ {
+  "id": "w5",
+  "text": "20",
+  "start": 1.75,
+  "end": 2.107
+ },
+ {
+  "id": "w6",
+  "text": "years",
+  "start": 2.107,
+  "end": 2.363
+ },
+ {
+  "id": "w7",
+  "text": "are",
+  "start": 2.363,
+  "end": 2.567
+ },
+ {
+  "id": "w8",
+  "text": "already",
+  "start": 2.567,
+  "end": 2.976
+ },
+ {
+  "id": "w9",
+  "text": "gone.",
+  "start": 2.976,
+  "end": 3.18
+ }
+]

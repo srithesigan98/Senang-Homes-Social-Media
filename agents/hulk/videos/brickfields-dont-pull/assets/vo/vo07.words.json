@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "field,",
+  "start": 0.223,
+  "end": 0.588
+ },
+ {
+  "id": "w2",
+  "text": "full",
+  "start": 0.588,
+  "end": 0.832
+ },
+ {
+  "id": "w3",
+  "text": "of",
+  "start": 0.832,
+  "end": 1.015
+ },
+ {
+  "id": "w4",
+  "text": "bricks.",
+  "start": 1.015,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.62,
+  "end": 1.827
+ },
+ {
+  "id": "w6",
+  "text": "people",
+  "start": 1.827,
+  "end": 2.19
+ },
+ {
+  "id": "w7",
+  "text": "called",
+  "start": 2.19,
+  "end": 2.501
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.501,
+  "end": 2.656
+ },
+ {
+  "id": "w9",
+  "text": "exactly",
+  "start": 2.656,
+  "end": 3.123
+ },
+ {
+  "id": "w10",
+  "text": "that.",
+  "start": 3.123,
+  "end": 3.33
+ }
+]
