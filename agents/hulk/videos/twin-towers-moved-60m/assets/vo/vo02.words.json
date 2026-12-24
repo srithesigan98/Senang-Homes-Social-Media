@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Relax.",
+  "start": 0.04,
+  "end": 0.451
+ },
+ {
+  "id": "w1",
+  "text": "Nobody",
+  "start": 0.451,
+  "end": 0.979
+ },
+ {
+  "id": "w2",
+  "text": "lifted",
+  "start": 0.979,
+  "end": 1.389
+ },
+ {
+  "id": "w3",
+  "text": "anything.",
+  "start": 1.389,
+  "end": 1.8
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 2.12,
+  "end": 2.275
+ },
+ {
+  "id": "w5",
+  "text": "towers",
+  "start": 2.275,
+  "end": 2.586
+ },
+ {
+  "id": "w6",
+  "text": "were",
+  "start": 2.586,
+  "end": 2.793
+ },
+ {
+  "id": "w7",
+  "text": "still",
+  "start": 2.793,
+  "end": 3.052
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 3.052,
+  "end": 3.208
+ },
+ {
+  "id": "w9",
+  "text": "drawing.",
+  "start": 3.208,
+  "end": 3.57
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.27
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.27,
+  "end": 0.69
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.69,
+  "end": 0.93
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.93,
+  "end": 1.17
+ },
+ {
+  "id": "w4",
+  "text": "ask",
+  "start": 1.17,
+  "end": 1.41
+ },
+ {
+  "id": "w5",
+  "text": "3",
+  "start": 1.41,
+  "end": 1.71
+ },
+ {
+  "id": "w6",
+  "text": "things.",
+  "start": 1.71,
+  "end": 2.01
+ },
+ {
+  "id": "w7",
+  "text": "Has",
+  "start": 2.32,
+  "end": 2.522
+ },
+ {
+  "id": "w8",
+  "text": "this",
+  "start": 2.522,
+  "end": 2.724
+ },
+ {
+  "id": "w9",
+  "text": "street",
+  "start": 2.724,
+  "end": 3.077
+ },
+ {
+  "id": "w10",
+  "text": "flooded?",
+  "start": 3.077,
+  "end": 3.43
+ },
+ {
+  "id": "w11",
+  "text": "Is",
+  "start": 3.75,
+  "end": 3.902
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.902,
+  "end": 4.054
+ },
+ {
+  "id": "w13",
+  "text": "car",
+  "start": 4.054,
+  "end": 4.308
+ },
+ {
+  "id": "w14",
+  "text": "park",
+  "start": 4.308,
+  "end": 4.612
+ },
+ {
+  "id": "w15",
+  "text": "underground?",
+  "start": 4.612,
+  "end": 5.17
+ },
+ {
+  "id": "w16",
+  "text": "And",
+  "start": 5.45,
+  "end": 5.66
+ },
+ {
+  "id": "w17",
+  "text": "where's",
+  "start": 5.66,
+  "end": 5.923
+ },
+ {
+  "id": "w18",
+  "text": "the",
+  "start": 5.923,
+  "end": 6.08
+ },
+ {
+  "id": "w19",
+  "text": "electrical",
+  "start": 6.08,
+  "end": 6.657
+ },
+ {
+  "id": "w20",
+  "text": "room?",
+  "start": 6.657,
+  "end": 6.92
+ }
+]

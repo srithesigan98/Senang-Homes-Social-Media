@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.216
+ },
+ {
+  "id": "w1",
+  "text": "air",
+  "start": 0.216,
+  "end": 0.392
+ },
+ {
+  "id": "w2",
+  "text": "force",
+  "start": 0.392,
+  "end": 0.744
+ },
+ {
+  "id": "w3",
+  "text": "stayed",
+  "start": 0.744,
+  "end": 1.096
+ },
+ {
+  "id": "w4",
+  "text": "until",
+  "start": 1.096,
+  "end": 1.448
+ },
+ {
+  "id": "w5",
+  "text": "2018.",
+  "start": 1.448,
+  "end": 2.27
+ },
+ {
+  "id": "w6",
+  "text": "Then",
+  "start": 2.63,
+  "end": 2.875
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.875,
+  "end": 3.058
+ },
+ {
+  "id": "w8",
+  "text": "runway",
+  "start": 3.058,
+  "end": 3.486
+ },
+ {
+  "id": "w9",
+  "text": "went",
+  "start": 3.486,
+  "end": 3.792
+ },
+ {
+  "id": "w10",
+  "text": "quiet.",
+  "start": 3.792,
+  "end": 4.22
+ }
+]

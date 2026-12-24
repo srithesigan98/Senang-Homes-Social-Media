@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "We",
+  "start": 0.04,
+  "end": 0.273
+ },
+ {
+  "id": "w1",
+  "text": "list",
+  "start": 0.273,
+  "end": 0.565
+ },
+ {
+  "id": "w2",
+  "text": "3",
+  "start": 0.565,
+  "end": 0.857
+ },
+ {
+  "id": "w3",
+  "text": "condos",
+  "start": 0.857,
+  "end": 1.382
+ },
+ {
+  "id": "w4",
+  "text": "around",
+  "start": 1.382,
+  "end": 1.79
+ },
+ {
+  "id": "w5",
+  "text": "Sungai",
+  "start": 1.79,
+  "end": 2.198
+ },
+ {
+  "id": "w6",
+  "text": "Besi.",
+  "start": 2.198,
+  "end": 2.49
+ },
+ {
+  "id": "w7",
+  "text": "Want",
+  "start": 2.79,
+  "end": 3.021
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 3.021,
+  "end": 3.159
+ },
+ {
+  "id": "w9",
+  "text": "list?",
+  "start": 3.159,
+  "end": 3.39
+ }
+]

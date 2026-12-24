@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "road",
+  "start": 0.263,
+  "end": 0.554
+ },
+ {
+  "id": "w2",
+  "text": "turns",
+  "start": 0.554,
+  "end": 0.903
+ },
+ {
+  "id": "w3",
+  "text": "into",
+  "start": 0.903,
+  "end": 1.194
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.194,
+  "end": 1.369
+ },
+ {
+  "id": "w5",
+  "text": "river.",
+  "start": 1.369,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "On",
+  "start": 1.91,
+  "end": 2.114
+ },
+ {
+  "id": "w7",
+  "text": "purpose.",
+  "start": 2.114,
+  "end": 2.59
+ }
+]

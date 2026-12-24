@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Planes",
+  "start": 0.04,
+  "end": 0.449
+ },
+ {
+  "id": "w1",
+  "text": "used",
+  "start": 0.449,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.8,
+  "end": 1.034
+ },
+ {
+  "id": "w3",
+  "text": "land",
+  "start": 1.034,
+  "end": 1.326
+ },
+ {
+  "id": "w4",
+  "text": "here.",
+  "start": 1.326,
+  "end": 1.56
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "put",
+  "start": 0.24,
+  "end": 0.44
+ },
+ {
+  "id": "w2",
+  "text": "Bukit",
+  "start": 0.44,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "Kiara",
+  "start": 0.84,
+  "end": 1.19
+ },
+ {
+  "id": "w4",
+  "text": "through",
+  "start": 1.19,
+  "end": 1.44
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.44,
+  "end": 1.59
+ },
+ {
+  "id": "w6",
+  "text": "French",
+  "start": 1.59,
+  "end": 1.94
+ },
+ {
+  "id": "w7",
+  "text": "machine,",
+  "start": 1.94,
+  "end": 2.29
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.59,
+  "end": 2.845
+ },
+ {
+  "id": "w9",
+  "text": "out",
+  "start": 2.845,
+  "end": 3.101
+ },
+ {
+  "id": "w10",
+  "text": "comes,",
+  "start": 3.101,
+  "end": 3.42
+ },
+ {
+  "id": "w11",
+  "text": "Mont",
+  "start": 3.6,
+  "end": 3.896
+ },
+ {
+  "id": "w12",
+  "text": "Kiara.",
+  "start": 3.896,
+  "end": 4.31
+ }
+]
