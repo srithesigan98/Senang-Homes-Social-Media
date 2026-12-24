@@ -133,11 +133,16 @@ def run_once(cfg: dict, dry_run: bool) -> int:
         return 0
 
     me = {}
-    for platform, fetch_me in (("threads", platforms.threads_me), ("instagram", platforms.instagram_me)):
+    rc = cfg["replies"]
+    lookups = {"threads": platforms.threads_me}
+    if rc.get("instagram_private_reply") or rc.get("instagram_public_reply"):   # else LinkDM answers there
+        lookups["instagram"] = platforms.instagram_me
+    for platform, fetch_me in lookups.items():
         try:
-            me[platform] = fetch_me(cfg).get("username", "").lower()
-        except Exception:
-            me[platform] = ""  # own-comment filtering is best-effort
+            me[platform] = fetch_me(cfg)["username"].lower()
+        except Exception as exc:
+            # Without our own name the bot would answer our own posts' continuations.
+            print(f"! could not look up our {platform} name, skipping its comments: {str(exc)[:300]}")
 
     state = common.read_state(cfg, "replied")
     done = set(state.get("comment_ids", []))
@@ -148,9 +153,8 @@ def run_once(cfg: dict, dry_run: bool) -> int:
         platform, post_id = post["platform"], post["post_id"]
         if platform not in ("threads", "instagram"):  # TikTok has no comment-reply API for us
             continue
-        rc = cfg["replies"]
-        if platform == "instagram" and not (rc.get("instagram_private_reply") or rc.get("instagram_public_reply")):
-            continue  # Instagram comments are answered by LinkDM (profile.yaml replies)
+        if platform not in me:
+            continue
         if post["ref"] in cfg["replies"].get("skip_refs", []):
             continue
         try:
@@ -165,7 +169,7 @@ def run_once(cfg: dict, dry_run: bool) -> int:
             if key in done:
                 continue
             if cfg["replies"].get("skip_own_comments", True) and \
-                    comment["username"].lower() and comment["username"].lower() == me.get(platform):
+                    comment["username"].lower() == me[platform]:
                 done.add(key)
                 continue
 
@@ -179,12 +183,11 @@ def run_once(cfg: dict, dry_run: bool) -> int:
                 continue  # everything failed — leave it unanswered so the next run retries
             print(f"  {'would send' if dry_run else 'sent'}: {', '.join(actions)}")
             handled += 1
-            if not dry_run:
+            if not dry_run:   # saved after every reply: a run that dies later must not answer twice
                 done.add(key)
+                state["comment_ids"] = sorted(done)
+                common.write_state(cfg, "replied", state)
 
-    if not dry_run:
-        state["comment_ids"] = sorted(done)
-        common.write_state(cfg, "replied", state)
     return handled
 
 

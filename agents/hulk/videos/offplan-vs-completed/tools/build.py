@@ -12,12 +12,13 @@ Times are absolute seconds from assets/vo/*.words.json + the wav lengths, looked
 from __future__ import annotations
 
 import json
+import sys
 import wave
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(sys.argv[0]).resolve().parent.parent   # the project being built: other videos' build_v2.py import this file
 COMP = ROOT / "compositions"
 W, H = 1080, 1920
 GAP = 0.35

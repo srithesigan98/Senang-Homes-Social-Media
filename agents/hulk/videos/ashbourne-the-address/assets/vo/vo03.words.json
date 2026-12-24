@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.258
+ },
+ {
+  "id": "w1",
+  "text": "quiet.",
+  "start": 0.258,
+  "end": 0.64
+ },
+ {
+  "id": "w2",
+  "text": "It's",
+  "start": 0.74,
+  "end": 0.992
+ },
+ {
+  "id": "w3",
+  "text": "green.",
+  "start": 0.992,
+  "end": 1.37
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.74,
+  "end": 1.944
+ },
+ {
+  "id": "w5",
+  "text": "it's",
+  "start": 1.944,
+  "end": 2.147
+ },
+ {
+  "id": "w6",
+  "text": "minutes",
+  "start": 2.147,
+  "end": 2.504
+ },
+ {
+  "id": "w7",
+  "text": "from",
+  "start": 2.504,
+  "end": 2.759
+ },
+ {
+  "id": "w8",
+  "text": "KLCC.",
+  "start": 2.759,
+  "end": 3.37
+ }
+]

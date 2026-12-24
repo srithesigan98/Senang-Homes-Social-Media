@@ -92,7 +92,7 @@ a given day+slot, and which day is a Striker Zones day, is reproducible and neve
 
 **Poster generation — fully automated, no Canva account needed, but with one extra step Blue Hulk
 doesn't need.** `generate_poster()` in `daily_post.py` asks Claude to split each post into four
-slots (top label / headline / body / footer), then [`render_poster.py`](./render_poster.py) draws
+slots (top label / headline / body / footer), then [`render_poster.py`](../../design/render_poster.py) draws
 the poster locally with Pillow, matching the locked style spec in
 [`../../design/poster-style-guide.md`](../../design/poster-style-guide.md).
 **Unlike Facebook, the Threads API requires a publicly reachable image URL — it won't accept a
@@ -104,7 +104,7 @@ line so a missed poster is never silent.
 
 Preview a poster anytime without touching Threads or git:
 ```bash
-python render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
+python ../../design/render_poster.py "BTC — testing resistance" "Most traders blow up the same way" \
   "Position size kills more accounts than bad ideas." "What's your leverage lesson?"
 ```
 
@@ -119,6 +119,7 @@ pill labels — instead of the generic dark candlestick poster used everywhere e
 and must never present fabricated numbers as a real signal. Preview it directly:
 ```bash
 python -c "
+import sys; sys.path.insert(0, '../../design')
 from pathlib import Path
 from render_poster import render_striker_poster, compute_illustrative_levels
 l = compute_illustrative_levels(seed=0)
@@ -218,25 +219,6 @@ so rely on those if the UI differs.
 **Security:** the App Secret and access token are credentials — keep them only in `.env` (which is
 gitignored), never in committed files or chat. If a token leaks, invalidate it in the app
 dashboard and regenerate.
-
-## `collect_metrics.py` — performance dashboard data
-
-Every `daily_post.py` publish is logged to `metrics/post_log.jsonl` (post id, date, slot,
-Striker/framework flags). `collect_metrics.py` reads that log, calls the Threads Insights API for
-each post's current views/likes/replies/reposts/quotes, and appends a timestamped snapshot per
-post to `metrics/history.jsonl`, then commits and pushes both files. This is what the performance
-dashboard reads.
-
-```bash
-python collect_metrics.py   # needs THREADS_ACCESS_TOKEN in .env
-```
-
-Insights requires the `threads_manage_insights` permission on the token — if that scope wasn't
-granted when the token was generated, every snapshot will just carry `null` values instead of
-failing the run. Scheduled in the cloud via
-[`.github/workflows/metrics-collect.yml`](../../../.github/workflows/metrics-collect.yml) (runs
-once daily, after all 3 of the day's posting slots) — reuses the same `THREADS_ACCESS_TOKEN`
-secret already wired for `daily_post.py`, no new secrets needed.
 
 ## Notes
 

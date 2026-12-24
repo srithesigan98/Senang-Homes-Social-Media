@@ -6,7 +6,7 @@
 - **Platforms:** Instagram (self-hosted) · TikTok (via Buffer)
 - **Status:** ✅ Instagram built (daily feed posts, fully automatic) · 🟡 TikTok stub (needs Buffer channel connected — see below)
 - **Skill:** [`.claude/skills/black-panther/SKILL.md`](../../.claude/skills/black-panther/SKILL.md) (still governs the manual/Buffer posting flow for one-off or TikTok posts)
-- **Scripts:** [`scripts/`](./scripts) (daily_post.py / collect_metrics.py — mirrors Hulk/Blue Hulk's architecture)
+- **Scripts:** [`scripts/`](./scripts) (daily_post.py — mirrors Hulk/Blue Hulk's architecture)
 
 ## Task
 Two paths, split by what each platform's API actually allows:

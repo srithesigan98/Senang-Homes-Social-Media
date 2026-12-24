@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Foreign",
+  "start": 0.06,
+  "end": 0.466
+ },
+ {
+  "id": "w1",
+  "text": "buyers",
+  "start": 0.466,
+  "end": 0.813
+ },
+ {
+  "id": "w2",
+  "text": "have",
+  "start": 0.813,
+  "end": 1.045
+ },
+ {
+  "id": "w3",
+  "text": "paid",
+  "start": 1.045,
+  "end": 1.334
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.334,
+  "end": 1.508
+ },
+ {
+  "id": "w5",
+  "text": "flat",
+  "start": 1.508,
+  "end": 1.798
+ },
+ {
+  "id": "w6",
+  "text": "8%",
+  "start": 1.798,
+  "end": 2.435
+ },
+ {
+  "id": "w7",
+  "text": "stamp",
+  "start": 2.435,
+  "end": 2.783
+ },
+ {
+  "id": "w8",
+  "text": "duty",
+  "start": 2.783,
+  "end": 3.13
+ },
+ {
+  "id": "w9",
+  "text": "since",
+  "start": 3.13,
+  "end": 3.42
+ },
+ {
+  "id": "w10",
+  "text": "January",
+  "start": 3.42,
+  "end": 4.057
+ },
+ {
+  "id": "w11",
+  "text": "2026.",
+  "start": 4.057,
+  "end": 5.1
+ },
+ {
+  "id": "w12",
+  "text": "Permanent",
+  "start": 5.48,
+  "end": 5.969
+ },
+ {
+  "id": "w13",
+  "text": "residents",
+  "start": 5.969,
+  "end": 6.457
+ },
+ {
+  "id": "w14",
+  "text": "are",
+  "start": 6.457,
+  "end": 6.653
+ },
+ {
+  "id": "w15",
+  "text": "excluded.",
+  "start": 6.653,
+  "end": 7.19
+ }
+]

@@ -16,7 +16,7 @@ const POSTING = {
   "30 4 * * THU,FRI": () => ["hulk-senang-homes-carousel.yml"], // Thu 12:30 MYT tip carousel, Fri 12:30 MYT deal promo (Cloudflare counts 1 = Sunday, so use names)
 };
 
-async function dispatch(env, workflow) {
+async function dispatch(env, workflow, tries = 3) {
   const r = await fetch(`${WORKFLOWS}/${workflow}/dispatches`, {
     method: "POST",
     headers: {
@@ -26,6 +26,12 @@ async function dispatch(env, workflow) {
     },
     body: JSON.stringify({ ref: "main" }),
   });
+  // Only a clear "busy" answer is retried: after a dropped connection the run may have started, and a
+  // second daily run would post twice.
+  if ((r.status === 429 || r.status >= 500) && tries > 1) {
+    await new Promise((ok) => setTimeout(ok, 5000));
+    return dispatch(env, workflow, tries - 1);
+  }
   if (!r.ok) throw new Error(`GitHub dispatch ${workflow} -> ${r.status} ${await r.text()}`);
   console.log(`started ${workflow}`);
 }
@@ -57,7 +63,9 @@ async function tokens(env) {
 export default {
   async scheduled(event, env) {
     if (POSTING[event.cron]) {
-      for (const wf of POSTING[event.cron]()) await dispatch(env, wf);
+      const errors = [];
+      for (const wf of POSTING[event.cron]()) await dispatch(env, wf).catch((e) => errors.push(e));
+      if (errors.length) throw new Error(errors.join("; ")); // only after every workflow had its try
       return;
     }
     const now = await tokens(env);

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "stamp",
+  "start": 0.265,
+  "end": 0.602
+ },
+ {
+  "id": "w2",
+  "text": "duty:",
+  "start": 0.602,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.21,
+  "end": 1.368
+ },
+ {
+  "id": "w4",
+  "text": "tax",
+  "start": 1.368,
+  "end": 1.632
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.632,
+  "end": 1.79
+ },
+ {
+  "id": "w6",
+  "text": "putting",
+  "start": 1.79,
+  "end": 2.106
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.106,
+  "end": 2.264
+ },
+ {
+  "id": "w8",
+  "text": "home",
+  "start": 2.264,
+  "end": 2.528
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.528,
+  "end": 2.686
+ },
+ {
+  "id": "w10",
+  "text": "your",
+  "start": 2.686,
+  "end": 2.896
+ },
+ {
+  "id": "w11",
+  "text": "name.",
+  "start": 2.896,
+  "end": 3.16
+ }
+]
