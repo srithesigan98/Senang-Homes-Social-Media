@@ -1,5 +1,5 @@
 # Review: Cheras may be named after a pair of trousers
-- **Not scheduled.** The owner picks the date. It calls itself part 5, so it must go out after Ampang (19 January 2027).
+- **Scheduled:** 25 January 2027, 20:30 (owner, 2026-12-24). It calls itself part 5, so it must go out after Ampang (19 January 2027).
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 34.5 s, 28 MB, -15.5 LUFS, peak -1.4 dB, no black stretches. One still moment of 0.8 s at 0:32, on purpose: the empty street before the trousers come back.
 - **`hyperframes check`:** ok, no errors. Warning kept: the closing return to the hook is on screen 0.4 s. It is the loop.

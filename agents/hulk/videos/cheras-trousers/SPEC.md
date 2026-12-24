@@ -1,5 +1,5 @@
 GOAL:   Viewers argue about which story named Cheras, watch the run again to hear "cheras" in it, and comment CHERAS for the home there.
-STATUS: Rendered 24 Dec 2026. Not scheduled: the owner picks the date. It calls itself part 5, so it must go out after Ampang (19 January 2027).
+STATUS: Rendered 24 Dec 2026. Scheduled for 25 January 2027, 20:30 (owner, 2026-12-24). It calls itself part 5, so it must go out after Ampang (19 January 2027).
 SERIES: How KL got its names. 1 Bangsar, 2 Brickfields, 3 Sentul, 4 Ampang, 5 Cheras. Same voice, a series tag top left on the hook and at the end.
 OUTPUT: HyperFrames 1080x1920, 30 fps, 34.5 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
