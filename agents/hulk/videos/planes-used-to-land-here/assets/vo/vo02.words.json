@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.286
+ },
+ {
+  "id": "w1",
+  "text": "was",
+  "start": 0.286,
+  "end": 0.532
+ },
+ {
+  "id": "w2",
+  "text": "KL's",
+  "start": 0.532,
+  "end": 0.901
+ },
+ {
+  "id": "w3",
+  "text": "main",
+  "start": 0.901,
+  "end": 1.208
+ },
+ {
+  "id": "w4",
+  "text": "airport.",
+  "start": 1.208,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "Then,",
+  "start": 2.09,
+  "end": 2.336
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 2.336,
+  "end": 2.52
+ },
+ {
+  "id": "w7",
+  "text": "1965,",
+  "start": 2.52,
+  "end": 3.75
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 3.99,
+  "end": 4.149
+ },
+ {
+  "id": "w9",
+  "text": "flights",
+  "start": 4.149,
+  "end": 4.521
+ },
+ {
+  "id": "w10",
+  "text": "moved",
+  "start": 4.521,
+  "end": 4.839
+ },
+ {
+  "id": "w11",
+  "text": "to",
+  "start": 4.839,
+  "end": 5.052
+ },
+ {
+  "id": "w12",
+  "text": "Subang.",
+  "start": 5.052,
+  "end": 5.37
+ }
+]

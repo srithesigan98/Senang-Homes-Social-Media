@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.296
+ },
+ {
+  "id": "w1",
+  "text": "tree",
+  "start": 0.296,
+  "end": 0.616
+ },
+ {
+  "id": "w2",
+  "text": "saved.",
+  "start": 0.616,
+  "end": 1.0
+ },
+ {
+  "id": "w3",
+  "text": "Nearly",
+  "start": 1.25,
+  "end": 1.586
+ },
+ {
+  "id": "w4",
+  "text": "half",
+  "start": 1.586,
+  "end": 1.81
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.81,
+  "end": 1.978
+ },
+ {
+  "id": "w6",
+  "text": "forest",
+  "start": 1.978,
+  "end": 2.426
+ },
+ {
+  "id": "w7",
+  "text": "gone.",
+  "start": 2.426,
+  "end": 2.65
+ }
+]

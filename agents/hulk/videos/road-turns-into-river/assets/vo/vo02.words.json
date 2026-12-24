@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.156
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.156,
+  "end": 0.243
+ },
+ {
+  "id": "w2",
+  "text": "SMART",
+  "start": 0.243,
+  "end": 0.446
+ },
+ {
+  "id": "w3",
+  "text": "Tunnel,",
+  "start": 0.446,
+  "end": 0.62
+ },
+ {
+  "id": "w4",
+  "text": "under",
+  "start": 0.71,
+  "end": 0.883
+ },
+ {
+  "id": "w5",
+  "text": "KL.",
+  "start": 0.883,
+  "end": 1.09
+ },
+ {
+  "id": "w6",
+  "text": "On",
+  "start": 1.22,
+  "end": 1.353
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.353,
+  "end": 1.487
+ },
+ {
+  "id": "w8",
+  "text": "normal",
+  "start": 1.487,
+  "end": 1.842
+ },
+ {
+  "id": "w9",
+  "text": "day,",
+  "start": 1.842,
+  "end": 2.02
+ },
+ {
+  "id": "w10",
+  "text": "cars",
+  "start": 2.41,
+  "end": 3.074
+ },
+ {
+  "id": "w11",
+  "text": "on",
+  "start": 3.074,
+  "end": 3.406
+ },
+ {
+  "id": "w12",
+  "text": "top,",
+  "start": 3.406,
+  "end": 3.96
+ },
+ {
+  "id": "w13",
+  "text": "water",
+  "start": 4.13,
+  "end": 4.49
+ },
+ {
+  "id": "w14",
+  "text": "below.",
+  "start": 4.49,
+  "end": 4.85
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Build",
+  "start": 0.04,
+  "end": 0.309
+ },
+ {
+  "id": "w1",
+  "text": "across",
+  "start": 0.309,
+  "end": 0.685
+ },
+ {
+  "id": "w2",
+  "text": "that,",
+  "start": 0.685,
+  "end": 0.9
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 1.19,
+  "end": 1.405
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 1.405,
+  "end": 1.619
+ },
+ {
+  "id": "w5",
+  "text": "side",
+  "start": 1.619,
+  "end": 1.888
+ },
+ {
+  "id": "w6",
+  "text": "could",
+  "start": 1.888,
+  "end": 2.103
+ },
+ {
+  "id": "w7",
+  "text": "sink",
+  "start": 2.103,
+  "end": 2.371
+ },
+ {
+  "id": "w8",
+  "text": "more",
+  "start": 2.371,
+  "end": 2.639
+ },
+ {
+  "id": "w9",
+  "text": "than",
+  "start": 2.639,
+  "end": 2.854
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.854,
+  "end": 3.015
+ },
+ {
+  "id": "w11",
+  "text": "other.",
+  "start": 3.015,
+  "end": 3.23
+ }
+]
