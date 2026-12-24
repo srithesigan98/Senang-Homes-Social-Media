@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "It\u2019s",
+  "start": 0.03,
+  "end": 0.326
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.326,
+  "end": 0.549
+ },
+ {
+  "id": "w2",
+  "text": "floor",
+  "start": 0.549,
+  "end": 0.919
+ },
+ {
+  "id": "w3",
+  "text": "above.",
+  "start": 0.919,
+  "end": 1.29
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "while",
+  "start": 0.217,
+  "end": 0.464
+ },
+ {
+  "id": "w2",
+  "text": "they",
+  "start": 0.464,
+  "end": 0.661
+ },
+ {
+  "id": "w3",
+  "text": "ran",
+  "start": 0.661,
+  "end": 0.858
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 0.858,
+  "end": 1.006
+ },
+ {
+  "id": "w5",
+  "text": "circles,",
+  "start": 1.006,
+  "end": 1.4
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.67,
+  "end": 1.823
+ },
+ {
+  "id": "w7",
+  "text": "city",
+  "start": 1.823,
+  "end": 2.079
+ },
+ {
+  "id": "w8",
+  "text": "grew",
+  "start": 2.079,
+  "end": 2.334
+ },
+ {
+  "id": "w9",
+  "text": "up",
+  "start": 2.334,
+  "end": 2.488
+ },
+ {
+  "id": "w10",
+  "text": "around",
+  "start": 2.488,
+  "end": 2.846
+ },
+ {
+  "id": "w11",
+  "text": "them.",
+  "start": 2.846,
+  "end": 3.05
+ }
+]

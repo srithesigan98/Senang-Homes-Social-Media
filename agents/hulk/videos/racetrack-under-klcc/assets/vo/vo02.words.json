@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "From",
+  "start": 0.04,
+  "end": 0.294
+ },
+ {
+  "id": "w1",
+  "text": "1896,",
+  "start": 0.294,
+  "end": 1.21
+ },
+ {
+  "id": "w2",
+  "text": "horses",
+  "start": 1.44,
+  "end": 1.889
+ },
+ {
+  "id": "w3",
+  "text": "raced",
+  "start": 1.889,
+  "end": 2.274
+ },
+ {
+  "id": "w4",
+  "text": "here.",
+  "start": 2.274,
+  "end": 2.53
+ }
+]

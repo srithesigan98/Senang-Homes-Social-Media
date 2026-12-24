@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "There\u2019s",
+  "start": 0.04,
+  "end": 0.356
+ },
+ {
+  "id": "w1",
+  "text": "an",
+  "start": 0.356,
+  "end": 0.545
+ },
+ {
+  "id": "w2",
+  "text": "old",
+  "start": 0.545,
+  "end": 0.861
+ },
+ {
+  "id": "w3",
+  "text": "racetrack",
+  "start": 0.861,
+  "end": 1.43
+ },
+ {
+  "id": "w4",
+  "text": "under",
+  "start": 1.43,
+  "end": 1.746
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.746,
+  "end": 1.935
+ },
+ {
+  "id": "w6",
+  "text": "Twin",
+  "start": 1.935,
+  "end": 2.251
+ },
+ {
+  "id": "w7",
+  "text": "Towers.",
+  "start": 2.251,
+  "end": 2.63
+ }
+]
