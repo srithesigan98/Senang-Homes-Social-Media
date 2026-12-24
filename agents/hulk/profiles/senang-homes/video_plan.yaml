@@ -162,7 +162,7 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: sold-one-day-early, title: "He sold one day early (RPGT)", angle: two-sides-story, project: videos/sold-one-day-early,
        note: "comic version rendered 2026-12-23, kept as it is by the owner; 2027-01-06 suggested, HOLD until LHDN or a tax agent confirms the one-day cut-off; set up the TAX keyword in LinkDM before it posts", status: scripted}
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
-       note: "HOLD until the first-home exemption order (up to RM750K) is gazetted; recheck the script against it", status: scripted}
+       note: "paper-collage version rendered 2026-12-24 (30 s, RM12,000 vs RM1,500 transfer duty on RM600K); HOLD until the first-home exemption order (up to RM750K) is gazetted, then recheck every figure in SCRIPT.md and ask the owner for a date; set up the FIRSTHOME keyword in LinkDM before it posts", status: scripted}
   property:
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],

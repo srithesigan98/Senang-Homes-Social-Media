@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Two",
+  "start": 0.02,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "buyers,",
+  "start": 0.3,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "same",
+  "start": 0.83,
+  "end": 1.121
+ },
+ {
+  "id": "w3",
+  "text": "first",
+  "start": 1.121,
+  "end": 1.469
+ },
+ {
+  "id": "w4",
+  "text": "home.",
+  "start": 1.469,
+  "end": 1.76
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 2.22,
+  "end": 2.364
+ },
+ {
+  "id": "w6",
+  "text": "signing",
+  "start": 2.364,
+  "end": 2.699
+ },
+ {
+  "id": "w7",
+  "text": "date",
+  "start": 2.699,
+  "end": 2.939
+ },
+ {
+  "id": "w8",
+  "text": "costs",
+  "start": 2.939,
+  "end": 3.226
+ },
+ {
+  "id": "w9",
+  "text": "one",
+  "start": 3.226,
+  "end": 3.418
+ },
+ {
+  "id": "w10",
+  "text": "of",
+  "start": 3.418,
+  "end": 3.561
+ },
+ {
+  "id": "w11",
+  "text": "them",
+  "start": 3.561,
+  "end": 3.753
+ },
+ {
+  "id": "w12",
+  "text": "RM10,500",
+  "start": 3.753,
+  "end": 4.95
+ },
+ {
+  "id": "w13",
+  "text": "more.",
+  "start": 4.95,
+  "end": 5.19
+ }
+]

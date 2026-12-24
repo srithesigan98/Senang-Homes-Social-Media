@@ -1,0 +1,14 @@
+# Review: December or January? (paper collage)
+- **HOLD:** not in the calendar. The first-home exemption order was not gazetted on 24 Dec 2026. When it is, check every figure and condition in SCRIPT.md against it before asking the owner for a date.
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The two buyers are museum clothing photos with tear-off calendars for heads.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 30.0 s, 22 MB, -15.2 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; scenery outside the frame; and the closing return to the hook (about 0.9 s, it is the loop).
+- **Looked at:** two frames a second across the first full render, then three a second through the re-recorded part, four larger frames and the first frame against the last of the final one.
+- **Figures:** transfer duty only. The first script also counted the loan agreement, but reports disagree on that part above RM500,000. The small print says "Stamp duty on the transfer only."
+- **To scale:** one stamp is RM500. 24 stamps, 18 torn off, 3 cut, 3 left, which is RM12,000 down to RM1,500.
+- **Fixed on the way:** both buyers first cheered at "Who gets it?", which was wrong, because the December buyer misses out. Now that buyer slumps and walks off.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right. It first heard "for Malaysians" as "from Elasions", so the line became "It's only for Malaysians". No person has listened to it.
+- **Checker flag:** the paper face of the agreement and title sheets is marked as allowed to sit under its own words, because the checker took the tilted sheet for a cover. Arms, labels and captions are still tested.
+- **Logo:** top right for the whole film (owner's rule).
+- **Render:** the raw file is 84 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. Its money pattern was run on the caption: no money amounts.

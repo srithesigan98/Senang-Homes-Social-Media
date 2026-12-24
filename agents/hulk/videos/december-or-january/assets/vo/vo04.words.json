@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "January's?",
+  "start": 0.04,
+  "end": 0.77
+ },
+ {
+  "id": "w1",
+  "text": "RM1,500.",
+  "start": 0.94,
+  "end": 1.69
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 2.14,
+  "end": 2.297
+ },
+ {
+  "id": "w3",
+  "text": "first",
+  "start": 2.297,
+  "end": 2.612
+ },
+ {
+  "id": "w4",
+  "text": "RM500K",
+  "start": 2.612,
+  "end": 3.503
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 3.503,
+  "end": 3.661
+ },
+ {
+  "id": "w6",
+  "text": "exempt,",
+  "start": 3.661,
+  "end": 4.08
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 4.22,
+  "end": 4.42
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 4.42,
+  "end": 4.57
+ },
+ {
+  "id": "w9",
+  "text": "rest",
+  "start": 4.57,
+  "end": 4.82
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 4.82,
+  "end": 4.97
+ },
+ {
+  "id": "w11",
+  "text": "halved.",
+  "start": 4.97,
+  "end": 5.22
+ }
+]
