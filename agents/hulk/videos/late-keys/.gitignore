@@ -1,4 +1,6 @@
 .hyperframes/
 renders/
-# same bed as ../khaya-missing-piece, copied in at build time (SCRIPT.md, Rebuild)
+# Mixkit files may be used in the video but not redistributed: fetch them again with the commands in SCRIPT.md
 assets/bgm/
+assets/sfx/coins.ogg
+assets/sfx/paper.ogg

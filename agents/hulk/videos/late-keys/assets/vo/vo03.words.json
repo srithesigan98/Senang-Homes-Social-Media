@@ -3,126 +3,126 @@
   "id": "w0",
   "text": "Take",
   "start": 0.04,
-  "end": 0.288
+  "end": 0.289
  },
  {
   "id": "w1",
   "text": "a",
-  "start": 0.288,
-  "end": 0.436
+  "start": 0.289,
+  "end": 0.438
  },
  {
   "id": "w2",
   "text": "RM600,000",
-  "start": 0.436,
-  "end": 1.874
+  "start": 0.438,
+  "end": 1.882
  },
  {
   "id": "w3",
   "text": "condo,",
-  "start": 1.874,
-  "end": 2.27
+  "start": 1.882,
+  "end": 2.28
  },
  {
   "id": "w4",
   "text": "bought",
   "start": 2.55,
-  "end": 2.812
+  "end": 2.825
  },
  {
   "id": "w5",
   "text": "off",
-  "start": 2.812,
-  "end": 2.97
+  "start": 2.825,
+  "end": 2.99
  },
  {
   "id": "w6",
   "text": "the",
-  "start": 2.97,
-  "end": 3.128
+  "start": 2.99,
+  "end": 3.155
  },
  {
   "id": "w7",
   "text": "plan.",
-  "start": 3.128,
-  "end": 3.39
+  "start": 3.155,
+  "end": 3.43
  },
  {
   "id": "w8",
   "text": "The",
-  "start": 3.96,
-  "end": 4.121
+  "start": 3.9,
+  "end": 4.08
  },
  {
   "id": "w9",
   "text": "standard",
-  "start": 4.121,
-  "end": 4.552
+  "start": 4.08,
+  "end": 4.559
  },
  {
   "id": "w10",
   "text": "contract",
-  "start": 4.552,
-  "end": 5.09
+  "start": 4.559,
+  "end": 5.157
  },
  {
   "id": "w11",
   "text": "gives",
-  "start": 5.09,
-  "end": 5.359
+  "start": 5.157,
+  "end": 5.457
  },
  {
   "id": "w12",
   "text": "the",
-  "start": 5.359,
-  "end": 5.521
+  "start": 5.457,
+  "end": 5.636
  },
  {
   "id": "w13",
   "text": "developer",
-  "start": 5.521,
-  "end": 6.005
+  "start": 5.636,
+  "end": 6.175
  },
  {
   "id": "w14",
   "text": "36",
-  "start": 6.005,
-  "end": 6.543
+  "start": 6.175,
+  "end": 6.774
  },
  {
   "id": "w15",
   "text": "months",
-  "start": 6.543,
-  "end": 6.866
+  "start": 6.774,
+  "end": 7.133
  },
  {
   "id": "w16",
   "text": "to",
-  "start": 6.866,
-  "end": 7.081
+  "start": 7.133,
+  "end": 7.372
  },
  {
   "id": "w17",
   "text": "hand",
-  "start": 7.081,
-  "end": 7.35
+  "start": 7.372,
+  "end": 7.672
  },
  {
   "id": "w18",
   "text": "over",
-  "start": 7.35,
-  "end": 7.619
+  "start": 7.672,
+  "end": 7.971
  },
  {
   "id": "w19",
   "text": "the",
-  "start": 7.619,
-  "end": 7.781
+  "start": 7.971,
+  "end": 8.151
  },
  {
   "id": "w20",
   "text": "keys.",
-  "start": 7.781,
-  "end": 8.05
+  "start": 8.151,
+  "end": 8.45
  }
 ]

@@ -114,6 +114,10 @@ calendar:
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
     # 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
+    - {date: 2027-01-02, slug: late-keys, type: education, angle: by-the-numbers,
+       title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
+       project: videos/late-keys,
+       note: "flat-vector science-explainer look, English voice, 44 s; RM600,000 is an example, not a listing; set up the KEYS keyword in LinkDM before it posts", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

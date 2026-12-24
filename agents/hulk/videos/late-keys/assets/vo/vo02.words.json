@@ -2,55 +2,55 @@
  {
   "id": "w0",
   "text": "And",
-  "start": 0.04,
-  "end": 0.2
+  "start": 0.03,
+  "end": 0.196
  },
  {
   "id": "w1",
   "text": "you",
-  "start": 0.2,
-  "end": 0.36
+  "start": 0.196,
+  "end": 0.361
  },
  {
   "id": "w2",
   "text": "don't",
-  "start": 0.36,
-  "end": 0.6
+  "start": 0.361,
+  "end": 0.61
  },
  {
   "id": "w3",
   "text": "pay",
-  "start": 0.6,
-  "end": 0.76
+  "start": 0.61,
+  "end": 0.776
  },
  {
   "id": "w4",
   "text": "it.",
-  "start": 0.76,
-  "end": 0.88
+  "start": 0.776,
+  "end": 0.9
  },
  {
   "id": "w5",
   "text": "The",
-  "start": 1.11,
-  "end": 1.266
+  "start": 1.14,
+  "end": 1.31
  },
  {
   "id": "w6",
   "text": "developer",
-  "start": 1.266,
-  "end": 1.733
+  "start": 1.31,
+  "end": 1.82
  },
  {
   "id": "w7",
   "text": "pays",
-  "start": 1.733,
-  "end": 1.992
+  "start": 1.82,
+  "end": 2.103
  },
  {
   "id": "w8",
   "text": "you.",
-  "start": 1.992,
-  "end": 2.2
+  "start": 2.103,
+  "end": 2.33
  }
 ]

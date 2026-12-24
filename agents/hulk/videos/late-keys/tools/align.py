@@ -2,6 +2,7 @@
 """Word timings for the Kokoro voice lines."""
 import json
 import re
+from itertools import combinations
 from pathlib import Path
 import numpy as np
 import soundfile as sf
@@ -64,10 +65,15 @@ def main():
         if cur:
             phrases.append(cur)
         segs = segments(wav)
-        while len(segs) > len(phrases):
-            g = min(range(len(segs) - 1), key=lambda k: segs[k + 1][0] - segs[k][1])
-            segs[g] = [segs[g][0], segs[g + 1][1]]
-            del segs[g + 1]
+        if len(segs) > len(phrases):  # a phrase can hold a pause: take the split whose lengths match the words best
+            share = [sum(weights[i] for i in ph) / sum(weights) for ph in phrases]
+            def split(cuts):
+                e = [0, *cuts, len(segs)]
+                return [[segs[a][0], segs[b - 1][1]] for a, b in zip(e, e[1:])]
+            def miss(cuts):
+                d = [b - a for a, b in split(cuts)]
+                return sum(abs(x / sum(d) - y) for x, y in zip(d, share))
+            segs = split(min(combinations(range(1, len(segs)), len(phrases) - 1), key=miss))
         times = [None] * len(sw)
         if len(segs) == len(phrases):
             groups = list(zip(phrases, segs))

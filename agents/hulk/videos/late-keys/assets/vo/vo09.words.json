@@ -2,43 +2,43 @@
  {
   "id": "w0",
   "text": "So",
-  "start": 0.03,
-  "end": 0.212
+  "start": 0.04,
+  "end": 0.258
  },
  {
   "id": "w1",
   "text": "that",
-  "start": 0.212,
-  "end": 0.394
+  "start": 0.258,
+  "end": 0.476
  },
  {
   "id": "w2",
   "text": "little",
-  "start": 0.394,
-  "end": 0.668
+  "start": 0.476,
+  "end": 0.802
  },
  {
   "id": "w3",
   "text": "booking",
-  "start": 0.668,
-  "end": 0.941
+  "start": 0.802,
+  "end": 1.129
  },
  {
   "id": "w4",
   "text": "receipt?",
-  "start": 0.941,
-  "end": 1.26
+  "start": 1.129,
+  "end": 1.51
  },
  {
   "id": "w5",
   "text": "Keep",
-  "start": 1.45,
-  "end": 1.706
+  "start": 1.73,
+  "end": 1.999
  },
  {
   "id": "w6",
   "text": "it.",
-  "start": 1.706,
-  "end": 1.86
+  "start": 1.999,
+  "end": 2.16
  }
 ]

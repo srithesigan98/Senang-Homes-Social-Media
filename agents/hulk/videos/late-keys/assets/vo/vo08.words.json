@@ -3,78 +3,78 @@
   "id": "w0",
   "text": "Booked",
   "start": 0.03,
-  "end": 0.275
+  "end": 0.278
  },
  {
   "id": "w1",
   "text": "three",
-  "start": 0.275,
-  "end": 0.521
+  "start": 0.278,
+  "end": 0.527
  },
  {
   "id": "w2",
   "text": "months",
-  "start": 0.521,
-  "end": 0.815
+  "start": 0.527,
+  "end": 0.825
  },
  {
   "id": "w3",
   "text": "before",
-  "start": 0.815,
-  "end": 1.159
+  "start": 0.825,
+  "end": 1.173
  },
  {
   "id": "w4",
   "text": "you",
-  "start": 1.159,
-  "end": 1.355
+  "start": 1.173,
+  "end": 1.372
  },
  {
   "id": "w5",
   "text": "signed?",
-  "start": 1.355,
-  "end": 1.65
+  "start": 1.372,
+  "end": 1.67
  },
  {
   "id": "w6",
   "text": "That's",
-  "start": 2.03,
-  "end": 2.287
+  "start": 2.0,
+  "end": 2.277
  },
  {
   "id": "w7",
   "text": "90",
-  "start": 2.287,
-  "end": 2.646
+  "start": 2.277,
+  "end": 2.665
  },
  {
   "id": "w8",
   "text": "more",
-  "start": 2.646,
-  "end": 2.903
+  "start": 2.665,
+  "end": 2.943
  },
  {
   "id": "w9",
   "text": "days.",
-  "start": 2.903,
-  "end": 3.16
+  "start": 2.943,
+  "end": 3.22
  },
  {
   "id": "w10",
   "text": "Around",
-  "start": 3.46,
-  "end": 3.763
+  "start": 3.52,
+  "end": 3.839
  },
  {
   "id": "w11",
   "text": "RM14,800",
-  "start": 3.763,
-  "end": 5.364
+  "start": 3.839,
+  "end": 5.522
  },
  {
   "id": "w12",
   "text": "more.",
-  "start": 5.364,
-  "end": 5.58
+  "start": 5.522,
+  "end": 5.75
  }
 ]

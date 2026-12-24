@@ -6,10 +6,10 @@ import soundfile as sf
 from kokoro_onnx import Kokoro
 R = Path(__file__).resolve().parent.parent
 k = Kokoro(sys.argv[1], sys.argv[2])
-voice = sys.argv[3] if len(sys.argv) > 3 else "af_heart"
-speed = float(sys.argv[4]) if len(sys.argv) > 4 else 1.08
+voice = sys.argv[3] if len(sys.argv) > 3 else "bm_george"
+speed = float(sys.argv[4]) if len(sys.argv) > 4 else 1.18
 for l in (R / "tools/lines.tsv").read_text().splitlines():
     i, t = l.split("\t")
-    a, sr = k.create(t, voice=voice, speed=speed, lang="en-us")
+    a, sr = k.create(t, voice=voice, speed=speed, lang="en-gb")
     sf.write(R / f"assets/vo/{i}.wav", a, sr)
-    print(i, round(len(a) / sr, 2), k.tokenizer.phonemize(t, "en-us"))
+    print(i, round(len(a) / sr, 2), k.tokenizer.phonemize(t, "en-gb"))
