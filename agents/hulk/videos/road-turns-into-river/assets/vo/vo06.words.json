@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.226,
+  "end": 0.373
+ },
+ {
+  "id": "w2",
+  "text": "can't",
+  "start": 0.373,
+  "end": 0.618
+ },
+ {
+  "id": "w3",
+  "text": "reach",
+  "start": 0.618,
+  "end": 0.912
+ },
+ {
+  "id": "w4",
+  "text": "every",
+  "start": 0.912,
+  "end": 1.157
+ },
+ {
+  "id": "w5",
+  "text": "street.",
+  "start": 1.157,
+  "end": 1.5
+ },
+ {
+  "id": "w6",
+  "text": "In",
+  "start": 1.87,
+  "end": 2.025
+ },
+ {
+  "id": "w7",
+  "text": "2022,",
+  "start": 2.025,
+  "end": 2.9
+ },
+ {
+  "id": "w8",
+  "text": "floods",
+  "start": 3.17,
+  "end": 3.527
+ },
+ {
+  "id": "w9",
+  "text": "hit",
+  "start": 3.527,
+  "end": 3.765
+ },
+ {
+  "id": "w10",
+  "text": "areas",
+  "start": 3.765,
+  "end": 4.121
+ },
+ {
+  "id": "w11",
+  "text": "outside",
+  "start": 4.121,
+  "end": 4.597
+ },
+ {
+  "id": "w12",
+  "text": "its",
+  "start": 4.597,
+  "end": 4.835
+ },
+ {
+  "id": "w13",
+  "text": "coverage.",
+  "start": 4.835,
+  "end": 5.37
+ }
+]

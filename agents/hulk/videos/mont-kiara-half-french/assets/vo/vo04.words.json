@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "there",
+  "start": 0.232,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "was",
+  "start": 0.423,
+  "end": 0.615
+ },
+ {
+  "id": "w3",
+  "text": "nothing",
+  "start": 0.615,
+  "end": 0.903
+ },
+ {
+  "id": "w4",
+  "text": "French",
+  "start": 0.903,
+  "end": 1.238
+ },
+ {
+  "id": "w5",
+  "text": "here.",
+  "start": 1.238,
+  "end": 1.43
+ },
+ {
+  "id": "w6",
+  "text": "This",
+  "start": 1.74,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "was",
+  "start": 1.99,
+  "end": 2.241
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.241,
+  "end": 2.429
+ },
+ {
+  "id": "w9",
+  "text": "rubber",
+  "start": 2.429,
+  "end": 2.742
+ },
+ {
+  "id": "w10",
+  "text": "estate.",
+  "start": 2.742,
+  "end": 3.18
+ }
+]

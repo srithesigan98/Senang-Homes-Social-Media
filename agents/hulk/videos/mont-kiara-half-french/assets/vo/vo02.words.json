@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Mont",
+  "start": 0.04,
+  "end": 0.279
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.279,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "French",
+  "start": 0.423,
+  "end": 0.758
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.758,
+  "end": 0.997
+ },
+ {
+  "id": "w4",
+  "text": "mountain.",
+  "start": 0.997,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.62,
+  "end": 1.819
+ },
+ {
+  "id": "w6",
+  "text": "Kiara",
+  "start": 1.819,
+  "end": 2.167
+ },
+ {
+  "id": "w7",
+  "text": "comes",
+  "start": 2.167,
+  "end": 2.416
+ },
+ {
+  "id": "w8",
+  "text": "from",
+  "start": 2.416,
+  "end": 2.665
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.665,
+  "end": 2.814
+ },
+ {
+  "id": "w10",
+  "text": "hill",
+  "start": 2.814,
+  "end": 3.013
+ },
+ {
+  "id": "w11",
+  "text": "next",
+  "start": 3.013,
+  "end": 3.311
+ },
+ {
+  "id": "w12",
+  "text": "door.",
+  "start": 3.311,
+  "end": 3.56
+ },
+ {
+  "id": "w13",
+  "text": "Bukit",
+  "start": 3.92,
+  "end": 4.368
+ },
+ {
+  "id": "w14",
+  "text": "Kiara.",
+  "start": 4.368,
+  "end": 4.76
+ }
+]
