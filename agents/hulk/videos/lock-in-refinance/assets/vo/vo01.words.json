@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "phone",
+  "start": 0.269,
+  "end": 0.568
+ },
+ {
+  "id": "w2",
+  "text": "call",
+  "start": 0.568,
+  "end": 0.867
+ },
+ {
+  "id": "w3",
+  "text": "costs",
+  "start": 0.867,
+  "end": 1.225
+ },
+ {
+  "id": "w4",
+  "text": "RM15,000.",
+  "start": 1.225,
+  "end": 2.66
+ }
+]

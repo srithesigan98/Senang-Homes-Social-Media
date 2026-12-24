@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "call",
+  "start": 0.259,
+  "end": 0.545
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.545,
+  "end": 0.774
+ },
+ {
+  "id": "w3",
+  "text": "bank,",
+  "start": 0.774,
+  "end": 1.06
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.27,
+  "end": 1.513
+ },
+ {
+  "id": "w5",
+  "text": "ask",
+  "start": 1.513,
+  "end": 1.755
+ },
+ {
+  "id": "w6",
+  "text": "one",
+  "start": 1.755,
+  "end": 1.998
+ },
+ {
+  "id": "w7",
+  "text": "thing.",
+  "start": 1.998,
+  "end": 2.24
+ },
+ {
+  "id": "w8",
+  "text": "What",
+  "start": 2.54,
+  "end": 2.749
+ },
+ {
+  "id": "w9",
+  "text": "date",
+  "start": 2.749,
+  "end": 3.009
+ },
+ {
+  "id": "w10",
+  "text": "does",
+  "start": 3.009,
+  "end": 3.218
+ },
+ {
+  "id": "w11",
+  "text": "my",
+  "start": 3.218,
+  "end": 3.426
+ },
+ {
+  "id": "w12",
+  "text": "lock-in",
+  "start": 3.426,
+  "end": 3.791
+ },
+ {
+  "id": "w13",
+  "text": "end?",
+  "start": 3.791,
+  "end": 4.0
+ }
+]

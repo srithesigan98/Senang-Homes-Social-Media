@@ -136,6 +136,10 @@ calendar:
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
        note: "flat-vector science-explainer look, English voice, 32.7 s, follow CTA (no LinkDM keyword); on the day recheck that Merdeka 118 homes are still not on sale, if they are the hook is wrong: set status back to approved", status: ready}
+    - {date: 2027-01-07, slug: lock-in-refinance, type: education, angle: by-the-numbers,
+       title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
+       project: videos/lock-in-refinance,
+       note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
        title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
        project: videos/not-yours-yet,
@@ -170,7 +174,6 @@ backlog:   # pull from here when a slot frees up or for January
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
-    - {slug: lock-in-refinance, title: "Lock-in period and refinancing"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}
     - {slug: location-checks, title: "Three location checks before you buy"}
