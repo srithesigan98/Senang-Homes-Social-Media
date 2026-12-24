@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Higher",
+  "start": 0.05,
+  "end": 0.335
+ },
+ {
+  "id": "w1",
+  "text": "view?",
+  "start": 0.335,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "Merdeka",
+  "start": 0.76,
+  "end": 1.236
+ },
+ {
+  "id": "w3",
+  "text": "118.",
+  "start": 1.236,
+  "end": 1.95
+ },
+ {
+  "id": "w4",
+  "text": "Over",
+  "start": 2.23,
+  "end": 2.469
+ },
+ {
+  "id": "w5",
+  "text": "500",
+  "start": 2.469,
+  "end": 3.091
+ },
+ {
+  "id": "w6",
+  "text": "metres",
+  "start": 3.091,
+  "end": 3.426
+ },
+ {
+  "id": "w7",
+  "text": "up.",
+  "start": 3.426,
+  "end": 3.57
+ }
+]

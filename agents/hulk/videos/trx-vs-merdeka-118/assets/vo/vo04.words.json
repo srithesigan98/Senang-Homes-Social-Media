@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "Bigger",
+  "start": 0.03,
+  "end": 0.325
+ },
+ {
+  "id": "w1",
+  "text": "mall?",
+  "start": 0.325,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "TRX,",
+  "start": 0.75,
+  "end": 1.576
+ },
+ {
+  "id": "w3",
+  "text": "again.",
+  "start": 1.576,
+  "end": 1.92
+ }
+]
