@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.225
+ },
+ {
+  "id": "w1",
+  "text": "Lantern",
+  "start": 0.225,
+  "end": 0.657
+ },
+ {
+  "id": "w2",
+  "text": "Bangsar.",
+  "start": 0.657,
+  "end": 1.15
+ },
+ {
+  "id": "w3",
+  "text": "Freehold,",
+  "start": 1.62,
+  "end": 2.14
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 2.43,
+  "end": 2.62
+ },
+ {
+  "id": "w5",
+  "text": "about",
+  "start": 2.62,
+  "end": 2.904
+ },
+ {
+  "id": "w6",
+  "text": "350",
+  "start": 2.904,
+  "end": 3.995
+ },
+ {
+  "id": "w7",
+  "text": "metres",
+  "start": 3.995,
+  "end": 4.327
+ },
+ {
+  "id": "w8",
+  "text": "from",
+  "start": 4.327,
+  "end": 4.564
+ },
+ {
+  "id": "w9",
+  "text": "Bangsar",
+  "start": 4.564,
+  "end": 4.943
+ },
+ {
+  "id": "w10",
+  "text": "LRT.",
+  "start": 4.943,
+  "end": 5.37
+ }
+]

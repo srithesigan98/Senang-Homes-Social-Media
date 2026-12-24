@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Windows",
+  "start": 0.04,
+  "end": 0.501
+ },
+ {
+  "id": "w1",
+  "text": "on",
+  "start": 0.501,
+  "end": 0.674
+ },
+ {
+  "id": "w2",
+  "text": "two",
+  "start": 0.674,
+  "end": 0.904
+ },
+ {
+  "id": "w3",
+  "text": "sides,",
+  "start": 0.904,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "so",
+  "start": 1.48,
+  "end": 1.676
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.676,
+  "end": 1.823
+ },
+ {
+  "id": "w6",
+  "text": "breeze",
+  "start": 1.823,
+  "end": 2.118
+ },
+ {
+  "id": "w7",
+  "text": "comes",
+  "start": 2.118,
+  "end": 2.363
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.363,
+  "end": 2.51
+ },
+ {
+  "id": "w9",
+  "text": "here,",
+  "start": 2.51,
+  "end": 2.706
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 2.706,
+  "end": 2.902
+ },
+ {
+  "id": "w11",
+  "text": "goes",
+  "start": 2.902,
+  "end": 3.148
+ },
+ {
+  "id": "w12",
+  "text": "out",
+  "start": 3.148,
+  "end": 3.344
+ },
+ {
+  "id": "w13",
+  "text": "there.",
+  "start": 3.344,
+  "end": 3.54
+ }
+]

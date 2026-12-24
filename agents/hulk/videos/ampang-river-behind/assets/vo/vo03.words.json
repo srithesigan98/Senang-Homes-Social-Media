@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.202
+ },
+ {
+  "id": "w1",
+  "text": "1857,",
+  "start": 0.202,
+  "end": 1.23
+ },
+ {
+  "id": "w2",
+  "text": "87",
+  "start": 1.51,
+  "end": 2.155
+ },
+ {
+  "id": "w3",
+  "text": "men",
+  "start": 2.155,
+  "end": 2.389
+ },
+ {
+  "id": "w4",
+  "text": "came",
+  "start": 2.389,
+  "end": 2.682
+ },
+ {
+  "id": "w5",
+  "text": "up",
+  "start": 2.682,
+  "end": 2.858
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.858,
+  "end": 3.034
+ },
+ {
+  "id": "w7",
+  "text": "Klang",
+  "start": 3.034,
+  "end": 3.327
+ },
+ {
+  "id": "w8",
+  "text": "river,",
+  "start": 3.327,
+  "end": 3.62
+ },
+ {
+  "id": "w9",
+  "text": "looking",
+  "start": 3.87,
+  "end": 4.226
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 4.226,
+  "end": 4.463
+ },
+ {
+  "id": "w11",
+  "text": "tin.",
+  "start": 4.463,
+  "end": 4.7
+ }
+]

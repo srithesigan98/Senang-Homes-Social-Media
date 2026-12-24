@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "Malay,",
+  "start": 0.189,
+  "end": 0.528
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.528,
+  "end": 0.697
+ },
+ {
+  "id": "w3",
+  "text": "dam",
+  "start": 0.697,
+  "end": 0.923
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 0.923,
+  "end": 1.093
+ },
+ {
+  "id": "w5",
+  "text": "an",
+  "start": 1.093,
+  "end": 1.262
+ },
+ {
+  "id": "w6",
+  "text": "empangan.",
+  "start": 1.262,
+  "end": 1.77
+ },
+ {
+  "id": "w7",
+  "text": "Over",
+  "start": 2.12,
+  "end": 2.439
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.439,
+  "end": 2.631
+ },
+ {
+  "id": "w9",
+  "text": "years,",
+  "start": 2.631,
+  "end": 2.95
+ },
+ {
+  "id": "w10",
+  "text": "that",
+  "start": 3.13,
+  "end": 3.351
+ },
+ {
+  "id": "w11",
+  "text": "became",
+  "start": 3.351,
+  "end": 3.738
+ },
+ {
+  "id": "w12",
+  "text": "Ampang.",
+  "start": 3.738,
+  "end": 4.07
+ }
+]

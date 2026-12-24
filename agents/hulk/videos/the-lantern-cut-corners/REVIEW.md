@@ -1,0 +1,12 @@
+# Review: Cut the Corners
+- **Built:** owner said "next" on 2026-12-24; The Lantern Bangsar picked for it. House style for new videos (paper collage, Vox style).
+- **Measured:** 1080x1920, 30 fps, 32.9 s, 987 frames; no black or frozen stretches; delivery copy 17.6 MB, -14.8 LUFS, -2.1 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** no errors. Warnings kept: the top headlines sit above the strictest safe area; the small print is 26 px; the corner-home counter changes too fast to read on purpose; sound effects overlap on purpose.
+- **Looked at:** the contact sheet of the finished render, six to eight frames per second of the fast moves, eight frames at larger size, the loop join. Fixed on the way: red pieces lost on a red roof, captions over pins 5 and 6, a yellow roof at night, FREEHOLD covering BANGSAR, a lintel in front of the neighbour's face.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; "in here" comes back as "in there" and "Bangsar" as "Bunsar" (the local sound). Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 987 (owner rule, 2026-12-23).
+- **Checked against the source:** 174 corner homes and 6 middle homes added up from the unit types in the developer's fact sheet and floor plans; level 10 has 9 homes, 8 on a corner.
+- **Confirm with the developer:** "174 corner homes out of 180", the use of their tower picture, the completion status, and that the advertising permit is renewed (the brochure's runs to 18 June 2026).
+- **Before posting:** the LANTERN reply is switched on and gives the floor plans (the deal post uses the same keyword); recheck RM704,520 for 570 sq ft in the Instagram caption.
+- **Never:** give a completion date from memory, or claim a view, a yield or a rent.
+- **Sound in the delivery copy:** mixed from `tools/cues.json`, the voice and the music at the same levels as `index.html`.

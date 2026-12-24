@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "building",
+  "start": 0.263,
+  "end": 0.653
+ },
+ {
+  "id": "w2",
+  "text": "scored",
+  "start": 0.653,
+  "end": 1.043
+ },
+ {
+  "id": "w3",
+  "text": "86.",
+  "start": 1.043,
+  "end": 1.6
+ },
+ {
+  "id": "w4",
+  "text": "So",
+  "start": 1.85,
+  "end": 2.046
+ },
+ {
+  "id": "w5",
+  "text": "where",
+  "start": 2.046,
+  "end": 2.243
+ },
+ {
+  "id": "w6",
+  "text": "did",
+  "start": 2.243,
+  "end": 2.439
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.439,
+  "end": 2.586
+ },
+ {
+  "id": "w8",
+  "text": "other",
+  "start": 2.586,
+  "end": 2.782
+ },
+ {
+  "id": "w9",
+  "text": "14",
+  "start": 2.782,
+  "end": 3.224
+ },
+ {
+  "id": "w10",
+  "text": "go?",
+  "start": 3.224,
+  "end": 3.42
+ }
+]

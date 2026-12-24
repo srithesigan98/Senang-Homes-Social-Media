@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "There's",
+  "start": 0.03,
+  "end": 0.345
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.345,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "river",
+  "start": 0.534,
+  "end": 0.849
+ },
+ {
+  "id": "w3",
+  "text": "behind",
+  "start": 0.849,
+  "end": 1.353
+ },
+ {
+  "id": "w4",
+  "text": "this",
+  "start": 1.353,
+  "end": 1.605
+ },
+ {
+  "id": "w5",
+  "text": "word.",
+  "start": 1.605,
+  "end": 1.92
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "those",
+  "start": 0.25,
+  "end": 0.512
+ },
+ {
+  "id": "w2",
+  "text": "pieces?",
+  "start": 0.512,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "Fold",
+  "start": 1.15,
+  "end": 1.435
+ },
+ {
+  "id": "w4",
+  "text": "them",
+  "start": 1.435,
+  "end": 1.625
+ },
+ {
+  "id": "w5",
+  "text": "up,",
+  "start": 1.625,
+  "end": 1.767
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 1.767,
+  "end": 1.957
+ },
+ {
+  "id": "w7",
+  "text": "that\u2019s",
+  "start": 1.957,
+  "end": 2.195
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.195,
+  "end": 2.337
+ },
+ {
+  "id": "w9",
+  "text": "lantern",
+  "start": 2.337,
+  "end": 2.67
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 2.67,
+  "end": 2.812
+ },
+ {
+  "id": "w11",
+  "text": "top.",
+  "start": 2.812,
+  "end": 3.05
+ }
+]

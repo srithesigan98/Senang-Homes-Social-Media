@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Now",
+  "start": 0.05,
+  "end": 0.277
+ },
+ {
+  "id": "w1",
+  "text": "stack",
+  "start": 0.277,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.56,
+  "end": 0.73
+ },
+ {
+  "id": "w3",
+  "text": "up.",
+  "start": 0.73,
+  "end": 0.9
+ },
+ {
+  "id": "w4",
+  "text": "174",
+  "start": 1.32,
+  "end": 2.629
+ },
+ {
+  "id": "w5",
+  "text": "corner",
+  "start": 2.629,
+  "end": 2.969
+ },
+ {
+  "id": "w6",
+  "text": "homes,",
+  "start": 2.969,
+  "end": 3.26
+ },
+ {
+  "id": "w7",
+  "text": "out",
+  "start": 3.46,
+  "end": 3.626
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 3.626,
+  "end": 3.75
+ },
+ {
+  "id": "w9",
+  "text": "180.",
+  "start": 3.75,
+  "end": 4.58
+ }
+]

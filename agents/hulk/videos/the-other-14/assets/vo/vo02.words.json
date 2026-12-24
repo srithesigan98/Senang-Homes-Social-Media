@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Broken",
+  "start": 0.04,
+  "end": 0.514
+ },
+ {
+  "id": "w1",
+  "text": "doors?",
+  "start": 0.514,
+  "end": 0.87
+ },
+ {
+  "id": "w2",
+  "text": "No.",
+  "start": 1.06,
+  "end": 1.41
+ },
+ {
+  "id": "w3",
+  "text": "Nearly",
+  "start": 1.51,
+  "end": 1.78
+ },
+ {
+  "id": "w4",
+  "text": "all",
+  "start": 1.78,
+  "end": 1.96
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.96,
+  "end": 2.095
+ },
+ {
+  "id": "w6",
+  "text": "them",
+  "start": 2.095,
+  "end": 2.275
+ },
+ {
+  "id": "w7",
+  "text": "work.",
+  "start": 2.275,
+  "end": 2.5
+ }
+]

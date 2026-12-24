@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Stains",
+  "start": 0.05,
+  "end": 0.437
+ },
+ {
+  "id": "w1",
+  "text": "and",
+  "start": 0.437,
+  "end": 0.658
+ },
+ {
+  "id": "w2",
+  "text": "bad",
+  "start": 0.658,
+  "end": 0.879
+ },
+ {
+  "id": "w3",
+  "text": "paint?",
+  "start": 0.879,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "Yes.",
+  "start": 1.49,
+  "end": 1.92
+ },
+ {
+  "id": "w5",
+  "text": "7",
+  "start": 2.16,
+  "end": 2.514
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 2.514,
+  "end": 2.691
+ },
+ {
+  "id": "w7",
+  "text": "10",
+  "start": 2.691,
+  "end": 2.927
+ },
+ {
+  "id": "w8",
+  "text": "wall",
+  "start": 2.927,
+  "end": 3.222
+ },
+ {
+  "id": "w9",
+  "text": "checks",
+  "start": 3.222,
+  "end": 3.576
+ },
+ {
+  "id": "w10",
+  "text": "failed.",
+  "start": 3.576,
+  "end": 3.93
+ }
+]

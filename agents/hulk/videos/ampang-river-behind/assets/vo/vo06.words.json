@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.284
+ },
+ {
+  "id": "w1",
+  "text": "more",
+  "start": 0.284,
+  "end": 0.538
+ },
+ {
+  "id": "w2",
+  "text": "men",
+  "start": 0.538,
+  "end": 0.792
+ },
+ {
+  "id": "w3",
+  "text": "came.",
+  "start": 0.792,
+  "end": 1.11
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.32,
+  "end": 1.515
+ },
+ {
+  "id": "w5",
+  "text": "they",
+  "start": 1.515,
+  "end": 1.711
+ },
+ {
+  "id": "w6",
+  "text": "found",
+  "start": 1.711,
+  "end": 2.004
+ },
+ {
+  "id": "w7",
+  "text": "it.",
+  "start": 2.004,
+  "end": 2.15
+ }
+]

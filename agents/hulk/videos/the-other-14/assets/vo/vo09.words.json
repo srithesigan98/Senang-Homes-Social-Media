@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "live",
+  "start": 0.222,
+  "end": 0.45
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.45,
+  "end": 0.586
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.586,
+  "end": 0.722
+ },
+ {
+  "id": "w4",
+  "text": "home,",
+  "start": 0.722,
+  "end": 0.95
+ },
+ {
+  "id": "w5",
+  "text": "not",
+  "start": 1.11,
+  "end": 1.356
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.356,
+  "end": 1.504
+ },
+ {
+  "id": "w7",
+  "text": "score.",
+  "start": 1.504,
+  "end": 1.8
+ }
+]

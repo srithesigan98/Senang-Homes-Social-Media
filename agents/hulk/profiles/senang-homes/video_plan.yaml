@@ -188,10 +188,10 @@ calendar:
        title: "Planes used to land here", object: "KL's old airport, 275 football pitches to scale, and a chick that becomes a grandfather", sheet_projects: [Ambience Residence, Aricia Residences, One Residences],
        project: videos/planes-used-to-land-here,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 44 s, ends with 'Follow Senang Homes for more info'; owner approved the date 2026-12-24; no prices; the three homes are around Sungai Besi, not on the old airfield; on the day recheck that all three are still listed with the same dates and titles, and set up the RUNWAY keyword in LinkDM before it posts", status: ready}
-    - {date: 2027-01-19, slug: twin-towers-moved-60m, type: education, angle: curiosity-loop,
-       title: "They moved the Twin Towers 60 metres", object: "a giant hand slides the towers off a hidden cliff, then a 35 storey condo is buried upside down",
-       project: videos/twin-towers-moved-60m,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 47 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24", status: ready}
+    - {date: 2027-01-19, slug: ampang-river-behind, type: property, angle: curiosity-loop,
+       title: "There's a river behind this word (Ampang)", object: "the word AMPANG nailed to a leaking plank wall with a river behind it and a traffic jam in front", sheet_projects: [Trinity Sensoria, Cappella Embassy, Armani Hallson KLCC, The Ashbourne (U-Thant)],
+       project: videos/ampang-river-behind,
+       note: "How KL got its names, part 4 (after sentul-you-can-eat); paper collage, Vox style, 34.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists all four homes, and set up an AMPANG reply in Zernio and switch it on", status: ready}
     - {date: 2027-01-20, slug: mont-kiara-half-french, type: property, angle: curiosity-loop,
        title: "Mont Kiara is half French", object: "a road sign with a beret, and Bukit Kiara goes through a French machine", sheet_projects: ["AOSIS Mont' Kiara", The Minh],
        project: videos/mont-kiara-half-french,
@@ -204,6 +204,22 @@ calendar:
        title: "Who builds Malaysia's best homes?", object: "a crown that tries on three developers as planets and fits one small building",
        project: videos/who-builds-best,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 34 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices; names EcoWorld, Scientex and Sime Darby Property in plain text; on the day recheck that Scientex is still just under 50,000 homes and that neither SP Setia nor Sime Darby Property has reported 2026 sales above EcoWorld's, if either moved set status back to approved", status: ready}
+    - {date: 2027-01-23, slug: the-lantern-cut-corners, type: property, angle: curiosity-loop,
+       title: "This condo cut off its 4 corners. Now it has 8", object: "giant scissors snip a square paper tower into a cross, and the four cut-off pieces fold into the lantern on its roof", sheet_projects: [The Lantern Bangsar],
+       project: videos/the-lantern-cut-corners,
+       note: "paper collage, Vox style, 32.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen; before it posts: the LANTERN reply in Zernio is switched on and gives the floor plans, the developer confirms 174 corner homes out of 180, and recheck RM704,520 in the IG caption on senanghomes.com", status: ready}
+    - {date: 2027-01-24, slug: twin-towers-moved-60m, type: education, angle: curiosity-loop,
+       title: "They moved the Twin Towers 60 metres", object: "a giant hand slides the towers off a hidden cliff, then a 35 storey condo is buried upside down",
+       project: videos/twin-towers-moved-60m,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 47 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner moved it off 19 January on 2026-12-24 to make room for ampang-river-behind; 24 January was the first free day", status: ready}
+    - {date: 2027-01-25, slug: cheras-trousers, type: property, angle: curiosity-loop,
+       title: "Cheras may be named after a pair of trousers", object: "an empty pair of silat trousers sprints past shophouses at night, then stands in a line-up with a rice sack and a log", sheet_projects: [Binastra Cochrane],
+       project: videos/cheras-trousers,
+       note: "How KL got its names, part 5 (after ampang-river-behind); paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists Binastra Cochrane and nothing else in Cheras (the voice says 'the home'), and set up a CHERAS reply in Zernio and switch it on", status: ready}
+    - {date: 2027-01-26, slug: the-other-14, type: education, angle: curiosity-loop,
+       title: "Where did the other 14 points go?", object: "fourteen lost points jump off a building's score of 86 and hide behind its doors, paint and tiles",
+       project: videos/the-other-14,
+       note: "part 2 of who-builds-best, so it must post after it (if that one is held back, hold this too); flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices, project names or developer names; pass and fail figures are CIDB, 2018, all building types", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
