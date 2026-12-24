@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.275
+ },
+ {
+  "id": "w1",
+  "text": "holding",
+  "start": 0.275,
+  "end": 0.746
+ },
+ {
+  "id": "w2",
+  "text": "up",
+  "start": 0.746,
+  "end": 0.922
+ },
+ {
+  "id": "w3",
+  "text": "old",
+  "start": 0.922,
+  "end": 1.216
+ },
+ {
+  "id": "w4",
+  "text": "Kuala",
+  "start": 1.216,
+  "end": 1.628
+ },
+ {
+  "id": "w5",
+  "text": "Lumpur.",
+  "start": 1.628,
+  "end": 2.04
+ }
+]

@@ -1,0 +1,3686 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"logo\"> is a timeline element that contains nested <img>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#logo",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Senang-Homes-Social-Media/agents/hulk/videos/brickfields-dont-pull/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"logo\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 23 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Senang-Homes-Social-Media/agents/hulk/videos/brickfields-dont-pull/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "composition_heavy_overlay_count_high",
+        "severity": "warning",
+        "message": "This composition has 34 elements carrying \"heavy overlay\" CSS (filter:blur, radial-gradient, or clip-path). Field signal: a composition with ~40 such elements (including opacity:0 / visibility:hidden ones) captures solid-black for the first ~half of the render, recovering near the end. Reproduces identically via drawElement, forced screenshot capture, and snapshot, so the capture layer itself is the offender (not encoder/mux). Independent of duration. Presence alone matters; only display:none elements are excluded here.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Senang-Homes-Social-Media/agents/hulk/videos/brickfields-dont-pull/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into per-transition mini-compositions and concat the pieces (FFmpeg or the runtime's slideshow) so each capture only sees a small subset of heavy overlays at once. Even hidden overlays (opacity:0 / visibility:hidden) contribute: either remove truly unused ones from the source or scope them into their own per-transition sub-composition. If an overlay is genuinely inert for the whole clip, use display:none so it never enters the render tree. Field ref ts=1784040753 (#hyperframes-cli-feedback)."
+      },
+      {
+        "code": "composition_heavy_overlay_count_high",
+        "severity": "warning",
+        "message": "This composition has 184 elements carrying \"heavy overlay\" CSS (filter:blur, radial-gradient, or clip-path). Field signal: a composition with ~40 such elements (including opacity:0 / visibility:hidden ones) captures solid-black for the first ~half of the render, recovering near the end. Reproduces identically via drawElement, forced screenshot capture, and snapshot, so the capture layer itself is the offender (not encoder/mux). Independent of duration. Presence alone matters; only display:none elements are excluded here.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Senang-Homes-Social-Media/agents/hulk/videos/brickfields-dont-pull/compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into per-transition mini-compositions and concat the pieces (FFmpeg or the runtime's slideshow) so each capture only sees a small subset of heavy overlays at once. Even hidden overlays (opacity:0 / visibility:hidden) contribute: either remove truly unused ones from the source or scope them into their own per-transition sub-composition. If an overlay is genuinely inert for the whole clip, use display:none so it never enters the render tree. Field ref ts=1784040753 (#hyperframes-cli-feedback)."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 25,
+    "infoCount": 55,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 1.906,
+        "selector": "#logo > img:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 645,
+          "top": 156,
+          "right": 1019,
+          "bottom": 230.8,
+          "width": 374,
+          "height": 74.8
+        },
+        "containerSelector": "#logo",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 648,
+          "top": 150,
+          "right": 1016,
+          "bottom": 238,
+          "width": 368,
+          "height": 88
+        },
+        "overflow": {
+          "left": 3,
+          "right": 3
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "hf-media-227",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 645,
+          "y": 156,
+          "width": 374,
+          "height": 74.8
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 10,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          5.717,
+          9.528,
+          13.339,
+          17.15,
+          20.961,
+          24.772,
+          28.583,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "warning",
+        "time": 1.906,
+        "selector": "#hd1c",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1020.45,
+          "top": 1290.43,
+          "right": 1728.23,
+          "bottom": 1538.73,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "containerSelector": "#hd1 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 722.72,
+          "top": 1291.01,
+          "right": 1071.84,
+          "bottom": 1554.82,
+          "width": 349.12,
+          "height": 263.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1020.45,
+          "y": 1290.43,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 32.394,
+        "selector": "#k1a-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 551.22,
+          "top": 1430.41,
+          "right": 619.48,
+          "bottom": 1440.75,
+          "width": 68.25,
+          "height": 10.34
+        },
+        "containerSelector": "#k1a-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 551.94,
+          "top": 1430.54,
+          "right": 616.48,
+          "bottom": 1495.08,
+          "width": 64.54,
+          "height": 64.54
+        },
+        "overflow": {
+          "right": 3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 551.22,
+          "y": 1430.41,
+          "width": 68.25,
+          "height": 10.34
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 32.394,
+        "selector": "#k1b-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 629.16,
+          "top": 1433.68,
+          "right": 697.41,
+          "bottom": 1444.02,
+          "width": 68.25,
+          "height": 10.34
+        },
+        "containerSelector": "#k1b-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 629.87,
+          "top": 1433.81,
+          "right": 694.41,
+          "bottom": 1498.35,
+          "width": 64.54,
+          "height": 64.54
+        },
+        "overflow": {
+          "right": 3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 629.16,
+          "y": 1433.68,
+          "width": 68.25,
+          "height": 10.34
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 32.394,
+        "selector": "#t1a-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 444.74,
+          "top": 1160.79,
+          "right": 536.99,
+          "bottom": 1173.99,
+          "width": 92.25,
+          "height": 13.2
+        },
+        "containerSelector": "#t1a-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 447.73,
+          "top": 1161,
+          "right": 539.52,
+          "bottom": 1252.79,
+          "width": 91.79,
+          "height": 91.79
+        },
+        "overflow": {
+          "left": 2.99
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 444.74,
+          "y": 1160.79,
+          "width": 92.25,
+          "height": 13.2
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 32.394,
+        "selector": "#t1b-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 542.5,
+          "top": 1153.95,
+          "right": 634.75,
+          "bottom": 1167.15,
+          "width": 92.25,
+          "height": 13.2
+        },
+        "containerSelector": "#t1b-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 545.49,
+          "top": 1154.16,
+          "right": 637.28,
+          "bottom": 1245.95,
+          "width": 91.79,
+          "height": 91.79
+        },
+        "overflow": {
+          "left": 2.99
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 542.5,
+          "y": 1153.95,
+          "width": 92.25,
+          "height": 13.2
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 32.394,
+        "selector": "#c10a-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.72,
+          "top": 234.59,
+          "right": 739.01,
+          "bottom": 496.42,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "containerSelector": "#h1e-t",
+        "text": "COMMENT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 129.72,
+          "y": 234.59,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "firstSeen": 32.384,
+        "lastSeen": 32.394,
+        "occurrences": 2,
+        "heldMs": 9.99999999999801,
+        "times": [
+          32.384,
+          32.394
+        ]
+      },
+      {
+        "selector": "#h1c",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 122.87,
+          "y": 236.47,
+          "width": 697.74,
+          "height": 202.52
+        },
+        "time": 1.906,
+        "rect": {
+          "left": 122.87,
+          "top": 236.47,
+          "right": 820.61,
+          "bottom": 438.99,
+          "width": 697.74,
+          "height": 202.52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "IT’S HOLDING UP",
+        "message": "<div> \"IT’S HOLDING UP\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.906,
+        "lastSeen": 1.906,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.906
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "5",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "34.3"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 72,
+          "y": 159,
+          "width": 338.56,
+          "height": 68.16
+        },
+        "time": 1.906,
+        "rect": {
+          "left": 72,
+          "top": 159,
+          "right": 410.56,
+          "bottom": 227.16,
+          "width": 338.56,
+          "height": 68.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "HOW KL GOT ITS NAMES Part 2",
+        "message": "<div> \"HOW KL GOT ITS NAMES Part 2\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          5.717,
+          17.15,
+          24.772,
+          28.583,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "selector": "#h2a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 133.75,
+          "y": 209.11,
+          "width": 699.35,
+          "height": 370.79
+        },
+        "time": 5.717,
+        "rect": {
+          "left": 133.75,
+          "top": 209.11,
+          "right": 833.1,
+          "bottom": 579.9,
+          "width": 699.35,
+          "height": 370.79
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KL, 1881",
+        "message": "<div> \"KL, 1881\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.717,
+        "lastSeen": 5.717,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.717
+        ]
+      },
+      {
+        "selector": "#n4",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 753.8,
+          "y": 1359.45,
+          "width": 259.44,
+          "height": 156.11
+        },
+        "time": 13.339,
+        "rect": {
+          "left": 753.8,
+          "top": 1359.45,
+          "right": 1013.24,
+          "bottom": 1515.56,
+          "width": 259.44,
+          "height": 156.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1 brick",
+        "message": "<div> \"1 brick\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.339,
+        "lastSeen": 13.339,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.339
+        ]
+      },
+      {
+        "selector": "#h4a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 128.85,
+          "y": 238.74,
+          "width": 539.92,
+          "height": 198.53
+        },
+        "time": 13.339,
+        "rect": {
+          "left": 128.85,
+          "top": 238.74,
+          "right": 668.77,
+          "bottom": 437.27,
+          "width": 539.92,
+          "height": 198.53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ENOUGH FOR",
+        "message": "<div> \"ENOUGH FOR\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.339,
+        "lastSeen": 13.339,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.339
+        ]
+      },
+      {
+        "selector": "#h5",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 132.87,
+          "y": 235.56,
+          "width": 722.2,
+          "height": 202.89
+        },
+        "time": 17.15,
+        "rect": {
+          "left": 132.87,
+          "top": 235.56,
+          "right": 855.07,
+          "bottom": 438.45,
+          "width": 722.2,
+          "height": 202.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "HE BOUGHT LAND",
+        "message": "<div> \"HE BOUGHT LAND\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "selector": "#n5",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 60.2,
+          "y": 1278.97,
+          "width": 522.79,
+          "height": 123.06
+        },
+        "time": 17.15,
+        "rect": {
+          "left": 60.2,
+          "top": 1278.97,
+          "right": 582.99,
+          "bottom": 1402.03,
+          "width": 522.79,
+          "height": 123.06
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAPITAN YAP AH LOY",
+        "message": "<div> \"KAPITAN YAP AH LOY\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "selector": "#h7",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 104.71,
+          "y": 217.66,
+          "width": 791.51,
+          "height": 205.34
+        },
+        "time": 20.961,
+        "rect": {
+          "left": 104.71,
+          "top": 217.66,
+          "right": 896.22,
+          "bottom": 423,
+          "width": 791.51,
+          "height": 205.34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SO THEY NAMED IT",
+        "message": "<div> \"SO THEY NAMED IT\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "selector": "#kls",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 271,
+          "y": 1318.08,
+          "width": 532.79,
+          "height": 119.38
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 271,
+          "top": 1318.08,
+          "right": 803.79,
+          "bottom": 1437.46,
+          "width": 532.79,
+          "height": 119.38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KL SENTRAL TODAY",
+        "message": "<div> \"KL SENTRAL TODAY\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "selector": "#h9c",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 128.92,
+          "y": 241.6,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 128.92,
+          "top": 241.6,
+          "right": 561.81,
+          "bottom": 430.4,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "THE NAME",
+        "message": "<div> \"THE NAME\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "selector": "#h9d",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 14.93,
+          "y": 295.62,
+          "width": 673.29,
+          "height": 386.32
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 14.93,
+          "top": 295.62,
+          "right": 688.22,
+          "bottom": 681.94,
+          "width": 673.29,
+          "height": 386.32
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "STAYED.",
+        "message": "<div> \"STAYED.\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "selector": "#w94 > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 770.49,
+          "y": 609.67,
+          "width": 81.79,
+          "height": 236.43
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 770.49,
+          "top": 609.67,
+          "right": 852.28,
+          "bottom": 846.1,
+          "width": 81.79,
+          "height": 236.43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "K",
+        "message": "<b> \"K\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "selector": "#w99 > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 701.8,
+          "y": 824.4,
+          "width": 81.01,
+          "height": 235.3
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 701.8,
+          "top": 824.4,
+          "right": 782.81,
+          "bottom": 1059.7,
+          "width": 81.01,
+          "height": 235.3
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "D",
+        "message": "<b> \"D\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "selector": "#w910 > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 843.66,
+          "y": 824.33,
+          "width": 76.06,
+          "height": 235.23
+        },
+        "time": 28.583,
+        "rect": {
+          "left": 843.66,
+          "top": 824.33,
+          "right": 919.72,
+          "bottom": 1059.56,
+          "width": 76.06,
+          "height": 235.23
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "S",
+        "message": "<b> \"S\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.583,
+        "lastSeen": 32.394,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          28.583,
+          32.394
+        ]
+      },
+      {
+        "selector": "#c10a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 129.72,
+          "y": 234.59,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "time": 32.394,
+        "rect": {
+          "left": 129.72,
+          "top": 234.59,
+          "right": 739.01,
+          "bottom": 496.42,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMMENT",
+        "message": "<div> \"COMMENT\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "selector": "#c10n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 116.96,
+          "y": 993.61,
+          "width": 747.37,
+          "height": 103.78
+        },
+        "time": 32.394,
+        "rect": {
+          "left": 116.96,
+          "top": 993.61,
+          "right": 864.33,
+          "bottom": 1097.39,
+          "width": 747.37,
+          "height": 103.78
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "we’ll send you the homes nearby",
+        "message": "<div> \"we’ll send you the homes nearby\" is outside the safe area: TikTok (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "selector": "#h1e",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 144.08,
+          "width": 763.86,
+          "height": 389.51
+        },
+        "time": 32.394,
+        "rect": {
+          "left": 0,
+          "top": 144.08,
+          "right": 763.86,
+          "bottom": 533.59,
+          "width": 763.86,
+          "height": 389.51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "WHATEVER",
+        "message": "<div> \"WHATEVER\" is outside the safe area: TikTok (left and top edges), Instagram Reels (left and top edges), YouTube Shorts (left and top edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "selector": "#h1a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 128.6,
+          "y": 235.95,
+          "width": 528.67,
+          "height": 211.11
+        },
+        "time": 34.267,
+        "rect": {
+          "left": 128.6,
+          "top": 235.95,
+          "right": 657.27,
+          "bottom": 447.06,
+          "width": 528.67,
+          "height": 211.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "DON’T PULL",
+        "message": "<div> \"DON’T PULL\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 34.267,
+        "lastSeen": 34.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          34.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.906,
+        "selector": "#s1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -9.44,
+          "top": -6.91,
+          "right": 1098.32,
+          "bottom": 1962.44,
+          "width": 1107.76,
+          "height": 1969.34
+        },
+        "containerSelector": "#film > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 9.44,
+          "right": 18.32,
+          "top": 6.91,
+          "bottom": 42.44
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -9.44,
+          "y": -6.91,
+          "width": 1107.76,
+          "height": 1969.34
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 1.906,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.906
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 1.906,
+        "selector": "#hd1c > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1007.72,
+          "top": 1297.96,
+          "right": 1715.5,
+          "bottom": 1546.27,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 635.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1007.72,
+          "y": 1297.96,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 1.906,
+        "selector": "#hd1c > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1020.45,
+          "top": 1290.43,
+          "right": 1728.23,
+          "bottom": 1538.73,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 648.23
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1020.45,
+          "y": 1290.43,
+          "width": 707.78,
+          "height": 248.31
+        },
+        "firstSeen": 1.906,
+        "lastSeen": 34.267,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.906,
+          32.394,
+          34.267
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.024,
+        "selector": "#h2a-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 59.42,
+          "right": 1029.57,
+          "bottom": 718.41,
+          "width": 1029.57,
+          "height": 658.99
+        },
+        "containerSelector": "#h1c-t",
+        "text": "KL, 1881",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 59.42,
+          "width": 1029.57,
+          "height": 658.99
+        },
+        "firstSeen": 4.024,
+        "lastSeen": 4.024,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.024
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 5.717,
+        "selector": "#g2 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1102,
+          "right": 1188,
+          "bottom": 2002,
+          "width": 1260,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 82
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1102,
+          "width": 1260,
+          "height": 900
+        },
+        "firstSeen": 5.717,
+        "lastSeen": 5.717,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.717
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 5.717,
+        "selector": "#g2 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1090,
+          "right": 1180,
+          "bottom": 1990,
+          "width": 1260,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 70
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1090,
+          "width": 1260,
+          "height": 900
+        },
+        "firstSeen": 5.717,
+        "lastSeen": 5.717,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.717
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 7.856,
+        "selector": "#h2b-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 85.94,
+          "right": 1062.47,
+          "bottom": 647.84,
+          "width": 1062.47,
+          "height": 561.9
+        },
+        "containerSelector": "#ill2",
+        "text": "IT BURNED.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 85.94,
+          "width": 1062.47,
+          "height": 561.9
+        },
+        "firstSeen": 7.856,
+        "lastSeen": 7.856,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.856
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.815,
+        "selector": "#h2c-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 85.7,
+          "top": 224.56,
+          "right": 435.64,
+          "bottom": 434,
+          "width": 349.94,
+          "height": 209.44
+        },
+        "containerSelector": "#h2d-t",
+        "text": "THEN IT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 85.7,
+          "y": 224.56,
+          "width": 349.94,
+          "height": 209.44
+        },
+        "firstSeen": 8.815,
+        "lastSeen": 8.815,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.815
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.528,
+        "selector": "#m3ka-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 160.12,
+          "top": 765.08,
+          "right": 235.72,
+          "bottom": 785.07,
+          "width": 75.6,
+          "height": 19.99
+        },
+        "containerSelector": "#m3ka-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 162.64,
+          "top": 765.08,
+          "right": 233.2,
+          "bottom": 835.64,
+          "width": 70.56,
+          "height": 70.56
+        },
+        "overflow": {
+          "left": 2.52,
+          "right": 2.52
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 160.12,
+          "y": 765.08,
+          "width": 75.6,
+          "height": 19.99
+        },
+        "firstSeen": 9.528,
+        "lastSeen": 9.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.528
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.528,
+        "selector": "#m3kb-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 248.32,
+          "top": 765.08,
+          "right": 323.92,
+          "bottom": 785.07,
+          "width": 75.6,
+          "height": 19.99
+        },
+        "containerSelector": "#m3kb-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 250.84,
+          "top": 765.08,
+          "right": 321.4,
+          "bottom": 835.64,
+          "width": 70.56,
+          "height": 70.56
+        },
+        "overflow": {
+          "left": 2.52,
+          "right": 2.52
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 248.32,
+          "y": 765.08,
+          "width": 75.6,
+          "height": 19.99
+        },
+        "firstSeen": 9.528,
+        "lastSeen": 9.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.528
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 9.528,
+        "selector": "#g3 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1732,
+          "right": 1188,
+          "bottom": 2152,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 232
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1732,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 9.528,
+        "lastSeen": 9.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.528
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 9.528,
+        "selector": "#g3 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1720,
+          "right": 1180,
+          "bottom": 2140,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 220
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1720,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 9.528,
+        "lastSeen": 9.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.528
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 13.03,
+        "selector": "#h4a-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 100.46,
+          "top": 221.9,
+          "right": 659.28,
+          "bottom": 427.37,
+          "width": 558.82,
+          "height": 205.47
+        },
+        "containerSelector": "#h4b-t",
+        "text": "ENOUGH FOR",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 100.46,
+          "y": 221.9,
+          "width": 558.82,
+          "height": 205.47
+        },
+        "firstSeen": 13.03,
+        "lastSeen": 13.03,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.03
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 13.339,
+        "selector": "#n4",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 753.8,
+          "top": 1359.45,
+          "right": 1013.24,
+          "bottom": 1515.56,
+          "width": 259.44,
+          "height": 156.11
+        },
+        "containerSelector": "#s4-bg",
+        "text": "1 brick",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.22,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 753.8,
+          "y": 1359.45,
+          "width": 259.44,
+          "height": 156.11
+        },
+        "firstSeen": 13.339,
+        "lastSeen": 13.339,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.339
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 13.339,
+        "selector": "#g4 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1602,
+          "right": 1188,
+          "bottom": 2022,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 102
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1602,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 13.339,
+        "lastSeen": 13.339,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.339
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 13.339,
+        "selector": "#g4 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1590,
+          "right": 1180,
+          "bottom": 2010,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 90
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1590,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 13.339,
+        "lastSeen": 13.339,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.339
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 16.096,
+        "selector": "#sd5 > b:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 595.8,
+          "top": 330.98,
+          "right": 774.58,
+          "bottom": 483.53,
+          "width": 178.78,
+          "height": 152.55
+        },
+        "containerSelector": "#h5-t",
+        "text": "SOLD",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 595.8,
+          "y": 330.98,
+          "width": 178.78,
+          "height": 152.55
+        },
+        "firstSeen": 16.096,
+        "lastSeen": 16.096,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.096
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 17.15,
+        "selector": "#m5ka-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 130.12,
+          "top": 765.08,
+          "right": 205.72,
+          "bottom": 776.5,
+          "width": 75.6,
+          "height": 11.42
+        },
+        "containerSelector": "#m5ka-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 132.64,
+          "top": 765.08,
+          "right": 203.2,
+          "bottom": 835.64,
+          "width": 70.56,
+          "height": 70.56
+        },
+        "overflow": {
+          "left": 2.52,
+          "right": 2.52
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 130.12,
+          "y": 765.08,
+          "width": 75.6,
+          "height": 11.42
+        },
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 17.15,
+        "selector": "#m5kb-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 218.32,
+          "top": 765.08,
+          "right": 293.92,
+          "bottom": 776.5,
+          "width": 75.6,
+          "height": 11.42
+        },
+        "containerSelector": "#m5kb-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 220.84,
+          "top": 765.08,
+          "right": 291.4,
+          "bottom": 835.64,
+          "width": 70.56,
+          "height": 70.56
+        },
+        "overflow": {
+          "left": 2.52,
+          "right": 2.52
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 218.32,
+          "y": 765.08,
+          "width": 75.6,
+          "height": 11.42
+        },
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 17.15,
+        "selector": "#g5 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1732,
+          "right": 1188,
+          "bottom": 2152,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 232
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1732,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 17.15,
+        "selector": "#g5 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1720,
+          "right": 1180,
+          "bottom": 2140,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 220
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1720,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 17.15,
+        "lastSeen": 17.15,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.15
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 20.503,
+        "selector": "#h6b-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 131.3,
+          "top": 237.25,
+          "right": 887.69,
+          "bottom": 432.76,
+          "width": 756.39,
+          "height": 195.51
+        },
+        "containerSelector": "#h7-t",
+        "text": "A FIELD OF BRICKS",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 131.3,
+          "y": 237.25,
+          "width": 756.39,
+          "height": 195.51
+        },
+        "firstSeen": 20.503,
+        "lastSeen": 20.503,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.503
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#w70 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 183.61,
+          "top": 611.24,
+          "right": 273.85,
+          "bottom": 839.4,
+          "width": 90.24,
+          "height": 228.16
+        },
+        "containerSelector": "#w71i",
+        "text": "B",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.22,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 183.61,
+          "y": 611.24,
+          "width": 90.24,
+          "height": 228.16
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#s7-in",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "containerSelector": "#s7",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 30.9,
+          "right": 6.9,
+          "top": 26.4,
+          "bottom": 40.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -30.9,
+          "y": -26.4,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#y76",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1048.6,
+          "top": 1304.61,
+          "right": 1222.49,
+          "bottom": 1410.18,
+          "width": 173.88,
+          "height": 105.57
+        },
+        "containerSelector": "#s7-in",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1048.6,
+          "y": 1304.61,
+          "width": 173.88,
+          "height": 105.57
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#y712",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1037.22,
+          "top": 1397.76,
+          "right": 1250.43,
+          "bottom": 1527.14,
+          "width": 213.21,
+          "height": 129.38
+        },
+        "containerSelector": "#s7-in",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1037.22,
+          "y": 1397.76,
+          "width": 213.21,
+          "height": 129.38
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#y717",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1044.47,
+          "top": 1513.68,
+          "right": 1305.28,
+          "bottom": 1672.03,
+          "width": 260.82,
+          "height": 158.35
+        },
+        "containerSelector": "#s7-in",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1044.47,
+          "y": 1513.68,
+          "width": 260.82,
+          "height": 158.35
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#y722",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -217.2,
+          "top": 1832.46,
+          "right": 176.1,
+          "bottom": 2071.54,
+          "width": 393.3,
+          "height": 239.08
+        },
+        "containerSelector": "#s7-in",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -217.2,
+          "y": 1832.46,
+          "width": 393.3,
+          "height": 239.08
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#y725",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1045.5,
+          "top": 1832.46,
+          "right": 1438.8,
+          "bottom": 2071.54,
+          "width": 393.3,
+          "height": 239.08
+        },
+        "containerSelector": "#s7-in",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -30.9,
+          "top": -26.4,
+          "right": 1086.9,
+          "bottom": 1960.8,
+          "width": 1117.8,
+          "height": 1987.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 1045.5,
+          "y": 1832.46,
+          "width": 393.3,
+          "height": 239.08
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#g7 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -105.42,
+          "top": 1207.32,
+          "right": 1198.68,
+          "bottom": 2138.82,
+          "width": 1304.1,
+          "height": 931.5
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 105.42,
+          "right": 118.68,
+          "bottom": 218.82
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -105.42,
+          "y": 1207.32,
+          "width": 1304.1,
+          "height": 931.5
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 20.961,
+        "selector": "#g7 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -113.7,
+          "top": 1194.9,
+          "right": 1190.4,
+          "bottom": 2126.4,
+          "width": 1304.1,
+          "height": 931.5
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 113.7,
+          "right": 110.4,
+          "bottom": 206.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -113.7,
+          "y": 1194.9,
+          "width": 1304.1,
+          "height": 931.5
+        },
+        "firstSeen": 20.961,
+        "lastSeen": 20.961,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.961
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 22.42,
+        "selector": "#h7-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 131.02,
+          "top": 235.81,
+          "right": 895.76,
+          "bottom": 434.2,
+          "width": 764.74,
+          "height": 198.39
+        },
+        "containerSelector": "#h8a-t",
+        "text": "SO THEY NAMED IT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 131.02,
+          "y": 235.81,
+          "width": 764.74,
+          "height": 198.39
+        },
+        "firstSeen": 22.42,
+        "lastSeen": 22.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.42
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.772,
+        "selector": "#t8",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 200.55,
+          "top": 465.96,
+          "right": 1033.42,
+          "bottom": 1155.93,
+          "width": 832.87,
+          "height": 689.98
+        },
+        "containerSelector": "#tb8",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 190,
+          "top": 470,
+          "right": 1030,
+          "bottom": 1146,
+          "width": 840,
+          "height": 676
+        },
+        "overflow": {
+          "right": 3.42,
+          "top": 4.04,
+          "bottom": 9.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 200.55,
+          "y": 465.96,
+          "width": 832.87,
+          "height": 689.98
+        },
+        "firstSeen": 24.772,
+        "lastSeen": 24.772,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.772
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.772,
+        "selector": "#t8a-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 520.53,
+          "top": 914.74,
+          "right": 608.31,
+          "bottom": 993.44,
+          "width": 87.78,
+          "height": 78.69
+        },
+        "containerSelector": "#t8a-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 523.34,
+          "top": 914.9,
+          "right": 605.31,
+          "bottom": 996.88,
+          "width": 81.98,
+          "height": 81.98
+        },
+        "overflow": {
+          "left": 2.81,
+          "right": 3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 520.53,
+          "y": 914.74,
+          "width": 87.78,
+          "height": 78.69
+        },
+        "firstSeen": 24.772,
+        "lastSeen": 24.772,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.772
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 24.772,
+        "selector": "#t8b-lid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 610.41,
+          "top": 919.45,
+          "right": 698.19,
+          "bottom": 998.15,
+          "width": 87.78,
+          "height": 78.69
+        },
+        "containerSelector": "#t8b-eye",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 613.21,
+          "top": 919.61,
+          "right": 695.19,
+          "bottom": 1001.59,
+          "width": 81.98,
+          "height": 81.98
+        },
+        "overflow": {
+          "left": 2.8,
+          "right": 3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 610.41,
+          "y": 919.45,
+          "width": 87.78,
+          "height": 78.69
+        },
+        "firstSeen": 24.772,
+        "lastSeen": 24.772,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.772
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 24.772,
+        "selector": "#g8 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1132,
+          "right": 1188,
+          "bottom": 2032,
+          "width": 1260,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 112
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1132,
+          "width": 1260,
+          "height": 900
+        },
+        "firstSeen": 24.772,
+        "lastSeen": 24.772,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.772
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 24.772,
+        "selector": "#g8 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1120,
+          "right": 1180,
+          "bottom": 2020,
+          "width": 1260,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 100
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1120,
+          "width": 1260,
+          "height": 900
+        },
+        "firstSeen": 24.772,
+        "lastSeen": 24.772,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.772
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#h9c-t",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 128.92,
+          "top": 241.6,
+          "right": 561.81,
+          "bottom": 430.4,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "containerSelector": "#h9d > i:nth-of-type(2)",
+        "text": "THE NAME",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.33,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 128.92,
+          "y": 241.6,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#b90 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -30,
+          "top": 700,
+          "right": 220,
+          "bottom": 1760,
+          "width": 250,
+          "height": 1060
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -30,
+          "y": 700,
+          "width": 250,
+          "height": 1060
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#b94 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 859,
+          "top": 587.14,
+          "right": 1119,
+          "bottom": 1727.14,
+          "width": 260,
+          "height": 1140
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 39
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 859,
+          "y": 587.14,
+          "width": 260,
+          "height": 1140
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#b94 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 850,
+          "top": 577.14,
+          "right": 1110,
+          "bottom": 1717.14,
+          "width": 260,
+          "height": 1140
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 850,
+          "y": 577.14,
+          "width": 260,
+          "height": 1140
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#g9 > i:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -72,
+          "top": 1652,
+          "right": 1188,
+          "bottom": 2072,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 72,
+          "right": 108,
+          "bottom": 152
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -72,
+          "y": 1652,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#g9 > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -80,
+          "top": 1640,
+          "right": 1180,
+          "bottom": 2060,
+          "width": 1260,
+          "height": 420
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 100,
+          "bottom": 140
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -80,
+          "y": 1640,
+          "width": 1260,
+          "height": 420
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#h9d > i:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -37.53,
+          "top": 328.75,
+          "right": 742.41,
+          "bottom": 671.25,
+          "width": 779.94,
+          "height": 342.49
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 37.53
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -37.53,
+          "y": 328.75,
+          "width": 779.94,
+          "height": 342.49
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.583,
+        "selector": "#h9d > i:nth-of-type(3)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -29.48,
+          "top": 336.81,
+          "right": 734.35,
+          "bottom": 663.19,
+          "width": 763.83,
+          "height": 326.38
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 29.48
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -29.48,
+          "y": 336.81,
+          "width": 763.83,
+          "height": 326.38
+        },
+        "firstSeen": 28.583,
+        "lastSeen": 28.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.583
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 29.318,
+        "selector": "#h9c-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 128.92,
+          "top": 241.6,
+          "right": 561.81,
+          "bottom": 430.4,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "containerSelector": "#c10a-t",
+        "text": "THE NAME",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 128.92,
+          "y": 241.6,
+          "width": 432.89,
+          "height": 188.8
+        },
+        "firstSeen": 29.318,
+        "lastSeen": 29.318,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.318
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 29.318,
+        "selector": "#h9d-t",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 133.15,
+          "top": 374,
+          "right": 572.14,
+          "bottom": 611,
+          "width": 438.99,
+          "height": 237
+        },
+        "containerSelector": "#c10a-t",
+        "text": "STAYED.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 133.15,
+          "y": 374,
+          "width": 438.99,
+          "height": 237
+        },
+        "firstSeen": 29.318,
+        "lastSeen": 29.318,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.318
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#c10a-t",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 129.72,
+          "top": 234.59,
+          "right": 739.01,
+          "bottom": 496.42,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "containerSelector": "#h1e > i:nth-of-type(3)",
+        "text": "COMMENT",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 129.72,
+          "y": 234.59,
+          "width": 609.29,
+          "height": 261.83
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#c10n",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 116.96,
+          "top": 993.61,
+          "right": 864.33,
+          "bottom": 1097.39,
+          "width": 747.37,
+          "height": 103.78
+        },
+        "containerSelector": "#t1-i",
+        "text": "we’ll send you the homes nearby",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 116.96,
+          "y": 993.61,
+          "width": 747.37,
+          "height": 103.78
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w90 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 223.2,
+          "top": 556.29,
+          "right": 302.67,
+          "bottom": 783.3,
+          "width": 79.47,
+          "height": 227.01
+        },
+        "containerSelector": "#s1-bg",
+        "text": "B",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 223.2,
+          "y": 556.29,
+          "width": 79.47,
+          "height": 227.01
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w91 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 358.92,
+          "top": 556.5,
+          "right": 438.09,
+          "bottom": 783.49,
+          "width": 79.17,
+          "height": 226.99
+        },
+        "containerSelector": "#s1-bg",
+        "text": "R",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 358.92,
+          "y": 556.5,
+          "width": 79.17,
+          "height": 226.99
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w92 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 513.1,
+          "top": 557.25,
+          "right": 550.95,
+          "bottom": 782.45,
+          "width": 37.85,
+          "height": 225.2
+        },
+        "containerSelector": "#s1-bg",
+        "text": "I",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 513.1,
+          "y": 557.25,
+          "width": 37.85,
+          "height": 225.2
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w93 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 629.55,
+          "top": 557.03,
+          "right": 704.47,
+          "bottom": 782.87,
+          "width": 74.92,
+          "height": 225.84
+        },
+        "containerSelector": "#s1-bg",
+        "text": "C",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 629.55,
+          "y": 557.03,
+          "width": 74.92,
+          "height": 225.84
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w94 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 761.27,
+          "top": 556.31,
+          "right": 839.79,
+          "bottom": 783.28,
+          "width": 78.52,
+          "height": 226.97
+        },
+        "containerSelector": "#s1-bg",
+        "text": "K",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 761.27,
+          "y": 556.31,
+          "width": 78.52,
+          "height": 226.97
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 32.394,
+        "selector": "#w95 > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 164.78,
+          "top": 762.57,
+          "right": 228.43,
+          "bottom": 988.22,
+          "width": 63.65,
+          "height": 225.65
+        },
+        "containerSelector": "#t1-i",
+        "text": "F",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 164.78,
+          "y": 762.57,
+          "width": 63.65,
+          "height": 225.65
+        },
+        "firstSeen": 32.394,
+        "lastSeen": 32.394,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.394
+        ]
+      }
+    ],
+    "duration": 34.3,
+    "samples": [
+      1.906,
+      5.717,
+      9.528,
+      13.339,
+      17.15,
+      20.961,
+      24.772,
+      28.583,
+      32.394,
+      34.267
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 96,
+    "truncated": true,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.77:1; WCAG AA requires 3:1.",
+        "text": "B",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(239,177,53)",
+        "ratio": 1.77,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(104,102,97)",
+        "large": true,
+        "selector": "#w90 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 223.202392578125,
+          "y": 556.291015625,
+          "width": 79.4661865234375,
+          "height": 227.00439453125
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.79:1; WCAG AA requires 3:1.",
+        "text": "R",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(238,176,53)",
+        "ratio": 1.79,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,101,96)",
+        "large": true,
+        "selector": "#w91 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 358.9249267578125,
+          "y": 556.497314453125,
+          "width": 79.16632080078125,
+          "height": 226.993896484375
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.75:1; WCAG AA requires 3:1.",
+        "text": "I",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(240,178,54)",
+        "ratio": 1.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(104,102,97)",
+        "large": true,
+        "selector": "#w92 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 513.1046142578125,
+          "y": 557.2521362304688,
+          "width": 37.84527587890625,
+          "height": 225.197998046875
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.73:1; WCAG AA requires 3:1.",
+        "text": "C",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(241,179,54)",
+        "ratio": 1.73,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(105,103,98)",
+        "large": true,
+        "selector": "#w93 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 629.5538330078125,
+          "y": 557.0291748046875,
+          "width": 74.919677734375,
+          "height": 225.8450927734375
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.75:1; WCAG AA requires 3:1.",
+        "text": "K",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(240,178,54)",
+        "ratio": 1.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(104,102,97)",
+        "large": true,
+        "selector": "#w94 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 761.26708984375,
+          "y": 556.3072509765625,
+          "width": 78.521728515625,
+          "height": 226.971435546875
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.82:1; WCAG AA requires 3:1.",
+        "text": "F",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(235,175,52)",
+        "ratio": 1.82,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(102,100,95)",
+        "large": true,
+        "selector": "#w95 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 164.77796936035156,
+          "y": 762.5675659179688,
+          "width": 63.656402587890625,
+          "height": 225.64849853515625
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.84:1; WCAG AA requires 3:1.",
+        "text": "I",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(234,174,52)",
+        "ratio": 1.84,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(101,99,95)",
+        "large": true,
+        "selector": "#w96 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 311.50457763671875,
+          "y": 762.692138671875,
+          "width": 37.845367431640625,
+          "height": 225.197998046875
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.79:1; WCAG AA requires 3:1.",
+        "text": "E",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(236,176,68)",
+        "ratio": 1.79,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,101,96)",
+        "large": true,
+        "selector": "#w97 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 430.9819641113281,
+          "y": 762.10693359375,
+          "width": 69.45223999023438,
+          "height": 226.65460205078125
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.8:1; WCAG AA requires 3:1.",
+        "text": "L",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(236,176,53)",
+        "ratio": 1.8,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,101,96)",
+        "large": true,
+        "selector": "#w98 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 565.2586669921875,
+          "y": 761.9425048828125,
+          "width": 67.33856201171875,
+          "height": 226.5809326171875
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.77:1; WCAG AA requires 3:1.",
+        "text": "D",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(238,177,54)",
+        "ratio": 1.77,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(103,101,96)",
+        "large": true,
+        "selector": "#w99 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 695.3289794921875,
+          "y": 762.4442138671875,
+          "width": 77.769287109375,
+          "height": 225.8948974609375
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.82:1; WCAG AA requires 3:1.",
+        "text": "S",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(235,175,52)",
+        "ratio": 1.82,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(102,100,95)",
+        "large": true,
+        "selector": "#w910 > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 831.5122680664062,
+          "y": 762.3851318359375,
+          "width": 73.0150146484375,
+          "height": 225.81182861328125
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.94:1; WCAG AA requires 3:1.",
+        "text": "WHATEVER",
+        "fg": "rgb(251,246,234)",
+        "bg": "rgb(228,169,47)",
+        "ratio": 1.94,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(97,96,91)",
+        "large": true,
+        "selector": "#h1e-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 144.07534790039062,
+          "width": 763.8559675216675,
+          "height": 389.5097961425781
+        },
+        "time": 32.394,
+        "times": [
+          32.394
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.906,
+      9.528,
+      17.15,
+      24.772,
+      32.394
+    ],
+    "checked": 31,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's closing card (2 lines) is on screen 0.64 s (±0.01 s), under the 2.00 s its longest line \"DON’T PULL\" needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "DON’T PULL",
+        "selector": "#h1a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 140.98,
+          "width": 800,
+          "height": 395.69999999999993
+        },
+        "time": 33.668,
+        "words": 2,
+        "seconds": 0.636,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 33.302,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.427,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.552,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.676,
+            "opacity": 1,
+            "heightPx": 396
+          },
+          {
+            "time": 33.801,
+            "opacity": 1,
+            "heightPx": 181
+          },
+          {
+            "time": 33.926,
+            "opacity": 1,
+            "heightPx": 211
+          },
+          {
+            "time": 34.051,
+            "opacity": 1,
+            "heightPx": 211
+          },
+          {
+            "time": 34.175,
+            "opacity": 1,
+            "heightPx": 211
+          }
+        ],
+        "elements": [
+          {
+            "selector": "#h1a",
+            "text": "DON’T PULL",
+            "words": 2,
+            "time": 33.668,
+            "seconds": 0.636
+          },
+          {
+            "selector": "#h1b",
+            "text": "THIS BRICK.",
+            "words": 2,
+            "time": 33.739,
+            "seconds": 0.565
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 275
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

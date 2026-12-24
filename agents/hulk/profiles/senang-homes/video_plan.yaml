@@ -201,6 +201,8 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: who-blew-20-candles, title: "Who blew out 20 candles?", angle: curiosity-loop, project: videos/who-blew-20-candles,
        note: "paper collage, Vox style, rendered 2026-12-24 (28 s seamless loop): a new condo's 99-year lease with 20 years already gone; not scheduled, the owner picks the date; before it posts: recheck tools/lease-years.cjs, and set up the LEASE keyword in LinkDM", status: scripted}
   property:
+    - {slug: brickfields-dont-pull, title: "Don't pull this brick (Brickfields)", angle: curiosity-loop, sheet_projects: [Sentral Suites, One Seputeh Residence], project: videos/brickfields-dont-pull,
+       note: "How KL got its names, part 2 (part 1 is bangsar-two-names, 8 Jan); paper collage, Vox style, rendered 2026-12-24 (34 s seamless loop); not scheduled, the owner picks a date after 8 Jan; no prices; before it posts: recheck that both homes are still listed, and set up the BRICKFIELDS keyword in LinkDM", status: scripted}
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],
        object: "a map pin per project; size, tenure and VP count up per pin", note: "moved from 2026-11-17: needs the listings sheet"}

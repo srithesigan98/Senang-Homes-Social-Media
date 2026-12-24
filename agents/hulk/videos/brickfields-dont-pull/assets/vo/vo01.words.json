@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "Don't",
+  "start": 0.02,
+  "end": 0.383
+ },
+ {
+  "id": "w1",
+  "text": "pull",
+  "start": 0.383,
+  "end": 0.625
+ },
+ {
+  "id": "w2",
+  "text": "this",
+  "start": 0.625,
+  "end": 0.867
+ },
+ {
+  "id": "w3",
+  "text": "brick.",
+  "start": 0.867,
+  "end": 1.17
+ }
+]

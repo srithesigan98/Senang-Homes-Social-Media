@@ -1,0 +1,12 @@
+# Review: Don't pull this brick (Brickfields)
+- **Not scheduled, not posted.** The owner picks the date. It calls itself part 2, so it goes out after Bangsar (8 January).
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The brick and the building have eyes; the two historical men have bricks for heads and a name plate.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 34.3 s, 23 MB, -15.0 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** contrast and overlap at 32.4 s only, where the hook's sheet has already covered the comment scene; and the closing return to the hook (0.6 s, it is the loop).
+- **Looked at:** two frames a second across the full render, eight larger frames, and the first frame against the last.
+- **Loop:** the last frame has the same pose as the first. The paper grain differs, as it does eight times a second all through the film.
+- **Logo:** top right for the whole film (owner's rule). A test of every title against the logo box, ten times a second, found contact only while titles slam in or bounce.
+- **Voice:** a speech recogniser (Whisper base.en) got the finished mix right apart from the spelling of "Yap Ah Loy" and "build and brick" for "build in brick" (the picture spells it out). No person has listened to it.
+- **Fixed on the way:** a paper-flip covered the word "build"; the voice was too quiet; a title ran to the edge; the counter spilled out of its label; kiln smoke drifted under the logo.
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries, since the pages are blocked here. The sources agree on the bricks and on 1881; they differ on when the first kilns opened and who built them, so the film gives no year for the kilns.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.

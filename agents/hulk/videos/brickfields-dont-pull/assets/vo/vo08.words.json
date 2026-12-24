@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Later,",
+  "start": 0.04,
+  "end": 0.405
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.405,
+  "end": 0.587
+ },
+ {
+  "id": "w2",
+  "text": "factory",
+  "start": 0.587,
+  "end": 1.074
+ },
+ {
+  "id": "w3",
+  "text": "there",
+  "start": 1.074,
+  "end": 1.317
+ },
+ {
+  "id": "w4",
+  "text": "helped",
+  "start": 1.317,
+  "end": 1.682
+ },
+ {
+  "id": "w5",
+  "text": "build",
+  "start": 1.682,
+  "end": 1.987
+ },
+ {
+  "id": "w6",
+  "text": "this.",
+  "start": 1.987,
+  "end": 2.23
+ },
+ {
+  "id": "w7",
+  "text": "It",
+  "start": 2.57,
+  "end": 2.735
+ },
+ {
+  "id": "w8",
+  "text": "took",
+  "start": 2.735,
+  "end": 2.955
+ },
+ {
+  "id": "w9",
+  "text": "about",
+  "start": 2.955,
+  "end": 3.285
+ },
+ {
+  "id": "w10",
+  "text": "4",
+  "start": 3.285,
+  "end": 3.505
+ },
+ {
+  "id": "w11",
+  "text": "million",
+  "start": 3.505,
+  "end": 3.89
+ },
+ {
+  "id": "w12",
+  "text": "bricks.",
+  "start": 3.89,
+  "end": 4.22
+ }
+]
