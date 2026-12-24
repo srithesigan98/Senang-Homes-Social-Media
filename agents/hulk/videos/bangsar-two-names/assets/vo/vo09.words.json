@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Today,",
+  "start": 0.05,
+  "end": 0.376
+ },
+ {
+  "id": "w1",
+  "text": "we",
+  "start": 0.376,
+  "end": 0.593
+ },
+ {
+  "id": "w2",
+  "text": "list",
+  "start": 0.593,
+  "end": 0.864
+ },
+ {
+  "id": "w3",
+  "text": "nine",
+  "start": 0.864,
+  "end": 1.136
+ },
+ {
+  "id": "w4",
+  "text": "projects",
+  "start": 1.136,
+  "end": 1.733
+ },
+ {
+  "id": "w5",
+  "text": "there.",
+  "start": 1.733,
+  "end": 1.95
+ },
+ {
+  "id": "w6",
+  "text": "Comment",
+  "start": 2.26,
+  "end": 2.679
+ },
+ {
+  "id": "w7",
+  "text": "\u201cBANGSAR\u201d",
+  "start": 2.679,
+  "end": 3.099
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 3.099,
+  "end": 3.361
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.361,
+  "end": 3.518
+ },
+ {
+  "id": "w10",
+  "text": "list.",
+  "start": 3.518,
+  "end": 3.78
+ }
+]

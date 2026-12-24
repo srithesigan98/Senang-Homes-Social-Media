@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Both.",
+  "start": 0.04,
+  "end": 0.372
+ },
+ {
+  "id": "w1",
+  "text": "Open",
+  "start": 0.372,
+  "end": 0.771
+ },
+ {
+  "id": "w2",
+  "text": "it,",
+  "start": 0.771,
+  "end": 0.97
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 1.06,
+  "end": 1.218
+ },
+ {
+  "id": "w4",
+  "text": "there",
+  "start": 1.218,
+  "end": 1.376
+ },
+ {
+  "id": "w5",
+  "text": "are",
+  "start": 1.376,
+  "end": 1.534
+ },
+ {
+  "id": "w6",
+  "text": "two",
+  "start": 1.534,
+  "end": 1.692
+ },
+ {
+  "id": "w7",
+  "text": "more.",
+  "start": 1.692,
+  "end": 1.89
+ }
+]

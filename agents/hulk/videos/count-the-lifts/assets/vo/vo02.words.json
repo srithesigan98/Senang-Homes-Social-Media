@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "press",
+  "start": 0.24,
+  "end": 0.49
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.49,
+  "end": 0.64
+ },
+ {
+  "id": "w3",
+  "text": "button.",
+  "start": 0.64,
+  "end": 0.89
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.12,
+  "end": 1.302
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.302,
+  "end": 1.483
+ },
+ {
+  "id": "w6",
+  "text": "wait.",
+  "start": 1.483,
+  "end": 1.71
+ },
+ {
+  "id": "w7",
+  "text": "In",
+  "start": 2.07,
+  "end": 2.253
+ },
+ {
+  "id": "w8",
+  "text": "some",
+  "start": 2.253,
+  "end": 2.496
+ },
+ {
+  "id": "w9",
+  "text": "KL",
+  "start": 2.496,
+  "end": 2.862
+ },
+ {
+  "id": "w10",
+  "text": "condos,",
+  "start": 2.862,
+  "end": 3.41
+ },
+ {
+  "id": "w11",
+  "text": "people",
+  "start": 3.65,
+  "end": 4.014
+ },
+ {
+  "id": "w12",
+  "text": "say",
+  "start": 4.014,
+  "end": 4.221
+ },
+ {
+  "id": "w13",
+  "text": "it",
+  "start": 4.221,
+  "end": 4.377
+ },
+ {
+  "id": "w14",
+  "text": "takes",
+  "start": 4.377,
+  "end": 4.689
+ },
+ {
+  "id": "w15",
+  "text": "over",
+  "start": 4.689,
+  "end": 4.949
+ },
+ {
+  "id": "w16",
+  "text": "10",
+  "start": 4.949,
+  "end": 5.156
+ },
+ {
+  "id": "w17",
+  "text": "minutes.",
+  "start": 5.156,
+  "end": 5.52
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "next",
+  "start": 0.212,
+  "end": 0.471
+ },
+ {
+  "id": "w2",
+  "text": "time",
+  "start": 0.471,
+  "end": 0.686
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.686,
+  "end": 0.858
+ },
+ {
+  "id": "w4",
+  "text": "say",
+  "start": 0.858,
+  "end": 1.031
+ },
+ {
+  "id": "w5",
+  "text": "it,",
+  "start": 1.031,
+  "end": 1.16
+ },
+ {
+  "id": "w6",
+  "text": "remember...",
+  "start": 1.38,
+  "end": 1.95
+ }
+]

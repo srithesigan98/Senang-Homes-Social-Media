@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Want",
+  "start": 0.05,
+  "end": 0.267
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.267,
+  "end": 0.397
+ },
+ {
+  "id": "w2",
+  "text": "whole",
+  "start": 0.397,
+  "end": 0.613
+ },
+ {
+  "id": "w3",
+  "text": "again?",
+  "start": 0.613,
+  "end": 0.83
+ },
+ {
+  "id": "w4",
+  "text": "Leave",
+  "start": 1.12,
+  "end": 1.415
+ },
+ {
+  "id": "w5",
+  "text": "both",
+  "start": 1.415,
+  "end": 1.711
+ },
+ {
+  "id": "w6",
+  "text": "doors",
+  "start": 1.711,
+  "end": 2.065
+ },
+ {
+  "id": "w7",
+  "text": "open.",
+  "start": 2.065,
+  "end": 2.42
+ }
+]

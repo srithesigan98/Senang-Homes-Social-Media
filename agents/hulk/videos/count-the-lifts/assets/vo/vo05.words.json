@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "20",
+  "start": 0.03,
+  "end": 0.371
+ },
+ {
+  "id": "w1",
+  "text": "to",
+  "start": 0.371,
+  "end": 0.566
+ },
+ {
+  "id": "w2",
+  "text": "30",
+  "start": 0.566,
+  "end": 0.858
+ },
+ {
+  "id": "w3",
+  "text": "homes",
+  "start": 0.858,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.15,
+  "end": 1.393
+ },
+ {
+  "id": "w5",
+  "text": "each",
+  "start": 1.393,
+  "end": 1.637
+ },
+ {
+  "id": "w6",
+  "text": "lift?",
+  "start": 1.637,
+  "end": 1.88
+ },
+ {
+  "id": "w7",
+  "text": "That's",
+  "start": 2.17,
+  "end": 2.451
+ },
+ {
+  "id": "w8",
+  "text": "luxury.",
+  "start": 2.451,
+  "end": 2.9
+ },
+ {
+  "id": "w9",
+  "text": "40",
+  "start": 3.13,
+  "end": 3.507
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 3.507,
+  "end": 3.723
+ },
+ {
+  "id": "w11",
+  "text": "60?",
+  "start": 3.723,
+  "end": 4.1
+ },
+ {
+  "id": "w12",
+  "text": "Normal.",
+  "start": 4.28,
+  "end": 4.75
+ }
+]
