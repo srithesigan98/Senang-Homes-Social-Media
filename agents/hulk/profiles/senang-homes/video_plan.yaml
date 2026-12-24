@@ -204,6 +204,10 @@ calendar:
        title: "Who builds Malaysia's best homes?", object: "a crown that tries on three developers as planets and fits one small building",
        project: videos/who-builds-best,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 34 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices; names EcoWorld, Scientex and Sime Darby Property in plain text; on the day recheck that Scientex is still just under 50,000 homes and that neither SP Setia nor Sime Darby Property has reported 2026 sales above EcoWorld's, if either moved set status back to approved", status: ready}
+    - {date: 2027-01-23, slug: the-lantern-cut-corners, type: property, angle: curiosity-loop,
+       title: "This condo cut off its 4 corners. Now it has 8", object: "giant scissors snip a square paper tower into a cross, and the four cut-off pieces fold into the lantern on its roof", sheet_projects: [The Lantern Bangsar],
+       project: videos/the-lantern-cut-corners,
+       note: "paper collage, Vox style, 32.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen; before it posts: the LANTERN reply in Zernio is switched on and gives the floor plans, the developer confirms 174 corner homes out of 180, and recheck RM704,520 in the IG caption on senanghomes.com", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
