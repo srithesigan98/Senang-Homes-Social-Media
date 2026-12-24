@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.169
+ },
+ {
+  "id": "w1",
+  "text": "pitch",
+  "start": 0.169,
+  "end": 0.383
+ },
+ {
+  "id": "w2",
+  "text": "stops",
+  "start": 0.383,
+  "end": 0.683
+ },
+ {
+  "id": "w3",
+  "text": "at",
+  "start": 0.683,
+  "end": 0.812
+ },
+ {
+  "id": "w4",
+  "text": "105.",
+  "start": 0.812,
+  "end": 1.67
+ },
+ {
+  "id": "w5",
+  "text": "Still",
+  "start": 1.97,
+  "end": 2.275
+ },
+ {
+  "id": "w6",
+  "text": "going.",
+  "start": 2.275,
+  "end": 2.64
+ }
+]

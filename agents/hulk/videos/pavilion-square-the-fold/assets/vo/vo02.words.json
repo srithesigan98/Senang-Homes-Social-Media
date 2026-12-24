@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "An",
+  "start": 0.04,
+  "end": 0.195
+ },
+ {
+  "id": "w1",
+  "text": "Olympic",
+  "start": 0.195,
+  "end": 0.607
+ },
+ {
+  "id": "w2",
+  "text": "pool",
+  "start": 0.607,
+  "end": 0.865
+ },
+ {
+  "id": "w3",
+  "text": "stops",
+  "start": 0.865,
+  "end": 1.225
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 1.225,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "50",
+  "start": 1.38,
+  "end": 1.689
+ },
+ {
+  "id": "w6",
+  "text": "metres.",
+  "start": 1.689,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "This",
+  "start": 2.38,
+  "end": 2.58
+ },
+ {
+  "id": "w8",
+  "text": "one",
+  "start": 2.58,
+  "end": 2.78
+ },
+ {
+  "id": "w9",
+  "text": "keeps",
+  "start": 2.78,
+  "end": 3.08
+ },
+ {
+  "id": "w10",
+  "text": "going.",
+  "start": 3.08,
+  "end": 3.38
+ }
+]

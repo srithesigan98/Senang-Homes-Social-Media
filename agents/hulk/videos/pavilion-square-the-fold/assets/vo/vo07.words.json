@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.221,
+  "end": 0.357
+ },
+ {
+  "id": "w2",
+  "text": "city",
+  "start": 0.357,
+  "end": 0.583
+ },
+ {
+  "id": "w3",
+  "text": "starts",
+  "start": 0.583,
+  "end": 0.945
+ },
+ {
+  "id": "w4",
+  "text": "where",
+  "start": 0.945,
+  "end": 1.126
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.126,
+  "end": 1.262
+ },
+ {
+  "id": "w6",
+  "text": "water",
+  "start": 1.262,
+  "end": 1.534
+ },
+ {
+  "id": "w7",
+  "text": "ends.",
+  "start": 1.534,
+  "end": 1.76
+ }
+]
