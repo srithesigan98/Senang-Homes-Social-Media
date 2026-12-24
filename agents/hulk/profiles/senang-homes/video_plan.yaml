@@ -89,7 +89,7 @@ calendar:
        note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: posted}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
-       project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
+       project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: posted}
     - {date: 2026-12-25, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
@@ -157,14 +157,29 @@ calendar:
        title: "Offices or homes?", object: "two towers with faces, one floor for each KL skyscraper, and a planet with all 204",
        project: videos/kl-skyline-planet,
        note: "flat-vector science-explainer look, English voice, 28 s seamless loop, follow CTA (no LinkDM keyword); same script as kl-skyline-tug-of-war; on the day recount 105, 81, 18 and 178 on the Skyscraper Center page, if they moved set status back to approved", status: ready}
+    - {date: 2027-01-11, slug: brickfields-dont-pull, type: property, angle: curiosity-loop,
+       title: "Don't pull this brick (Brickfields)", object: "a clock-tower building standing on one paper brick that a hand is pulling out", sheet_projects: [Sentral Suites, One Seputeh Residence],
+       project: videos/brickfields-dont-pull,
+       note: "How KL got its names, part 2 (after bangsar-two-names); paper collage, Vox style, 34.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; on the day recheck that senanghomes.com still lists both homes, and set up the BRICKFIELDS keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
        title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
        project: videos/not-yours-yet,
        note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; RM600,000 is an example, not a listing; before it posts: a banker confirms the 'tell your bank' line (SCRIPT.md) and the EXTRA keyword is set up in LinkDM", status: ready}
+    - {date: 2027-01-13, slug: sentul-you-can-eat, type: property, angle: curiosity-loop,
+       title: "You can eat Sentul", object: "a paper gentleman bites the end off the SENTUL station sign, and six fruits spell the name", sheet_projects: [Minest (Sentul)],
+       project: videos/sentul-you-can-eat,
+       note: "How KL got its names, part 3 (after brickfields-dont-pull); paper collage, Vox style, 34.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: ask a Tamil speaker about the 'senggul tul' card, recheck that Minest is still listed, and set up the SENTUL keyword in LinkDM", status: ready}
     - {date: 2027-01-14, slug: kl-skyline-tug-of-war, type: education, angle: by-the-numbers,
        title: "Offices or homes? The KL skyline tug-of-war", object: "two teams of paper towers pull a rope over a ruler, one step is one tower",
        project: videos/kl-skyline-tug-of-war, instagram: trial,
        note: "paper collage, Vox style, 28.5 s seamless loop, follow CTA (no LinkDM keyword); second version of kl-skyline-planet: a trial reel on Instagram, a normal post elsewhere (owner, 2026-12-24); same recount on the day", status: ready}
+    - {date: 2027-01-15, slug: who-blew-20-candles, type: education, angle: curiosity-loop,
+       title: "Who blew out 20 candles?", object: "a new condo on a birthday cake with 99 candles, 20 already out", project: videos/who-blew-20-candles,
+       note: "paper collage, Vox style, 28.4 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; the 2106 lease is an example, not a listing; on the day rerun tools/lease-years.cjs (79 to 97 years left at handover, middle 94), and set up the LEASE keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-16, slug: the-shang-55-weekends, type: property, angle: curiosity-loop,
+       title: "This condo takes more than a year to finish", object: "a tear-off calendar counts 55 weekends up a cut-open paper condo; the dog wins everything", sheet_projects: [The Shang Residence],
+       project: videos/the-shang-55-weekends,
+       note: "paper collage, Vox style, 38.8 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen, never say pets are allowed; before it posts: the SHANG keyword in LinkDM sends the list of 55 facilities, recheck RM580,446 in the IG caption and the 2029 completion on senanghomes.com", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

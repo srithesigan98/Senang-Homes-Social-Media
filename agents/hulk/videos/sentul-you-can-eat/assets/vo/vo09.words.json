@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.209
+ },
+ {
+  "id": "w1",
+  "text": "workshops",
+  "start": 0.209,
+  "end": 0.716
+ },
+ {
+  "id": "w2",
+  "text": "closed.",
+  "start": 0.716,
+  "end": 1.11
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.35,
+  "end": 1.543
+ },
+ {
+  "id": "w4",
+  "text": "name",
+  "start": 1.543,
+  "end": 1.864
+ },
+ {
+  "id": "w5",
+  "text": "stayed.",
+  "start": 1.864,
+  "end": 2.25
+ }
+]

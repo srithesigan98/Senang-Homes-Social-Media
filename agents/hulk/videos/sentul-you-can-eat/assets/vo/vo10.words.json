@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.47
+ },
+ {
+  "id": "w1",
+  "text": "\u201cSENTUL\u201d",
+  "start": 0.47,
+  "end": 0.9
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 1.15,
+  "end": 1.355
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.355,
+  "end": 1.509
+ },
+ {
+  "id": "w4",
+  "text": "homes",
+  "start": 1.509,
+  "end": 1.817
+ },
+ {
+  "id": "w5",
+  "text": "we",
+  "start": 1.817,
+  "end": 2.023
+ },
+ {
+  "id": "w6",
+  "text": "list",
+  "start": 2.023,
+  "end": 2.279
+ },
+ {
+  "id": "w7",
+  "text": "near",
+  "start": 2.279,
+  "end": 2.485
+ },
+ {
+  "id": "w8",
+  "text": "there.",
+  "start": 2.485,
+  "end": 2.69
+ }
+]

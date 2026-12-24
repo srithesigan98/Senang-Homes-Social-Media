@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "55",
+  "start": 0.06,
+  "end": 0.655
+ },
+ {
+  "id": "w1",
+  "text": "facilities,",
+  "start": 0.655,
+  "end": 1.249
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 1.249,
+  "end": 1.487
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 1.487,
+  "end": 1.784
+ },
+ {
+  "id": "w4",
+  "text": "weekend.",
+  "start": 1.784,
+  "end": 2.26
+ },
+ {
+  "id": "w5",
+  "text": "Wait",
+  "start": 2.62,
+  "end": 2.836
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 2.836,
+  "end": 3.052
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 3.052,
+  "end": 3.181
+ },
+ {
+  "id": "w8",
+  "text": "last",
+  "start": 3.181,
+  "end": 3.397
+ },
+ {
+  "id": "w9",
+  "text": "one.",
+  "start": 3.397,
+  "end": 3.57
+ }
+]

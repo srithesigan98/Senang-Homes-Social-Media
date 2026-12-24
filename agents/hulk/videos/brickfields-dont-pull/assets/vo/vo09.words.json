@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "kilns",
+  "start": 0.245,
+  "end": 0.635
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.635,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "gone.",
+  "start": 0.83,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.31,
+  "end": 1.492
+ },
+ {
+  "id": "w5",
+  "text": "name",
+  "start": 1.492,
+  "end": 1.796
+ },
+ {
+  "id": "w6",
+  "text": "stayed.",
+  "start": 1.796,
+  "end": 2.16
+ }
+]

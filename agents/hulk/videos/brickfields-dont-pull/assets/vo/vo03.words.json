@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.195
+ },
+ {
+  "id": "w1",
+  "text": "1881,",
+  "start": 0.195,
+  "end": 1.02
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 1.19,
+  "end": 1.355
+ },
+ {
+  "id": "w3",
+  "text": "town",
+  "start": 1.355,
+  "end": 1.629
+ },
+ {
+  "id": "w4",
+  "text": "was",
+  "start": 1.629,
+  "end": 1.848
+ },
+ {
+  "id": "w5",
+  "text": "wood",
+  "start": 1.848,
+  "end": 2.067
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.067,
+  "end": 2.287
+ },
+ {
+  "id": "w7",
+  "text": "palm",
+  "start": 2.287,
+  "end": 2.561
+ },
+ {
+  "id": "w8",
+  "text": "leaves.",
+  "start": 2.561,
+  "end": 2.89
+ },
+ {
+  "id": "w9",
+  "text": "That",
+  "start": 3.2,
+  "end": 3.435
+ },
+ {
+  "id": "w10",
+  "text": "year,",
+  "start": 3.435,
+  "end": 3.671
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 3.671,
+  "end": 3.847
+ },
+ {
+  "id": "w12",
+  "text": "burned.",
+  "start": 3.847,
+  "end": 4.2
+ },
+ {
+  "id": "w13",
+  "text": "Then",
+  "start": 4.48,
+  "end": 4.654
+ },
+ {
+  "id": "w14",
+  "text": "it",
+  "start": 4.654,
+  "end": 4.785
+ },
+ {
+  "id": "w15",
+  "text": "flooded.",
+  "start": 4.785,
+  "end": 5.09
+ }
+]

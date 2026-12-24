@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.207
+ },
+ {
+  "id": "w1",
+  "text": "land",
+  "start": 0.207,
+  "end": 0.487
+ },
+ {
+  "id": "w2",
+  "text": "did.",
+  "start": 0.487,
+  "end": 0.71
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.13,
+  "end": 1.263
+ },
+ {
+  "id": "w4",
+  "text": "clock",
+  "start": 1.263,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "starts",
+  "start": 1.53,
+  "end": 1.886
+ },
+ {
+  "id": "w6",
+  "text": "when",
+  "start": 1.886,
+  "end": 2.063
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.063,
+  "end": 2.197
+ },
+ {
+  "id": "w8",
+  "text": "land",
+  "start": 2.197,
+  "end": 2.419
+ },
+ {
+  "id": "w9",
+  "text": "gets",
+  "start": 2.419,
+  "end": 2.641
+ },
+ {
+  "id": "w10",
+  "text": "its",
+  "start": 2.641,
+  "end": 2.819
+ },
+ {
+  "id": "w11",
+  "text": "title,",
+  "start": 2.819,
+  "end": 3.13
+ },
+ {
+  "id": "w12",
+  "text": "not",
+  "start": 3.38,
+  "end": 3.595
+ },
+ {
+  "id": "w13",
+  "text": "when",
+  "start": 3.595,
+  "end": 3.768
+ },
+ {
+  "id": "w14",
+  "text": "you",
+  "start": 3.768,
+  "end": 3.94
+ },
+ {
+  "id": "w15",
+  "text": "get",
+  "start": 3.94,
+  "end": 4.112
+ },
+ {
+  "id": "w16",
+  "text": "your",
+  "start": 4.112,
+  "end": 4.285
+ },
+ {
+  "id": "w17",
+  "text": "keys.",
+  "start": 4.285,
+  "end": 4.5
+ }
+]

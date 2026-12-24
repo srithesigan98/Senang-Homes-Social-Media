@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.238
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.238,
+  "end": 0.654
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.654,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "brand",
+  "start": 0.81,
+  "end": 1.122
+ },
+ {
+  "id": "w4",
+  "text": "new.",
+  "start": 1.122,
+  "end": 1.33
+ },
+ {
+  "id": "w5",
+  "text": "Nobody's",
+  "start": 1.65,
+  "end": 2.166
+ },
+ {
+  "id": "w6",
+  "text": "even",
+  "start": 2.166,
+  "end": 2.476
+ },
+ {
+  "id": "w7",
+  "text": "moved",
+  "start": 2.476,
+  "end": 2.785
+ },
+ {
+  "id": "w8",
+  "text": "in.",
+  "start": 2.785,
+  "end": 2.94
+ }
+]

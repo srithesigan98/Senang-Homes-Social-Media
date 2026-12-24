@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Can",
+  "start": 0.03,
+  "end": 0.201
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.201,
+  "end": 0.372
+ },
+ {
+  "id": "w2",
+  "text": "light",
+  "start": 0.372,
+  "end": 0.585
+ },
+ {
+  "id": "w3",
+  "text": "them",
+  "start": 0.585,
+  "end": 0.756
+ },
+ {
+  "id": "w4",
+  "text": "again?",
+  "start": 0.756,
+  "end": 0.97
+ },
+ {
+  "id": "w5",
+  "text": "Only",
+  "start": 1.38,
+  "end": 1.693
+ },
+ {
+  "id": "w6",
+  "text": "if",
+  "start": 1.693,
+  "end": 1.85
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.85,
+  "end": 2.007
+ },
+ {
+  "id": "w8",
+  "text": "state",
+  "start": 2.007,
+  "end": 2.32
+ },
+ {
+  "id": "w9",
+  "text": "agrees,",
+  "start": 2.32,
+  "end": 2.686
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 2.686,
+  "end": 2.895
+ },
+ {
+  "id": "w11",
+  "text": "no",
+  "start": 2.895,
+  "end": 3.104
+ },
+ {
+  "id": "w12",
+  "text": "neighbour",
+  "start": 3.104,
+  "end": 3.418
+ },
+ {
+  "id": "w13",
+  "text": "votes",
+  "start": 3.418,
+  "end": 3.731
+ },
+ {
+  "id": "w14",
+  "text": "no.",
+  "start": 3.731,
+  "end": 3.94
+ }
+]
