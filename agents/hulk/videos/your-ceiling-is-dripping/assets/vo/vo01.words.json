@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.02,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "ceiling",
+  "start": 0.268,
+  "end": 0.701
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.701,
+  "end": 0.887
+ },
+ {
+  "id": "w3",
+  "text": "dripping.",
+  "start": 0.887,
+  "end": 1.32
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.6,
+  "end": 1.805
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.805,
+  "end": 1.958
+ },
+ {
+  "id": "w6",
+  "text": "law",
+  "start": 1.958,
+  "end": 2.163
+ },
+ {
+  "id": "w7",
+  "text": "already",
+  "start": 2.163,
+  "end": 2.572
+ },
+ {
+  "id": "w8",
+  "text": "has",
+  "start": 2.572,
+  "end": 2.777
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.777,
+  "end": 2.931
+ },
+ {
+  "id": "w10",
+  "text": "suspect.",
+  "start": 2.931,
+  "end": 3.34
+ }
+]

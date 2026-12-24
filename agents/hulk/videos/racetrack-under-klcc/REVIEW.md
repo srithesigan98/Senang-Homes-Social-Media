@@ -1,0 +1,13 @@
+# Review: There's a racetrack under the Twin Towers
+- **Scheduled for Wednesday 27 January 2027, 20:30 MYT** (owner, 2026-12-24).
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 35.97 s, 46 MB, -15.1 LUFS, peak -2.5 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warning kept:** the hook comes back for about a second at the end. It is the loop.
+- **Looked at:** two frames a second across the full render, larger stills on the way, and the first frame against the last.
+- **Loop:** the last frame is the hook again, with the same title and small print. The horse is in another stride, and the paper grain changes as it does all through the film.
+- **Logo:** top right for the whole film (owner's rule).
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right except the spelling of "Jalan Ampang" and "Sungai Besi", and "our race card", heard as "a race card". No person has listened to it.
+- **Fixed on the way:** the race card first showed the nine project names; the rule is no project names on screen, so they are now covered. The first scene change jumped instead of sliding. Horses and crowds were hidden behind the captions.
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries, since the pages are blocked here. The weakest one is "the next March, the digging began": it rests on Wikipedia alone.
+- **Before it posts:** add HORSE as an automation in Zernio and switch it on, or nobody who comments it on Instagram gets a reply. Count the KLCC / City Centre projects on senanghomes.com again: the film says nine, on 24 December 2026.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names. The film shows horse racing as history, with no betting.

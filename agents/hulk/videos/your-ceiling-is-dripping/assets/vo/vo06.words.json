@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.03,
+  "end": 0.256
+ },
+ {
+  "id": "w1",
+  "text": "have",
+  "start": 0.256,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "7",
+  "start": 0.483,
+  "end": 0.822
+ },
+ {
+  "id": "w3",
+  "text": "days",
+  "start": 0.822,
+  "end": 1.105
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.105,
+  "end": 1.331
+ },
+ {
+  "id": "w5",
+  "text": "come",
+  "start": 1.331,
+  "end": 1.557
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 1.557,
+  "end": 1.784
+ },
+ {
+  "id": "w7",
+  "text": "look.",
+  "start": 1.784,
+  "end": 2.01
+ }
+]

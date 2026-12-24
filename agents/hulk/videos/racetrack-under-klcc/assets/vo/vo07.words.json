@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.18
+ },
+ {
+  "id": "w1",
+  "text": "next",
+  "start": 0.18,
+  "end": 0.48
+ },
+ {
+  "id": "w2",
+  "text": "March,",
+  "start": 0.48,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.99,
+  "end": 1.182
+ },
+ {
+  "id": "w4",
+  "text": "digging",
+  "start": 1.182,
+  "end": 1.566
+ },
+ {
+  "id": "w5",
+  "text": "began.",
+  "start": 1.566,
+  "end": 1.95
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.3,
+  "end": 2.495
+ },
+ {
+  "id": "w7",
+  "text": "up",
+  "start": 2.495,
+  "end": 2.642
+ },
+ {
+  "id": "w8",
+  "text": "came",
+  "start": 2.642,
+  "end": 2.886
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.886,
+  "end": 3.033
+ },
+ {
+  "id": "w10",
+  "text": "tallest",
+  "start": 3.033,
+  "end": 3.423
+ },
+ {
+  "id": "w11",
+  "text": "buildings",
+  "start": 3.423,
+  "end": 3.814
+ },
+ {
+  "id": "w12",
+  "text": "in",
+  "start": 3.814,
+  "end": 3.96
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.96,
+  "end": 4.107
+ },
+ {
+  "id": "w14",
+  "text": "world.",
+  "start": 4.107,
+  "end": 4.4
+ }
+]

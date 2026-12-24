@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.172
+ },
+ {
+  "id": "w1",
+  "text": "horses",
+  "start": 0.172,
+  "end": 0.526
+ },
+ {
+  "id": "w2",
+  "text": "packed",
+  "start": 0.526,
+  "end": 0.778
+ },
+ {
+  "id": "w3",
+  "text": "up,",
+  "start": 0.778,
+  "end": 0.93
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.26,
+  "end": 1.489
+ },
+ {
+  "id": "w5",
+  "text": "moved",
+  "start": 1.489,
+  "end": 1.833
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.833,
+  "end": 2.062
+ },
+ {
+  "id": "w7",
+  "text": "Sungai",
+  "start": 2.062,
+  "end": 2.463
+ },
+ {
+  "id": "w8",
+  "text": "Besi.",
+  "start": 2.463,
+  "end": 2.75
+ }
+]

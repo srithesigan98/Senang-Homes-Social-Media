@@ -1,0 +1,14 @@
+# Review: Your ceiling is dripping
+- **Scheduled for Thursday 28 January 2027, 20:30 MYT.** The owner said 26 January (2026-12-24), but another video had just taken that day; the 28th was the first free one.
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 32.8 s, 40 MB, -15.2 LUFS, peak -2.5 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warning kept:** the hook comes back for half a second at the end. It is the loop.
+- **Marked as intended:** the calendar pages and the FOLLOW / FOLLOWING button. The check reads them as overlapping text, but each one fully covers the one below.
+- **Looked at:** two frames a second across the full render, larger stills on the way, and the first frame against the last.
+- **Loop:** the last frame has the same pose as the first. Only the paper grain differs, as it does all through the film.
+- **Logo:** top right for the whole film (owner's rule).
+- **Ends on:** "Follow Senang Homes for more info" (owner's rule for educational videos), then one line that leads back to the hook.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right except the spelling of "Senang" and "write", which it heard as "right". No person has listened to it.
+- **Fixed on the way:** the museum's bucket was black and did not read as a bucket, so it was reprinted in blue; the ceiling stain looked like a bracket; the magnifying glass ran off the page; the stamp hid the door's eyes; the first scene change jumped instead of sliding.
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries of law firms and EdgeProp. Nobody has read the exact words of the Act or the Regulations, and it is worth a lawyer's or a building manager's look before it posts.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.

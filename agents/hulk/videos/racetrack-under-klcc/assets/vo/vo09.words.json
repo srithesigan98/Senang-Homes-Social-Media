@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Today,",
+  "start": 0.04,
+  "end": 0.41
+ },
+ {
+  "id": "w1",
+  "text": "our",
+  "start": 0.41,
+  "end": 0.657
+ },
+ {
+  "id": "w2",
+  "text": "race",
+  "start": 0.657,
+  "end": 0.966
+ },
+ {
+  "id": "w3",
+  "text": "card",
+  "start": 0.966,
+  "end": 1.274
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 1.274,
+  "end": 1.521
+ },
+ {
+  "id": "w5",
+  "text": "nine",
+  "start": 1.521,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "names.",
+  "start": 1.83,
+  "end": 2.2
+ },
+ {
+  "id": "w7",
+  "text": "Comment",
+  "start": 2.56,
+  "end": 2.98
+ },
+ {
+  "id": "w8",
+  "text": "\u201cHORSE\u201d",
+  "start": 2.98,
+  "end": 3.28
+ },
+ {
+  "id": "w9",
+  "text": "for",
+  "start": 3.56,
+  "end": 3.752
+ },
+ {
+  "id": "w10",
+  "text": "our",
+  "start": 3.752,
+  "end": 3.944
+ },
+ {
+  "id": "w11",
+  "text": "homes",
+  "start": 3.944,
+  "end": 4.232
+ },
+ {
+  "id": "w12",
+  "text": "around",
+  "start": 4.232,
+  "end": 4.568
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 4.568,
+  "end": 4.712
+ },
+ {
+  "id": "w14",
+  "text": "city",
+  "start": 4.712,
+  "end": 4.952
+ },
+ {
+  "id": "w15",
+  "text": "centre.",
+  "start": 4.952,
+  "end": 5.24
+ }
+]

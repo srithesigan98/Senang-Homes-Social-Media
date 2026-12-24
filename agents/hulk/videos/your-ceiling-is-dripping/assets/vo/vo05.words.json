@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.227
+ },
+ {
+  "id": "w1",
+  "text": "don\u2019t",
+  "start": 0.227,
+  "end": 0.522
+ },
+ {
+  "id": "w2",
+  "text": "fight",
+  "start": 0.522,
+  "end": 0.768
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.768,
+  "end": 0.965
+ },
+ {
+  "id": "w4",
+  "text": "neighbour.",
+  "start": 0.965,
+  "end": 1.26
+ },
+ {
+  "id": "w5",
+  "text": "Write",
+  "start": 1.51,
+  "end": 1.756
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.756,
+  "end": 1.953
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.953,
+  "end": 2.149
+ },
+ {
+  "id": "w8",
+  "text": "management.",
+  "start": 2.149,
+  "end": 2.69
+ }
+]
