@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "USJ?",
+  "start": 0.232,
+  "end": 0.87
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 1.12,
+  "end": 1.265
+ },
+ {
+  "id": "w3",
+  "text": "U",
+  "start": 1.265,
+  "end": 1.458
+ },
+ {
+  "id": "w4",
+  "text": "hides",
+  "start": 1.458,
+  "end": 1.748
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.748,
+  "end": 1.893
+ },
+ {
+  "id": "w6",
+  "text": "company.",
+  "start": 1.893,
+  "end": 2.28
+ },
+ {
+  "id": "w7",
+  "text": "United",
+  "start": 2.56,
+  "end": 3.057
+ },
+ {
+  "id": "w8",
+  "text": "Estates",
+  "start": 3.057,
+  "end": 3.454
+ },
+ {
+  "id": "w9",
+  "text": "Projects,",
+  "start": 3.454,
+  "end": 4.0
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 4.11,
+  "end": 4.268
+ },
+ {
+  "id": "w11",
+  "text": "developer.",
+  "start": 4.268,
+  "end": 4.74
+ }
+]
