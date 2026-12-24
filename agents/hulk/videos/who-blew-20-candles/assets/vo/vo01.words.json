@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.1,
+  "end": 0.291
+ },
+ {
+  "id": "w1",
+  "text": "blew",
+  "start": 0.291,
+  "end": 0.531
+ },
+ {
+  "id": "w2",
+  "text": "out",
+  "start": 0.531,
+  "end": 0.722
+ },
+ {
+  "id": "w3",
+  "text": "20",
+  "start": 0.722,
+  "end": 1.057
+ },
+ {
+  "id": "w4",
+  "text": "candles?",
+  "start": 1.057,
+  "end": 1.44
+ }
+]

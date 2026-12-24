@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Now",
+  "start": 0.04,
+  "end": 0.246
+ },
+ {
+  "id": "w1",
+  "text": "take",
+  "start": 0.246,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.504,
+  "end": 0.659
+ },
+ {
+  "id": "w3",
+  "text": "35-year",
+  "start": 0.659,
+  "end": 1.432
+ },
+ {
+  "id": "w4",
+  "text": "loan.",
+  "start": 1.432,
+  "end": 1.69
+ },
+ {
+  "id": "w5",
+  "text": "When",
+  "start": 2.1,
+  "end": 2.276
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 2.276,
+  "end": 2.452
+ },
+ {
+  "id": "w7",
+  "text": "finish",
+  "start": 2.452,
+  "end": 2.716
+ },
+ {
+  "id": "w8",
+  "text": "paying,",
+  "start": 2.716,
+  "end": 2.98
+ },
+ {
+  "id": "w9",
+  "text": "44",
+  "start": 3.12,
+  "end": 3.749
+ },
+ {
+  "id": "w10",
+  "text": "are",
+  "start": 3.749,
+  "end": 3.958
+ },
+ {
+  "id": "w11",
+  "text": "left.",
+  "start": 3.958,
+  "end": 4.22
+ }
+]
