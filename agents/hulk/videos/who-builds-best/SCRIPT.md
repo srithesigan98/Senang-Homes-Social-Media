@@ -1,10 +1,10 @@
 # Who builds Malaysia's best homes? (the crown that fits nobody)
 
-**Status: script only.** Not built, no date, not in `video_plan.yaml`.
+**Status: built 24 Dec 2026, 34 s.** No date yet, not in `video_plan.yaml`. How it turned out: `REVIEW.md`. Captions: `post.yaml`.
 
 **Style (owner, 2026-12-24): "write the script for kurzgesagt style".** Flat, colourful science-cartoon look: deep space, saturated colours, round planets with faces, soft glows, one long zoom from space down to a front door. World, characters and copy are our own. Logo top right for the whole video.
 
-About 33 s (30.5 s of voice, timed with the usual narrator, plus gaps), loops into its first frame.
+34 s (30.5 s of voice plus gaps, 17 bars of music), loops into its first frame.
 
 **One object: a golden crown.** It flies like a comet from planet to planet, tries each one on and never stays. In the end it shrinks and fits one small building.
 
@@ -18,25 +18,29 @@ About 33 s (30.5 s of voice, timed with the usual narrator, plus gaps), loops in
 | id | spoken | on screen | picture |
 |---|---|---|---|
 | vo01 | Who builds Malaysia's best homes? | WHO BUILDS THE BEST HOMES? | Already moving: the crown skids off one planet's head and three planets stretch to catch it |
-| vo02 | The biggest seller? EcoWorld. But under half of that was homes. | SELLS THE MOST: ECOWORLD, then 48% HOMES, 44% INDUSTRIAL, 8% SHOPS | The crown lands. The planet opens like an orange into three slices, drawn to scale: houses, factories, shops. The crown drops through the gap |
-| vo03 | Affordable homes? Scientex. Almost fifty thousand built. | AFFORDABLE HOMES: SCIENTEX, counter runs to ALMOST 50,000 | Tiny houses pop up all over the planet, one house for every 1,000. The crown gets stuck on the rooftops and bounces off |
-| vo04 | Top of the awards? Sime Darby Property. Three years running. | NO. 1 AT THE AWARDS: SIME DARBY PROPERTY. 2024, 2025, 2026 | Three trophies swing round the planet like moons. The crown settles, the planet smiles, then it starts to wobble |
+| vo02 | The biggest seller? EcoWorld. But under half of that was homes. | ECOWORLD SELLS THE MOST, then UNDER HALF of what it sold was homes: 48% HOMES, 44% INDUSTRIAL, 8% COMMERCIAL | The crown lands. The planet opens like an orange into three slices, drawn to scale: houses, factories, shops. The crown drops through the gap |
+| vo03 | Affordable homes? Scientex. Almost fifty thousand built. | SCIENTEX, AFFORDABLE HOMES, counter runs to ALMOST 50,000 | Tiny houses pop up all over the planet, one house for every 1,000. The crown gets stuck on the rooftops and bounces off |
+| vo04 | Top of the awards? Sime Darby Property. Three years running. | SIME DARBY PROPERTY, NO. 1 DEVELOPER AWARD, then NO. 1, THREE YEARS RUNNING: 2024, 2025, 2026 | Three trophies swing round the planet like moons. The crown settles, the planet smiles, then it starts to wobble |
 | vo05 | So who gets the crown? | WHO GETS THE CROWN? | Music stops. The crown hangs in space, all three planets look up |
 | vo06 | None of them. You live in a building, not a brand. | A BUILDING, NOT A BRAND | The crown falls. We dive after it through clouds and over a city. It shrinks and lands on one small, surprised building. It fits |
-| vo07 | Finished buildings can get a score. It's called QLASSIC. | QLASSIC, workmanship score out of 100 | The hornbill in a hard hat checks tiles, a door and paint. Ticks fly into a dial |
+| vo07 | Finished buildings can get a score. It's called QLASSIC. | CHECKED + SCORED, workmanship, out of 100, then QLASSIC | The hornbill in a hard hat checks tiles, a door and paint. Ticks fly into a dial |
 | vo08 | Four big developers average seventy eight to eighty six. | BIG DEVELOPERS AVERAGE 78 TO 86 | A ruler from 0 to 100, drawn to scale. Four unnamed flags land at 78, 82, 84 and 86, and the stretch between them glows |
 | vo09 | So before you sign, ask for it. Not built yet? Ask for their last one. | BEFORE YOU SIGN: ASK FOR THE SCORE, then NOT BUILT YET? ASK FOR THEIR LAST ONE | A pen stops just above the contract. Then an empty plot with a crane; an arrow hops to the finished building beside it |
 | vo10 | Follow Senang Homes, for more information like this. | Follow senanghomes, for more information like this | We pull back out to space. The crown takes off again and flies into the first frame |
 
 Small print, one line per scene:
 
-- vo02: "Latest full-year sales, big listed developers. EcoWorld: year to Oct 2026."
+- vo02: "Latest full-year sales, big listed developers. EcoWorld: 12 months to Oct 2026."
 - vo03: "Company count, Nov 2026. 'Affordable' is the company's own definition."
-- vo04: "The Edge Malaysia Top Property Developers Awards. Scores money as well as quality."
-- vo07: "By CIDB. Checks a sample of the building, so still inspect your own unit. Not every building has a score."
+- vo04: "The Edge Malaysia Top Property Developers Awards. They score money as well as quality."
+- vo07: "QLASSIC is run by CIDB. It checks a sample, so still inspect your own unit. Not every building has a score."
 - vo08: "Averages from four developers' own reports, 2025 and 2026."
 
 Voice: local Kokoro `bm_george`, 1.2x. `tools/say.tsv` needs `QLASSIC` as `kjˈuː lˈæsɪk` ("Q-lassic"); the other names come out right.
+
+## Rebuild
+
+From this folder: `python3 tools/build.py` writes the word timings, captions and `index.html`; `python3 tools/music.py bed.wav` then `ffmpeg -i bed.wav -b:a 192k assets/bgm/track.mp3` makes the music; `npm run check`; `npm run render -- -q looks`. The picture is one file, `assets/lib/world.js`: every movement hangs on a spoken word, so a new voice line moves the picture with it. The three facts drawn to scale (the 48/44/8 slices, one house per 1,000 homes, the four scores) are constants near the top.
 
 ## Where each claim comes from
 

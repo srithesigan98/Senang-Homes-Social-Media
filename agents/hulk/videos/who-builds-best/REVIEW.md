@@ -1,0 +1,11 @@
+# Review: Who builds Malaysia's best homes?
+- **Status:** built 24 Dec 2026. Not in `video_plan.yaml` yet, not on `main`.
+- **Built:** one drawn world with camera moves instead of cuts. A crown visits three planets (EcoWorld, Scientex, Sime Darby Property), fits none, falls to one small building, then: the check-up, the ruler, the contract, the empty plot, back to space and into the first frame. Helpers and birds are reused from `kl-skyline-planet`; the crown, planets, building, check-up, ruler and contract are new. Not copied from Kurzgesagt's own videos, and no company logos.
+- **Measured:** 1080x1920, 30 fps, 34.0 s, 9.4 MB, -15.0 LUFS, peak -3.2 dBFS, no black or frozen stretches. The voice sits about 15 dB above the music and 4 to 15 dB above the effects. A speech-to-text pass on the mixed audio gives the script back with every figure right ("Sime Darby" is heard as "Saim Derby", "Senang" as "Sanang"). First and last frames match.
+- **Drawn to scale:** the 48/44/8 slices, one house per 1,000 homes (48 and a three-quarter one), the 0 to 100 ruler and the four scores at 77.8, 82.33, 84 and 85.5. The check-up dial never shows a made-up score.
+- **`hyperframes check`:** 0 errors, 13 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** one frame per second of the render, larger stills of every scene, and every camera move in close steps.
+- **Fixed on the way:** the crown touched the titles, the pen hid the kingfisher's face, the caption bar covered "2025", yellow text was weak on the sunset, and the QLASSIC small print was up for under a second (now almost three).
+- **Not done:** nobody has listened to it. Voice is local Kokoro.
+- **Recheck on the day:** the Scientex count, and whether SP Setia or Sime Darby Property has reported 2026 sales above EcoWorld's (late February 2027).
+- **Weakest shot:** the ground under the street, the ruler and the empty plot is the same drawing in three colours.

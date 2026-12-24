@@ -1,0 +1,38 @@
+# Post copy for "Who builds Malaysia's best homes?" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project names, no company logos.
+# Not queued yet. On the day: recheck the Scientex count, and whether SP Setia or Sime Darby Property has reported 2026 sales above EcoWorld's.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-who-builds-best.mp4
+cover: senang-homes-video-who-builds-best-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Who builds Malaysia's best homes? 👑
+    EcoWorld sells the most. Scientex has built almost 50,000 affordable homes. Sime Darby Property tops the awards.
+    None of them gets the crown. You live in a building, not a brand.
+    Before you sign, ask for the building's QLASSIC score. Four big developers average 78 to 86 out of 100. Not built yet? Ask for their last one.
+    Follow senanghomes for more information like this.
+    (QLASSIC: CIDB's workmanship score. It checks a sample.)
+  instagram: |-
+    👑 WHO BUILDS MALAYSIA'S BEST HOMES?
+
+    EcoWorld SELLS THE MOST, but under half of that was homes. Scientex has built almost 50,000 AFFORDABLE HOMES. Sime Darby Property is NO. 1 AT THE AWARDS, three years running.
+
+    So who gets the crown? None of them. You live in a building, not a brand.
+
+    🎯 Before you sign, ask one question: "What is the QLASSIC SCORE?" It is CIDB's workmanship score, out of 100. Four big developers average 78 to 86. Not built yet? Ask for the score of the LAST ONE they finished.
+
+    Save this for your next showroom visit. Follow senanghomes for more information like this.
+
+    Sales: latest full year, big listed developers. Homes built: company count, Nov 2026, by its own definition of affordable. Awards: The Edge Malaysia, 2024 to 2026. Scores: the developers' own reports, 2025 and 2026. QLASSIC checks a sample and not every building has a score, so still inspect your own unit.
+
+    #klproperty #malaysiaproperty #homebuyers #qlassic #senanghomes
+  tiktok: |-
+    👑 Who builds Malaysia's best homes? Guess before the crown lands.
+
+    Before you sign, ask for the QLASSIC score. Not built yet? Ask for their last one.
+
+    Follow senanghomes for more information like this.
+
+    QLASSIC is CIDB's workmanship score out of 100. It checks a sample, so still inspect your own unit. Averages from four developers' own reports, 2025 and 2026.
+
+    #klproperty #malaysiaproperty #homebuyers #qlassic #senanghomes
