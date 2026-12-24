@@ -216,6 +216,10 @@ calendar:
        title: "Cheras may be named after a pair of trousers", object: "an empty pair of silat trousers sprints past shophouses at night, then stands in a line-up with a rice sack and a log", sheet_projects: [Binastra Cochrane],
        project: videos/cheras-trousers,
        note: "How KL got its names, part 5 (after ampang-river-behind); paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists Binastra Cochrane and nothing else in Cheras (the voice says 'the home'), and set up a CHERAS reply in Zernio and switch it on", status: ready}
+    - {date: 2027-01-26, slug: the-other-14, type: education, angle: curiosity-loop,
+       title: "Where did the other 14 points go?", object: "fourteen lost points jump off a building's score of 86 and hide behind its doors, paint and tiles",
+       project: videos/the-other-14,
+       note: "part 2 of who-builds-best, so it must post after it (if that one is held back, hold this too); flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices, project names or developer names; pass and fail figures are CIDB, 2018, all building types", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

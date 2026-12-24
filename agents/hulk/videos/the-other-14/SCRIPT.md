@@ -1,6 +1,6 @@
 # Where did the other 14 points go? (part 2 of "Who builds Malaysia's best homes?")
 
-**Status: built 24 Dec 2026.** No date yet, not in `video_plan.yaml`. It has to post after part 1 (`who-builds-best`, 22 Jan 2027).
+**Status: built 24 Dec 2026, queued for 26 Jan 2027, 20:30 MYT.** It has to post after part 1 (`who-builds-best`, 22 Jan 2027).
 
 **Style:** same flat, colourful science-cartoon look, voice and birds as part 1, so the two read as a pair. World, characters and copy are our own. Logo top right for the whole video.
 

@@ -1,5 +1,5 @@
 # Review: Where did the other 14 points go?
-- **Status:** built 24 Dec 2026. Not scheduled. Part 2 of `who-builds-best`, so it posts after 22 Jan 2027.
+- **Status:** built 24 Dec 2026. Queued for 26 Jan 2027, 20:30 MYT, as the normal video on every platform. Part 2 of `who-builds-best`, so it posts after 22 Jan 2027.
 - **Built:** one drawn world. Fourteen lost points jump off a score and hide in the building. We follow them: 200 doors, ten strips of wall, a hundred tiles, the painter who is too late, 3,500 rooms with 600 lit, one dark flat, key day, home, and into the first frame. Helpers, birds, crown and building are reused from part 1; the runaways, score board, doors, wall, floor, towers and flat are new. Not copied from Kurzgesagt's own videos. No company, project or developer names.
 - **Measured:** 1080x1920, 30 fps, 36.0 s, 8.7 MB, -15.0 LUFS, peak -3.1 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 11 dB above the effects (medians). A speech-to-text pass on the mixed audio gives the script back with every figure right ("Senang" is heard as "Sanang"). First and last frames match.
 - **Drawn to scale, checked in code:** 14 runaways, the score 100 to 86 and back, 197 of 200 doors working (98.5%), 7 of 10 strips, 37 of 100 tiles, exactly 600 of 3,500 windows, and the window we enter is a dark one.
