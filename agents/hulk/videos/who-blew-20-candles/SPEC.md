@@ -1,5 +1,5 @@
 GOAL:   A buyer learns that a new leasehold condo can have used up years of its lease before the keys, asks for the end year before booking, and comments LEASE.
-STATUS: Rendered 24 Dec 2026. Not scheduled, not posted.
+STATUS: Rendered 24 Dec 2026. Scheduled for Friday 15 January 2027, 20:30 MYT (owner, 2026-12-24).
 OUTPUT: HyperFrames 1080x1920, 30 fps, 28.4 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23: every video after the comic). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
         The hook is on party blue with bunting, so its cover differs from the earlier ones.

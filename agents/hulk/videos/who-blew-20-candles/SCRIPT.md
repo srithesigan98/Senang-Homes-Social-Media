@@ -1,6 +1,6 @@
 # Who blew out 20 candles? (a new condo's lease is already running)
 
-**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video. **Not scheduled and not posted: the owner picks the date.**
+**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video. **Scheduled for Friday 15 January 2027, 20:30 MYT (owner, 2026-12-24).**
 
 Site category: Buyer guides > Freehold vs leasehold > How many years are left? Comment word: LEASE. The posted "Freehold vs leasehold" (24 Nov, comment word TITLE) explained the two tenures. This one asks where the years went before anyone moved in.
 

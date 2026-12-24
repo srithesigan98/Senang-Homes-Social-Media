@@ -1,5 +1,5 @@
 # Review: Who blew out 20 candles? (paper collage)
-- **Not scheduled, not posted.** The owner picks the date.
+- **Scheduled for Friday 15 January 2027, 20:30 MYT** (owner, 2026-12-24).
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The condo and the land have eyes; the buyer has a purse for a head and the bank a bank for a head. Their clothes are museum photos cut into paper-doll parts.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 28.4 s, 18 MB, -14.3 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; scenery outside the frame; and the closing return to the hook (0.8 s, it is the loop).
