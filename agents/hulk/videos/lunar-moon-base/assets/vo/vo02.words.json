@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "NASA",
+  "start": 0.04,
+  "end": 0.318
+ },
+ {
+  "id": "w1",
+  "text": "says",
+  "start": 0.318,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.54,
+  "end": 0.706
+ },
+ {
+  "id": "w3",
+  "text": "moon",
+  "start": 0.706,
+  "end": 0.984
+ },
+ {
+  "id": "w4",
+  "text": "base",
+  "start": 0.984,
+  "end": 1.262
+ },
+ {
+  "id": "w5",
+  "text": "needs",
+  "start": 1.262,
+  "end": 1.595
+ },
+ {
+  "id": "w6",
+  "text": "three",
+  "start": 1.595,
+  "end": 1.872
+ },
+ {
+  "id": "w7",
+  "text": "things.",
+  "start": 1.872,
+  "end": 2.15
+ },
+ {
+  "id": "w8",
+  "text": "Light.",
+  "start": 2.5,
+  "end": 2.83
+ },
+ {
+  "id": "w9",
+  "text": "Water.",
+  "start": 3.04,
+  "end": 3.52
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 3.64,
+  "end": 3.854
+ },
+ {
+  "id": "w11",
+  "text": "elevation.",
+  "start": 3.854,
+  "end": 4.39
+ }
+]

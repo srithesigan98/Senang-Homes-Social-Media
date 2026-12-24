@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Within",
+  "start": 0.04,
+  "end": 0.433
+ },
+ {
+  "id": "w1",
+  "text": "700",
+  "start": 0.433,
+  "end": 1.349
+ },
+ {
+  "id": "w2",
+  "text": "metres",
+  "start": 1.349,
+  "end": 1.807
+ },
+ {
+  "id": "w3",
+  "text": "of",
+  "start": 1.807,
+  "end": 2.004
+ },
+ {
+  "id": "w4",
+  "text": "Mid",
+  "start": 2.004,
+  "end": 2.265
+ },
+ {
+  "id": "w5",
+  "text": "Valley",
+  "start": 2.265,
+  "end": 2.593
+ },
+ {
+  "id": "w6",
+  "text": "City.",
+  "start": 2.593,
+  "end": 2.92
+ }
+]
