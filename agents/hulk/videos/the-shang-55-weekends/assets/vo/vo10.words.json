@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "52.",
+  "start": 0.06,
+  "end": 0.58
+ },
+ {
+  "id": "w1",
+  "text": "Happy",
+  "start": 0.58,
+  "end": 0.868
+ },
+ {
+  "id": "w2",
+  "text": "new",
+  "start": 0.868,
+  "end": 1.099
+ },
+ {
+  "id": "w3",
+  "text": "year!",
+  "start": 1.099,
+  "end": 1.33
+ },
+ {
+  "id": "w4",
+  "text": "You",
+  "start": 1.55,
+  "end": 1.734
+ },
+ {
+  "id": "w5",
+  "text": "still",
+  "start": 1.734,
+  "end": 1.965
+ },
+ {
+  "id": "w6",
+  "text": "have",
+  "start": 1.965,
+  "end": 2.149
+ },
+ {
+  "id": "w7",
+  "text": "three",
+  "start": 2.149,
+  "end": 2.38
+ },
+ {
+  "id": "w8",
+  "text": "left.",
+  "start": 2.38,
+  "end": 2.61
+ }
+]

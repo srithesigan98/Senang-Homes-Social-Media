@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.03,
+  "end": 0.451
+ },
+ {
+  "id": "w1",
+  "text": "\u201cSHANG\u201d",
+  "start": 0.451,
+  "end": 0.661
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.661,
+  "end": 0.924
+ },
+ {
+  "id": "w3",
+  "text": "all",
+  "start": 0.924,
+  "end": 1.134
+ },
+ {
+  "id": "w4",
+  "text": "55.",
+  "start": 1.134,
+  "end": 1.66
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 2.03,
+  "end": 2.232
+ },
+ {
+  "id": "w6",
+  "text": "don\u2019t",
+  "start": 2.232,
+  "end": 2.535
+ },
+ {
+  "id": "w7",
+  "text": "rush,",
+  "start": 2.535,
+  "end": 2.737
+ },
+ {
+  "id": "w8",
+  "text": "because",
+  "start": 2.737,
+  "end": 3.04
+ }
+]
