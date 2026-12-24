@@ -3,57 +3,57 @@
   {
    "platform": "Instagram",
    "window": "Last 14 days",
-   "posts": 143,
-   "followers": 551,
-   "views": 3839,
-   "likes": 79,
-   "comments": 3,
-   "shares": 23,
-   "saves": 3,
-   "engagement": 108,
-   "eng_rate": 2.81,
-   "note": "90 reels + 53 feed posts overall."
+   "posts": 142,
+   "followers": 557,
+   "views": 6113,
+   "likes": 102,
+   "comments": 4,
+   "shares": 44,
+   "saves": 9,
+   "engagement": 159,
+   "eng_rate": 2.6,
+   "note": "89 reels + 53 feed posts overall."
   },
   {
    "platform": "Threads",
    "window": "Last 14 days",
-   "posts": 201,
+   "posts": 202,
    "followers": 15,
-   "views": 575,
-   "likes": 12,
+   "views": 599,
+   "likes": 13,
    "comments": 4,
    "shares": 9,
    "saves": null,
-   "engagement": 25,
-   "eng_rate": 4.35,
+   "engagement": 26,
+   "eng_rate": 4.34,
    "note": "Shares = reposts + quotes."
   },
   {
    "platform": "YouTube",
    "window": "All time",
-   "posts": 39,
+   "posts": 43,
    "followers": 17,
-   "views": 6883,
-   "likes": 70,
-   "comments": 0,
+   "views": 7267,
+   "likes": 73,
+   "comments": 1,
    "shares": null,
    "saves": null,
-   "engagement": 70,
+   "engagement": 74,
    "eng_rate": 1.02,
-   "note": "Posts include 12 scheduled. Likes and comments are of public videos."
+   "note": "Posts include 14 scheduled. Likes and comments are of public videos."
   },
   {
    "platform": "Facebook",
    "window": "Last 14 days",
-   "posts": 20,
+   "posts": 22,
    "followers": 1,
-   "views": 45,
+   "views": 48,
    "likes": null,
    "comments": null,
    "shares": null,
    "saves": null,
-   "engagement": 12,
-   "eng_rate": 26.67,
+   "engagement": 14,
+   "eng_rate": 29.17,
    "note": "Views and engagement are the Page's own totals."
   },
   {
@@ -61,13 +61,13 @@
    "window": "Last 14 days",
    "posts": 14,
    "followers": null,
-   "views": 4086,
+   "views": 3868,
    "likes": null,
    "comments": 0,
-   "shares": 2,
+   "shares": 1,
    "saves": null,
-   "engagement": 2,
-   "eng_rate": 0.05,
+   "engagement": 1,
+   "eng_rate": 0.03,
    "note": "From Buffer: posts sent through Buffer only, no follower count."
   }
  ],
@@ -78,7 +78,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-23T00:53:48+00:00"
+   "value": "2026-12-24T01:00:46+00:00"
   }
  ]
 }

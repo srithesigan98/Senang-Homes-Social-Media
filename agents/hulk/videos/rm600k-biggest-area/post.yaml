@@ -1,0 +1,31 @@
+# Post copy for "Where is RM600K biggest?" (paper collage). Sources for every claim: SCRIPT.md. No money amounts in the TikTok caption.
+# Queued in video_plan.yaml for 29 Dec 2026, 20:30 MYT (owner approved the date 2026-12-24). Recheck the ranking against the price list on posting day.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-rm600k-biggest-area.mp4
+cover: senang-homes-video-rm600k-biggest-area-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    RM600K gets you a studio in Bangsar, or three bedrooms or more in Sentul. Same budget. 📐
+    We checked the biggest new condo on our list in six areas. One area had nothing at all.
+    Compare the size, not just the address. Then check tenure, title and your daily travel.
+    Which area would you pick? Comment "SPACE" for the full list 👇
+    (senanghomes.com listings, December 2026. Prices and availability can change.)
+  instagram: |-
+    📐 SAME BUDGET. A STUDIO OR A FAMILY HOME?
+
+    We checked the biggest new condo on our list for one budget, area by area.
+
+    🎥 Watch to see which area gives you a studio, which gives you three bedrooms or more, and which gives you nothing.
+
+    The lesson: compare the SIZE you get, not just the address. Then check tenure, title and how far you'll travel every day.
+
+    Based on senanghomes.com listings in December 2026. Prices and availability can change.
+
+    Which area would you pick? Comment "SPACE" and we'll send you the full list.
+    🎯 Save this before you go viewing.
+
+    #klcondo #klproperty #montkiara #bangsar #senanghomes
+  tiktok: |-
+    Same budget, six KL areas. One gives you a studio, one gives you a family home, one gives you nothing 📐 Guess the biggest before the end. Based on our December 2026 listings, prices and availability can change. Comment SPACE for the full list.
+    #klcondo #klproperty #montkiara #bangsar #belirumah

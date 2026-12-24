@@ -102,9 +102,9 @@ calendar:
        title: "Golden Crown Residence by the numbers", project: videos/golden-crown-by-the-numbers,
        sheet_projects: [Golden Crown Residence],
        note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: ready}
-    - {date: 2026-12-29, slug: condo-layout-fit, type: education, angle: checklist,
-       title: "Will your sofa fit?", project: videos/condo-layout-fit,
-       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-29, slug: rm600k-biggest-area, type: education, angle: by-the-numbers,
+       title: "Where is RM600K biggest?", project: videos/rm600k-biggest-area,
+       note: "paper collage, 27.8 s seamless loop, Kokoro voice; owner approved the date 2026-12-24, so condo-layout-fit moved to 01-04; recheck the six sizes against the price list on the day and set up the SPACE keyword in LinkDM before it posts", status: ready}
     - {date: 2026-12-30, slug: ashbourne-the-address, type: property, angle: curiosity-loop,
        title: "The Ashbourne: why do embassies choose this street?", sheet_projects: [The Ashbourne],
        project: videos/ashbourne-the-address,
@@ -113,11 +113,17 @@ calendar:
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
-    # 2027-01-01 P ...: filled at the Sunday 2026-12-27 intake
+  2027-01:   # free slots (01-01 P, 01-03 P, 01-05 P ...): filled at the Sunday 2026-12-27 intake
+    - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
+       title: "Your floor changes your interest", project: videos/your-floor-your-interest,
+       note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-02, slug: late-keys, type: education, angle: by-the-numbers,
        title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
        project: videos/late-keys,
        note: "flat-vector science-explainer look, English voice, 44 s; RM600,000 is an example, not a listing; set up the KEYS keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
+       title: "Will your sofa fit?", project: videos/condo-layout-fit,
+       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
