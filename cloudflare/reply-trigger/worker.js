@@ -1,3 +1,25 @@
+import { WorkflowEntrypoint } from "cloudflare:workers";
+
+// One instance per custom MYT slot. No credentials or video content in the trigger.
+export class VideoSlot extends WorkflowEntrypoint {
+  async run({ instanceId }, step) {
+    const match = /^(\d{4}-\d{2}-\d{2})-([01]\d|2[0-3])([0-5]\d)$/.exec(instanceId);
+    if (!match) throw new Error("Expected YYYY-MM-DD-HHMM in Malaysia time");
+    const slot = match[1] + "T" + match[2] + ":" + match[3];
+    const at = Date.parse(slot + ":00+08:00");
+    if (!Number.isFinite(at) || new Date(at + 8 * 3600000).toISOString().slice(0, 16) !== slot)
+      throw new Error("Invalid date");
+    // Allow time for runner setup. post_video waits until the requested time.
+    const start = await step.do("Check schedule", async () => Date.now());
+    if (start < at - 120000) await step.sleepUntil("Prepare " + slot + " MYT", new Date(at - 120000));
+    return step.do("Dispatch video slot", { retries: { limit: 0, delay: "1 second" } }, async () => {
+      if (Date.now() < at - 120000 || Date.now() >= at + 900000) throw new Error("Outside slot");
+      await dispatch(this.env, "hulk-senang-homes-videos.yml", 1, { video_slot: slot });
+      return slot;
+    });
+  }
+}
+
 // Every 3 minutes: look for new replies on Senang Homes' last 7 days of Threads posts and,
 // when there are any, start the GitHub replies workflow (one ~30 s pass that answers them).
 // This polls Meta from Cloudflare, never from GitHub Actions: a polling Actions job got the old repo
@@ -16,7 +38,7 @@ const POSTING = {
   "30 4 * * THU,FRI": () => ["hulk-senang-homes-carousel.yml"], // Thu 12:30 MYT tip carousel, Fri 12:30 MYT deal promo (Cloudflare counts 1 = Sunday, so use names)
 };
 
-async function dispatch(env, workflow, tries = 3) {
+async function dispatch(env, workflow, tries = 3, inputs) {
   const r = await fetch(`${WORKFLOWS}/${workflow}/dispatches`, {
     method: "POST",
     headers: {
@@ -24,13 +46,13 @@ async function dispatch(env, workflow, tries = 3) {
       accept: "application/vnd.github+json",
       "user-agent": "senang-reply-trigger",
     },
-    body: JSON.stringify({ ref: "main" }),
+    body: JSON.stringify({ ref: "main", inputs }),
   });
   // Only a clear "busy" answer is retried: after a dropped connection the run may have started, and a
   // second daily run would post twice.
   if ((r.status === 429 || r.status >= 500) && tries > 1) {
     await new Promise((ok) => setTimeout(ok, 5000));
-    return dispatch(env, workflow, tries - 1);
+    return dispatch(env, workflow, tries - 1, inputs);
   }
   if (!r.ok) throw new Error(`GitHub dispatch ${workflow} -> ${r.status} ${await r.text()}`);
   console.log(`started ${workflow}`);
