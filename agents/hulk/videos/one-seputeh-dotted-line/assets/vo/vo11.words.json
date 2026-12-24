@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.03,
+  "end": 0.43
+ },
+ {
+  "id": "w1",
+  "text": "\u201cSEPUTEH\u201d",
+  "start": 0.43,
+  "end": 0.93
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.93,
+  "end": 1.18
+ },
+ {
+  "id": "w3",
+  "text": "both",
+  "start": 1.18,
+  "end": 1.43
+ },
+ {
+  "id": "w4",
+  "text": "dual-key",
+  "start": 1.43,
+  "end": 1.88
+ },
+ {
+  "id": "w5",
+  "text": "plans.",
+  "start": 1.88,
+  "end": 2.18
+ },
+ {
+  "id": "w6",
+  "text": "Then",
+  "start": 2.52,
+  "end": 2.745
+ },
+ {
+  "id": "w7",
+  "text": "ask",
+  "start": 2.745,
+  "end": 2.97
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.97,
+  "end": 3.195
+ },
+ {
+  "id": "w9",
+  "text": "mum:",
+  "start": 3.195,
+  "end": 3.42
+ }
+]

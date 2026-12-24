@@ -114,7 +114,7 @@ calendar:
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
-  2027-01:   # free slots (01-05 P ...): filled at the Sunday 2026-12-27 intake
+  2027-01:   # free slots (01-08 E, 01-09 P ...): filled at the Sunday 2026-12-27 intake
     - {date: 2027-01-01, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
        title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
        project: videos/pavilion-square-the-fold,
@@ -132,10 +132,10 @@ calendar:
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
-    - {date: 2027-01-05, slug: bangsar-two-names, type: property, angle: curiosity-loop,
-       title: "Bangsar is two men's names", object: "a paper street sign torn in two, and one paper word cut from Bunge-Grisar down to Bangsar", sheet_projects: [Parkside Residences, 38 Bangsar Residensi, Khaya Residences, The Lantern Bangsar, Viia Residence, Bangsar Hill Park (Tower B - Talisa), One Eleven Menerung, Pinnacle Bangsar, 6 Kapas],
-       project: videos/bangsar-two-names,
-       note: "paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; the name story is disputed, small print says so; on the day recheck that senanghomes.com still lists nine Bangsar projects, and set up the BANGSAR keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-05, slug: one-seputeh-dotted-line, type: property, angle: curiosity-loop,
+       title: "One Seputeh Residence: cut your condo in two?", object: "scissors cut a paper flat along the wall between the two sides of the dual-key plan", sheet_projects: [One Seputeh Residence],
+       project: videos/one-seputeh-dotted-line, campaign: campaigns/oneseputeh.yaml,
+       note: "paper collage, Vox style (Three.js), 34.9 s seamless loop, Kokoro voice; no prices on screen, never imply short stays; recheck the two RM prices in the IG caption and the SEPUTEH keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
@@ -144,6 +144,10 @@ calendar:
        title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
        project: videos/lock-in-refinance,
        note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-08, slug: bangsar-two-names, type: property, angle: curiosity-loop,
+       title: "Bangsar is two men's names", object: "a paper street sign torn in two, and one paper word cut from Bunge-Grisar down to Bangsar", sheet_projects: [Parkside Residences, 38 Bangsar Residensi, Khaya Residences, The Lantern Bangsar, Viia Residence, Bangsar Hill Park (Tower B - Talisa), One Eleven Menerung, Pinnacle Bangsar, 6 Kapas],
+       project: videos/bangsar-two-names,
+       note: "paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; the name story is disputed, small print says so; on the day recheck that senanghomes.com still lists nine Bangsar projects, and set up the BANGSAR keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-09, slug: count-the-lifts, type: education, angle: checklist,
        title: "Count the lifts before you buy", object: "a tower with 600 windows, a lift that fills from the top, and piles of 25, 50 and 300 houses, drawn to scale",
        project: videos/count-the-lifts,

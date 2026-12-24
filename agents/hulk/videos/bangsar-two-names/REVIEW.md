@@ -1,5 +1,5 @@
 # Review: Bangsar is two men's names (paper collage)
-- **Scheduled** for 5 Jan 2027, 20:30 (owner, 2026-12-24).
+- **Scheduled** for 8 Jan 2027, 20:30 (owner, 2026-12-24).
 - **Built:** paper collage, Vox style (owner's rule), fully animated, no real person shown: the two men have tyres for heads. Loops: the last frame is the opening picture again.
 - **Measured:** 1080x1920, 30 fps, 34.6 s, 27 MB, no black or frozen stretches; -15.1 LUFS, peak -2.4 dBTP. A speech-to-text pass on the finished audio gives the script back, apart from the spelling of the names.
 - **`hyperframes check`** on the final sources: ok, no errors. Three pieces are marked as covered on purpose: the red A is pasted over the word.

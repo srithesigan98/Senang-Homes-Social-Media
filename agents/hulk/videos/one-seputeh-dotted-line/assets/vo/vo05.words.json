@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "who",
+  "start": 0.221,
+  "end": 0.401
+ },
+ {
+  "id": "w2",
+  "text": "gets",
+  "start": 0.401,
+  "end": 0.627
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.627,
+  "end": 0.763
+ },
+ {
+  "id": "w4",
+  "text": "front",
+  "start": 0.763,
+  "end": 1.034
+ },
+ {
+  "id": "w5",
+  "text": "door?",
+  "start": 1.034,
+  "end": 1.26
+ }
+]
