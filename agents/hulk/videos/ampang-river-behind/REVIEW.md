@@ -1,0 +1,13 @@
+# Review: There's a river behind this word (Ampang)
+- **Not scheduled.** The owner picks the date. It calls itself part 4, so it must go out after Sentul (13 January 2027).
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 34.9 s, 30 MB, -15.5 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warning kept:** the closing return to the hook is on screen 0.5 s. It is the loop.
+- **Looked at:** two frames a second across the first full render, 16 larger frames of it, and the last five seconds of the final one.
+- **Loop:** the last frame has the same pose as the first. Only the paper grain differs, as it does eight times a second all through the film.
+- **Logo:** top right for the whole film (owner's rule). Titles touch its box only for a moment while they slam in or bounce.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right except the spelling of "Klang" and "empangan". No person has listened to it.
+- **Fixed on the way:** the first leak came out of the P and turned it into an R ("AMRANG"), so it now comes from a knot hole beside the word; the sound effects made "word" sound like "wood" and "name" like "names"; water that looked like a road; gaps between the planks; "Ampang is the old spelling", which the sources do not support firmly, became "over the years, that became Ampang".
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries, since the pages are blocked here. The number of deaths differs between accounts, so the film says "most" and "about 69 of the 87".
+- **Handled with care:** the men who died are straw hats that go out one by one. No joke, no bounce, no faces.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.04,
+  "end": 0.279
+ },
+ {
+  "id": "w1",
+  "text": "landed",
+  "start": 0.279,
+  "end": 0.696
+ },
+ {
+  "id": "w2",
+  "text": "where",
+  "start": 0.696,
+  "end": 0.935
+ },
+ {
+  "id": "w3",
+  "text": "two",
+  "start": 0.935,
+  "end": 1.174
+ },
+ {
+  "id": "w4",
+  "text": "rivers",
+  "start": 1.174,
+  "end": 1.532
+ },
+ {
+  "id": "w5",
+  "text": "meet,",
+  "start": 1.532,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.09,
+  "end": 2.276
+ },
+ {
+  "id": "w7",
+  "text": "walked",
+  "start": 2.276,
+  "end": 2.555
+ },
+ {
+  "id": "w8",
+  "text": "into",
+  "start": 2.555,
+  "end": 2.788
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.788,
+  "end": 2.928
+ },
+ {
+  "id": "w10",
+  "text": "jungle.",
+  "start": 2.928,
+  "end": 3.3
+ }
+]

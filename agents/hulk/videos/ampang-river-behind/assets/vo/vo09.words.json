@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.229
+ },
+ {
+  "id": "w1",
+  "text": "mines",
+  "start": 0.229,
+  "end": 0.626
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.626,
+  "end": 0.825
+ },
+ {
+  "id": "w3",
+  "text": "gone.",
+  "start": 0.825,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.31,
+  "end": 1.494
+ },
+ {
+  "id": "w5",
+  "text": "name",
+  "start": 1.494,
+  "end": 1.801
+ },
+ {
+  "id": "w6",
+  "text": "stayed.",
+  "start": 1.801,
+  "end": 2.17
+ }
+]

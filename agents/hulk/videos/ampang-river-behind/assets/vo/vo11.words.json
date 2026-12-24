@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.258
+ },
+ {
+  "id": "w1",
+  "text": "next",
+  "start": 0.258,
+  "end": 0.585
+ },
+ {
+  "id": "w2",
+  "text": "time",
+  "start": 0.585,
+  "end": 0.858
+ },
+ {
+  "id": "w3",
+  "text": "you're",
+  "start": 0.858,
+  "end": 1.076
+ },
+ {
+  "id": "w4",
+  "text": "stuck",
+  "start": 1.076,
+  "end": 1.348
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.348,
+  "end": 1.512
+ },
+ {
+  "id": "w6",
+  "text": "Jalan",
+  "start": 1.512,
+  "end": 1.893
+ },
+ {
+  "id": "w7",
+  "text": "Ampang,",
+  "start": 1.893,
+  "end": 2.22
+ },
+ {
+  "id": "w8",
+  "text": "remember...",
+  "start": 2.45,
+  "end": 2.94
+ }
+]

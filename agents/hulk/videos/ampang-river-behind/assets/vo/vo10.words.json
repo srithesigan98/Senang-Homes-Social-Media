@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.498
+ },
+ {
+  "id": "w1",
+  "text": "\u201cAMPANG\u201d",
+  "start": 0.498,
+  "end": 0.89
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 1.13,
+  "end": 1.328
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.328,
+  "end": 1.477
+ },
+ {
+  "id": "w4",
+  "text": "homes",
+  "start": 1.477,
+  "end": 1.775
+ },
+ {
+  "id": "w5",
+  "text": "we",
+  "start": 1.775,
+  "end": 1.973
+ },
+ {
+  "id": "w6",
+  "text": "list",
+  "start": 1.973,
+  "end": 2.222
+ },
+ {
+  "id": "w7",
+  "text": "there.",
+  "start": 2.222,
+  "end": 2.42
+ }
+]

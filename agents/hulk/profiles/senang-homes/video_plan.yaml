@@ -223,6 +223,10 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "paper-collage version rendered 2026-12-24 (30 s, RM12,000 vs RM1,500 transfer duty on RM600K); HOLD until the first-home exemption order (up to RM750K) is gazetted, then recheck every figure in SCRIPT.md and ask the owner for a date; set up the FIRSTHOME keyword in LinkDM before it posts", status: scripted}
   property:
+    - {slug: ampang-river-behind, type: property, angle: curiosity-loop,
+       title: "There's a river behind this word (Ampang)", object: "the word AMPANG nailed to a leaking plank wall with a river behind it and a traffic jam in front", sheet_projects: [Trinity Sensoria, Cappella Embassy, Armani Hallson KLCC, The Ashbourne (U-Thant)],
+       project: videos/ampang-river-behind,
+       note: "How KL got its names, part 4: post it after sentul-you-can-eat (13 January); paper collage, Vox style, 34.9 s seamless loop, Kokoro voice; no prices; the owner picks the date; before it posts recheck that senanghomes.com still lists all four homes, and set up the AMPANG keyword in LinkDM", status: scripted}
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],
        object: "a map pin per project; size, tenure and VP count up per pin", note: "moved from 2026-11-17: needs the listings sheet"}
