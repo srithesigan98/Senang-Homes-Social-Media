@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:460,height:720}});
+await p.setContent(`<style>@font-face{font-family:A;src:url(data:font/woff2;base64,${require('fs').readFileSync(process.argv[2]).toString('base64')})}body{margin:0;background:#000;color:#fff;font:640px/720px A;text-align:center}</style><div id=d>0</div>`);await p.evaluate(()=>document.fonts.load('640px A'));
+for(let i=0;i<10;i++){await p.evaluate(i=>document.querySelector('#d').textContent=i,i);await p.screenshot({path:process.argv[3]+'/d'+i+'.png'})}await b.close()})()

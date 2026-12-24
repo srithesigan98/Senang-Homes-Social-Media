@@ -1,0 +1,11 @@
+{
+  "name": "who-blew-20-candles",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.64 preview",
+    "check": "npx --yes hyperframes@0.10.64 check",
+    "render": "npx --yes hyperframes@0.10.64 render",
+    "publish": "npx --yes hyperframes@0.10.64 publish"
+  }
+}

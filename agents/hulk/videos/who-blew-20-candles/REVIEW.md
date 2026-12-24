@@ -1,0 +1,15 @@
+# Review: Who blew out 20 candles? (paper collage)
+- **Scheduled for Friday 15 January 2027, 20:30 MYT** (owner, 2026-12-24).
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The condo and the land have eyes; the buyer has a purse for a head and the bank a bank for a head. Their clothes are museum photos cut into paper-doll parts.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 28.4 s, 18 MB, -14.3 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; scenery outside the frame; and the closing return to the hook (0.8 s, it is the loop).
+- **Looked at:** two frames a second across both full renders, eight larger frames of each, and the first frame against the last.
+- **Counted:** 99 candles on the cake, 20 of them out. The prop script stops if either number is wrong.
+- **Figures:** from the site's own listing data on 24 Dec 2026 (`tools/lease-years.cjs`). See the table in SCRIPT.md. The example's small print shows for as long as the figures do.
+- **Twenty is the short end.** Of 16 leasehold projects with both dates on the site, handover leaves 79 to 97 years, middle value 94. The Threads and Instagram captions give the usual range, and the TikTok caption says not every new condo is like this.
+- **Fixed on the way:** the hook title slid under the logo as the camera pushed in; the number candles dropped without their flames; the two vote titles were too quick to read; the red on cream was too light.
+- **Logo:** top right for the whole film (owner's rule). A test of every title against the logo box, ten times a second, found contact only while titles slam in or bounce.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right. No person has listened to it.
+- **Law read at the source:** the state's say, the deadline and the unanimous vote are in the official Acts (links in SCRIPT.md). **Not seen:** the two projects' land titles.
+- **Render:** the raw file is 76 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.

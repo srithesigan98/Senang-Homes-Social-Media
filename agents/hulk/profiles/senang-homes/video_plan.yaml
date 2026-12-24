@@ -173,6 +173,9 @@ calendar:
        title: "Offices or homes? The KL skyline tug-of-war", object: "two teams of paper towers pull a rope over a ruler, one step is one tower",
        project: videos/kl-skyline-tug-of-war, instagram: trial,
        note: "paper collage, Vox style, 28.5 s seamless loop, follow CTA (no LinkDM keyword); second version of kl-skyline-planet: a trial reel on Instagram, a normal post elsewhere (owner, 2026-12-24); same recount on the day", status: ready}
+    - {date: 2027-01-15, slug: who-blew-20-candles, type: education, angle: curiosity-loop,
+       title: "Who blew out 20 candles?", object: "a new condo on a birthday cake with 99 candles, 20 already out", project: videos/who-blew-20-candles,
+       note: "paper collage, Vox style, 28.4 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; the 2106 lease is an example, not a listing; on the day rerun tools/lease-years.cjs (79 to 97 years left at handover, middle 94), and set up the LEASE keyword in LinkDM before it posts", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
