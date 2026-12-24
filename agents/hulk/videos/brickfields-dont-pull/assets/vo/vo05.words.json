@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.02,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "who",
+  "start": 0.218,
+  "end": 0.416
+ },
+ {
+  "id": "w2",
+  "text": "had",
+  "start": 0.416,
+  "end": 0.614
+ },
+ {
+  "id": "w3",
+  "text": "enough",
+  "start": 0.614,
+  "end": 0.862
+ },
+ {
+  "id": "w4",
+  "text": "bricks",
+  "start": 0.862,
+  "end": 1.159
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.159,
+  "end": 1.357
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.357,
+  "end": 1.505
+ },
+ {
+  "id": "w7",
+  "text": "whole",
+  "start": 1.505,
+  "end": 1.753
+ },
+ {
+  "id": "w8",
+  "text": "town?",
+  "start": 1.753,
+  "end": 2.0
+ }
+]

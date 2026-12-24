@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "next",
+  "start": 0.242,
+  "end": 0.544
+ },
+ {
+  "id": "w2",
+  "text": "time",
+  "start": 0.544,
+  "end": 0.796
+ },
+ {
+  "id": "w3",
+  "text": "you're",
+  "start": 0.796,
+  "end": 0.997
+ },
+ {
+  "id": "w4",
+  "text": "hungry,",
+  "start": 0.997,
+  "end": 1.35
+ },
+ {
+  "id": "w5",
+  "text": "remember...",
+  "start": 1.54,
+  "end": 2.07
+ }
+]

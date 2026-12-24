@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.421
+ },
+ {
+  "id": "w1",
+  "text": "\u201cBRICKFIELDS\u201d",
+  "start": 0.421,
+  "end": 1.02
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 1.26,
+  "end": 1.464
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.464,
+  "end": 1.617
+ },
+ {
+  "id": "w4",
+  "text": "homes",
+  "start": 1.617,
+  "end": 1.923
+ },
+ {
+  "id": "w5",
+  "text": "we",
+  "start": 1.923,
+  "end": 2.127
+ },
+ {
+  "id": "w6",
+  "text": "list",
+  "start": 2.127,
+  "end": 2.382
+ },
+ {
+  "id": "w7",
+  "text": "near",
+  "start": 2.382,
+  "end": 2.586
+ },
+ {
+  "id": "w8",
+  "text": "there.",
+  "start": 2.586,
+  "end": 2.79
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.03,
+  "end": 0.432
+ },
+ {
+  "id": "w1",
+  "text": "then,",
+  "start": 0.432,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.86,
+  "end": 1.052
+ },
+ {
+  "id": "w3",
+  "text": "trains",
+  "start": 1.052,
+  "end": 1.5
+ },
+ {
+  "id": "w4",
+  "text": "came.",
+  "start": 1.5,
+  "end": 1.82
+ }
+]
