@@ -257,6 +257,12 @@ backlog:   # pull from here when a slot frees up or for January
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
+    - {slug: ss2-secret-code, type: education, angle: curiosity-loop,
+       title: "What does the SS in SS2 stand for?", project: videos/ss2-secret-code,
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet; source pages read through search only", status: scripted}
+    - {slug: city-lost-its-tree, type: education, angle: curiosity-loop,
+       title: "This city lost its own tree", project: videos/city-lost-its-tree,
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet; source pages read through search only", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}
