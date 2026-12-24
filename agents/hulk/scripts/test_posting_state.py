@@ -52,7 +52,8 @@ def publisher(platform):
     def publish(cfg, text, *a, **k):
         if platform in broken_on:
             raise RuntimeError(broken_on[platform])
-        sent.append(platform)
+        assert k.get("trial", False) is not k.get("fallback", True)   # a trial never falls back to a normal reel
+        sent.append("trial" if k.get("trial") else platform)
         return "id"
     return publish
 
@@ -69,7 +70,7 @@ def run(day):
     plan = {"calendar": {"m": yaml.safe_load(plan_path.read_text())}}
     entries = post_video.due_entries(plan, common.read_state(cfg, "posted").get("listings", {}), day, targets)
     for e in entries:
-        post_video.post_entry(cfg, SimpleNamespace(dry_run=False, yes=True), plan_path, e, targets)
+        post_video.post_entry(cfg, SimpleNamespace(dry_run=False, yes=True), plan_path, e, post_video.entry_targets(e, targets))
     return [e["slug"] for e in entries], list(sent)
 
 
@@ -80,6 +81,15 @@ assert run("2026-01-02") == (["v1", "v2"], ["threads", "threads", "instagram"])
 assert plan_path.read_text().count("posted") == 2
 broken_on["threads"] = "Read timed out."                             # may be live: never sent again
 assert run("2026-01-03") == (["v3"], ["instagram"]) and run("2026-01-04") == ([], [])
+
+# A trial entry goes to Instagram only, next to the new video of the day, and a refusal is retried there.
+broken_on.clear()
+plan_path.write_text("\n".join(f'- {{date: 2026-01-05, slug: {n}, title: "{n}", project: {folder}, {x}status: ready}}' for n, x in (("d-paper", "trial: true, "), ("d", ""), ("e", ""))))
+broken_on["instagram"] = "POST https://graph.facebook.com/v23.0/1/media -> 400: no trials"
+assert run("2026-01-05") == (["d", "d-paper"], ["threads"])
+broken_on.clear()
+assert run("2026-01-06") == (["d", "e", "d-paper"], ["instagram", "threads", "instagram", "trial"])
+assert run("2026-01-07") == ([], []) and plan_path.read_text().count("status: posted") == 3
 
 # Sheet numbers.
 for text, value in (("RM729,600.00", 729600), ("570", 570), ("570sqft", 570), ("60 m2", 60), ("1,028 sqft", 1028), ("3,550 - 3,856", 3703), ("3,550 – 3,856 sqft", 3703),
