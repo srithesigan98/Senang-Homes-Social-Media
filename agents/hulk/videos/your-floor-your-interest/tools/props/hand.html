@@ -1,0 +1,33 @@
+<!doctype html><html><body style="margin:0;background:transparent"><script type="importmap">{"imports":{"three":"./three.module.js","three/addons/":"./jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const P={ // pose: curl angles per finger [metacarpal-ish/proximal, intermediate, distal]
+ point:{index:[.12,.10,.06],middle:[1.25,1.5,.9],ring:[1.35,1.55,.9],pinky:[1.35,1.5,.9],thumb:[.25,.55,.6]},
+ open:{index:[.1,.1,.05],middle:[.08,.1,.05],ring:[.12,.12,.05],pinky:[.16,.15,.1],thumb:[0,.1,.1]},
+ hold:{index:[.75,.8,.4],middle:[.8,.9,.4],ring:[.85,.95,.45],pinky:[.9,1,.5],thumb:[.2,.35,.3]},
+ relax:{index:[.28,.35,.2],middle:[.34,.42,.25],ring:[.4,.48,.28],pinky:[.42,.5,.3],thumb:[.12,.25,.2]},
+ pinch:{index:[.72,.85,.35],middle:[.95,1.05,.6],ring:[1.1,1.2,.7],pinky:[1.15,1.25,.7],thumb:[.3,.35,.25]},
+ fist:{index:[1.3,1.55,.9],middle:[1.35,1.6,.9],ring:[1.4,1.6,.9],pinky:[1.4,1.55,.9],thumb:[.45,.7,.7]}};
+window.shoot=async(o)=>{const W=o.w||1000,H=o.h||1000;const r=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(W,H);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.toneMapping=THREE.NoToneMapping;
+ document.body.innerHTML='';document.body.appendChild(r.domElement);
+ const s=new THREE.Scene(),c=new THREE.PerspectiveCamera(o.fov||22,W/H,.01,10);
+ const g=await new GLTFLoader().loadAsync('./'+(o.side||'right')+'.glb');const h=g.scene;s.add(h);
+ const m=new THREE.MeshStandardMaterial({color:o.skin||0xc9c9c9,roughness:.62,metalness:0});
+ h.traverse(x=>{if(x.isMesh){x.material=m;x.castShadow=x.receiveShadow=true;x.frustumCulled=false}});
+ const p=typeof o.pose==='string'?P[o.pose]:o.pose;
+ h.updateMatrixWorld(true);
+ const W4={};const names=[];h.traverse(x=>{if(x.isBone||/finger|thumb|wrist/.test(x.name)){W4[x.name]=x.matrixWorld.clone();names.push(x)}});
+ for(const f of ['index','middle','ring','pinky','thumb']){const ch=(f==='thumb'?['metacarpal','phalanx-proximal','phalanx-distal','tip']:['phalanx-proximal','phalanx-intermediate','phalanx-distal','tip']).map(k=>f==='thumb'?'thumb-'+k:f+'-finger-'+k);
+  const sp=(p.spread||{})[f]||0;
+  for(let i=0;i<3;i++){const q=new THREE.Vector3().setFromMatrixPosition(W4[ch[i]]);const e=W4[ch[i]].elements;const ax=new THREE.Vector3(e[0],e[1],e[2]).normalize(),ay=new THREE.Vector3(e[4],e[5],e[6]).normalize();
+   const R=new THREE.Matrix4().makeRotationAxis(ax,-p[f][i]*(o.sgn||1));if(i===0&&sp)R.premultiply(new THREE.Matrix4().makeRotationAxis(ay,sp));
+   const M=new THREE.Matrix4().makeTranslation(q.x,q.y,q.z).multiply(R).multiply(new THREE.Matrix4().makeTranslation(-q.x,-q.y,-q.z));
+   for(let k=i;k<4;k++)W4[ch[k]].premultiply(M)}}
+ const depth=x=>{let d=0;while(x.parent){d++;x=x.parent}return d};names.sort((a,b)=>depth(a)-depth(b));
+ for(const x of names){x.parent.updateWorldMatrix(true,false);const L=new THREE.Matrix4().copy(x.parent.matrixWorld).invert().multiply(W4[x.name]);L.decompose(x.position,x.quaternion,x.scale);x.updateMatrixWorld(true)}
+ h.updateMatrixWorld(true);
+ const box=new THREE.Box3();h.traverse(x=>{if(x.isBone||/finger|thumb|wrist/.test(x.name)){box.expandByPoint(x.getWorldPosition(new THREE.Vector3()))}});const ce=box.getCenter(new THREE.Vector3());
+ const piv=new THREE.Group();s.add(piv);piv.add(h);h.position.sub(ce);piv.rotation.set(...(o.rot||[0,0,0]));
+ const k=new THREE.DirectionalLight(0xffffff,3.4);k.position.set(...(o.key||[-.5,.9,.7]));k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-.2,right:.2,top:.2,bottom:-.2,near:.01,far:4});k.shadow.bias=-.0004;k.shadow.normalBias=.001;s.add(k);
+ const f=new THREE.DirectionalLight(0xffffff,.55);f.position.set(.8,-.2,.5);s.add(f);s.add(new THREE.HemisphereLight(0xffffff,0x333333,.55));
+ c.position.set(0,0,o.dist||.75);c.lookAt(0,0,0);r.render(s,c);return r.domElement.toDataURL('image/png')};window.ready=1</script></body></html>

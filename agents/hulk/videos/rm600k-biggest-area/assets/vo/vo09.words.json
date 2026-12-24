@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.219
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.219,
+  "end": 0.551
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.551,
+  "end": 0.741
+ },
+ {
+  "id": "w3",
+  "text": "fall",
+  "start": 0.741,
+  "end": 0.977
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 0.977,
+  "end": 1.214
+ },
+ {
+  "id": "w5",
+  "text": "an",
+  "start": 1.214,
+  "end": 1.356
+ },
+ {
+  "id": "w6",
+  "text": "address,",
+  "start": 1.356,
+  "end": 1.641
+ },
+ {
+  "id": "w7",
+  "text": "ask...",
+  "start": 1.641,
+  "end": 1.83
+ }
+]

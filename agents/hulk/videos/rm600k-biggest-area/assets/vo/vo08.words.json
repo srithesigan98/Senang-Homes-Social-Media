@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.255,
+  "end": 0.425
+ },
+ {
+  "id": "w2",
+  "text": "tie.",
+  "start": 0.425,
+  "end": 0.65
+ },
+ {
+  "id": "w3",
+  "text": "Sentul",
+  "start": 1.01,
+  "end": 1.448
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.448,
+  "end": 1.699
+ },
+ {
+  "id": "w5",
+  "text": "Taman",
+  "start": 1.699,
+  "end": 2.074
+ },
+ {
+  "id": "w6",
+  "text": "Melawati,",
+  "start": 2.074,
+  "end": 2.7
+ },
+ {
+  "id": "w7",
+  "text": "1,050.",
+  "start": 2.82,
+  "end": 4.02
+ },
+ {
+  "id": "w8",
+  "text": "Three",
+  "start": 4.45,
+  "end": 4.693
+ },
+ {
+  "id": "w9",
+  "text": "bedrooms",
+  "start": 4.693,
+  "end": 5.132
+ },
+ {
+  "id": "w10",
+  "text": "or",
+  "start": 5.132,
+  "end": 5.327
+ },
+ {
+  "id": "w11",
+  "text": "more.",
+  "start": 5.327,
+  "end": 5.57
+ }
+]
