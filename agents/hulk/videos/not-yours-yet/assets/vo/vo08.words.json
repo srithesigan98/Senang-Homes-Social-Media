@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Add",
+  "start": 0.03,
+  "end": 0.159
+ },
+ {
+  "id": "w1",
+  "text": "RM200",
+  "start": 0.159,
+  "end": 0.677
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.677,
+  "end": 0.807
+ },
+ {
+  "id": "w3",
+  "text": "month",
+  "start": 0.807,
+  "end": 1.023
+ },
+ {
+  "id": "w4",
+  "text": "from",
+  "start": 1.023,
+  "end": 1.238
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.238,
+  "end": 1.368
+ },
+ {
+  "id": "w6",
+  "text": "start,",
+  "start": 1.368,
+  "end": 1.67
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 2.0,
+  "end": 2.223
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.223,
+  "end": 2.389
+ },
+ {
+  "id": "w9",
+  "text": "loan",
+  "start": 2.389,
+  "end": 2.668
+ },
+ {
+  "id": "w10",
+  "text": "ends",
+  "start": 2.668,
+  "end": 2.946
+ },
+ {
+  "id": "w11",
+  "text": "five",
+  "start": 2.946,
+  "end": 3.224
+ },
+ {
+  "id": "w12",
+  "text": "years",
+  "start": 3.224,
+  "end": 3.502
+ },
+ {
+  "id": "w13",
+  "text": "early.",
+  "start": 3.502,
+  "end": 3.78
+ }
+]

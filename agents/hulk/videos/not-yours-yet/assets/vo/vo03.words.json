@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "rest",
+  "start": 0.189,
+  "end": 0.471
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.471,
+  "end": 0.639
+ },
+ {
+  "id": "w3",
+  "text": "interest.",
+  "start": 0.639,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "So",
+  "start": 1.29,
+  "end": 1.469
+ },
+ {
+  "id": "w5",
+  "text": "when",
+  "start": 1.469,
+  "end": 1.648
+ },
+ {
+  "id": "w6",
+  "text": "does",
+  "start": 1.648,
+  "end": 1.827
+ },
+ {
+  "id": "w7",
+  "text": "that",
+  "start": 1.827,
+  "end": 2.006
+ },
+ {
+  "id": "w8",
+  "text": "flip?",
+  "start": 2.006,
+  "end": 2.23
+ }
+]

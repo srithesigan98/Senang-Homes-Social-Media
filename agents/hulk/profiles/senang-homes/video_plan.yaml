@@ -136,6 +136,10 @@ calendar:
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
        note: "flat-vector science-explainer look, English voice, 32.7 s, follow CTA (no LinkDM keyword); on the day recheck that Merdeka 118 homes are still not on sale, if they are the hook is wrong: set status back to approved", status: ready}
+    - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
+       title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
+       project: videos/not-yours-yet,
+       note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; RM600,000 is an example, not a listing; before it posts: a banker confirms the 'tell your bank' line (SCRIPT.md) and the EXTRA keyword is set up in LinkDM", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
