@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "There",
+  "start": 0.03,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "are",
+  "start": 0.262,
+  "end": 0.437
+ },
+ {
+  "id": "w2",
+  "text": "three",
+  "start": 0.437,
+  "end": 0.727
+ },
+ {
+  "id": "w3",
+  "text": "suspects,",
+  "start": 0.727,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.43,
+  "end": 1.641
+ },
+ {
+  "id": "w5",
+  "text": "no",
+  "start": 1.641,
+  "end": 1.853
+ },
+ {
+  "id": "w6",
+  "text": "proof.",
+  "start": 1.853,
+  "end": 2.17
+ }
+]

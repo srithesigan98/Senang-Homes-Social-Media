@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.414
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.414,
+  "end": 0.575
+ },
+ {
+  "id": "w2",
+  "text": "word",
+  "start": 0.575,
+  "end": 0.842
+ },
+ {
+  "id": "w3",
+  "text": "\u201cCHERAS\u201d",
+  "start": 0.842,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.51,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.7,
+  "end": 1.843
+ },
+ {
+  "id": "w6",
+  "text": "home",
+  "start": 1.843,
+  "end": 2.081
+ },
+ {
+  "id": "w7",
+  "text": "we",
+  "start": 2.081,
+  "end": 2.272
+ },
+ {
+  "id": "w8",
+  "text": "list",
+  "start": 2.272,
+  "end": 2.51
+ },
+ {
+  "id": "w9",
+  "text": "there.",
+  "start": 2.51,
+  "end": 2.7
+ }
+]
