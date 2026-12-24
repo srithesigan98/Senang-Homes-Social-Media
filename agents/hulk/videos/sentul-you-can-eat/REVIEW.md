@@ -1,0 +1,13 @@
+# Review: You can eat Sentul
+- **Not scheduled, not posted.** The owner picks the date. It calls itself part 3, so it goes out after Brickfields.
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 34.9 s, 28 MB, -15.3 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warning kept:** the closing return to the hook is on screen 0.8 s. It is the loop.
+- **Looked at:** two frames a second across the full render, 60 larger frames on the way, and the first frame against the last.
+- **Loop:** the last frame has the same pose as the first. Only the paper grain differs, as it does eight times a second all through the film.
+- **Logo:** top right for the whole film (owner's rule). A test of every title against the logo box, ten times a second, found contact while titles slam in or bounce; "5,000 PEOPLE." was then made smaller to stay clear.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right except the spelling of "Sentul". No person has listened to it.
+- **Fixed on the way:** a note ran off the page; the engine showed full size for a moment as its scene slid in; its smoke was adrift; empty corners in three scenes; small print that gave 2009 as the closing year, which the sources do not agree on.
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries, since the pages are blocked here. Neither name story is proven: the film says "probably", "some say" and "most people say".
+- **Ask before it posts:** a Tamil speaker about the "senggul tul" card. The spelling is EdgeProp's and no second source was found.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.

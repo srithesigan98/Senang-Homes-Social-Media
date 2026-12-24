@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.168
+ },
+ {
+  "id": "w1",
+  "text": "1905,",
+  "start": 0.168,
+  "end": 1.01
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 1.29,
+  "end": 1.451
+ },
+ {
+  "id": "w3",
+  "text": "railway",
+  "start": 1.451,
+  "end": 1.88
+ },
+ {
+  "id": "w4",
+  "text": "built",
+  "start": 1.88,
+  "end": 2.148
+ },
+ {
+  "id": "w5",
+  "text": "its",
+  "start": 2.148,
+  "end": 2.363
+ },
+ {
+  "id": "w6",
+  "text": "workshops",
+  "start": 2.363,
+  "end": 2.845
+ },
+ {
+  "id": "w7",
+  "text": "here.",
+  "start": 2.845,
+  "end": 3.06
+ },
+ {
+  "id": "w8",
+  "text": "5,000",
+  "start": 3.45,
+  "end": 4.153
+ },
+ {
+  "id": "w9",
+  "text": "people",
+  "start": 4.153,
+  "end": 4.531
+ },
+ {
+  "id": "w10",
+  "text": "worked",
+  "start": 4.531,
+  "end": 4.855
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 4.855,
+  "end": 5.018
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 5.018,
+  "end": 5.18
+ },
+ {
+  "id": "w13",
+  "text": "dust.",
+  "start": 5.18,
+  "end": 5.45
+ }
+]

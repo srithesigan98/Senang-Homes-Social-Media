@@ -203,6 +203,8 @@ backlog:   # pull from here when a slot frees up or for January
   property:
     - {slug: brickfields-dont-pull, title: "Don't pull this brick (Brickfields)", angle: curiosity-loop, sheet_projects: [Sentral Suites, One Seputeh Residence], project: videos/brickfields-dont-pull,
        note: "How KL got its names, part 2 (part 1 is bangsar-two-names, 8 Jan); paper collage, Vox style, rendered 2026-12-24 (34 s seamless loop); not scheduled, the owner picks a date after 8 Jan; no prices; before it posts: recheck that both homes are still listed, and set up the BRICKFIELDS keyword in LinkDM", status: scripted}
+    - {slug: sentul-you-can-eat, title: "You can eat Sentul", angle: curiosity-loop, sheet_projects: [Minest (Sentul)], project: videos/sentul-you-can-eat,
+       note: "How KL got its names, part 3 (after bangsar-two-names and brickfields-dont-pull); paper collage, Vox style, rendered 2026-12-24 (35 s seamless loop); not scheduled, the owner picks a date after part 2; no prices; before it posts: ask a Tamil speaker about the 'senggul tul' card, recheck that Minest is still listed, and set up the SENTUL keyword in LinkDM", status: scripted}
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],
        object: "a map pin per project; size, tenure and VP count up per pin", note: "moved from 2026-11-17: needs the listings sheet"}

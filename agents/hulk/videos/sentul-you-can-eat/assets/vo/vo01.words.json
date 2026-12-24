@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.301
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.301,
+  "end": 0.562
+ },
+ {
+  "id": "w2",
+  "text": "eat",
+  "start": 0.562,
+  "end": 0.823
+ },
+ {
+  "id": "w3",
+  "text": "Sentul.",
+  "start": 0.823,
+  "end": 1.28
+ }
+]
