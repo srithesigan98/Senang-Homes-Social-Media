@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Subang",
+  "start": 0.04,
+  "end": 0.377
+ },
+ {
+  "id": "w1",
+  "text": "had",
+  "start": 0.377,
+  "end": 0.601
+ },
+ {
+  "id": "w2",
+  "text": "lightning",
+  "start": 0.601,
+  "end": 1.05
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 1.05,
+  "end": 1.218
+ },
+ {
+  "id": "w4",
+  "text": "294",
+  "start": 1.218,
+  "end": 2.789
+ },
+ {
+  "id": "w5",
+  "text": "days,",
+  "start": 2.789,
+  "end": 3.07
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 3.36,
+  "end": 3.54
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 3.54,
+  "end": 3.78
+ },
+ {
+  "id": "w8",
+  "text": "year.",
+  "start": 3.78,
+  "end": 4.02
+ }
+]

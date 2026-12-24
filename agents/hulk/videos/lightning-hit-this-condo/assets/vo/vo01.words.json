@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Lightning",
+  "start": 0.04,
+  "end": 0.48
+ },
+ {
+  "id": "w1",
+  "text": "just",
+  "start": 0.48,
+  "end": 0.81
+ },
+ {
+  "id": "w2",
+  "text": "hit",
+  "start": 0.81,
+  "end": 1.03
+ },
+ {
+  "id": "w3",
+  "text": "this",
+  "start": 1.03,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "condo.",
+  "start": 1.25,
+  "end": 1.69
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.97,
+  "end": 2.18
+ },
+ {
+  "id": "w6",
+  "text": "nobody",
+  "start": 2.18,
+  "end": 2.651
+ },
+ {
+  "id": "w7",
+  "text": "noticed.",
+  "start": 2.651,
+  "end": 3.07
+ }
+]

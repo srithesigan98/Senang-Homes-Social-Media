@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.222,
+  "end": 0.367
+ },
+ {
+  "id": "w2",
+  "text": "little",
+  "start": 0.367,
+  "end": 0.655
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 0.655,
+  "end": 0.847
+ },
+ {
+  "id": "w4",
+  "text": "sneak",
+  "start": 0.847,
+  "end": 1.136
+ },
+ {
+  "id": "w5",
+  "text": "in,",
+  "start": 1.136,
+  "end": 1.28
+ },
+ {
+  "id": "w6",
+  "text": "through",
+  "start": 1.37,
+  "end": 1.649
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.649,
+  "end": 1.816
+ },
+ {
+  "id": "w8",
+  "text": "wires.",
+  "start": 1.816,
+  "end": 2.15
+ },
+ {
+  "id": "w9",
+  "text": "Goodbye,",
+  "start": 2.5,
+  "end": 2.968
+ },
+ {
+  "id": "w10",
+  "text": "router.",
+  "start": 2.968,
+  "end": 3.37
+ }
+]

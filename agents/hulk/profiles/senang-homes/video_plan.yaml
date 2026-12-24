@@ -269,6 +269,9 @@ backlog:   # pull from here when a slot frees up or for January
     - {slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", project: videos/kl-has-no-shadows,
        note: "built 2026-12-24 (flat science-cartoon look), no date yet; must post BEFORE 2027-03-29, the day it names", status: scripted}
+    - {slug: lightning-hit-this-condo, type: education, angle: curiosity-loop,
+       title: "Lightning just hit this condo", project: videos/lightning-hit-this-condo,
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet; the 294-day figure read through search only", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}
