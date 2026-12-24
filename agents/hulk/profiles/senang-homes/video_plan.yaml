@@ -180,6 +180,26 @@ calendar:
        title: "This condo takes more than a year to finish", object: "a tear-off calendar counts 55 weekends up a cut-open paper condo; the dog wins everything", sheet_projects: [The Shang Residence],
        project: videos/the-shang-55-weekends,
        note: "paper collage, Vox style, 38.8 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen, never say pets are allowed; before it posts: the SHANG keyword in LinkDM sends the list of 55 facilities, recheck RM580,446 in the IG caption and the 2029 completion on senanghomes.com", status: ready}
+    - {date: 2027-01-17, slug: road-turns-into-river, type: education, angle: by-the-numbers,
+       title: "This road turns into a river", object: "KL's SMART tunnel cut open, 11 drops, 2,000 pools and a condo's electrical room under water",
+       project: videos/road-turns-into-river,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; on the day recheck that the tunnel has still been opened to floodwater 11 times (as of 2026-10-29), if it moved set status back to approved", status: ready}
+    - {date: 2027-01-18, slug: planes-used-to-land-here, type: property, angle: curiosity-loop,
+       title: "Planes used to land here", object: "KL's old airport, 275 football pitches to scale, and a chick that becomes a grandfather", sheet_projects: [Ambience Residence, Aricia Residences, One Residences],
+       project: videos/planes-used-to-land-here,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 44 s, ends with 'Follow Senang Homes for more info'; owner approved the date 2026-12-24; no prices; the three homes are around Sungai Besi, not on the old airfield; on the day recheck that all three are still listed with the same dates and titles, and set up the RUNWAY keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-19, slug: twin-towers-moved-60m, type: education, angle: curiosity-loop,
+       title: "They moved the Twin Towers 60 metres", object: "a giant hand slides the towers off a hidden cliff, then a 35 storey condo is buried upside down",
+       project: videos/twin-towers-moved-60m,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 47 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24", status: ready}
+    - {date: 2027-01-20, slug: mont-kiara-half-french, type: property, angle: curiosity-loop,
+       title: "Mont Kiara is half French", object: "a road sign with a beret, and Bukit Kiara goes through a French machine", sheet_projects: ["AOSIS Mont' Kiara", The Minh],
+       project: videos/mont-kiara-half-french,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 43 s, ends with 'Follow Senang Homes for more info'; owner approved the date 2026-12-24; no prices; on the day recheck that senanghomes.com still lists exactly these two in Mont Kiara, both freehold, and set up the KIARA keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-21, slug: the-rm430000-tree, type: education, angle: curiosity-loop,
+       title: "This tree cost RM430,000", object: "a sleeping tree with a price tag, and KL Tower tiptoes around it",
+       project: videos/the-rm430000-tree,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; RM430,000 is what it cost to save the tree, not a home price", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

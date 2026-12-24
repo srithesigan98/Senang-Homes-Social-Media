@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.231
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.231,
+  "end": 0.634
+ },
+ {
+  "id": "w2",
+  "text": "doesn't",
+  "start": 0.634,
+  "end": 0.987
+ },
+ {
+  "id": "w3",
+  "text": "need",
+  "start": 0.987,
+  "end": 1.239
+ },
+ {
+  "id": "w4",
+  "text": "that.",
+  "start": 1.239,
+  "end": 1.44
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.73,
+  "end": 1.949
+ },
+ {
+  "id": "w6",
+  "text": "before",
+  "start": 1.949,
+  "end": 2.332
+ },
+ {
+  "id": "w7",
+  "text": "you",
+  "start": 2.332,
+  "end": 2.551
+ },
+ {
+  "id": "w8",
+  "text": "buy,",
+  "start": 2.551,
+  "end": 2.77
+ },
+ {
+  "id": "w9",
+  "text": "ask",
+  "start": 2.77,
+  "end": 2.989
+ },
+ {
+  "id": "w10",
+  "text": "one",
+  "start": 2.989,
+  "end": 3.208
+ },
+ {
+  "id": "w11",
+  "text": "question.",
+  "start": 3.208,
+  "end": 3.7
+ },
+ {
+  "id": "w12",
+  "text": "What's",
+  "start": 4.0,
+  "end": 4.263
+ },
+ {
+  "id": "w13",
+  "text": "it",
+  "start": 4.263,
+  "end": 4.421
+ },
+ {
+  "id": "w14",
+  "text": "standing",
+  "start": 4.421,
+  "end": 4.842
+ },
+ {
+  "id": "w15",
+  "text": "on?",
+  "start": 4.842,
+  "end": 5.0
+ }
+]

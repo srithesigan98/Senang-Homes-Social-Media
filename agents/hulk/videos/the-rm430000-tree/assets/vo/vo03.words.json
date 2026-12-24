@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.211
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.211,
+  "end": 0.354
+ },
+ {
+  "id": "w2",
+  "text": "builders",
+  "start": 0.354,
+  "end": 0.687
+ },
+ {
+  "id": "w3",
+  "text": "worked",
+  "start": 0.687,
+  "end": 0.973
+ },
+ {
+  "id": "w4",
+  "text": "around",
+  "start": 0.973,
+  "end": 1.307
+ },
+ {
+  "id": "w5",
+  "text": "it.",
+  "start": 1.307,
+  "end": 1.45
+ },
+ {
+  "id": "w6",
+  "text": "They",
+  "start": 1.77,
+  "end": 1.97
+ },
+ {
+  "id": "w7",
+  "text": "paid",
+  "start": 1.97,
+  "end": 2.22
+ },
+ {
+  "id": "w8",
+  "text": "all",
+  "start": 2.22,
+  "end": 2.42
+ },
+ {
+  "id": "w9",
+  "text": "that",
+  "start": 2.42,
+  "end": 2.62
+ },
+ {
+  "id": "w10",
+  "text": "extra,",
+  "start": 2.62,
+  "end": 2.97
+ },
+ {
+  "id": "w11",
+  "text": "just",
+  "start": 3.21,
+  "end": 3.537
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.537,
+  "end": 3.756
+ },
+ {
+  "id": "w13",
+  "text": "save",
+  "start": 3.756,
+  "end": 4.029
+ },
+ {
+  "id": "w14",
+  "text": "one",
+  "start": 4.029,
+  "end": 4.247
+ },
+ {
+  "id": "w15",
+  "text": "tree.",
+  "start": 4.247,
+  "end": 4.52
+ }
+]

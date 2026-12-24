@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.04,
+  "end": 0.361
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.361,
+  "end": 0.521
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.521,
+  "end": 0.735
+ },
+ {
+  "id": "w3",
+  "text": "one",
+  "start": 0.735,
+  "end": 0.949
+ },
+ {
+  "id": "w4",
+  "text": "floods,",
+  "start": 0.949,
+  "end": 1.27
+ },
+ {
+  "id": "w5",
+  "text": "everyone",
+  "start": 1.53,
+  "end": 1.94
+ },
+ {
+  "id": "w6",
+  "text": "sits",
+  "start": 1.94,
+  "end": 2.196
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.196,
+  "end": 2.349
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.349,
+  "end": 2.503
+ },
+ {
+  "id": "w9",
+  "text": "dark.",
+  "start": 2.503,
+  "end": 2.81
+ }
+]

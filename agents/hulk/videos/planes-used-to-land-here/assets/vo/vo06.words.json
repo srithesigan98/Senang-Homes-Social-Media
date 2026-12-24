@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.03,
+  "end": 0.575
+ },
+ {
+  "id": "w1",
+  "text": "then,",
+  "start": 0.575,
+  "end": 1.12
+ },
+ {
+  "id": "w2",
+  "text": "this",
+  "start": 1.31,
+  "end": 1.448
+ },
+ {
+  "id": "w3",
+  "text": "chick",
+  "start": 1.448,
+  "end": 1.622
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.622,
+  "end": 1.725
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.725,
+  "end": 1.829
+ },
+ {
+  "id": "w6",
+  "text": "grandfather.",
+  "start": 1.829,
+  "end": 2.21
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.251,
+  "end": 0.409
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.409,
+  "end": 0.62
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 0.62,
+  "end": 0.831
+ },
+ {
+  "id": "w4",
+  "text": "nearby,",
+  "start": 0.831,
+  "end": 1.2
+ },
+ {
+  "id": "w5",
+  "text": "buy",
+  "start": 1.35,
+  "end": 1.557
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.557,
+  "end": 1.815
+ },
+ {
+  "id": "w7",
+  "text": "what's",
+  "start": 1.815,
+  "end": 2.073
+ },
+ {
+  "id": "w8",
+  "text": "there",
+  "start": 2.073,
+  "end": 2.28
+ },
+ {
+  "id": "w9",
+  "text": "today.",
+  "start": 2.28,
+  "end": 2.59
+ },
+ {
+  "id": "w10",
+  "text": "Not",
+  "start": 2.92,
+  "end": 3.143
+ },
+ {
+  "id": "w11",
+  "text": "for",
+  "start": 3.143,
+  "end": 3.365
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.365,
+  "end": 3.499
+ },
+ {
+  "id": "w13",
+  "text": "drawing.",
+  "start": 3.499,
+  "end": 3.81
+ }
+]

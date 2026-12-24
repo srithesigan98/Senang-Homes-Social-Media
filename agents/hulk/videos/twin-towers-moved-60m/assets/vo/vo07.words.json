@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.04,
+  "end": 0.306
+ },
+ {
+  "id": "w1",
+  "text": "like",
+  "start": 0.306,
+  "end": 0.571
+ },
+ {
+  "id": "w2",
+  "text": "burying",
+  "start": 0.571,
+  "end": 0.943
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.943,
+  "end": 1.102
+ },
+ {
+  "id": "w4",
+  "text": "35",
+  "start": 1.102,
+  "end": 1.633
+ },
+ {
+  "id": "w5",
+  "text": "storey",
+  "start": 1.633,
+  "end": 2.005
+ },
+ {
+  "id": "w6",
+  "text": "condo,",
+  "start": 2.005,
+  "end": 2.43
+ },
+ {
+  "id": "w7",
+  "text": "upside",
+  "start": 2.7,
+  "end": 3.178
+ },
+ {
+  "id": "w8",
+  "text": "down.",
+  "start": 3.178,
+  "end": 3.52
+ }
+]

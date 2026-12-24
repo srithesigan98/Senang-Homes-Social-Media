@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "We",
+  "start": 0.03,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "list",
+  "start": 0.221,
+  "end": 0.459
+ },
+ {
+  "id": "w2",
+  "text": "2",
+  "start": 0.459,
+  "end": 0.65
+ },
+ {
+  "id": "w3",
+  "text": "new",
+  "start": 0.65,
+  "end": 0.84
+ },
+ {
+  "id": "w4",
+  "text": "condos",
+  "start": 0.84,
+  "end": 1.269
+ },
+ {
+  "id": "w5",
+  "text": "there.",
+  "start": 1.269,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "Both",
+  "start": 1.73,
+  "end": 1.997
+ },
+ {
+  "id": "w7",
+  "text": "freehold.",
+  "start": 1.997,
+  "end": 2.53
+ },
+ {
+  "id": "w8",
+  "text": "Want",
+  "start": 2.68,
+  "end": 2.911
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.911,
+  "end": 3.049
+ },
+ {
+  "id": "w10",
+  "text": "list?",
+  "start": 3.049,
+  "end": 3.28
+ }
+]

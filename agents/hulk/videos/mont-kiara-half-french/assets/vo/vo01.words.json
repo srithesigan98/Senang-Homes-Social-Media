@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Mont",
+  "start": 0.03,
+  "end": 0.37
+ },
+ {
+  "id": "w1",
+  "text": "Kiara",
+  "start": 0.37,
+  "end": 0.847
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.847,
+  "end": 1.051
+ },
+ {
+  "id": "w3",
+  "text": "half",
+  "start": 1.051,
+  "end": 1.323
+ },
+ {
+  "id": "w4",
+  "text": "French.",
+  "start": 1.323,
+  "end": 1.8
+ }
+]
