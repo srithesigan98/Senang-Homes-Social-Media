@@ -32,13 +32,19 @@ HERE = Path(__file__).resolve().parent
 MYT = timezone(timedelta(hours=8))
 
 
+def entry_targets(entry: dict, targets: list[str]) -> list[str]:
+    """`trial: true` in the plan = an Instagram trial reel only (owner, 2026-12-24), next to the normal video."""
+    return ["instagram"] if entry.get("trial") else targets
+
+
 def due_entries(plan: dict, posted: dict, today: str, targets: list[str]) -> list[dict]:
-    """Earlier videos still missing somewhere, then the one new video of the day."""
+    """Earlier videos still missing somewhere, then the one new video of the day and any new trial reels."""
     state = lambda e: posted.get(f"video-{e['slug']}", {})
     due = sorted((e for month in plan.get("calendar", {}).values() for e in month
                   if e.get("status") == "ready" and str(e["date"]) <= today
-                  and not all(common.platform_done(state(e), p) for p in targets)), key=lambda e: str(e["date"]))
-    return [e for e in due if state(e).get("last_posted")] + [e for e in due if not state(e).get("last_posted")][:1]
+                  and not all(common.platform_done(state(e), p) for p in entry_targets(e, targets))), key=lambda e: str(e["date"]))
+    new = [e for e in due if not state(e).get("last_posted")]
+    return [e for e in due if state(e).get("last_posted")] + [e for e in new if not e.get("trial")][:1] + [e for e in new if e.get("trial")]
 
 
 def mark_plan_posted(plan_path: Path, slug: str) -> None:
@@ -71,7 +77,7 @@ def main() -> None:
     if not entries:
         print(f"No ready video due on or before {today}.")
         return
-    failures = sum(post_entry(cfg, args, plan_path, entry, targets) for entry in entries)
+    failures = sum(post_entry(cfg, args, plan_path, entry, entry_targets(entry, targets)) for entry in entries)
     if failures:
         sys.exit(f"Finished with {failures} failure(s).")
 
@@ -111,6 +117,8 @@ def post_entry(cfg: dict, args, plan_path: Path, entry: dict, targets: list[str]
                     common.mark_not_posted(cfg, ref, platform, "skipped", "; ".join(found))
                     continue
                 pid = platforms.tiktok_publish_video(cfg, text, post["video_url"])
+            elif entry.get("trial"):   # refused = failed: never a normal reel in followers' feeds instead
+                pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover, trial=True, fallback=False)
             else:   # one normal feed reel (owner, 2026-12-21); also_normal_reel in old post.yaml files is ignored
                 pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover)
         except Exception as exc:

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Downstairs,",
+  "start": 0.02,
+  "end": 0.67
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.9,
+  "end": 1.06
+ },
+ {
+  "id": "w2",
+  "text": "bridge",
+  "start": 1.06,
+  "end": 1.381
+ },
+ {
+  "id": "w3",
+  "text": "walks",
+  "start": 1.381,
+  "end": 1.701
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 1.701,
+  "end": 1.915
+ },
+ {
+  "id": "w5",
+  "text": "into",
+  "start": 1.915,
+  "end": 2.182
+ },
+ {
+  "id": "w6",
+  "text": "Pavilion",
+  "start": 2.182,
+  "end": 2.663
+ },
+ {
+  "id": "w7",
+  "text": "KL",
+  "start": 2.663,
+  "end": 2.983
+ },
+ {
+  "id": "w8",
+  "text": "mall.",
+  "start": 2.983,
+  "end": 3.25
+ }
+]

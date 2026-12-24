@@ -1,5 +1,5 @@
 # Review: Most of this isn't yours (paper collage)
-- **Not scheduled.** The owner picks the date. Keep it well apart from the floor interest video (2 Jan 2027).
+- **Scheduled** for 12 Jan 2027, 20:30 (owner, 2026-12-24), ten days after the floor interest video.
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The buyer has a purse for a head, the banker has a bank for a head. Their clothes are museum photos cut into paper-doll parts.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 30.0 s, 21 MB, -15.2 LUFS, peak -1.2 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; the receipt's years, which fly past on purpose; scenery outside the frame; and the closing return to the hook (about 0.9 s, it is the loop).

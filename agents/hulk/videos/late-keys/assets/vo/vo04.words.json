@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "After",
+  "start": 0.03,
+  "end": 0.291
+ },
+ {
+  "id": "w1",
+  "text": "that,",
+  "start": 0.291,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "they",
+  "start": 0.64,
+  "end": 0.849
+ },
+ {
+  "id": "w3",
+  "text": "owe",
+  "start": 0.849,
+  "end": 1.006
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 1.006,
+  "end": 1.216
+ },
+ {
+  "id": "w5",
+  "text": "10%",
+  "start": 1.216,
+  "end": 1.792
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 1.792,
+  "end": 1.949
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.949,
+  "end": 2.106
+ },
+ {
+  "id": "w8",
+  "text": "price,",
+  "start": 2.106,
+  "end": 2.42
+ },
+ {
+  "id": "w9",
+  "text": "per",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "id": "w10",
+  "text": "year,",
+  "start": 2.88,
+  "end": 3.12
+ },
+ {
+  "id": "w11",
+  "text": "counted",
+  "start": 3.38,
+  "end": 3.84
+ },
+ {
+  "id": "w12",
+  "text": "day",
+  "start": 3.84,
+  "end": 4.07
+ },
+ {
+  "id": "w13",
+  "text": "by",
+  "start": 4.07,
+  "end": 4.3
+ },
+ {
+  "id": "w14",
+  "text": "day.",
+  "start": 4.3,
+  "end": 4.53
+ }
+]

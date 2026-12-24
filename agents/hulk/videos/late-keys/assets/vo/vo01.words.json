@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.02,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "keys",
+  "start": 0.236,
+  "end": 0.505
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.505,
+  "end": 0.721
+ },
+ {
+  "id": "w3",
+  "text": "late.",
+  "start": 0.721,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "That's",
+  "start": 1.28,
+  "end": 1.519
+ },
+ {
+  "id": "w5",
+  "text": "RM164",
+  "start": 1.519,
+  "end": 3.145
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 3.145,
+  "end": 3.289
+ },
+ {
+  "id": "w7",
+  "text": "day.",
+  "start": 3.289,
+  "end": 3.48
+ }
+]

@@ -1,5 +1,5 @@
 GOAL:   A buyer learns how little of an early instalment comes off the loan, and that a small extra payment shortens it, then comments EXTRA.
-STATUS: Built, not scheduled. The owner picks the date.
+STATUS: In the calendar for 12 Jan 2027, 20:30 (owner, 2026-12-24).
 OUTPUT: HyperFrames 1080x1920, 30 fps, 30.0 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23: every video after the comic). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
         Red is the bank and its interest, teal is the buyer and the loan. The hook is on forest green, so its cover differs from the earlier ones.

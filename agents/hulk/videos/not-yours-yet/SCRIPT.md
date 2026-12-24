@@ -1,6 +1,6 @@
 # Most of this isn't yours (what month one of a home loan really pays)
 
-**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video. Not scheduled: ask the owner for a date.
+**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video. In the calendar for 12 Jan 2027, 20:30 (owner, 2026-12-24).
 
 Site category: Buyer tools > Mortgage calculator > Paying extra. Comment word: EXTRA. Keep it well apart from the floor interest video (2 Jan 2027), which is also about interest.
 

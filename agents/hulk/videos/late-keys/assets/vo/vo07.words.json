@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "No,",
+  "start": 0.04,
+  "end": 0.266
+ },
+ {
+  "id": "w1",
+  "text": "said",
+  "start": 0.266,
+  "end": 0.491
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.491,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "Federal",
+  "start": 0.66,
+  "end": 1.112
+ },
+ {
+  "id": "w4",
+  "text": "Court.",
+  "start": 1.112,
+  "end": 1.45
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.79,
+  "end": 1.941
+ },
+ {
+  "id": "w6",
+  "text": "clock",
+  "start": 1.941,
+  "end": 2.242
+ },
+ {
+  "id": "w7",
+  "text": "starts",
+  "start": 2.242,
+  "end": 2.644
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.644,
+  "end": 2.794
+ },
+ {
+  "id": "w9",
+  "text": "day",
+  "start": 2.794,
+  "end": 2.995
+ },
+ {
+  "id": "w10",
+  "text": "you",
+  "start": 2.995,
+  "end": 3.196
+ },
+ {
+  "id": "w11",
+  "text": "paid",
+  "start": 3.196,
+  "end": 3.447
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.447,
+  "end": 3.598
+ },
+ {
+  "id": "w13",
+  "text": "booking",
+  "start": 3.598,
+  "end": 3.899
+ },
+ {
+  "id": "w14",
+  "text": "fee.",
+  "start": 3.899,
+  "end": 4.1
+ }
+]
