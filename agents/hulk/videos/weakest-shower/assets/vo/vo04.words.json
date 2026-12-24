@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "From",
+  "start": 0.05,
+  "end": 0.322
+ },
+ {
+  "id": "w1",
+  "text": "there,",
+  "start": 0.322,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.68,
+  "end": 0.846
+ },
+ {
+  "id": "w3",
+  "text": "drops",
+  "start": 0.846,
+  "end": 1.233
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.233,
+  "end": 1.455
+ },
+ {
+  "id": "w5",
+  "text": "every",
+  "start": 1.455,
+  "end": 1.731
+ },
+ {
+  "id": "w6",
+  "text": "home",
+  "start": 1.731,
+  "end": 2.008
+ },
+ {
+  "id": "w7",
+  "text": "below.",
+  "start": 2.008,
+  "end": 2.34
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.187
+ },
+ {
+  "id": "w1",
+  "text": "longer",
+  "start": 0.187,
+  "end": 0.46
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.46,
+  "end": 0.597
+ },
+ {
+  "id": "w3",
+  "text": "drop,",
+  "start": 0.597,
+  "end": 0.87
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.16,
+  "end": 1.323
+ },
+ {
+  "id": "w5",
+  "text": "harder",
+  "start": 1.323,
+  "end": 1.702
+ },
+ {
+  "id": "w6",
+  "text": "it",
+  "start": 1.702,
+  "end": 1.865
+ },
+ {
+  "id": "w7",
+  "text": "pushes.",
+  "start": 1.865,
+  "end": 2.19
+ }
+]
