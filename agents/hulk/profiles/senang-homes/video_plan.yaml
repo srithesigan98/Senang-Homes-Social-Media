@@ -144,6 +144,10 @@ calendar:
        title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
        project: videos/lock-in-refinance,
        note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-09, slug: the-shang-55-weekends, type: property, angle: curiosity-loop,
+       title: "This condo takes more than a year to finish", object: "a tear-off calendar counts 55 weekends up a cut-open paper condo; the dog wins everything", sheet_projects: [The Shang Residence],
+       project: videos/the-shang-55-weekends,
+       note: "paper collage, Vox style (Three.js), 38.8 s seamless loop, Kokoro voice; built, waits for the owner's OK on the date, then status ready; no prices on screen, never say pets are allowed; before it posts: SHANG keyword in LinkDM sends the list of 55, recheck RM580,446 in the IG caption", status: scripted}
     - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
        title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
        project: videos/not-yours-yet,

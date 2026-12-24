@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Not",
+  "start": 0.06,
+  "end": 0.287
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.287,
+  "end": 0.424
+ },
+ {
+  "id": "w2",
+  "text": "building",
+  "start": 0.424,
+  "end": 0.742
+ },
+ {
+  "id": "w3",
+  "text": "work.",
+  "start": 0.742,
+  "end": 0.97
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.08,
+  "end": 1.273
+ },
+ {
+  "id": "w5",
+  "text": "fun.",
+  "start": 1.273,
+  "end": 1.53
+ }
+]

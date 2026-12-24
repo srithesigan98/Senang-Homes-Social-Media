@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "17:",
+  "start": 0.03,
+  "end": 0.545
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.545,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "parcel",
+  "start": 0.7,
+  "end": 1.112
+ },
+ {
+  "id": "w3",
+  "text": "room.",
+  "start": 1.112,
+  "end": 1.37
+ },
+ {
+  "id": "w4",
+  "text": "Yes,",
+  "start": 1.67,
+  "end": 1.901
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 1.901,
+  "end": 2.075
+ },
+ {
+  "id": "w6",
+  "text": "counts.",
+  "start": 2.075,
+  "end": 2.48
+ }
+]

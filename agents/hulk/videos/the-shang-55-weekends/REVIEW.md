@@ -1,0 +1,12 @@
+# Review: 55 Weekends
+- **Built:** owner said "next" on 2026-12-24 after The Shang Residence was suggested; house style for new videos (paper collage, Vox style).
+- **Measured:** final render still running, numbers to follow with the delivery copy.
+- **`hyperframes check`:** no errors. Warnings kept: the calendar, the top headlines and the small print sit left of or above the strictest safe areas; quick labels on the jokes; the calendar has 55 real pages stacked on each other, so most are hidden on purpose; sound effects overlap on purpose.
+- **Looked at:** two frames per second of the whole film, every move between rooms, the lift ride, the closing list, the loop join. Fixed on the way: waves spilling out of the pool, the table hiding the podcast, steam over the dog's face, fireworks below the frame, a caption covering the first ten stickers, the closing list stopping at 52.
+- **Speech:** a speech-to-text pass on the mix read back every line. "Pickleball" was masked by the ball at first, so the paddle and the bonk are quieter now. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame (owner rule, 2026-12-23).
+- **Checked against the source:** the 55 names and numbers against the pages of the developer's brochure.
+- **Confirm with the developer:** the use of their dusk picture and facility list, that the list of 55 is still the final plan, and that 2029 is still the expected completion.
+- **Before posting:** the SHANG keyword reply sends the full list of 55; recheck RM580,446 in the Instagram caption; the team has the maintenance fee ready, because the caption invites the question.
+- **Never:** say pets are allowed in the homes. Only a pet park is on the plan.
+- **Sound in the delivery copy:** mixed from `tools/cues.json`, the voice and the music at the same levels as `index.html`.

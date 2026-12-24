@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>55 Weekends: The Shang Residence, Kuala Lumpur</title>
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #a9d6d0; }
+      #root { position: relative; width: 100%; height: 100%; background: #a9d6d0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.8" data-width="1080" data-height="1920">
+      <div id="stage3d" data-composition-id="stage3d" data-composition-src="compositions/stage3d.html" data-start="0" data-duration="38.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="heads" data-composition-id="heads" data-composition-src="compositions/heads.html" data-start="0" data-duration="38.8" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="38.8" data-track-index="5" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <audio id="bgm" class="clip" src="assets/bgm/track.mp3" data-start="0" data-duration="38.8" data-track-index="20" data-volume="0.42"></audio>
+      <audio id="vo01" class="clip" src="assets/vo/vo01.wav" data-start="0.1" data-duration="2.09" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo02" class="clip" src="assets/vo/vo02.wav" data-start="2.35" data-duration="1.64" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo03" class="clip" src="assets/vo/vo03.wav" data-start="4.15" data-duration="3.67" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo04" class="clip" src="assets/vo/vo04.wav" data-start="8.35" data-duration="2.07" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo05" class="clip" src="assets/vo/vo05.wav" data-start="10.75" data-duration="2.56" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo06" class="clip" src="assets/vo/vo06.wav" data-start="13.7" data-duration="1.64" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo07" class="clip" src="assets/vo/vo07.wav" data-start="15.95" data-duration="2.22" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo08" class="clip" src="assets/vo/vo08.wav" data-start="18.75" data-duration="2.22" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo09" class="clip" src="assets/vo/vo09.wav" data-start="21.4" data-duration="1.37" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo10" class="clip" src="assets/vo/vo10.wav" data-start="24.15" data-duration="2.69" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo11" class="clip" src="assets/vo/vo11.wav" data-start="27.25" data-duration="2.88" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo12" class="clip" src="assets/vo/vo12.wav" data-start="30.6" data-duration="5.08" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo13" class="clip" src="assets/vo/vo13.wav" data-start="35.72" data-duration="3.11" data-track-index="10" data-volume="1"></audio>
+      <audio id="fx00" class="clip" src="assets/sfx/paper-riffle.mp3" data-start="0.0" data-duration="1.03" data-track-index="11" data-volume="0.5"></audio>
+      <audio id="fx01" class="clip" src="assets/sfx/crane.wav" data-start="0.5" data-duration="1.1" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx02" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="2.08" data-duration="0.57" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx03" class="clip" src="assets/sfx/paper-flip.mp3" data-start="2.4" data-duration="0.48" data-track-index="14" data-volume="0.6"></audio>
+      <audio id="fx04" class="clip" src="assets/sfx/crane.wav" data-start="2.72" data-duration="1.1" data-track-index="15" data-volume="0.34"></audio>
+      <audio id="fx05" class="clip" src="assets/sfx/tape.wav" data-start="2.9" data-duration="0.5" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx06" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="2.98" data-duration="5.54" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx07" class="clip" src="assets/sfx/thump.wav" data-start="3.34" data-duration="0.6" data-track-index="13" data-volume="0.4"></audio>
+      <audio id="fx08" class="clip" src="assets/sfx/stickers.wav" data-start="3.46" data-duration="1.92" data-track-index="14" data-volume="0.38"></audio>
+      <audio id="fx09" class="clip" src="assets/sfx/thump.wav" data-start="3.56" data-duration="0.6" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="fx10" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="4.02" data-duration="0.57" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="fx11" class="clip" src="assets/sfx/thump.wav" data-start="4.36" data-duration="0.6" data-track-index="12" data-volume="0.26"></audio>
+      <audio id="fx12" class="clip" src="assets/sfx/pop.mp3" data-start="5.0" data-duration="0.72" data-track-index="13" data-volume="0.4"></audio>
+      <audio id="fx13" class="clip" src="assets/sfx/thump.wav" data-start="5.5" data-duration="0.6" data-track-index="14" data-volume="0.4"></audio>
+      <audio id="fx14" class="clip" src="assets/sfx/latch.wav" data-start="5.52" data-duration="0.5" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="fx15" class="clip" src="assets/sfx/tear1.wav" data-start="6.29" data-duration="0.34" data-track-index="11" data-volume="0.34"></audio>
+      <audio id="fx16" class="clip" src="assets/sfx/tear2.wav" data-start="6.49" data-duration="0.34" data-track-index="12" data-volume="0.34"></audio>
+      <audio id="fx17" class="clip" src="assets/sfx/tear3.wav" data-start="6.68" data-duration="0.34" data-track-index="13" data-volume="0.34"></audio>
+      <audio id="fx18" class="clip" src="assets/sfx/pop.mp3" data-start="6.7" data-duration="0.72" data-track-index="14" data-volume="0.34"></audio>
+      <audio id="fx19" class="clip" src="assets/sfx/ding.wav" data-start="6.76" data-duration="1.4" data-track-index="15" data-volume="0.16"></audio>
+      <audio id="fx20" class="clip" src="assets/sfx/tear1.wav" data-start="6.88" data-duration="0.34" data-track-index="11" data-volume="0.34"></audio>
+      <audio id="fx21" class="clip" src="assets/sfx/tear2.wav" data-start="7.07" data-duration="0.34" data-track-index="12" data-volume="0.34"></audio>
+      <audio id="fx22" class="clip" src="assets/sfx/tear3.wav" data-start="7.26" data-duration="0.34" data-track-index="13" data-volume="0.34"></audio>
+      <audio id="fx23" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="7.3" data-duration="5.54" data-track-index="14" data-volume="0.28"></audio>
+      <audio id="fx24" class="clip" src="assets/sfx/tear1.wav" data-start="7.46" data-duration="0.34" data-track-index="15" data-volume="0.34"></audio>
+      <audio id="fx25" class="clip" src="assets/sfx/tear2.wav" data-start="7.65" data-duration="0.34" data-track-index="11" data-volume="0.34"></audio>
+      <audio id="fx26" class="clip" src="assets/sfx/tear3.wav" data-start="7.84" data-duration="0.34" data-track-index="12" data-volume="0.34"></audio>
+      <audio id="fx27" class="clip" src="assets/sfx/tear1.wav" data-start="8.04" data-duration="0.34" data-track-index="13" data-volume="0.34"></audio>
+      <audio id="fx28" class="clip" src="assets/sfx/tear2.wav" data-start="8.23" data-duration="0.34" data-track-index="14" data-volume="0.34"></audio>
+      <audio id="fx29" class="clip" src="assets/sfx/tear3.wav" data-start="8.43" data-duration="0.34" data-track-index="15" data-volume="0.34"></audio>
+      <audio id="fx30" class="clip" src="assets/sfx/tear1.wav" data-start="8.62" data-duration="0.34" data-track-index="11" data-volume="0.34"></audio>
+      <audio id="fx31" class="clip" src="assets/sfx/thump.wav" data-start="8.86" data-duration="0.6" data-track-index="12" data-volume="0.2"></audio>
+      <audio id="fx32" class="clip" src="assets/sfx/click-soft.mp3" data-start="8.86" data-duration="0.37" data-track-index="13" data-volume="0.7"></audio>
+      <audio id="fx33" class="clip" src="assets/sfx/pop.mp3" data-start="9.28" data-duration="0.72" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx34" class="clip" src="assets/sfx/woof.wav" data-start="9.3" data-duration="0.5" data-track-index="15" data-volume="0.34"></audio>
+      <audio id="fx35" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="10.56" data-duration="0.57" data-track-index="11" data-volume="0.26"></audio>
+      <audio id="fx36" class="clip" src="assets/sfx/tear2.wav" data-start="10.7" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx37" class="clip" src="assets/sfx/tear3.wav" data-start="10.86" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx38" class="clip" src="assets/sfx/thump.wav" data-start="11.12" data-duration="0.6" data-track-index="14" data-volume="0.2"></audio>
+      <audio id="fx39" class="clip" src="assets/sfx/blower.wav" data-start="12.02" data-duration="0.5" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="fx40" class="clip" src="assets/sfx/pop.mp3" data-start="12.4" data-duration="0.72" data-track-index="11" data-volume="0.32"></audio>
+      <audio id="fx41" class="clip" src="assets/sfx/paper-riffle.mp3" data-start="12.46" data-duration="1.03" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx42" class="clip" src="assets/sfx/thump.wav" data-start="12.62" data-duration="0.6" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="fx43" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="13.36" data-duration="0.57" data-track-index="14" data-volume="0.26"></audio>
+      <audio id="fx44" class="clip" src="assets/sfx/tear1.wav" data-start="13.47" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx45" class="clip" src="assets/sfx/tear2.wav" data-start="13.57" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx46" class="clip" src="assets/sfx/tear3.wav" data-start="13.68" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx47" class="clip" src="assets/sfx/tear1.wav" data-start="13.78" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx48" class="clip" src="assets/sfx/thump.wav" data-start="14.04" data-duration="0.6" data-track-index="14" data-volume="0.2"></audio>
+      <audio id="fx49" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="14.4" data-duration="0.57" data-track-index="15" data-volume="0.28"></audio>
+      <audio id="fx50" class="clip" src="assets/sfx/keys.wav" data-start="14.42" data-duration="0.9" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="fx51" class="clip" src="assets/sfx/thump.wav" data-start="15.16" data-duration="0.6" data-track-index="12" data-volume="0.18"></audio>
+      <audio id="fx52" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="15.6" data-duration="0.57" data-track-index="13" data-volume="0.28"></audio>
+      <audio id="fx53" class="clip" src="assets/sfx/tear2.wav" data-start="15.81" data-duration="0.34" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx54" class="clip" src="assets/sfx/tear3.wav" data-start="15.89" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx55" class="clip" src="assets/sfx/pock.wav" data-start="15.9" data-duration="0.16" data-track-index="11" data-volume="0.42"></audio>
+      <audio id="fx56" class="clip" src="assets/sfx/tear1.wav" data-start="15.98" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx57" class="clip" src="assets/sfx/thump.wav" data-start="16.24" data-duration="0.6" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="fx58" class="clip" src="assets/sfx/pock.wav" data-start="16.42" data-duration="0.16" data-track-index="14" data-volume="0.36"></audio>
+      <audio id="fx59" class="clip" src="assets/sfx/pock.wav" data-start="16.86" data-duration="0.16" data-track-index="15" data-volume="0.38"></audio>
+      <audio id="fx60" class="clip" src="assets/sfx/pock.wav" data-start="17.3" data-duration="0.16" data-track-index="11" data-volume="0.34"></audio>
+      <audio id="fx61" class="clip" src="assets/sfx/bonk.wav" data-start="17.62" data-duration="0.7" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx62" class="clip" src="assets/sfx/pop.mp3" data-start="17.82" data-duration="0.72" data-track-index="13" data-volume="0.34"></audio>
+      <audio id="fx63" class="clip" src="assets/sfx/pock.wav" data-start="18.1" data-duration="0.16" data-track-index="14" data-volume="0.14"></audio>
+      <audio id="fx64" class="clip" src="assets/sfx/tear2.wav" data-start="18.4" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx65" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="18.42" data-duration="0.57" data-track-index="11" data-volume="0.26"></audio>
+      <audio id="fx66" class="clip" src="assets/sfx/tear3.wav" data-start="18.51" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx67" class="clip" src="assets/sfx/tear1.wav" data-start="18.63" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx68" class="clip" src="assets/sfx/tear2.wav" data-start="18.74" data-duration="0.34" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx69" class="clip" src="assets/sfx/tear3.wav" data-start="18.82" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx70" class="clip" src="assets/sfx/splash.wav" data-start="18.82" data-duration="2.4" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx71" class="clip" src="assets/sfx/thump.wav" data-start="19.08" data-duration="0.6" data-track-index="12" data-volume="0.2"></audio>
+      <audio id="fx72" class="clip" src="assets/sfx/paper-flip.mp3" data-start="20.1" data-duration="0.48" data-track-index="13" data-volume="0.5"></audio>
+      <audio id="fx73" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="21.02" data-duration="0.57" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx74" class="clip" src="assets/sfx/tear1.wav" data-start="21.31" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx75" class="clip" src="assets/sfx/tear2.wav" data-start="21.42" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx76" class="clip" src="assets/sfx/bubble.wav" data-start="21.52" data-duration="1.7" data-track-index="12" data-volume="0.42"></audio>
+      <audio id="fx77" class="clip" src="assets/sfx/thump.wav" data-start="21.68" data-duration="0.6" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="fx78" class="clip" src="assets/sfx/latch.wav" data-start="22.84" data-duration="0.5" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="fx79" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="23.0" data-duration="5.54" data-track-index="15" data-volume="0.26"></audio>
+      <audio id="fx80" class="clip" src="assets/sfx/tear3.wav" data-start="23.06" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx81" class="clip" src="assets/sfx/tear1.wav" data-start="23.18" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx82" class="clip" src="assets/sfx/tear2.wav" data-start="23.29" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx83" class="clip" src="assets/sfx/tear3.wav" data-start="23.4" data-duration="0.34" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx84" class="clip" src="assets/sfx/tear1.wav" data-start="23.52" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx85" class="clip" src="assets/sfx/tear2.wav" data-start="23.63" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx86" class="clip" src="assets/sfx/tear3.wav" data-start="23.75" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx87" class="clip" src="assets/sfx/tear1.wav" data-start="23.86" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx88" class="clip" src="assets/sfx/tear2.wav" data-start="23.97" data-duration="0.34" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="fx89" class="clip" src="assets/sfx/tear3.wav" data-start="24.09" data-duration="0.34" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="fx90" class="clip" src="assets/sfx/tear1.wav" data-start="24.2" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx91" class="clip" src="assets/sfx/firework1.wav" data-start="24.26" data-duration="1.5" data-track-index="12" data-volume="0.2"></audio>
+      <audio id="fx92" class="clip" src="assets/sfx/firework2.wav" data-start="24.52" data-duration="1.5" data-track-index="13" data-volume="0.16"></audio>
+      <audio id="fx93" class="clip" src="assets/sfx/firework3.wav" data-start="24.76" data-duration="1.5" data-track-index="14" data-volume="0.2"></audio>
+      <audio id="fx94" class="clip" src="assets/sfx/thump.wav" data-start="24.8" data-duration="0.6" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="fx95" class="clip" src="assets/sfx/firework1.wav" data-start="24.96" data-duration="1.5" data-track-index="11" data-volume="0.22"></audio>
+      <audio id="fx96" class="clip" src="assets/sfx/firework2.wav" data-start="25.18" data-duration="1.5" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="fx97" class="clip" src="assets/sfx/firework3.wav" data-start="25.48" data-duration="1.5" data-track-index="13" data-volume="0.18"></audio>
+      <audio id="fx98" class="clip" src="assets/sfx/ding.wav" data-start="25.66" data-duration="1.4" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="fx99" class="clip" src="assets/sfx/firework1.wav" data-start="25.74" data-duration="1.5" data-track-index="15" data-volume="0.16"></audio>
+      <audio id="fx100" class="clip" src="assets/sfx/firework2.wav" data-start="25.98" data-duration="1.5" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="fx101" class="clip" src="assets/sfx/pop.mp3" data-start="26.19" data-duration="0.72" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx102" class="clip" src="assets/sfx/firework3.wav" data-start="26.26" data-duration="1.5" data-track-index="13" data-volume="0.12"></audio>
+      <audio id="fx103" class="clip" src="assets/sfx/pop.mp3" data-start="26.31" data-duration="0.72" data-track-index="14" data-volume="0.34"></audio>
+      <audio id="fx104" class="clip" src="assets/sfx/pop.mp3" data-start="26.43" data-duration="0.72" data-track-index="15" data-volume="0.4"></audio>
+      <audio id="fx105" class="clip" src="assets/sfx/tear2.wav" data-start="27.0" data-duration="0.34" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx106" class="clip" src="assets/sfx/tear3.wav" data-start="27.12" data-duration="0.34" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx107" class="clip" src="assets/sfx/tear1.wav" data-start="27.26" data-duration="0.34" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx108" class="clip" src="assets/sfx/ding.wav" data-start="27.98" data-duration="1.4" data-track-index="14" data-volume="0.14"></audio>
+      <audio id="fx109" class="clip" src="assets/sfx/thump.wav" data-start="28.1" data-duration="0.6" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="fx110" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="30.1" data-duration="5.54" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="fx111" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="30.62" data-duration="0.57" data-track-index="12" data-volume="0.24"></audio>
+      <audio id="fx112" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="30.78" data-duration="0.57" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="fx113" class="clip" src="assets/sfx/paper-flip.mp3" data-start="31.82" data-duration="0.48" data-track-index="14" data-volume="0.55"></audio>
+      <audio id="fx114" class="clip" src="assets/sfx/paper-flip.mp3" data-start="32.46" data-duration="0.48" data-track-index="15" data-volume="0.5"></audio>
+      <audio id="fx115" class="clip" src="assets/sfx/tape.wav" data-start="32.84" data-duration="0.5" data-track-index="11" data-volume="0.4"></audio>
+      <audio id="fx116" class="clip" src="assets/sfx/thump.wav" data-start="33.98" data-duration="0.6" data-track-index="12" data-volume="0.34"></audio>
+      <audio id="fx117" class="clip" src="assets/sfx/keys.wav" data-start="34.04" data-duration="0.9" data-track-index="13" data-volume="0.34"></audio>
+      <audio id="fx118" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="35.54" data-duration="0.57" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="fx119" class="clip" src="assets/sfx/paper-flip.mp3" data-start="35.8" data-duration="0.48" data-track-index="15" data-volume="0.5"></audio>
+      <audio id="fx120" class="clip" src="assets/sfx/thump.wav" data-start="36.32" data-duration="0.6" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx121" class="clip" src="assets/sfx/receipt.wav" data-start="36.42" data-duration="1.7" data-track-index="12" data-volume="0.34"></audio>
+      <audio id="fx122" class="clip" src="assets/sfx/pop.mp3" data-start="36.6" data-duration="0.72" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="fx123" class="clip" src="assets/sfx/woof.wav" data-start="37.5" data-duration="0.5" data-track-index="14" data-volume="0.26"></audio>
+      <audio id="fx124" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="37.94" data-duration="0.57" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="fx125" class="clip" src="assets/sfx/paper-flip.mp3" data-start="38.2" data-duration="0.48" data-track-index="11" data-volume="0.4"></audio>
+      <audio id="fx126" class="clip" src="assets/sfx/paper-flip.mp3" data-start="38.3" data-duration="0.48" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="fx127" class="clip" src="assets/sfx/paper-flip.mp3" data-start="38.4" data-duration="0.4" data-track-index="13" data-volume="0.4"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

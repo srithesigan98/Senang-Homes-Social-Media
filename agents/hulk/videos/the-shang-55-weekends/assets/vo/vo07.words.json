@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "27:",
+  "start": 0.03,
+  "end": 0.7
+ },
+ {
+  "id": "w1",
+  "text": "lose",
+  "start": 0.9,
+  "end": 1.137
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 1.137,
+  "end": 1.326
+ },
+ {
+  "id": "w3",
+  "text": "him",
+  "start": 1.326,
+  "end": 1.515
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 1.515,
+  "end": 1.657
+ },
+ {
+  "id": "w5",
+  "text": "pickleball.",
+  "start": 1.657,
+  "end": 2.13
+ }
+]

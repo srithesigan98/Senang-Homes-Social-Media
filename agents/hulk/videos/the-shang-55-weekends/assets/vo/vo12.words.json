@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.194
+ },
+ {
+  "id": "w1",
+  "text": "Shang",
+  "start": 0.194,
+  "end": 0.427
+ },
+ {
+  "id": "w2",
+  "text": "Residence.",
+  "start": 0.427,
+  "end": 0.95
+ },
+ {
+  "id": "w3",
+  "text": "Freehold,",
+  "start": 1.22,
+  "end": 1.72
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.81,
+  "end": 1.976
+ },
+ {
+  "id": "w5",
+  "text": "Kuchai",
+  "start": 1.976,
+  "end": 2.418
+ },
+ {
+  "id": "w6",
+  "text": "Lama.",
+  "start": 2.418,
+  "end": 2.75
+ },
+ {
+  "id": "w7",
+  "text": "Keys",
+  "start": 3.12,
+  "end": 3.377
+ },
+ {
+  "id": "w8",
+  "text": "expected",
+  "start": 3.377,
+  "end": 3.891
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 3.891,
+  "end": 4.045
+ },
+ {
+  "id": "w10",
+  "text": "2029.",
+  "start": 4.045,
+  "end": 4.97
+ }
+]

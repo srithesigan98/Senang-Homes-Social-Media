@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.211
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.211,
+  "end": 0.573
+ },
+ {
+  "id": "w2",
+  "text": "takes",
+  "start": 0.573,
+  "end": 0.844
+ },
+ {
+  "id": "w3",
+  "text": "more",
+  "start": 0.844,
+  "end": 1.07
+ },
+ {
+  "id": "w4",
+  "text": "than",
+  "start": 1.07,
+  "end": 1.251
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.251,
+  "end": 1.387
+ },
+ {
+  "id": "w6",
+  "text": "year",
+  "start": 1.387,
+  "end": 1.568
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 1.568,
+  "end": 1.749
+ },
+ {
+  "id": "w8",
+  "text": "finish.",
+  "start": 1.749,
+  "end": 2.02
+ }
+]
