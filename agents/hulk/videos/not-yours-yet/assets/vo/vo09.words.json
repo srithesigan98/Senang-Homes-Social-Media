@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.03,
+  "end": 0.292
+ },
+ {
+  "id": "w1",
+  "text": "over",
+  "start": 0.292,
+  "end": 0.553
+ },
+ {
+  "id": "w2",
+  "text": "RM74,000",
+  "start": 0.553,
+  "end": 1.652
+ },
+ {
+  "id": "w3",
+  "text": "less",
+  "start": 1.652,
+  "end": 1.861
+ },
+ {
+  "id": "w4",
+  "text": "interest.",
+  "start": 1.861,
+  "end": 2.28
+ }
+]

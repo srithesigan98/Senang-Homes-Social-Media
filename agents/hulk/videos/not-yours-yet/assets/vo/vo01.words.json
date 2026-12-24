@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Most",
+  "start": 0.04,
+  "end": 0.354
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.354,
+  "end": 0.512
+ },
+ {
+  "id": "w2",
+  "text": "this",
+  "start": 0.512,
+  "end": 0.721
+ },
+ {
+  "id": "w3",
+  "text": "isn't",
+  "start": 0.721,
+  "end": 1.036
+ },
+ {
+  "id": "w4",
+  "text": "yours.",
+  "start": 1.036,
+  "end": 1.35
+ }
+]

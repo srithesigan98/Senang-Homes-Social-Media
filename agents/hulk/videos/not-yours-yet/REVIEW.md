@@ -1,0 +1,15 @@
+# Review: Most of this isn't yours (paper collage)
+- **Scheduled** for 12 Jan 2027, 20:30 (owner, 2026-12-24), ten days after the floor interest video.
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The buyer has a purse for a head, the banker has a bank for a head. Their clothes are museum photos cut into paper-doll parts.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 30.0 s, 21 MB, -15.2 LUFS, peak -1.2 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; the receipt's years, which fly past on purpose; scenery outside the frame; and the closing return to the hook (about 0.9 s, it is the loop).
+- **Looked at:** two frames a second across the first full render, three a second across the final one, six larger frames, and the first frame against the last.
+- **Figures:** from the site calculator's own code, rechecked on 24 Dec 2026. See the table in SCRIPT.md. The small print shows for as long as the figures do.
+- **To scale:** the slip is cut at 26.5% of its width, the share of month one that comes off the loan. One disc is RM100. The receipt is cut near the end of year 30, because the loan ends after 358 months.
+- **Fixed on the way:** nothing much moved from 2.5 to 4.5 s, so coins now fly from the purse into the bank's mouth; a question mark came before its question; the hook title touched the logo; the purse hid the comma in RM2,327.
+- **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right. No person has listened to it.
+- **Checker flags:** the two halves of the torn slip hold the same words on purpose, and the INTEREST label was flagged only because its plank is tilted. A browser test found nothing over that label in its own scene. Those pieces are marked as allowed.
+- **Not confirmed at the source:** the advice to tell the bank what extra money is for. It rests on search summaries, including one of the Association of Banks in Malaysia FAQ, because the pages could not be opened from here. Ask a banker before it posts.
+- **Logo:** top right for the whole film (owner's rule).
+- **Render:** the raw file is 87 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption was checked for digits: no money amounts.
