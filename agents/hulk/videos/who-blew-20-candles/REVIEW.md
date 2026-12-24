@@ -10,6 +10,6 @@
 - **Fixed on the way:** the hook title slid under the logo as the camera pushed in; the number candles dropped without their flames; the two vote titles were too quick to read; the red on cream was too light.
 - **Logo:** top right for the whole film (owner's rule). A test of every title against the logo box, ten times a second, found contact only while titles slam in or bounce.
 - **Voice:** a speech recogniser (Whisper base.en) got every word of the finished mix right. No person has listened to it.
-- **Not confirmed at the source:** the National Land Code text on condo lease extensions, and the two projects' land titles. Ask a property lawyer about the "every vote" line before it posts.
+- **Law read at the source:** the state's say, the deadline and the unanimous vote are in the official Acts (links in SCRIPT.md). **Not seen:** the two projects' land titles.
 - **Render:** the raw file is 76 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
 - **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names.
