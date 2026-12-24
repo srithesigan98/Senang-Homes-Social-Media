@@ -1,0 +1,41 @@
+# Post copy for "Most of this isn't yours" (paper collage). NOT in the calendar: ask the owner for a date first.
+# Keep it well apart from your-floor-your-interest (2 Jan 2027). Set up the EXTRA keyword in LinkDM before it posts. No money amounts in the TikTok caption.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-not-yours-yet.mp4
+cover: senang-homes-video-not-yours-yet-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Month one of a RM2,327 home loan instalment: only RM617 comes off the loan. 🏦
+    The rest is interest, and it takes until year 17 to flip.
+    RM200 more a month from the start ends it about 5 years early.
+    Catch: tell your bank the extra is to cut the loan. Some count it as next month's instalment.
+    Comment "EXTRA" to try it on your own loan 👇
+    (Illustration: RM600K condo, 90% loan, 3.8% a year, 35 years. Rates change.)
+  instagram: |-
+    🏦 MOST OF YOUR FIRST INSTALMENT ISN'T YOURS.
+
+    On a RM540K loan at 3.8% for 35 years, you pay RM2,327 a month.
+
+    Month 1:
+    🔴 RM1,710 is interest
+    🟢 RM617 comes off your loan
+
+    It takes until YEAR 17 before more goes to your loan than to interest.
+
+    ✂️ The trick: RM200 more a month from the start ends the loan about 5 years early, with over RM74,000 less interest.
+
+    ⚠️ Before you pay extra:
+    1️⃣ Tell your bank, in writing, that it's to reduce the loan. Some count it as an advance on next month's instalment.
+    2️⃣ Keep your instalment the same, so the loan ends sooner.
+    3️⃣ Ask about any fee or lock-in period.
+
+    Illustration only: RM600K condo, 90% loan, the same rate all the way. Rates change, and every bank has its own rules.
+
+    Comment "EXTRA" and we'll send you the calculator to try your own loan.
+    🎯 Save this for the day you sign.
+
+    #homeloan #housingloan #firsthomebuyer #propertymalaysia #senanghomes
+  tiktok: |-
+    Most of your first home loan instalment is interest 🏦 Guess which year it flips, then watch for the trick that ends the loan years early. Tell your bank what the extra is for. Illustration only, rates and bank rules differ. Comment EXTRA to try your own loan.
+    #homeloan #housingloan #firsthomebuyer #belirumah #propertymalaysia
