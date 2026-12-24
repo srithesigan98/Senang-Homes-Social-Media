@@ -1,0 +1,48 @@
+# Post copy for "Your neighbours can vote out your Airbnb" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# Not scheduled. When the owner gives a date, add it to video_plan.yaml on main. Not on the same day as a post that says a project allows short stays.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-neighbours-vote-airbnb.mp4
+cover: senang-homes-video-neighbours-vote-airbnb-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Your neighbours can vote out your Airbnb. 🧳
+    In 2020, Malaysia's top court said yes: owners in a building can make a rule against short stays.
+    It takes 3 out of 4 votes at a meeting, with 21 days' notice. Owe the building money? You don't get a vote.
+    A normal lease is safe. The law protects it.
+    So before you buy for Airbnb, ask to read the house rules.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🧳 YOUR NEIGHBOURS CAN VOTE OUT YOUR AIRBNB
+
+    In 2020, Malaysia's TOP COURT said yes, they can.
+
+    ☔ Why? A few nights is NOT A LEASE. The court saw it as permission to stay, and the law that protects leases does not cover that.
+
+    🗳️ HOW A BUILDING BANS SHORT STAYS:
+    1. 21 DAYS' notice of the meeting
+    2. 3 OUT OF 4 votes cast say yes
+    3. It becomes a HOUSE RULE for everyone
+
+    💸 Owe the building money? You DON'T GET A VOTE.
+    ✅ A NORMAL LEASE is safe. No house rule can ban it once your home has a strata title.
+
+    🔎 Buying for short stays? Ask to read the HOUSE RULES first. And remember, ONE MEETING can change them.
+
+    Save this before you buy. Follow senanghomes for more information like this.
+
+    For strata homes in Peninsular Malaysia. General information, not legal advice. Sources: Federal Court, 5 October 2020; Strata Management Act 2013, sections 2, 32 and 70, and Second Schedule.
+
+    #klproperty #malaysiaproperty #airbnbmalaysia #condoliving #senanghomes
+  tiktok: |-
+    🧳 Your neighbours can vote out your Airbnb. In 2020, Malaysia's top court said yes, they can.
+
+    It takes 3 out of 4 votes and 21 days' notice. Owe the building money? You don't get a vote.
+
+    Before you buy for short stays, ask to read the house rules.
+
+    Follow senanghomes for more information like this.
+
+    Strata homes in Peninsular Malaysia. General information, not legal advice.
+
+    #klproperty #malaysiaproperty #airbnbmalaysia #condoliving #senanghomes

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.226,
+  "end": 0.365
+ },
+ {
+  "id": "w2",
+  "text": "building",
+  "start": 0.365,
+  "end": 0.69
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 0.69,
+  "end": 0.876
+ },
+ {
+  "id": "w4",
+  "text": "make",
+  "start": 0.876,
+  "end": 1.108
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.108,
+  "end": 1.248
+ },
+ {
+  "id": "w6",
+  "text": "rule.",
+  "start": 1.248,
+  "end": 1.48
+ },
+ {
+  "id": "w7",
+  "text": "No",
+  "start": 1.71,
+  "end": 1.968
+ },
+ {
+  "id": "w8",
+  "text": "short",
+  "start": 1.968,
+  "end": 2.354
+ },
+ {
+  "id": "w9",
+  "text": "stays.",
+  "start": 2.354,
+  "end": 2.74
+ }
+]

@@ -10,9 +10,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 3 | The best view can have the weakest shower | `weakest-shower` | ready, waiting for a date |
 | 4 | You own half of this wall | `half-this-wall` | ready, waiting for a date |
 | 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | ready, waiting for a date |
+| 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | ready, waiting for a date (not next to a post that says a project allows short stays) |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
 - **Where did floor 4 go?** 3A, 13A and what the lift buttons hide. Needs a Malaysian source with a figure.
-- **Your neighbours can vote out your Airbnb.** Federal Court, Innab Salil v Verve Suites, 5 Oct 2020. Never name the project on screen. The Act is read: extra house rules need a special resolution, "not less than three-quarters of the valid votes cast", 21 days' notice (Act 757, sections 2 and 70(2)); fines up to RM200. The judgment itself was not reachable; law firms agree on the result.
+- **Don't pay the fee, lose your TV.** What a building may do when an owner does not pay the monthly charges: Act 757, "warrant of attachment". Read the sections again first, and look for the steps before it.
+- **You can't sell the parking bay on its own.** Accessory parcels, Strata Titles Act 1985 (Act 318). To check in the Act.

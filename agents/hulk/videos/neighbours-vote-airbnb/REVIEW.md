@@ -1,0 +1,12 @@
+# Review: Your neighbours can vote out your Airbnb
+- **Status:** built 25 Dec 2026 (Malaysian time). Not scheduled, waiting for the owner's date.
+- **Built:** one red suitcase that has to leave. A condo with a holiday flat and a spring under the guest, a court with a scale, a rainy night where an umbrella called THE LAW covers a lease but not a holiday, a barrier with a queue of suitcases, a vote on benches with a 21-day calendar, a claw that takes the paddle from an owner who has not paid, and a house-rules board that flips from yes to no. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company logos, no ringgit amounts. "Airbnb" is said and written as the everyday word, without its logo.
+- **Measured:** 1080x1920, 30 fps, 36.0 s, 7.3 MB, -15.0 LUFS, peak -2.9 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (40 dB).
+- **`hyperframes check`:** 0 errors, 8 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** one frame per second of the render, the cover, and every camera move.
+- **Fixed on the way:** voting paddles over the birds' faces, the guest flying across the title, the house-rule sign falling through the title, the sun behind the yellow words, a thrown cross on top of the small print, a black magnifying glass, a comma left in a title, and a voice that said "Airbnb" without its vowels.
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The TikTok check runs by itself before posting.
+- **Strongest facts:** 3 out of 4 votes, 21 days, no vote if you owe, and the protection of leases are quoted from the official text of the Act.
+- **Weakest fact:** the court ruling comes from news and law-firm pages seen in search results, because this session cannot open them or the judgment.
+- **Easy to get wrong:** the line that protects leases is in section 70, for buildings with strata titles. The small print says so; the voice does not.
+- **Weakest shot:** the magnifying glass on the board covers part of the words it reads.
