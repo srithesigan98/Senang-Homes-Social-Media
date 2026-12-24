@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "They've",
+  "start": 0.04,
+  "end": 0.351
+ },
+ {
+  "id": "w1",
+  "text": "done",
+  "start": 0.351,
+  "end": 0.599
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.599,
+  "end": 0.785
+ },
+ {
+  "id": "w3",
+  "text": "11",
+  "start": 0.785,
+  "end": 1.22
+ },
+ {
+  "id": "w4",
+  "text": "times",
+  "start": 1.22,
+  "end": 1.593
+ },
+ {
+  "id": "w5",
+  "text": "since",
+  "start": 1.593,
+  "end": 1.903
+ },
+ {
+  "id": "w6",
+  "text": "2007.",
+  "start": 1.903,
+  "end": 3.27
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.186
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.186,
+  "end": 0.352
+ },
+ {
+  "id": "w2",
+  "text": "early",
+  "start": 0.352,
+  "end": 0.628
+ },
+ {
+  "id": "w3",
+  "text": "1990s,",
+  "start": 0.628,
+  "end": 1.07
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.34,
+  "end": 1.491
+ },
+ {
+  "id": "w5",
+  "text": "developer",
+  "start": 1.491,
+  "end": 1.943
+ },
+ {
+  "id": "w6",
+  "text": "bought",
+  "start": 1.943,
+  "end": 2.194
+ },
+ {
+  "id": "w7",
+  "text": "100",
+  "start": 2.194,
+  "end": 2.747
+ },
+ {
+  "id": "w8",
+  "text": "acres",
+  "start": 2.747,
+  "end": 3.049
+ },
+ {
+  "id": "w9",
+  "text": "of",
+  "start": 3.049,
+  "end": 3.199
+ },
+ {
+  "id": "w10",
+  "text": "it,",
+  "start": 3.199,
+  "end": 3.35
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.62,
+  "end": 3.822
+ },
+ {
+  "id": "w12",
+  "text": "changed",
+  "start": 3.822,
+  "end": 4.276
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 4.276,
+  "end": 4.428
+ },
+ {
+  "id": "w14",
+  "text": "name.",
+  "start": 4.428,
+  "end": 4.68
+ }
+]

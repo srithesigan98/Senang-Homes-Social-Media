@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.234,
+  "end": 0.573
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.573,
+  "end": 0.767
+ },
+ {
+  "id": "w3",
+  "text": "sign,",
+  "start": 0.767,
+  "end": 1.009
+ },
+ {
+  "id": "w4",
+  "text": "ask",
+  "start": 1.009,
+  "end": 1.203
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.203,
+  "end": 1.445
+ },
+ {
+  "id": "w6",
+  "text": "it.",
+  "start": 1.445,
+  "end": 1.59
+ },
+ {
+  "id": "w7",
+  "text": "Not",
+  "start": 1.87,
+  "end": 2.131
+ },
+ {
+  "id": "w8",
+  "text": "built",
+  "start": 2.131,
+  "end": 2.391
+ },
+ {
+  "id": "w9",
+  "text": "yet?",
+  "start": 2.391,
+  "end": 2.6
+ },
+ {
+  "id": "w10",
+  "text": "Ask",
+  "start": 2.84,
+  "end": 3.035
+ },
+ {
+  "id": "w11",
+  "text": "for",
+  "start": 3.035,
+  "end": 3.278
+ },
+ {
+  "id": "w12",
+  "text": "their",
+  "start": 3.278,
+  "end": 3.472
+ },
+ {
+  "id": "w13",
+  "text": "last",
+  "start": 3.472,
+  "end": 3.715
+ },
+ {
+  "id": "w14",
+  "text": "one.",
+  "start": 3.715,
+  "end": 3.91
+ }
+]

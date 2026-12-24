@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.03,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "moved",
+  "start": 0.268,
+  "end": 0.626
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.626,
+  "end": 0.805
+ },
+ {
+  "id": "w3",
+  "text": "Twin",
+  "start": 0.805,
+  "end": 1.102
+ },
+ {
+  "id": "w4",
+  "text": "Towers.",
+  "start": 1.102,
+  "end": 1.46
+ },
+ {
+  "id": "w5",
+  "text": "60",
+  "start": 1.72,
+  "end": 2.145
+ },
+ {
+  "id": "w6",
+  "text": "metres.",
+  "start": 2.145,
+  "end": 2.57
+ }
+]

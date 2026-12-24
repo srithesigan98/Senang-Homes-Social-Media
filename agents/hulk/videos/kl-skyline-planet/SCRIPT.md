@@ -27,7 +27,7 @@
 
 Small print, vo02 to vo07: "KL towers of 150 m+, by main use. Homes include serviced apartments, SOHO. Mixed takes no side. Source: Skyscraper Center, Dec 2026." It has to stay: the year depends on how homes are counted.
 
-**Where each claim comes from, what is not claimed and what to recheck on the day:** `../kl-skyline-tug-of-war/SCRIPT.md`. Same figures, read from the same table (`tools/counts.json`).
+**Where each claim comes from, what is not claimed and what to recheck on the day:** `../kl-skyline-tug-of-war/SCRIPT.md`. Same figures, read from the same table (`tools/counts.json`). `python3 tools/recount.py` reads the live page and says whether they still hold.
 
 ## Rebuild
 

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "That",
+  "start": 0.04,
+  "end": 0.291
+ },
+ {
+  "id": "w1",
+  "text": "left",
+  "start": 0.291,
+  "end": 0.606
+ },
+ {
+  "id": "w2",
+  "text": "486",
+  "start": 0.606,
+  "end": 2.24
+ },
+ {
+  "id": "w3",
+  "text": "acres",
+  "start": 2.24,
+  "end": 2.617
+ },
+ {
+  "id": "w4",
+  "text": "inside",
+  "start": 2.617,
+  "end": 3.057
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 3.057,
+  "end": 3.246
+ },
+ {
+  "id": "w6",
+  "text": "city.",
+  "start": 3.246,
+  "end": 3.56
+ },
+ {
+  "id": "w7",
+  "text": "About",
+  "start": 3.95,
+  "end": 4.299
+ },
+ {
+  "id": "w8",
+  "text": "275",
+  "start": 4.299,
+  "end": 5.928
+ },
+ {
+  "id": "w9",
+  "text": "football",
+  "start": 5.928,
+  "end": 6.393
+ },
+ {
+  "id": "w10",
+  "text": "pitches.",
+  "start": 6.393,
+  "end": 6.8
+ }
+]

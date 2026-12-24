@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "An",
+  "start": 0.03,
+  "end": 0.205
+ },
+ {
+  "id": "w1",
+  "text": "old",
+  "start": 0.205,
+  "end": 0.498
+ },
+ {
+  "id": "w2",
+  "text": "mine?",
+  "start": 0.498,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "A",
+  "start": 0.91,
+  "end": 1.08
+ },
+ {
+  "id": "w4",
+  "text": "slope?",
+  "start": 1.08,
+  "end": 1.42
+ },
+ {
+  "id": "w5",
+  "text": "Or",
+  "start": 1.62,
+  "end": 1.829
+ },
+ {
+  "id": "w6",
+  "text": "solid",
+  "start": 1.829,
+  "end": 2.194
+ },
+ {
+  "id": "w7",
+  "text": "ground?",
+  "start": 2.194,
+  "end": 2.56
+ }
+]

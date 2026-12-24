@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.187
+ },
+ {
+  "id": "w1",
+  "text": "first",
+  "start": 0.187,
+  "end": 0.501
+ },
+ {
+  "id": "w2",
+  "text": "condo",
+  "start": 0.501,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 0.92,
+  "end": 1.129
+ },
+ {
+  "id": "w4",
+  "text": "finished",
+  "start": 1.129,
+  "end": 1.496
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.496,
+  "end": 1.653
+ },
+ {
+  "id": "w6",
+  "text": "1993.",
+  "start": 1.653,
+  "end": 2.7
+ },
+ {
+  "id": "w7",
+  "text": "Then",
+  "start": 3.09,
+  "end": 3.368
+ },
+ {
+  "id": "w8",
+  "text": "came",
+  "start": 3.368,
+  "end": 3.716
+ },
+ {
+  "id": "w9",
+  "text": "all",
+  "start": 3.716,
+  "end": 3.994
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.994,
+  "end": 4.202
+ },
+ {
+  "id": "w11",
+  "text": "others.",
+  "start": 4.202,
+  "end": 4.55
+ }
+]

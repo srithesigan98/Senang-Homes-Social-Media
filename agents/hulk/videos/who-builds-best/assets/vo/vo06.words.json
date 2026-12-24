@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "None",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.233,
+  "end": 0.377
+ },
+ {
+  "id": "w2",
+  "text": "them.",
+  "start": 0.377,
+  "end": 0.57
+ },
+ {
+  "id": "w3",
+  "text": "You",
+  "start": 0.73,
+  "end": 0.892
+ },
+ {
+  "id": "w4",
+  "text": "live",
+  "start": 0.892,
+  "end": 1.094
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.094,
+  "end": 1.215
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.215,
+  "end": 1.337
+ },
+ {
+  "id": "w7",
+  "text": "building,",
+  "start": 1.337,
+  "end": 1.62
+ },
+ {
+  "id": "w8",
+  "text": "not",
+  "start": 1.77,
+  "end": 2.056
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.056,
+  "end": 2.227
+ },
+ {
+  "id": "w10",
+  "text": "brand.",
+  "start": 2.227,
+  "end": 2.57
+ }
+]

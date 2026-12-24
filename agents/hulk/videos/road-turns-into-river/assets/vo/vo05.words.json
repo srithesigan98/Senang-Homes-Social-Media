@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.173
+ },
+ {
+  "id": "w1",
+  "text": "December",
+  "start": 0.173,
+  "end": 0.582
+ },
+ {
+  "id": "w2",
+  "text": "2021,",
+  "start": 0.582,
+  "end": 1.45
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 1.74,
+  "end": 1.916
+ },
+ {
+  "id": "w4",
+  "text": "carried",
+  "start": 1.916,
+  "end": 2.267
+ },
+ {
+  "id": "w5",
+  "text": "away",
+  "start": 2.267,
+  "end": 2.56
+ },
+ {
+  "id": "w6",
+  "text": "5",
+  "start": 2.56,
+  "end": 2.852
+ },
+ {
+  "id": "w7",
+  "text": "million",
+  "start": 2.852,
+  "end": 3.262
+ },
+ {
+  "id": "w8",
+  "text": "cubic",
+  "start": 3.262,
+  "end": 3.73
+ },
+ {
+  "id": "w9",
+  "text": "metres.",
+  "start": 3.73,
+  "end": 4.14
+ },
+ {
+  "id": "w10",
+  "text": "That's",
+  "start": 4.53,
+  "end": 4.803
+ },
+ {
+  "id": "w11",
+  "text": "2,000",
+  "start": 4.803,
+  "end": 5.457
+ },
+ {
+  "id": "w12",
+  "text": "Olympic",
+  "start": 5.457,
+  "end": 5.893
+ },
+ {
+  "id": "w13",
+  "text": "pools.",
+  "start": 5.893,
+  "end": 6.22
+ }
+]

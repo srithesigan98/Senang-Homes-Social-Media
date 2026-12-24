@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "KL",
+  "start": 0.04,
+  "end": 0.365
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.365,
+  "end": 0.582
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.582,
+  "end": 0.745
+ },
+ {
+  "id": "w3",
+  "text": "public",
+  "start": 0.745,
+  "end": 1.125
+ },
+ {
+  "id": "w4",
+  "text": "map",
+  "start": 1.125,
+  "end": 1.342
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.342,
+  "end": 1.613
+ },
+ {
+  "id": "w6",
+  "text": "that.",
+  "start": 1.613,
+  "end": 1.83
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.16,
+  "end": 2.326
+ },
+ {
+  "id": "w8",
+  "text": "Local",
+  "start": 2.326,
+  "end": 2.712
+ },
+ {
+  "id": "w9",
+  "text": "Plan",
+  "start": 2.712,
+  "end": 2.988
+ },
+ {
+  "id": "w10",
+  "text": "2040.",
+  "start": 2.988,
+  "end": 3.76
+ },
+ {
+  "id": "w11",
+  "text": "It",
+  "start": 4.07,
+  "end": 4.22
+ },
+ {
+  "id": "w12",
+  "text": "shows",
+  "start": 4.22,
+  "end": 4.47
+ },
+ {
+  "id": "w13",
+  "text": "what",
+  "start": 4.47,
+  "end": 4.67
+ },
+ {
+  "id": "w14",
+  "text": "can",
+  "start": 4.67,
+  "end": 4.87
+ },
+ {
+  "id": "w15",
+  "text": "be",
+  "start": 4.87,
+  "end": 5.07
+ },
+ {
+  "id": "w16",
+  "text": "built",
+  "start": 5.07,
+  "end": 5.32
+ },
+ {
+  "id": "w17",
+  "text": "next",
+  "start": 5.32,
+  "end": 5.62
+ },
+ {
+  "id": "w18",
+  "text": "door.",
+  "start": 5.62,
+  "end": 5.87
+ }
+]

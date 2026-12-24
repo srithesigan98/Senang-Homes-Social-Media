@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "they",
+  "start": 0.234,
+  "end": 0.438
+ },
+ {
+  "id": "w2",
+  "text": "slid",
+  "start": 0.438,
+  "end": 0.693
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.693,
+  "end": 0.845
+ },
+ {
+  "id": "w4",
+  "text": "whole",
+  "start": 0.845,
+  "end": 1.1
+ },
+ {
+  "id": "w5",
+  "text": "plan",
+  "start": 1.1,
+  "end": 1.355
+ },
+ {
+  "id": "w6",
+  "text": "over,",
+  "start": 1.355,
+  "end": 1.61
+ },
+ {
+  "id": "w7",
+  "text": "until",
+  "start": 1.92,
+  "end": 2.255
+ },
+ {
+  "id": "w8",
+  "text": "both",
+  "start": 2.255,
+  "end": 2.534
+ },
+ {
+  "id": "w9",
+  "text": "towers",
+  "start": 2.534,
+  "end": 2.869
+ },
+ {
+  "id": "w10",
+  "text": "sat",
+  "start": 2.869,
+  "end": 3.092
+ },
+ {
+  "id": "w11",
+  "text": "on",
+  "start": 3.092,
+  "end": 3.26
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.26,
+  "end": 3.427
+ },
+ {
+  "id": "w13",
+  "text": "same",
+  "start": 3.427,
+  "end": 3.707
+ },
+ {
+  "id": "w14",
+  "text": "kind",
+  "start": 3.707,
+  "end": 4.042
+ },
+ {
+  "id": "w15",
+  "text": "of",
+  "start": 4.042,
+  "end": 4.209
+ },
+ {
+  "id": "w16",
+  "text": "ground.",
+  "start": 4.209,
+  "end": 4.6
+ }
+]

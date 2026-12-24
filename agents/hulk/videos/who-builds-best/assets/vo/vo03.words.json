@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Affordable",
+  "start": 0.04,
+  "end": 0.635
+ },
+ {
+  "id": "w1",
+  "text": "homes?",
+  "start": 0.635,
+  "end": 0.96
+ },
+ {
+  "id": "w2",
+  "text": "Scientex.",
+  "start": 1.14,
+  "end": 1.87
+ },
+ {
+  "id": "w3",
+  "text": "Almost",
+  "start": 2.13,
+  "end": 2.586
+ },
+ {
+  "id": "w4",
+  "text": "50,000",
+  "start": 2.586,
+  "end": 3.296
+ },
+ {
+  "id": "w5",
+  "text": "built.",
+  "start": 3.296,
+  "end": 3.55
+ }
+]

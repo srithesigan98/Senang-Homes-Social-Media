@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Top",
+  "start": 0.04,
+  "end": 0.295
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.295,
+  "end": 0.448
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.448,
+  "end": 0.602
+ },
+ {
+  "id": "w3",
+  "text": "awards?",
+  "start": 0.602,
+  "end": 1.01
+ },
+ {
+  "id": "w4",
+  "text": "Sime",
+  "start": 1.23,
+  "end": 1.525
+ },
+ {
+  "id": "w5",
+  "text": "Darby",
+  "start": 1.525,
+  "end": 1.939
+ },
+ {
+  "id": "w6",
+  "text": "Property.",
+  "start": 1.939,
+  "end": 2.47
+ },
+ {
+  "id": "w7",
+  "text": "Three",
+  "start": 2.66,
+  "end": 2.957
+ },
+ {
+  "id": "w8",
+  "text": "years",
+  "start": 2.957,
+  "end": 3.254
+ },
+ {
+  "id": "w9",
+  "text": "running.",
+  "start": 3.254,
+  "end": 3.61
+ }
+]
