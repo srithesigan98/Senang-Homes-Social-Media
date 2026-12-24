@@ -1,0 +1,36 @@
+# Post copy for "TRX or Merdeka 118?" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project names.
+# Not scheduled. Recheck on posting day that Merdeka 118 homes are still not on sale; if they are, the hook is wrong.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-trx-vs-merdeka-118.mp4
+cover: senang-homes-video-trx-vs-merdeka-118-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    TRX or Merdeka 118? Only one has homes you can buy today. 🏙️
+    Merdeka 118 is taller and has the higher view. TRX has more land and the bigger mall.
+    The last round is homes: TRX has two projects finished and one selling. Merdeka 118 has none on sale yet, with a launch target in the first half of 2027.
+    Follow senanghomes for more information like this.
+    (Public figures, December 2026. Launch dates can change.)
+  instagram: |-
+    🏙️ TRX OR MERDEKA 118? ONLY ONE HAS HOMES YOU CAN BUY.
+
+    One has the taller tower and the higher view. The other has more land and the bigger mall.
+
+    🎥 Watch to see who wins the last round: the homes.
+
+    The lesson: a famous skyline doesn't mean there's a home for sale under it. Check what's FINISHED, what's SELLING and what's only PLANNED.
+
+    Follow senanghomes for more information like this.
+    🎯 Save this for the next time someone asks.
+
+    Public figures, December 2026. Launch dates can change.
+
+    #trx #merdeka118 #klproperty #klcondo #senanghomes
+  tiktok: |-
+    🏙️ TRX or Merdeka 118? Five rounds, and only one has homes you can buy.
+
+    Follow senanghomes for more information like this.
+
+    Public figures, December 2026. Launch dates can change.
+
+    #trx #merdeka118 #klproperty #senanghomes

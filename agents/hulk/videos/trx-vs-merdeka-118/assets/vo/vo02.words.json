@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Taller?",
+  "start": 0.03,
+  "end": 0.413
+ },
+ {
+  "id": "w1",
+  "text": "Merdeka",
+  "start": 0.413,
+  "end": 0.924
+ },
+ {
+  "id": "w2",
+  "text": "118,",
+  "start": 0.924,
+  "end": 1.69
+ },
+ {
+  "id": "w3",
+  "text": "by",
+  "start": 1.98,
+  "end": 2.18
+ },
+ {
+  "id": "w4",
+  "text": "over",
+  "start": 2.18,
+  "end": 2.43
+ },
+ {
+  "id": "w5",
+  "text": "200",
+  "start": 2.43,
+  "end": 3.03
+ },
+ {
+  "id": "w6",
+  "text": "metres.",
+  "start": 3.03,
+  "end": 3.38
+ }
+]

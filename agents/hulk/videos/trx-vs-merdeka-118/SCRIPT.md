@@ -1,30 +1,36 @@
 # TRX vs Merdeka 118 (facts, side by side)
 
-**Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video.
+**Style (owner, 2026-12-24): flat, colourful science-cartoon look, "in Kurzgesagt style".** For this video only; the standing choice for the next ones is still paper collage. World, birds and copy are our own. Logo top right for the whole video.
 
-Comment word: TRX. Length: about 32 s (estimate from the voice speed of rm600k-biggest-area; confirm once voiced). Two people in cut-out clothes face each other, one with the TRX tower for a head, one with Merdeka 118. A paper scoreboard counts the rounds. Towers, land and malls are drawn to scale.
+Length: 32.7 s. The kingfisher roots for TRX, the hornbill for Merdeka 118. A scoreboard counts the rounds. Towers, land, malls and the viewing deck are drawn to scale.
 
-- **Hook (0-3 s):** "Only one of these has homes you can buy." On screen from frame 0: "TRX OR 118?" BM option: "Satu je ada rumah untuk dibeli."
+- **Hook (0-3 s):** "Only one of these has homes you can buy." On screen from frame 0: "TRX OR 118? WHICH ONE HAS HOMES?"
 - **Open loop:** which one has the homes?
 - **Second loop:** it's 2-2, so the homes decide it.
 - **Close:** TRX has finished homes. Merdeka 118 has none on sale yet.
-- **Replay loop:** "TRX or Merdeka 118? Remember..." runs into the hook.
+- **CTA (owner's words):** "Follow senanghomes for more information like this."
 
-| id | beat | spoken | on screen | picture |
-|---|---|---|---|---|
-| vo01 | hook | Only one of these has homes you can buy. | TRX OR 118? | The two tower-heads nose to nose, already on screen in frame 0 |
-| vo02 | round 1 | Taller? Merdeka one one eight, by over two hundred metres. | 679 M vs 454 M. Score 0-1 | Both towers shoot up from the ground; 118 runs up past the headline |
-| vo03 | round 2 | More land? TRX. Seventy acres against forty. | 70 ACRES vs 40 ACRES. Score 1-1 | Two sheets of craft paper unfold, the small one lands on top of the big one |
-| vo04 | round 3 | Bigger mall? TRX again. | 1.3M SQ FT vs ABOUT 0.8M. Score 2-1 | Two shopping bags pop open, the big one nudges the small one aside |
-| vo05 | round 4 | Higher view? Merdeka one one eight, over five hundred metres up. | DECK: 500 M+ UP. Score 2-2 | Tiny paper visitor at the top; the whole TRX tower stops below their feet |
-| vo06 | second loop | Two all. So who has the homes? | 2-2. HOMES? | The scoreboard spins, both tower-heads turn to look at us |
-| vo07 | close | TRX. Two projects finished, one more selling. | TRX: 2 FINISHED, 1 SELLING | Windows light up in two paper blocks, the third is still an outline |
-| vo08 | close | Merdeka one one eight? None on sale yet. Launch target, twenty twenty seven. | 118: NONE ON SALE YET. TARGET: 1ST HALF 2027 | An empty plot with two dashed towers, a calendar page flips to 2027 |
-| vo09 | replay | TRX or Merdeka one one eight? Remember... | COMMENT "TRX" for homes there | The two walk back nose to nose, same framing as frame 0 |
+| id | spoken | on screen | picture |
+|---|---|---|---|
+| vo01 | Only one of these has homes you can buy. | TRX OR 118? WHICH ONE HAS HOMES? | Two birds face off under a house on a balloon, one tower on each side |
+| vo02 | Taller? Merdeka one one eight, by over two hundred metres. | TALLER? 454 m, 679 m, 225 m more. Score 0-1 | The hornbill flies up the tower past the kingfisher on TRX, a counter runs to 679 m |
+| vo03 | More land? TRX. Seventy acres, against forty. | MORE LAND? 70 acres, 40 acres. Score 1-1 | The skyline folds flat into two floating plots seen from above |
+| vo04 | Bigger mall? TRX, again. | BIGGER MALL? 1.3M SQ FT, ABOUT 0.8M SQ FT. Score 2-1 | Two shopping bags with faces; the TRX bag swells and nudges the other |
+| vo05 | Higher view? Merdeka one one eight. Over five hundred metres up. | HIGHER VIEW? 500 m+, TRX tower: 454 m. Score 2-2 | Visitors on a glass deck above the clouds, the top of the TRX tower below them |
+| vo06 | Two all. So who has the homes? | TWO ALL! WHO HAS HOMES? | The house drops between the birds; we fly in through its door |
+| vo07 | TRX. Two projects finished, one more selling. | TRX HAS HOMES. 2 finished, 1 selling. Score 3-2 | Windows light up in two blocks, the third is an outline with a crane |
+| vo08 | Merdeka one one eight? None on sale yet. Launch target: twenty twenty seven. | NONE ON SALE YET. LAUNCH TARGET: FIRST HALF OF 2027 | Dashed outlines behind a fence, a calendar page tears off |
+| vo09 | Follow Senang Homes, for more information like this. | Follow senanghomes, for more information like this | Back to the opening city, the birds wave |
 
-On screen from vo02 to vo08: "Public figures, Dec 2026. Towers, land and malls drawn to scale."
+Small print, vo02 to vo08: "Public figures, Dec 2026." plus what is to scale in that scene.
 
-Scale: towers 1 m = 1.6 px (1,086 px and 726 px tall). Land 1 m = 1 px (70 acres = 532 x 532, 40 acres = 402 x 402). Malls by area (510 x 510 and 400 x 400).
+Scale: towers and deck by height (widths are drawn about 1.5x). Land by area (70 acres = 415 px square, 40 acres = 314 px). Malls by the front of the bag (400 px and 314 px square). Land layouts, the condo blocks and the dashed outlines are sketches, not plans.
+
+## Rebuild
+
+- Voice: local Kokoro `bm_george`, 1.18x. `python tools/tts.py kokoro-v1.0.onnx voices-v1.0.bin && python tools/align.py`, then `python tools/build.py`. Malay names get their sounds from `tools/say.tsv`.
+- Music: "Pilates and Yoga" (Arulo), Mixkit Free License: `curl -L -o assets/bgm/track.mp3 https://assets.mixkit.co/music/419/419.mp3`
+- Render: `npm run render -- -q delivery --keyframe-interval 2 --max-bitrate 10M`, then loudness: `ffmpeg -i in.mp4 -c:v copy -af loudnorm=I=-15:TP=-1.5 -t 32.7 -ar 48000 -c:a aac -b:a 192k -movflags +faststart out.mp4`
 
 ## Where each claim comes from
 
@@ -46,21 +52,5 @@ Read from search extracts on 24 Dec 2026. The news sites were blocked, so the fu
 **Name:** the tower was renamed Menara Merdeka Maybank in July 2026. The video keeps "Merdeka 118", which the press still uses.
 **Recheck on posting day:** whether Merdeka 118 homes have launched. If they have, the hook is wrong.
 **TikTok:** no project names or prices on screen (owner's rule).
-**Before it posts:** set up the TRX keyword in LinkDM. Draw the towers ourselves; no photos from the web.
 
-## Caption (Instagram)
-
-🏙️ TRX OR MERDEKA 118? ONLY ONE HAS HOMES YOU CAN BUY.
-
-One has the taller tower and the higher view. The other has more land and the bigger mall.
-
-🎥 Watch to see who wins the last round: the homes.
-
-The lesson: a famous skyline doesn't mean there's a home for sale under it. Check what's FINISHED, what's SELLING and what's only PLANNED.
-
-Public figures, December 2026. Launch dates can change.
-
-Comment "TRX" and we'll send you the homes on our list in and next to TRX.
-🎯 Save this for the next time someone asks.
-
-#trx #merdeka118 #klproperty #klcondo #senanghomes
+Post captions: `post.yaml`.
