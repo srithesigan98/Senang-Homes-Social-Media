@@ -1,7 +1,7 @@
 # Your keys are late. That's RM164 a day.
 
 43.8 s · 9:16 · 30 fps · flat-vector science-explainer look (the owner asked for "Kurzgesagt style"; same drawing kit and birds as `foreigner-stamp-duty`) ·
-logo top right throughout · voice: Kokoro bm_george (local, free) · English voice and captions. An earlier paper-collage version is in git history (e1ca4cf).
+logo top right throughout · voice: Kokoro bm_george (local, free) · English voice and captions. The first, paper-collage version (sources in git history, e1ca4cf) goes out as an Instagram trial reel: `../late-keys-paper`.
 
 **For:** people who bought, or are about to buy, off the plan.
 **Hook (0:00):** a hornbill jumps for a key that a crane keeps just out of reach, while the developer (a goose in a site helmet) sleeps.

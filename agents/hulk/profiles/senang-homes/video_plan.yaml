@@ -7,6 +7,7 @@
 # READY videos into the next free slot of their type, keeping >= 7 days queued. A slot with nothing ready posts nothing.
 # Property videos only for projects listed on senanghomes.com; no prices on screen (TikTok). Education facts are checked.
 # status: planned -> scripted -> approved -> ready -> posted
+# trial: true = Instagram trial reel only (non-followers first), posted next to the day's normal video
 
 rotation: {start: 2026-12-21, order: [education, property]}   # was [education, property, town-story] from 2026-12-18
 cadence: {daily: true, time: "20:30"}   # posted by .github/workflows/hulk-senang-homes-videos.yml (Worker-triggered daily)
@@ -121,6 +122,9 @@ calendar:
        title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
        project: videos/late-keys,
        note: "flat-vector science-explainer look, English voice, 44 s; RM600,000 is an example, not a listing; set up the KEYS keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-03, slug: late-keys-paper, type: education, angle: by-the-numbers,
+       title: "Your keys are late (paper version, trial reel)", project: videos/late-keys-paper, trial: true,
+       note: "first version, paper collage, 41 s; trial: true = Instagram trial reel only, posted next to the day's normal video", status: ready}
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
