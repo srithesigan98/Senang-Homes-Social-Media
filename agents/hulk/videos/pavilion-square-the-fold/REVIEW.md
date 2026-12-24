@@ -1,0 +1,11 @@
+# Review: The Fold
+- **Built:** owner asked for the Pavilion Square pool video on 2026-12-24, in the house style for new videos (paper collage, Vox style).
+- **Measured:** 1080x1920, 30 fps, 33.2 s, 996 frames; no black or frozen stretches; delivery copy -14.8 LUFS, -1.0 dBFS peak; the last frame runs into the first as one more step of the same dive.
+- **`hyperframes check`:** one layout error kept: it says the caption word "in" at 27.7 s is covered. Looked at the finished frame, the word is readable. Warnings kept: headlines sit above the YouTube Shorts safe area, the photo label is 21 px, the closing headline is short because it carries on into the first frame.
+- **Looked at:** two frames per second of the first render, one per second of the final, the dive, the goal, the fold frame by frame, the loop join. Fixed on the way: the pool ends first folded down through the building, now they lift up and over.
+- **Speech:** a speech-to-text pass over the finished mix read back every line correctly. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame (owner rule, 2026-12-23).
+- **Confirm with the developer:** they are happy with the simplified pool shape and the use of their rooftop picture.
+- **Before posting:** set up the POOL keyword reply; recheck the price in the Instagram caption.
+- **Weakest shot:** the street, a little plainer than the rest.
+- **Sound in the delivery copy:** mixed from `tools/cues.json`, the voice and the music at the same levels as `index.html`.

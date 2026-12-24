@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.03,
+  "end": 0.428
+ },
+ {
+  "id": "w1",
+  "text": "\u201cPOOL\u201d",
+  "start": 0.428,
+  "end": 0.676
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.676,
+  "end": 0.925
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.925,
+  "end": 1.074
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 1.074,
+  "end": 1.372
+ },
+ {
+  "id": "w5",
+  "text": "plans.",
+  "start": 1.372,
+  "end": 1.67
+ },
+ {
+  "id": "w6",
+  "text": "Then",
+  "start": 2.0,
+  "end": 2.197
+ },
+ {
+  "id": "w7",
+  "text": "tell",
+  "start": 2.197,
+  "end": 2.394
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.394,
+  "end": 2.591
+ },
+ {
+  "id": "w9",
+  "text": "football",
+  "start": 2.591,
+  "end": 2.985
+ },
+ {
+  "id": "w10",
+  "text": "friends:",
+  "start": 2.985,
+  "end": 3.33
+ }
+]

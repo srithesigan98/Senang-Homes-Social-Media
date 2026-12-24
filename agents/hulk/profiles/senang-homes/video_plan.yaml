@@ -114,7 +114,11 @@ calendar:
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
-  2027-01:   # free slots (01-01 P, 01-05 P ...): filled at the Sunday 2026-12-27 intake
+  2027-01:   # free slots (01-05 P ...): filled at the Sunday 2026-12-27 intake
+    - {date: 2027-01-01, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
+       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
+       project: videos/pavilion-square-the-fold,
+       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
        note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
@@ -128,6 +132,10 @@ calendar:
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
+    - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
+       title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
+       project: videos/trx-vs-merdeka-118,
+       note: "flat-vector science-explainer look, English voice, 32.7 s, follow CTA (no LinkDM keyword); on the day recheck that Merdeka 118 homes are still not on sale, if they are the hook is wrong: set status back to approved", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

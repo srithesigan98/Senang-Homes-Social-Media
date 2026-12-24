@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.06,
+  "end": 0.266
+ },
+ {
+  "id": "w1",
+  "text": "pool",
+  "start": 0.266,
+  "end": 0.524
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.524,
+  "end": 0.679
+ },
+ {
+  "id": "w3",
+  "text": "longer",
+  "start": 0.679,
+  "end": 0.988
+ },
+ {
+  "id": "w4",
+  "text": "than",
+  "start": 0.988,
+  "end": 1.195
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.195,
+  "end": 1.349
+ },
+ {
+  "id": "w6",
+  "text": "football",
+  "start": 1.349,
+  "end": 1.762
+ },
+ {
+  "id": "w7",
+  "text": "pitch.",
+  "start": 1.762,
+  "end": 2.02
+ }
+]
