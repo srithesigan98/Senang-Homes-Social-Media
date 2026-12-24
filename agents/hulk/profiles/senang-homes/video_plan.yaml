@@ -215,8 +215,6 @@ backlog:   # pull from here when a slot frees up or for January
        note: "comic version rendered 2026-12-23, kept as it is by the owner; 2027-01-06 suggested, HOLD until LHDN or a tax agent confirms the one-day cut-off; set up the TAX keyword in LinkDM before it posts", status: scripted}
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "paper-collage version rendered 2026-12-24 (30 s, RM12,000 vs RM1,500 transfer duty on RM600K); HOLD until the first-home exemption order (up to RM750K) is gazetted, then recheck every figure in SCRIPT.md and ask the owner for a date; set up the FIRSTHOME keyword in LinkDM before it posts", status: scripted}
-    - {slug: who-blew-20-candles, title: "Who blew out 20 candles?", angle: curiosity-loop, project: videos/who-blew-20-candles,
-       note: "paper collage, Vox style, rendered 2026-12-24 (28 s seamless loop): a new condo's 99-year lease with 20 years already gone; not scheduled, the owner picks the date; before it posts: recheck tools/lease-years.cjs, and set up the LEASE keyword in LinkDM", status: scripted}
   property:
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],
