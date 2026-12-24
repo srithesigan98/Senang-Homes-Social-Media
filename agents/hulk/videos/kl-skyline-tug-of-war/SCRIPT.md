@@ -2,7 +2,7 @@
 
 **Style: paper collage, Vox style, animated (owner's standing choice). No filming.** Logo top right for the whole video.
 
-Built 24 Dec 2026, 28.5 s. Not scheduled yet.
+Built 24 Dec 2026, 28.5 s. Queued for 14 Jan 2027 (`instagram: trial`): a trial reel on Instagram, a normal post elsewhere. The main version is `../kl-skyline-planet`, 10 Jan.
 
 One picture carries the whole video: a tug-of-war over a paper KL skyline. Team Work has briefcases and hotel bells for heads, team Home has sofas and rice cookers for heads. **The flag on the rope is the data: one step = one skyscraper.** It starts 24 steps on the office side and ends 24 steps on the home side.
 

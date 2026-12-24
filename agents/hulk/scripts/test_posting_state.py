@@ -91,6 +91,12 @@ broken_on.clear()
 assert run("2026-01-06") == (["d", "e", "d-paper"], ["instagram", "threads", "instagram", "trial"])
 assert run("2026-01-07") == ([], []) and plan_path.read_text().count("status: posted") == 3
 
+# `instagram: trial` = the day's normal video on every platform, a trial reel on Instagram; it takes the day's one slot.
+post_video.tiktok_guard.problems = lambda *a: []
+plan_path.write_text("\n".join(f'- {{date: 2026-01-08, slug: {n}, title: "{n}", project: {folder}, {x}status: ready}}' for n, x in (("f", "instagram: trial, "), ("h", ""))))
+assert run("2026-01-08") == (["f"], ["threads", "trial", "tiktok"])
+assert run("2026-01-09") == (["h"], ["threads", "instagram", "tiktok"]) and plan_path.read_text().count("status: posted") == 2
+
 # Sheet numbers.
 for text, value in (("RM729,600.00", 729600), ("570", 570), ("570sqft", 570), ("60 m2", 60), ("1,028 sqft", 1028), ("3,550 - 3,856", 3703), ("3,550 – 3,856 sqft", 3703),
                     ("RM 2,600 - RM 3,000", 2800), ("RM1.2M", 1200000), ("RM 650k", 650000), ("650 - 700k", 675000), ("TBC", None), ("", None)):

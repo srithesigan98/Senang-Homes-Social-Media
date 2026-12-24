@@ -1,5 +1,5 @@
 # Post copy for "Offices or homes? The KL skyline tug-of-war" (paper collage). Sources for every claim: SCRIPT.md. No money amounts, no project names.
-# Not scheduled. Recount 105, 81, 18 and 178 on the Skyscraper Center page before it posts.
+# Queued in video_plan.yaml for 14 Jan 2027, 20:30 MYT (trial reel on Instagram, normal elsewhere). Recount 105, 81, 18 and 178 on the Skyscraper Center page on the day.
 # post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-kl-skyline-tug-of-war.mp4
 cover: senang-homes-video-kl-skyline-tug-of-war-cover.png

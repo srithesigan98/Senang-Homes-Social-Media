@@ -33,7 +33,8 @@ MYT = timezone(timedelta(hours=8))
 
 
 def entry_targets(entry: dict, targets: list[str]) -> list[str]:
-    """`trial: true` in the plan = an Instagram trial reel only (owner, 2026-12-24), next to the normal video."""
+    """`trial: true` in the plan = an Instagram trial reel only (owner, 2026-12-24), next to the normal video.
+    `instagram: trial` = the day's normal video everywhere, but a trial reel on Instagram."""
     return ["instagram"] if entry.get("trial") else targets
 
 
@@ -117,7 +118,7 @@ def post_entry(cfg: dict, args, plan_path: Path, entry: dict, targets: list[str]
                     common.mark_not_posted(cfg, ref, platform, "skipped", "; ".join(found))
                     continue
                 pid = platforms.tiktok_publish_video(cfg, text, post["video_url"])
-            elif entry.get("trial"):   # refused = failed: never a normal reel in followers' feeds instead
+            elif entry.get("trial") or entry.get("instagram") == "trial":   # refused = failed: never a normal reel in followers' feeds instead
                 pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover, trial=True, fallback=False)
             else:   # one normal feed reel (owner, 2026-12-21); also_normal_reel in old post.yaml files is ignored
                 pid = platforms.instagram_publish_reel(cfg, text, post["video_url"], cover_url=cover)

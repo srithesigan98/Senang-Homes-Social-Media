@@ -1,5 +1,5 @@
 GOAL:   A buyer learns that homes now outnumber offices and hotels among KL's skyscrapers, and checks what is planned next door before paying for a view.
-STATUS: Built, not scheduled.
+STATUS: Built, queued for 14 Jan 2027 (`instagram: trial`): a trial reel on Instagram, a normal post elsewhere. The main version is `../kl-skyline-planet`, 10 Jan.
 OUTPUT: HyperFrames 1080x1920, 30 fps, 28.5 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner's standing choice). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
         Blue is offices and hotels, red is homes, forest green is the flag. The sky turns from blue to mustard when homes win.

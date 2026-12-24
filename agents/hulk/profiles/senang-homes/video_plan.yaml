@@ -8,6 +8,7 @@
 # Property videos only for projects listed on senanghomes.com; no prices on screen (TikTok). Education facts are checked.
 # status: planned -> scripted -> approved -> ready -> posted
 # trial: true = Instagram trial reel only (non-followers first), posted next to the day's normal video
+# instagram: trial = the day's normal video on every platform, but a trial reel on Instagram (owner, 2026-12-24)
 
 rotation: {start: 2026-12-21, order: [education, property]}   # was [education, property, town-story] from 2026-12-18
 cadence: {daily: true, time: "20:30"}   # posted by .github/workflows/hulk-senang-homes-videos.yml (Worker-triggered daily)
@@ -144,10 +145,18 @@ calendar:
        title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
        project: videos/lock-in-refinance,
        note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-10, slug: kl-skyline-planet, type: education, angle: by-the-numbers,
+       title: "Offices or homes?", object: "two towers with faces, one floor for each KL skyscraper, and a planet with all 204",
+       project: videos/kl-skyline-planet,
+       note: "flat-vector science-explainer look, English voice, 28 s seamless loop, follow CTA (no LinkDM keyword); same script as kl-skyline-tug-of-war; on the day recount 105, 81, 18 and 178 on the Skyscraper Center page, if they moved set status back to approved", status: ready}
     - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
        title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
        project: videos/not-yours-yet,
        note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; RM600,000 is an example, not a listing; before it posts: a banker confirms the 'tell your bank' line (SCRIPT.md) and the EXTRA keyword is set up in LinkDM", status: ready}
+    - {date: 2027-01-14, slug: kl-skyline-tug-of-war, type: education, angle: by-the-numbers,
+       title: "Offices or homes? The KL skyline tug-of-war", object: "two teams of paper towers pull a rope over a ruler, one step is one tower",
+       project: videos/kl-skyline-tug-of-war, instagram: trial,
+       note: "paper collage, Vox style, 28.5 s seamless loop, follow CTA (no LinkDM keyword); second version of kl-skyline-planet: a trial reel on Instagram, a normal post elsewhere (owner, 2026-12-24); same recount on the day", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

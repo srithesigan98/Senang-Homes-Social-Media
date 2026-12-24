@@ -1,5 +1,5 @@
 # Review: Offices or homes? The KL skyline tug-of-war (paper collage)
-- **Status:** built 24 Dec 2026, not scheduled.
+- **Status:** built 24 Dec 2026, queued for 14 Jan 2027 (`instagram: trial`): a trial reel on Instagram, a normal post elsewhere. The main version is `../kl-skyline-planet`, 10 Jan.
 - **Built:** paper collage, Vox style (owner's standing choice), fully animated, no real person. Offices and hotels wear blue and have briefcases and a hotel bell for heads; homes have a rice cooker, a sofa and a lamp.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 28.5 s, 24 MB, -15.8 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Figures against the drawing:** 105 red towers, 81 blue towers, 178 in the book, and 14 homes + 3 offices and hotels + 5 mixed for 2023. All counted in the built file and equal to `tools/counts.json`. The flag stands at the difference for each year: 24, 37, 21 and 3 to offices, then 8 and 24 to homes.
