@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.04,
+  "end": 0.235
+ },
+ {
+  "id": "w1",
+  "text": "law,",
+  "start": 0.235,
+  "end": 0.429
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.429,
+  "end": 0.624
+ },
+ {
+  "id": "w3",
+  "text": "condo",
+  "start": 0.624,
+  "end": 1.013
+ },
+ {
+  "id": "w4",
+  "text": "ends",
+  "start": 1.013,
+  "end": 1.256
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.256,
+  "end": 1.402
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.402,
+  "end": 1.548
+ },
+ {
+  "id": "w7",
+  "text": "middle.",
+  "start": 1.548,
+  "end": 1.84
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 2.24,
+  "end": 2.381
+ },
+ {
+  "id": "w9",
+  "text": "middle",
+  "start": 2.381,
+  "end": 2.664
+ },
+ {
+  "id": "w10",
+  "text": "of",
+  "start": 2.664,
+  "end": 2.806
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.806,
+  "end": 2.947
+ },
+ {
+  "id": "w12",
+  "text": "walls,",
+  "start": 2.947,
+  "end": 3.23
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.39,
+  "end": 3.553
+ },
+ {
+  "id": "w14",
+  "text": "floor,",
+  "start": 3.553,
+  "end": 3.88
+ },
+ {
+  "id": "w15",
+  "text": "and",
+  "start": 4.01,
+  "end": 4.19
+ },
+ {
+  "id": "w16",
+  "text": "the",
+  "start": 4.19,
+  "end": 4.325
+ },
+ {
+  "id": "w17",
+  "text": "ceiling.",
+  "start": 4.325,
+  "end": 4.64
+ }
+]
