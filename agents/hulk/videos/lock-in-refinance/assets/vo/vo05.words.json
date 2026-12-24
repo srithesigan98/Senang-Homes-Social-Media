@@ -1,0 +1,146 @@
+[
+ {
+  "id": "w0",
+  "text": "Say",
+  "start": 0.03,
+  "end": 0.244
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.244,
+  "end": 0.405
+ },
+ {
+  "id": "w2",
+  "text": "new",
+  "start": 0.405,
+  "end": 0.619
+ },
+ {
+  "id": "w3",
+  "text": "loan",
+  "start": 0.619,
+  "end": 0.886
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 0.886,
+  "end": 1.047
+ },
+ {
+  "id": "w5",
+  "text": "half",
+  "start": 1.047,
+  "end": 1.261
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.261,
+  "end": 1.421
+ },
+ {
+  "id": "w7",
+  "text": "percent",
+  "start": 1.421,
+  "end": 1.796
+ },
+ {
+  "id": "w8",
+  "text": "cheaper.",
+  "start": 1.796,
+  "end": 2.17
+ },
+ {
+  "id": "w9",
+  "text": "That's",
+  "start": 2.55,
+  "end": 2.779
+ },
+ {
+  "id": "w10",
+  "text": "about",
+  "start": 2.779,
+  "end": 3.054
+ },
+ {
+  "id": "w11",
+  "text": "RM150",
+  "start": 3.054,
+  "end": 4.383
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 4.383,
+  "end": 4.521
+ },
+ {
+  "id": "w13",
+  "text": "month.",
+  "start": 4.521,
+  "end": 4.75
+ },
+ {
+  "id": "w14",
+  "text": "You'd",
+  "start": 5.13,
+  "end": 5.385
+ },
+ {
+  "id": "w15",
+  "text": "need",
+  "start": 5.385,
+  "end": 5.64
+ },
+ {
+  "id": "w16",
+  "text": "100",
+  "start": 5.64,
+  "end": 6.2
+ },
+ {
+  "id": "w17",
+  "text": "months",
+  "start": 6.2,
+  "end": 6.506
+ },
+ {
+  "id": "w18",
+  "text": "just",
+  "start": 6.506,
+  "end": 6.812
+ },
+ {
+  "id": "w19",
+  "text": "to",
+  "start": 6.812,
+  "end": 7.016
+ },
+ {
+  "id": "w20",
+  "text": "win",
+  "start": 7.016,
+  "end": 7.219
+ },
+ {
+  "id": "w21",
+  "text": "back",
+  "start": 7.219,
+  "end": 7.423
+ },
+ {
+  "id": "w22",
+  "text": "the",
+  "start": 7.423,
+  "end": 7.576
+ },
+ {
+  "id": "w23",
+  "text": "fee.",
+  "start": 7.576,
+  "end": 7.78
+ }
+]
