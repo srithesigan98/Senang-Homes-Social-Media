@@ -1,0 +1,12 @@
+# Review: Bangsar is two men's names (paper collage)
+- **Scheduled** for 8 Jan 2027, 20:30 (owner, 2026-12-24).
+- **Built:** paper collage, Vox style (owner's rule), fully animated, no real person shown: the two men have tyres for heads. Loops: the last frame is the opening picture again.
+- **Measured:** 1080x1920, 30 fps, 34.6 s, 27 MB, no black or frozen stretches; -15.1 LUFS, peak -2.4 dBTP. A speech-to-text pass on the finished audio gives the script back, apart from the spelling of the names.
+- **`hyperframes check`** on the final sources: ok, no errors. Three pieces are marked as covered on purpose: the red A is pasted over the word.
+- **Warnings kept:** labels that cross the apps' safe lines a little or while they slam in, scenery outside the frame, and the short return to the hook at the end (it is the loop).
+- **Looked at:** 60 frames across the film, one frame per second of the final render, twelve large frames. Playing through and jumping give the same picture at 12 moments.
+- **Fixed on the way:** the ship sailed through Sumatra; a cut-off scrap of the word showed at the bottom of the condo scene; the tapping knife and the sleeve ended in mid-air.
+- **Facts:** the name story is the widely documented one, and disputed, so the small print says so from 0:04 to 0:25. Read in search summaries (SCRIPT.md); the pages could not be opened from here. The nine projects were checked against senanghomes.com on 2026-12-24.
+- **Before it posts:** set up the BANGSAR keyword in LinkDM, and recheck the nine projects on the day.
+- **Render:** the raw file is 45 MB because of the paper grain; the delivered file was re-encoded with x264, crf 23, maxrate 9M.
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The full TikTok check runs by itself before posting; the caption passes.
