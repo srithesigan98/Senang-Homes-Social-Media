@@ -8,7 +8,7 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 1 | Who builds Malaysia's best homes? | `who-builds-best` | on `main`, 22 Jan 2027 |
 | 2 | Where did the other 14 points go? | `the-other-14` | on `main`, 26 Jan 2027 |
 | 3 | The best view can have the weakest shower | `weakest-shower` | ready, waiting for a date |
-| 4 | You own half of this wall | `half-this-wall` | being built |
+| 4 | You own half of this wall | `half-this-wall` | ready, waiting for a date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015.
 

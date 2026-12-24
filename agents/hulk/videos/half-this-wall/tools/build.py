@@ -3,26 +3,25 @@
 import html, json, subprocess
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
-FILM = 36.0
-START = {"vo01": .2, "vo02": 3.6, "vo03": 6.8, "vo04": 10.0, "vo05": 12.75, "vo06": 15.6, "vo07": 20.6, "vo08": 25.2, "vo09": 28.6, "vo10": 32.45}  # "booster" lands on 26.0, bar 14 of the music
+FILM = 38.0
+START = {"vo01": .2, "vo02": 3.95, "vo03": 9.0, "vo04": 11.95, "vo05": 16.35, "vo06": 21.75, "vo07": 26.45, "vo08": 31.1, "vo09": 33.6}
 
 words = {v: [(w["text"], round(s + w["start"], 2), round(s + w["end"], 2)) for w in json.loads((R / f"assets/vo/{v}.words.json").read_text())] for v, s in START.items()}
 W = lambda v, i: words[v][i][1]
 (R / "assets/lib/cues.js").write_text("// written by tools/build.py\nwindow.CUES = " + json.dumps({"film": FILM, **words}, ensure_ascii=False) + ";\n", encoding="utf-8")
 
-POP = lambda i: ("pop-a", "pop-b")[i % 2]
-CLIMB, DROP, JET = W("vo03", 3), W("vo04", 3), (W("vo05", 7) - W("vo05", 1)) / 8
+Q = words["vo09"][-1][2]
 SFX = [  # file, time, volume: each one lands on something visible
-    ("drip", 1.0, .5), ("drip", 2.2, .5), ("pop-a", W("vo01", 2), .3),
-    ("whoosh-b", W("vo02", 0) - .42, .4), ("impact", W("vo02", 3) + .02, .5), ("pop-b", W("vo02", 3) + .13, .4), *[("tick", W("vo02", 6) + i * .11, .5) for i in range(4)], ("impact-soft", W("vo02", 9) - .02, .5), ("whoosh-a", W("vo02", 9) + .02, .35),
-    ("splash", W("vo03", 0) - .02, .4), ("climb", CLIMB, .4), ("ding", W("vo03", 10), .35), ("whoosh-b", W("vo03", 11) + .15, .35),
-    ("whoosh-a", DROP, .35), *[("tick", DROP + (words["vo04"][-1][2] - DROP) * (n / 8) ** (1 / 3), .35) for n in range(1, 9)],
-    *[(POP(i), W("vo05", 1) + i * JET, .16 + .025 * i) for i in range(9)],
-    ("whoosh-b", W("vo06", 0) - .4, .4), ("impact", W("vo06", 3) - .02, .5), ("gush", W("vo06", 3) - .02, .3), *[("tick", W("vo06", 9) + .1 + i * .17, .5) for i in range(7)], ("ding", W("vo06", 14) + .1, .3),
-    ("whoosh-a", W("vo07", 0) - .36, .45), ("ding", W("vo07", 0) + .32, .4), ("drip", 22.6, .5), ("pop-a", W("vo07", 9), .35), ("drip", 23.8, .5), ("impact-soft", W("vo07", 12), .4), ("drip", 25.0, .45),
-    ("whoosh-a", W("vo08", 1) - .3, .4), ("impact-soft", W("vo08", 1) + .06, .4), ("impact", W("vo08", 4), .4), ("shower-1", W("vo08", 4) + .03, .22), ("ding", W("vo08", 4) + .3, .3),
-    ("whoosh-b", W("vo09", 0) - .38, .4), ("tick", W("vo09", 6), .8), ("shower-2", W("vo09", 6) + .05, .22), ("ding", W("vo09", 6) + .32, .35), ("pop-b", W("vo09", 12), .4), ("pop-a", W("vo09", 12) + .1, .3),
-    ("whoosh-a", W("vo10", 0) - .4, .4), ("shower-3", W("vo10", 0) - .15, .2), ("pop-b", W("vo10", 0) - .03, .4), ("impact-soft", words["vo10"][-1][2] + .04, .45), ("drip", FILM - .2, .5)]
+    ("cut", .02, .3), ("pop-a", W("vo01", 2) + .05, .3), ("impact-soft", W("vo01", 5) + .12, .45), ("raps", W("vo01", 7), .55), ("whoosh-a", W("vo01", 7), .25), ("pop-b", W("vo01", 7) + .12, .35), ("impact-soft", W("vo02", 0) + .38, .4),
+    ("ding", W("vo02", 7), .3), ("whoosh-b", W("vo02", 8) - .35, .35), *[("zip", W("vo02", i) - .12, .3) for i in (12, 14, 17)], *[("tick", W("vo02", i) + .26, .5) for i in (12, 14, 17)],
+    ("rumble", W("vo03", 0) - .1, .5), ("whoosh-a", W("vo03", 0) + .1, .3), ("ding", W("vo03", 9), .4),
+    ("whoosh-b", W("vo04", 0) - .35, .4), ("impact", W("vo04", 0) + .38, .45), ("pop-b", W("vo04", 4) + .1, .4), ("pop-a", W("vo04", 7) - .02, .4), ("pop-b", W("vo04", 9) - .02, .4), ("splash", W("vo04", 9), .22), ("pop-a", W("vo04", 11) - .02, .4),
+    ("whoosh-a", W("vo05", 0) - .42, .45), ("pop-a", W("vo05", 2), .35), ("ding", W("vo05", 3), .25), ("pop-b", W("vo05", 5) - .05, .35), ("whoosh-b", W("vo05", 7) - .36, .35), ("impact-soft", W("vo05", 8), .45), ("pop-b", W("vo05", 8) + .08, .4), ("splash", W("vo05", 10) - .05, .4),
+    ("whoosh-a", W("vo05", 11), .3), ("scribble", W("vo05", 11) + .42, .35), ("ding", W("vo05", 13) + .54, .4),
+    ("whoosh-b", W("vo06", 0) - .38, .4), ("impact", W("vo06", 3) + .03, .65), ("rumble", W("vo06", 3) + .06, .28), ("tick", W("vo06", 5), .5), ("whoosh-a", W("vo06", 8) - .12, .45), ("rumble", W("vo06", 8) + .1, .4), ("impact-soft", W("vo06", 14), .4),
+    ("whoosh-b", W("vo07", 0) - .38, .4), ("zip", W("vo07", 3) - .05, .3), ("impact-soft", W("vo07", 3) + .4, .45), ("pop-a", W("vo07", 4), .35), ("whoosh-a", W("vo07", 6), .35), ("impact-soft", W("vo07", 11) + .05, .5), ("ding", W("vo07", 11) + .16, .4),
+    ("whoosh-b", W("vo08", 0) - .4, .4), *[(f"pop-{'ab'[i % 2]}", W("vo08", 2) + i * .1, .16 + .03 * i) for i in range(6)],
+    ("whoosh-a", W("vo09", 0) - .5, .4), ("pop-b", W("vo09", 0) - .02, .4), ("pop-a", W("vo09", 2), .3), ("impact-soft", Q + .04, .45), ("tick", Q + .06, .6)]
 
 
 def dur(f):
@@ -73,7 +72,7 @@ aud += [f'      <audio id="fx{i:02d}" class="clip" src="assets/sfx/{f}.ogg" data
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>The best view can have the weakest shower</title>
+    <title>You own half of this wall</title>
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="assets/lib/gsap.min.js"></script>
     <script src="assets/lib/cues.js"></script>

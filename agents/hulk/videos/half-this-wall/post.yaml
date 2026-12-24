@@ -1,0 +1,46 @@
+# Post copy for "You own half of this wall" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# Not scheduled. When the owner gives a date, add it to video_plan.yaml on main.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-half-this-wall.mp4
+cover: senang-homes-video-half-this-wall-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You own half of this wall. Your neighbour owns the other half. 🧱
+    By law, a condo ends in the middle of its walls, floor and ceiling, unless the building's plans say otherwise.
+    Everything outside that is shared: lifts, pool, roof, even the outside half of your wall.
+    So new windows, a new colour outside, or knocking down a wall? Ask the management first, in writing.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🧱 YOU OWN HALF OF THIS WALL
+
+    Your neighbour owns the OTHER HALF.
+
+    📏 By law, your condo ends in the MIDDLE: the middle of the walls, the floor and the ceiling.
+    📦 So what you bought is a BOX OF AIR.
+    🏊 Everything outside the boxes is SHARED: the lifts, the pool, the roof, even the OUTSIDE HALF of your wall.
+
+    ✍️ ASK THE MANAGEMENT FIRST, IN WRITING:
+    1. New WINDOWS
+    2. A new COLOUR outside
+    3. Knocking down a WALL inside. It could be holding up the building.
+
+    🖼️ Hanging a picture? Keep nails and screws 30 CM AWAY from hidden pipes and wires.
+
+    Save this before you renovate. Follow senanghomes for more information like this.
+
+    For condos and flats in Peninsular Malaysia, unless the building's plans say otherwise. Sources: Strata Titles Act 1985, section 13(3), and the 2015 strata by-laws 11, 27, 28 and 29.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes
+  tiktok: |-
+    🧱 You own half of this wall. Your neighbour owns the other half.
+
+    By law, a condo ends in the middle of its walls, floor and ceiling. The rest is shared.
+
+    New windows, new colour, knocking down a wall? Ask first, in writing.
+
+    Follow senanghomes for more information like this.
+
+    Condos and flats in Peninsular Malaysia, unless the building's plans say otherwise.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes
