@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.29
+ },
+ {
+  "id": "w1",
+  "text": "yes.",
+  "start": 0.29,
+  "end": 0.55
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.71,
+  "end": 0.891
+ },
+ {
+  "id": "w3",
+  "text": "dog",
+  "start": 0.891,
+  "end": 1.194
+ },
+ {
+  "id": "w4",
+  "text": "can",
+  "start": 1.194,
+  "end": 1.436
+ },
+ {
+  "id": "w5",
+  "text": "come",
+  "start": 1.436,
+  "end": 1.678
+ },
+ {
+  "id": "w6",
+  "text": "too.",
+  "start": 1.678,
+  "end": 1.92
+ }
+]

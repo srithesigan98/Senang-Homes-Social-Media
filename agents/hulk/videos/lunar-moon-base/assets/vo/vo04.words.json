@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Water?",
+  "start": 0.03,
+  "end": 0.435
+ },
+ {
+  "id": "w1",
+  "text": "It",
+  "start": 0.435,
+  "end": 0.637
+ },
+ {
+  "id": "w2",
+  "text": "catches",
+  "start": 0.637,
+  "end": 1.11
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.11,
+  "end": 1.312
+ },
+ {
+  "id": "w4",
+  "text": "rain.",
+  "start": 1.312,
+  "end": 1.65
+ }
+]
