@@ -1,5 +1,5 @@
 # Review: You can eat Sentul
-- **Not scheduled, not posted.** The owner picks the date. It calls itself part 3, so it goes out after Brickfields.
+- **Scheduled for Wednesday 13 January 2027, 20:30 MYT** (owner, 2026-12-24). It calls itself part 3, so it must go out after Brickfields.
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 34.9 s, 28 MB, -15.3 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warning kept:** the closing return to the hook is on screen 0.8 s. It is the loop.

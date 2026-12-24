@@ -1,5 +1,5 @@
 # Review: Don't pull this brick (Brickfields)
-- **Not scheduled, not posted.** The owner picks the date. It calls itself part 2, so it goes out after Bangsar (8 January).
+- **Scheduled for Monday 11 January 2027, 20:30 MYT** (owner, 2026-12-24). It calls itself part 2, so it must go out after Bangsar (8 January).
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The brick and the building have eyes; the two historical men have bricks for heads and a name plate.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 34.3 s, 23 MB, -15.0 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warnings kept:** contrast and overlap at 32.4 s only, where the hook's sheet has already covered the comment scene; and the closing return to the hook (0.6 s, it is the loop).

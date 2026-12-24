@@ -1,5 +1,5 @@
 GOAL:   Viewers learn that Sentul is a fruit, argue fruit or dust, watch the bite again, and comment SENTUL for the homes nearby.
-STATUS: Rendered 24 Dec 2026. Not scheduled, not posted.
+STATUS: Rendered 24 Dec 2026. Scheduled for Wednesday 13 January 2027, 20:30 MYT (owner, 2026-12-24).
 SERIES: How KL got its names. 1 Bangsar, 2 Brickfields, 3 Sentul. Same voice, same "... closed, the name stayed", a series tag top left on the hook.
 OUTPUT: HyperFrames 1080x1920, 30 fps, 34.9 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
