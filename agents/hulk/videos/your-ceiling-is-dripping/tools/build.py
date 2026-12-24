@@ -150,6 +150,7 @@ s8 = scene("s8", "sky", f"""{slab("c8", 520, 110)}{stain("st8", 540, 630, 520)}{
 s9 = scene("s9", "teal", f"""{gp("cd9", 100, 520, 880, 590, cut("cd9c", 0, 0, 880, 590, [(0, 5), (440, 0), (875, 6), (880, 584), (420, 590), (4, 585)], "cream") + cut("lg9", 46, 52, 788, 206, box(788, 206), "cream") + f'<img class="i" src="assets/img/logo.svg" alt="" style="left:72px;top:81px;width:740px" />' + gp("bt9", 110, 340, 660, 180, cut("bt9a", 0, 0, 660, 170, [(6, 0), (654, 4), (660, 164), (0, 170)], "red") + PP("FOLLOW", 0, 18, 132, CREAM, "width:660px;text-align:center") + gp("bf9", 0, 0, 660, 180, cut("bt9b", 0, 0, 660, 170, [(6, 0), (654, 4), (660, 164), (0, 170)], "forest", shadow=False) + PP("FOLLOWING", 0, 18, 132, CREAM, "width:660px;text-align:center")), "transform-origin:50% 50%;"), "transform-origin:50% 100%;")}
 {gp("hn9", 700, 1060, 300, 1300, cut("hn9c", 10, 560, 280, 900, box(280, 900), "kraft") + img("hn9h", "h_point", 0, 0, 300))}{gp("mv9", 30, 1400, 560, 700, sleuth("d9", 0, 0, .84), "")}
 {strip("h9a", "FOLLOW US", 104, 270, 150, "ink", CREAM, pad=(30, 8, 30, 22))}""")
+s9 = s9.replace('id="bt9"', 'id="bt9" data-layout-allow-overlap')  # FOLLOWING covers FOLLOW
 
 order = [s2, s3, s4, s5, s6, s7, s8, s9, s1]  # later scenes slide in over earlier ones; the hook comes back last
 grain = "".join(f'<img id="gn{k}" class="gn" src="assets/img/grain{k}.webp" alt="" />' for k in range(3))
