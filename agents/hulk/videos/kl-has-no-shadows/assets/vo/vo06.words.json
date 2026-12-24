@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "East,",
+  "start": 0.03,
+  "end": 0.309
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.309,
+  "end": 0.477
+ },
+ {
+  "id": "w2",
+  "text": "breakfast.",
+  "start": 0.477,
+  "end": 0.98
+ },
+ {
+  "id": "w3",
+  "text": "And",
+  "start": 1.32,
+  "end": 1.524
+ },
+ {
+  "id": "w4",
+  "text": "west,",
+  "start": 1.524,
+  "end": 1.78
+ },
+ {
+  "id": "w5",
+  "text": "at",
+  "start": 1.87,
+  "end": 2.05
+ },
+ {
+  "id": "w6",
+  "text": "teatime,",
+  "start": 2.05,
+  "end": 2.53
+ },
+ {
+  "id": "w7",
+  "text": "when",
+  "start": 2.67,
+  "end": 2.865
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.865,
+  "end": 3.012
+ },
+ {
+  "id": "w9",
+  "text": "air",
+  "start": 3.012,
+  "end": 3.158
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 3.158,
+  "end": 3.305
+ },
+ {
+  "id": "w11",
+  "text": "already",
+  "start": 3.305,
+  "end": 3.696
+ },
+ {
+  "id": "w12",
+  "text": "hot.",
+  "start": 3.696,
+  "end": 3.94
+ }
+]

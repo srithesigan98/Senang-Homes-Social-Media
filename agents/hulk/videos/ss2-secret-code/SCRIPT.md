@@ -35,7 +35,7 @@ From this folder: `python3 tools/build.py` joins `tools/kit.js` (shared drawings
 
 ## Where each claim comes from
 
-These pages are blocked from the machine that built this, so they were read through search results, **not opened**. Open the first two before posting.
+The two Wikipedia pages were opened on 24 Dec 2026, after the film was made, and they confirm it: SS is Sungei Way-Subang, PJS is Selatan, PJU is Utara, SS12 to SS19 come under the Subang Jaya City Council, and USJ is UEP Subang Jaya. The Star's articles were read through search results only, **not opened**.
 
 | Claim | Source |
 |---|---|

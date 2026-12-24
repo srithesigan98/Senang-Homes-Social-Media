@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Twice",
+  "start": 0.04,
+  "end": 0.335
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.335,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "year,",
+  "start": 0.483,
+  "end": 0.68
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.8,
+  "end": 0.956
+ },
+ {
+  "id": "w4",
+  "text": "sun",
+  "start": 0.956,
+  "end": 1.165
+ },
+ {
+  "id": "w5",
+  "text": "stands",
+  "start": 1.165,
+  "end": 1.53
+ },
+ {
+  "id": "w6",
+  "text": "right",
+  "start": 1.53,
+  "end": 1.79
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 1.79,
+  "end": 1.947
+ },
+ {
+  "id": "w8",
+  "text": "top",
+  "start": 1.947,
+  "end": 2.207
+ },
+ {
+  "id": "w9",
+  "text": "of",
+  "start": 2.207,
+  "end": 2.364
+ },
+ {
+  "id": "w10",
+  "text": "us.",
+  "start": 2.364,
+  "end": 2.52
+ },
+ {
+  "id": "w11",
+  "text": "Your",
+  "start": 2.89,
+  "end": 3.126
+ },
+ {
+  "id": "w12",
+  "text": "shadow",
+  "start": 3.126,
+  "end": 3.48
+ },
+ {
+  "id": "w13",
+  "text": "hides",
+  "start": 3.48,
+  "end": 3.834
+ },
+ {
+  "id": "w14",
+  "text": "under",
+  "start": 3.834,
+  "end": 4.129
+ },
+ {
+  "id": "w15",
+  "text": "your",
+  "start": 4.129,
+  "end": 4.365
+ },
+ {
+  "id": "w16",
+  "text": "feet.",
+  "start": 4.365,
+  "end": 4.66
+ }
+]

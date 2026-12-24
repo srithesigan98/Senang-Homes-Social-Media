@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.231
+ },
+ {
+  "id": "w1",
+  "text": "view",
+  "start": 0.231,
+  "end": 0.482
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.482,
+  "end": 0.633
+ },
+ {
+  "id": "w3",
+  "text": "unit",
+  "start": 0.633,
+  "end": 0.985
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 0.985,
+  "end": 1.135
+ },
+ {
+  "id": "w5",
+  "text": "four",
+  "start": 1.135,
+  "end": 1.386
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.386,
+  "end": 1.537
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.537,
+  "end": 1.688
+ },
+ {
+  "id": "w8",
+  "text": "afternoon.",
+  "start": 1.688,
+  "end": 2.14
+ },
+ {
+  "id": "w9",
+  "text": "And",
+  "start": 2.42,
+  "end": 2.625
+ },
+ {
+  "id": "w10",
+  "text": "touch",
+  "start": 2.625,
+  "end": 2.881
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.881,
+  "end": 3.034
+ },
+ {
+  "id": "w12",
+  "text": "wall.",
+  "start": 3.034,
+  "end": 3.29
+ }
+]

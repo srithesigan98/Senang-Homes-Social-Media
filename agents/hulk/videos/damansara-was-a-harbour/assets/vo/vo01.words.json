@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Damansara",
+  "start": 0.04,
+  "end": 0.637
+ },
+ {
+  "id": "w1",
+  "text": "used",
+  "start": 0.637,
+  "end": 0.935
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.935,
+  "end": 1.134
+ },
+ {
+  "id": "w3",
+  "text": "be",
+  "start": 1.134,
+  "end": 1.333
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.333,
+  "end": 1.482
+ },
+ {
+  "id": "w5",
+  "text": "harbour.",
+  "start": 1.482,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "With",
+  "start": 2.09,
+  "end": 2.319
+ },
+ {
+  "id": "w7",
+  "text": "steamboats.",
+  "start": 2.319,
+  "end": 2.95
+ }
+]

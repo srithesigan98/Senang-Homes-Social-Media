@@ -259,10 +259,16 @@ backlog:   # pull from here when a slot frees up or for January
   education:
     - {slug: ss2-secret-code, type: education, angle: curiosity-loop,
        title: "What does the SS in SS2 stand for?", project: videos/ss2-secret-code,
-       note: "built 2026-12-24 (flat science-cartoon look), no date yet; source pages read through search only", status: scripted}
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet", status: scripted}
     - {slug: city-lost-its-tree, type: education, angle: curiosity-loop,
        title: "This city lost its own tree", project: videos/city-lost-its-tree,
        note: "built 2026-12-24 (flat science-cartoon look), no date yet; source pages read through search only", status: scripted}
+    - {slug: damansara-was-a-harbour, type: education, angle: curiosity-loop,
+       title: "Damansara used to be a harbour", project: videos/damansara-was-a-harbour,
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet", status: scripted}
+    - {slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
+       title: "The day KL has no shadows", project: videos/kl-has-no-shadows,
+       note: "built 2026-12-24 (flat science-cartoon look), no date yet; must post BEFORE 2027-03-29, the day it names", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}
