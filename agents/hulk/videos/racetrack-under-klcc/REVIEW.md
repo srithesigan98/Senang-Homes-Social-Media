@@ -1,5 +1,5 @@
 # Review: There's a racetrack under the Twin Towers
-- **No posting date yet.** The owner has to choose one. Not in the calendar.
+- **Scheduled for Wednesday 27 January 2027, 20:30 MYT** (owner, 2026-12-24).
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 35.97 s, 46 MB, -15.1 LUFS, peak -2.5 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warning kept:** the hook comes back for about a second at the end. It is the loop.

@@ -1,5 +1,5 @@
 GOAL:   Viewers learn that horses raced where the Twin Towers stand, watch the hook again, and comment HORSE for the nine projects around the city centre.
-STATUS: Rendered 24 Dec 2026. No posting date yet.
+STATUS: Rendered 24 Dec 2026. Scheduled for Wednesday 27 January 2027, 20:30 MYT (owner, 2026-12-24).
 OUTPUT: HyperFrames 1080x1920, 30 fps, 35.95 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
         Anton for headlines, Caveat Brush for marker notes, Libre Franklin Bold for captions (50 px) and small print (28 px).

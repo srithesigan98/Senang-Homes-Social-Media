@@ -1,5 +1,5 @@
 # Review: Your ceiling is dripping
-- **No posting date yet.** The owner has to choose one. Not in the calendar.
+- **Scheduled for Thursday 28 January 2027, 20:30 MYT.** The owner said 26 January (2026-12-24), but another video had just taken that day; the 28th was the first free one.
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 32.8 s, 40 MB, -15.2 LUFS, peak -2.5 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warning kept:** the hook comes back for half a second at the end. It is the loop.
