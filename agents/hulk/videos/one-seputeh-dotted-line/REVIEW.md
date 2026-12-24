@@ -1,0 +1,11 @@
+# Review: The Dotted Line
+- **Built:** owner picked One Seputeh for the next video on 2026-12-24, in the house style for new videos (paper collage, Vox style).
+- **Measured:** 1080x1920, 30 fps, 34.9 s, 1047 frames; no black or frozen stretches; delivery copy -14.8 LUFS, -1.6 dBFS peak; the last frame runs into the first as one more step of the same cut.
+- **`hyperframes check`:** no errors. Warnings kept: headlines sit above the YouTube Shorts and Reels safe area, the two plan cards end just below the TikTok one, the closing headline is short because it carries on into the first frame.
+- **Looked at:** two frames per second of the whole film, the cut, the key snapping in two, the door opening, the loop join. Fixed on the way: labels covering the furniture, a flickering cupboard, the small print now says "dual-key ready".
+- **Speech:** a speech-to-text pass first heard "dual-key" as "doofy": the key jingle sat on the word. The word is now two clear syllables, the jingle comes after it and the music steps back. Second pass, on the finished file, read back every line; only the Malay name "Seputeh" was spelled in English ways, and it is on screen in large letters each time. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame (owner rule, 2026-12-23).
+- **Confirm with the developer:** what "dual-key ready" includes (are both inner doors and locks fitted, or a buyer's option?), that one side may be rented to a long-term tenant, and that they are happy with the simplified plan and the use of their tower picture.
+- **Before posting:** recheck the two prices in the Instagram caption; check that the SEPUTEH keyword reply sends both dual-key plans.
+- **Never:** hint at short stays. One Seputeh does not allow them.
+- **Sound in the delivery copy:** mixed from `tools/cues.json`, the voice and the music at the same levels as `index.html`.

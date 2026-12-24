@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.234,
+  "end": 0.541
+ },
+ {
+  "id": "w2",
+  "text": "dual-key.",
+  "start": 0.541,
+  "end": 1.0
+ },
+ {
+  "id": "w3",
+  "text": "One",
+  "start": 1.35,
+  "end": 1.546
+ },
+ {
+  "id": "w4",
+  "text": "door",
+  "start": 1.546,
+  "end": 1.79
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.79,
+  "end": 2.034
+ },
+ {
+  "id": "w6",
+  "text": "mum,",
+  "start": 2.034,
+  "end": 2.23
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 2.23,
+  "end": 2.426
+ },
+ {
+  "id": "w8",
+  "text": "door",
+  "start": 2.426,
+  "end": 2.67
+ },
+ {
+  "id": "w9",
+  "text": "for",
+  "start": 2.67,
+  "end": 2.914
+ },
+ {
+  "id": "w10",
+  "text": "you.",
+  "start": 2.914,
+  "end": 3.11
+ }
+]

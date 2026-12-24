@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.194
+ },
+ {
+  "id": "w1",
+  "text": "other",
+  "start": 0.194,
+  "end": 0.4
+ },
+ {
+  "id": "w2",
+  "text": "side",
+  "start": 0.4,
+  "end": 0.658
+ },
+ {
+  "id": "w3",
+  "text": "gets",
+  "start": 0.658,
+  "end": 0.915
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.915,
+  "end": 1.07
+ },
+ {
+  "id": "w5",
+  "text": "kitchen,",
+  "start": 1.07,
+  "end": 1.43
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.55,
+  "end": 1.733
+ },
+ {
+  "id": "w7",
+  "text": "sofa,",
+  "start": 1.733,
+  "end": 2.1
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.35,
+  "end": 2.537
+ },
+ {
+  "id": "w9",
+  "text": "its",
+  "start": 2.537,
+  "end": 2.723
+ },
+ {
+  "id": "w10",
+  "text": "own",
+  "start": 2.723,
+  "end": 2.91
+ },
+ {
+  "id": "w11",
+  "text": "bed",
+  "start": 2.91,
+  "end": 3.097
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 3.097,
+  "end": 3.283
+ },
+ {
+  "id": "w13",
+  "text": "bath.",
+  "start": 3.283,
+  "end": 3.47
+ }
+]
