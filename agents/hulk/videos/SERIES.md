@@ -7,7 +7,7 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 |---|---|---|---|
 | 1 | Who builds Malaysia's best homes? | `who-builds-best` | on `main`, 22 Jan 2027 |
 | 2 | Where did the other 14 points go? | `the-other-14` | on `main`, 26 Jan 2027 |
-| 3 | The best view can have the weakest shower | `weakest-shower` | being built |
+| 3 | The best view can have the weakest shower | `weakest-shower` | ready, waiting for a date |
 
 ## Next topics
 - **You own half of this wall.** By law your unit ends in the middle of the wall (Strata Titles Act 1985). Needs the exact text of the Act: the law sites are blocked here until the owner allows them.

@@ -4,24 +4,25 @@ import html, json, subprocess
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 FILM = 36.0
-START = {"vo01": .1, "vo02": 3.95, "vo03": 6.85, "vo04": 11.15, "vo05": 15.2, "vo06": 17.96, "vo07": 22.65, "vo08": 24.64, "vo09": 30.4, "vo10": 32.5}  # "Now" lands on 18.0, bar 10 of the music; the light goes on at 25.0
+START = {"vo01": .2, "vo02": 3.6, "vo03": 6.8, "vo04": 10.0, "vo05": 12.75, "vo06": 15.6, "vo07": 20.6, "vo08": 25.2, "vo09": 28.6, "vo10": 32.45}  # "booster" lands on 26.0, bar 14 of the music
 
 words = {v: [(w["text"], round(s + w["start"], 2), round(s + w["end"], 2)) for w in json.loads((R / f"assets/vo/{v}.words.json").read_text())] for v, s in START.items()}
 W = lambda v, i: words[v][i][1]
 (R / "assets/lib/cues.js").write_text("// written by tools/build.py\nwindow.CUES = " + json.dumps({"film": FILM, **words}, ensure_ascii=False) + ";\n", encoding="utf-8")
 
-J = [.02 + i / 13 * (W("vo01", 3) - .1) for i in range(14)]; HOME = W("vo10", 0) + .86  # the same sums as in world.js
 POP = lambda i: ("pop-a", "pop-b")[i % 2]
+CLIMB, DROP, JET = W("vo03", 3), W("vo04", 3), (W("vo05", 7) - W("vo05", 1)) / 8
 SFX = [  # file, time, volume: each one lands on something visible
-    *[(POP(i), t, .2) for i, t in enumerate(J)], ("impact", W("vo01", 10) - .02, .5),
-    ("whoosh-b", W("vo02", 0) - .42, .4), *[("impact-soft", W("vo02", i) + .36, .32) for i in (0, 1, 2)], ("ding", W("vo02", 2) + .34, .3), ("whoosh-a", W("vo02", 3) - .14, .4), *[(POP(i), W("vo02", 3) + .12 + i * .07, .16) for i in range(8)],
-    ("whoosh-a", W("vo03", 0) - .3, .4), ("pop-a", W("vo03", 0), .4), ("pop-b", W("vo03", 2), .4), ("impact-soft", W("vo03", 4) + .03, .4), *[("tick", W("vo03", 5) + n * (W("vo03", 10) - W("vo03", 5) + .05) / 6, .6) for n in range(7)], ("ding", W("vo03", 10) + .05, .3),
-    ("whoosh-b", W("vo04", 0) - .3, .35), ("tap", W("vo04", 0) + .02, .7), ("tap", W("vo04", 1) + .02, .7), ("tock", W("vo04", 2), .95), *[("tock", W("vo04", 3) + .1 + i * .13, .22 + .03 * i) for i in range(8)], ("impact-soft", W("vo04", 8), .5),
-    ("whoosh-a", W("vo05", 0) - .4, .4), ("ding", W("vo05", 2) + .15, .35), ("tick", W("vo05", 5) + .08, .6), ("impact-soft", W("vo05", 7) + .02, .6), ("tick", W("vo05", 7) + .04, .5),
-    ("whoosh-b", W("vo06", 0) - .12, .5), ("impact-soft", W("vo06", 2), .45), *[("tick", W("vo06", 6) + .15 + i * .11, .22 + .02 * i) for i in range(9)], ("ding", W("vo06", 9) + .12, .4), ("whoosh-b", W("vo07", 0) - .24, .4),
-    ("tick", W("vo08", 2) - .03, .8), ("ding", W("vo08", 2), .4), ("whoosh-a", W("vo08", 4) - .05, .25), ("pop-b", W("vo08", 6), .5), ("tap", W("vo08", 8), .7), ("tap", W("vo08", 9) + .08, .7), ("tock", W("vo08", 10), .95), ("pop-a", W("vo08", 10) + .05, .45), ("impact-soft", W("vo08", 10) + .75, .35),
-    *[x for n, i in enumerate((11, 14, 16)) for x in ((POP(n), W("vo08", i) + .06, .4), ("impact-soft", W("vo08", i) + .3, .4))],
-    ("whoosh-a", W("vo09", 0) - .42, .4), ("impact-soft", W("vo09", 4), .5), ("ding", W("vo09", 4) + .03, .45), ("pop-b", W("vo10", 0), .5), *[(POP(i), HOME + i * .125, .2) for i in range(14)], ("impact-soft", W("vo10", 2) + .62, .4), ("impact-soft", words["vo10"][-1][2] + .06, .45), ("ding", words["vo10"][-1][2] + .1, .3)]
+    ("drip", 1.0, .5), ("drip", 2.2, .5), ("pop-a", W("vo01", 2), .3),
+    ("whoosh-b", W("vo02", 0) - .42, .4), ("impact", W("vo02", 3) + .02, .5), ("pop-b", W("vo02", 3) + .13, .4), *[("tick", W("vo02", 6) + i * .11, .5) for i in range(4)], ("impact-soft", W("vo02", 9) - .02, .5), ("whoosh-a", W("vo02", 9) + .02, .35),
+    ("splash", W("vo03", 0) - .02, .4), ("climb", CLIMB, .4), ("ding", W("vo03", 10), .35), ("whoosh-b", W("vo03", 11) + .15, .35),
+    ("whoosh-a", DROP, .35), *[("tick", DROP + (words["vo04"][-1][2] - DROP) * (n / 8) ** (1 / 3), .35) for n in range(1, 9)],
+    *[(POP(i), W("vo05", 1) + i * JET, .16 + .025 * i) for i in range(9)],
+    ("whoosh-b", W("vo06", 0) - .4, .4), ("impact", W("vo06", 3) - .02, .5), ("gush", W("vo06", 3) - .02, .3), *[("tick", W("vo06", 9) + .1 + i * .17, .5) for i in range(7)], ("ding", W("vo06", 14) + .1, .3),
+    ("whoosh-a", W("vo07", 0) - .36, .45), ("ding", W("vo07", 0) + .32, .4), ("drip", 22.6, .5), ("pop-a", W("vo07", 9), .35), ("drip", 23.8, .5), ("impact-soft", W("vo07", 12), .4), ("drip", 25.0, .45),
+    ("whoosh-a", W("vo08", 1) - .3, .4), ("impact-soft", W("vo08", 1) + .06, .4), ("impact", W("vo08", 4), .4), ("shower-1", W("vo08", 4) + .03, .22), ("ding", W("vo08", 4) + .3, .3),
+    ("whoosh-b", W("vo09", 0) - .38, .4), ("tick", W("vo09", 6), .8), ("shower-2", W("vo09", 6) + .05, .22), ("ding", W("vo09", 6) + .32, .35), ("pop-b", W("vo09", 12), .4), ("pop-a", W("vo09", 12) + .1, .3),
+    ("whoosh-a", W("vo10", 0) - .4, .4), ("shower-3", W("vo10", 0) - .15, .2), ("pop-b", W("vo10", 0) - .03, .4), ("impact-soft", words["vo10"][-1][2] + .04, .45), ("drip", FILM - .2, .5)]
 
 
 def dur(f):
@@ -72,7 +73,7 @@ aud += [f'      <audio id="fx{i:02d}" class="clip" src="assets/sfx/{f}.ogg" data
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Where did the other 14 points go?</title>
+    <title>The best view can have the weakest shower</title>
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="assets/lib/gsap.min.js"></script>
     <script src="assets/lib/cues.js"></script>
