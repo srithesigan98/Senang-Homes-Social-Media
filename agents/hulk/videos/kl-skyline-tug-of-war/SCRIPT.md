@@ -2,7 +2,7 @@
 
 **Style: paper collage, Vox style, animated (owner's standing choice). No filming.** Logo top right for the whole video.
 
-Script only: not voiced, not built, no date yet. Length: about 31 s (estimate from the voice speed of trx-vs-merdeka-118).
+Script only: not voiced, not built, no date yet. Length: about 32 s (estimate from the voice speed of trx-vs-merdeka-118).
 
 One picture carries the whole video: a tug-of-war over a paper KL skyline. Team Work has briefcases and hotel bells for heads, team Home has sofas and rice cookers for heads. **The flag on the rope is the data: one step = one skyscraper.** It starts 24 steps on the office side and ends 24 steps on the home side.
 
