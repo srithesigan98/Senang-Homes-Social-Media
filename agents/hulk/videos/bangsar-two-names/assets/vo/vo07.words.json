@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Later,",
+  "start": 0.03,
+  "end": 0.412
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.412,
+  "end": 0.667
+ },
+ {
+  "id": "w2",
+  "text": "letter",
+  "start": 0.667,
+  "end": 0.986
+ },
+ {
+  "id": "w3",
+  "text": "changed.",
+  "start": 0.986,
+  "end": 1.56
+ },
+ {
+  "id": "w4",
+  "text": "Bangsar.",
+  "start": 1.86,
+  "end": 2.4
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.282
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.282,
+  "end": 0.471
+ },
+ {
+  "id": "w2",
+  "text": "estate",
+  "start": 0.471,
+  "end": 0.913
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 0.913,
+  "end": 1.102
+ },
+ {
+  "id": "w4",
+  "text": "called",
+  "start": 1.102,
+  "end": 1.48
+ },
+ {
+  "id": "w5",
+  "text": "Bunge-Grisar.",
+  "start": 1.48,
+  "end": 2.3
+ }
+]

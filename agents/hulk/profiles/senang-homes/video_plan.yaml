@@ -145,6 +145,14 @@ calendar:
        title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
        project: videos/lock-in-refinance,
        note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-08, slug: bangsar-two-names, type: property, angle: curiosity-loop,
+       title: "Bangsar is two men's names", object: "a paper street sign torn in two, and one paper word cut from Bunge-Grisar down to Bangsar", sheet_projects: [Parkside Residences, 38 Bangsar Residensi, Khaya Residences, The Lantern Bangsar, Viia Residence, Bangsar Hill Park (Tower B - Talisa), One Eleven Menerung, Pinnacle Bangsar, 6 Kapas],
+       project: videos/bangsar-two-names,
+       note: "paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; the name story is disputed, small print says so; on the day recheck that senanghomes.com still lists nine Bangsar projects, and set up the BANGSAR keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-09, slug: count-the-lifts, type: education, angle: checklist,
+       title: "Count the lifts before you buy", object: "a tower with 600 windows, a lift that fills from the top, and piles of 25, 50 and 300 houses, drawn to scale",
+       project: videos/count-the-lifts,
+       note: "flat-vector science-explainer look, English voice, 51 s; owner approved the date 2026-12-24; asks for a comment, no LinkDM keyword; 600 homes and 2 lifts is an example, not a real building", status: ready}
     - {date: 2027-01-10, slug: kl-skyline-planet, type: education, angle: by-the-numbers,
        title: "Offices or homes?", object: "two towers with faces, one floor for each KL skyscraper, and a planet with all 204",
        project: videos/kl-skyline-planet,
