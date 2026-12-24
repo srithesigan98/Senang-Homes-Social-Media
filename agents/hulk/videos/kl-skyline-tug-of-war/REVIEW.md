@@ -1,0 +1,15 @@
+# Review: Offices or homes? The KL skyline tug-of-war (paper collage)
+- **Status:** built 24 Dec 2026, not scheduled.
+- **Built:** paper collage, Vox style (owner's standing choice), fully animated, no real person. Offices and hotels wear blue and have briefcases and a hotel bell for heads; homes have a rice cooker, a sofa and a lamp.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 28.5 s, 24 MB, -15.8 LUFS, peak -1.1 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
+- **Figures against the drawing:** 105 red towers, 81 blue towers, 178 in the book, and 14 homes + 3 offices and hotels + 5 mixed for 2023. All counted in the built file and equal to `tools/counts.json`. The flag stands at the difference for each year: 24, 37, 21 and 3 to offices, then 8 and 24 to homes.
+- **Looked at:** three frames a second across the first full render, the changed part (8.5 to 15.9 s) again in the final one, seven larger frames, and the first frame against the last (same picture, so it loops).
+- **Fixed on the way:** the second puller's head was hidden in the hook; the title touched the logo; "senanghomes" ran off the edge; captions covered the sofa head at the window; "76 vs 73" flashed by too fast; the music was too quiet; the small print said the 18 mixed towers were "not counted", but they are inside the 178 and the 22.
+- **Voice:** a speech recogniser (Whisper large-v3-turbo) got every word of the finished mix right, apart from spelling "Senang" its own way. No person has listened to it.
+- **Warnings kept:** labels that cross the apps' safe lines by a little, mostly the top line, and the ruler numbers at the bottom, which app buttons may cover (the score above carries the numbers); labels that overlap while they slam in; scenery outside the frame; the closing return to the hook (about 0.9 s, it is the loop).
+- **Checker flag:** it called the caption word "1." hidden at 4.75 s. A frame at that moment shows it in full, so caption words are marked as allowed.
+- **Depends on the count:** homes lead from 2023 only when serviced apartments and SOHO count as homes. The small print says so for as long as the figures show. See SCRIPT.md for the other ways to count.
+- **Recheck before it posts:** 105, 81, 18 and 178 on the Skyscraper Center page.
+- **Logo:** top right for the whole film (owner's rule).
+- **Render:** the raw file is about 99 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`) could not run here; it runs by itself before any TikTok post. The caption has no money amounts.

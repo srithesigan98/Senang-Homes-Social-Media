@@ -1,0 +1,41 @@
+// The flat cut-outs: a pinstripe suit in paper-doll parts, generic towers and a rope. Drawn as SVG, saved as transparent PNGs in out/.
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const D='<defs><filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter><filter id="b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>'
+ +'<pattern id="pin" width="15" height="40" patternUnits="userSpaceOnUse"><rect width="15" height="40" fill="#2f5aa8"/><rect x="6" width="2.2" height="40" fill="#b9cdf0"/></pattern>'
+ +'<linearGradient id="side" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".22" stop-color="#000" stop-opacity=".05"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset=".8" stop-color="#000" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></linearGradient></defs>';
+const fold=(d,o=.5,w=14,c='#000')=>`<path d="${d}" fill="none" stroke="${c}" stroke-opacity="${o}" stroke-width="${w}" stroke-linecap="round" filter="url(#b4)"/>`;
+const body='M152 8L98 30C70 40 44 52 30 66C20 90 22 120 34 150C52 190 62 230 58 290C54 350 44 440 34 588L386 588C376 440 366 350 362 290C358 230 368 190 386 150C398 120 400 90 390 66C376 52 350 40 322 30L268 8Z';
+const suit=`<clipPath id="c"><path d="${body}"/></clipPath><g clip-path="url(#c)"><rect width="420" height="600" fill="url(#pin)"/><rect width="420" height="600" fill="url(#side)"/>
+${fold('M60 160C90 220 80 300 66 380',.55)}${fold('M360 160C330 220 340 300 354 380',.6)}${fold('M120 330C150 360 180 372 206 372',.4,10)}${fold('M300 330C270 360 240 372 214 372',.4,10)}${fold('M100 420C96 480 90 540 92 590',.3,12)}${fold('M316 420C322 480 328 540 326 590',.38,12)}${fold('M150 300C146 330 150 360 160 390',.35,10,'#fff')}
+<path d="M152 0L268 0L212 330Z" fill="#f6f2e6"/><path d="M152 0L212 330L182 120Z" fill="#000" opacity=".12"/>
+<path d="M192 34L228 34L222 66L198 66Z" fill="#e8a820"/><path d="M198 66L222 66L238 250L210 300L186 250Z" fill="#f3bb35"/>${[96,132,168,204,240].map(y=>`<path d="M184 ${y+16}L240 ${y-14}L240 ${y-2}L184 ${y+28}Z" fill="#b5790c"/>`).join('')}
+<path d="M160 6L192 34L172 78L142 30Z" fill="#fffdf4" stroke="#6b675c" stroke-width="2"/><path d="M260 6L228 34L248 78L278 30Z" fill="#fffdf4" stroke="#6b675c" stroke-width="2"/>
+<path d="M210 334L210 590" stroke="#0c1a36" stroke-width="5"/><path d="M210 334L218 590" stroke="#000" stroke-opacity=".35" stroke-width="12" filter="url(#b4)"/>
+<path d="M146 14L112 112L150 128L134 156L210 340L186 170Z" fill="#000" opacity=".5" filter="url(#b4)" transform="translate(-4 8)"/><path d="M274 14L308 112L270 128L286 156L210 340L234 170Z" fill="#000" opacity=".5" filter="url(#b4)" transform="translate(4 8)"/>
+<path d="M150 6L112 108L150 122L134 150L210 336L178 150Z" fill="#3c6cc0" stroke="#0c1a36" stroke-width="3"/><path d="M270 6L308 108L270 122L286 150L210 336L242 150Z" fill="#3564b6" stroke="#0c1a36" stroke-width="3"/>
+<path d="M76 432L158 424L160 452L78 460Z" fill="#345fae" stroke="#0c1a36" stroke-width="3"/><path d="M344 432L262 424L260 452L342 460Z" fill="#345fae" stroke="#0c1a36" stroke-width="3"/>
+<path d="M286 206L340 198L341 212L287 220Z" fill="#345fae" stroke="#0c1a36" stroke-width="3"/><path d="M290 206L300 176L314 196L324 172L336 200Z" fill="#fffdf4" stroke="#6b675c" stroke-width="2"/></g>
+${[372,440].map(y=>`<circle cx="198" cy="${y}" r="10" fill="#101b33"/><circle cx="195" cy="${y-3}" r="3.5" fill="#9fb4dc"/>`).join('')}`;
+const slv='M20 40C34 10 74 4 100 26C122 46 126 90 122 140C118 220 116 300 112 372L30 376C22 300 10 220 8 140C6 90 8 62 20 40Z';
+const sleeve=(f)=>`<g transform="${f?'translate(134 0) scale(-1 1)':''}"><clipPath id="s"><path d="${slv}"/></clipPath><g clip-path="url(#s)"><rect width="134" height="380" fill="url(#pin)"/><rect width="134" height="380" fill="url(#side)"/>${fold('M24 170C54 180 84 178 112 166',.5,10)}${fold('M22 196C50 214 80 210 108 192',.45,9)}${fold('M34 60C30 100 32 130 40 160',.35,9,'#fff')}${fold('M26 300C50 310 80 308 104 296',.35,8)}</g><path d="M30 374L112 370L113 392L31 396Z" fill="#fffdf4" stroke="#6b675c" stroke-width="2"/>${[0,1,2].map(i=>`<circle cx="${96}" cy="${350-i*16}" r="5" fill="#101b33"/>`).join('')}</g>`;
+// towers: w x h with a grid of windows. Invented shapes, no real building
+const grid=(x,y,w,h,c,r,f,g=.34)=>{let s='';const cw=w/c,rh=h/r;for(let j=0;j<r;j++)for(let i=0;i<c;i++)s+=`<rect x="${x+i*cw+cw*g/2}" y="${y+j*rh+rh*g/2}" width="${cw*(1-g)}" height="${rh*(1-g)}" fill="${f(i,j)}"/>`;return s};
+const pick=(...a)=>()=>a[Math.floor(rnd()*a.length)];
+const shade=(d)=>`<path d="${d}" fill="url(#side)"/>`;
+const T={
+ oa:[120,250,(c,r)=>{const d='M8 250V34H112V250Z';return `<rect x="56" y="0" width="7" height="40" fill="#24518f"/><path d="${d}" fill="#2f66c8"/>${grid(14,42,92,204,c,r,pick('#bcd3f7','#bcd3f7','#e9f1ff','#16356e'))}${shade(d)}`}],
+ ob:[120,250,(c,r)=>{const d='M8 250V70H30V38H48V14H72V38H90V70H112V250Z';return `<path d="${d}" fill="#2456b0"/>${grid(14,76,92,170,c,r,pick('#cfe0fb','#a9c6f5','#16356e'))}${grid(36,44,48,24,2,1,()=>'#cfe0fb')}${shade(d)}`}],
+ ho:[120,250,(c,r)=>{const d='M8 250V62C8 26 40 12 60 12C80 12 112 26 112 62V250Z';return `<path d="${d}" fill="#2f66c8"/><rect x="26" y="34" width="68" height="26" rx="4" fill="#f3bb35"/>${grid(14,70,92,176,c,r,pick('#f7c544','#cfe0fb','#cfe0fb','#16356e'))}${shade(d)}`}],
+ ha:[120,250,(c,r)=>{const d='M10 250V56H110V250Z';return `<path d="M0 60L60 8L120 60Z" fill="#a8260f"/><rect x="50" y="34" width="20" height="16" fill="#f7c544"/><path d="${d}" fill="#e2452b"/>${grid(16,64,88,182,c,r,pick('#f7c544','#fdf6e2','#fdf6e2','#6a1608'),.36)}${Array.from({length:r},(_,j)=>`<rect x="6" y="${64+(j+1)*182/r-5}" width="108" height="5" fill="#fdf0de"/>`).join('')}${shade(d)}`}],
+ hb:[120,250,(c,r)=>{const d='M10 250V66H110V250Z';return `<path d="M2 70L42 26L82 70Z M58 70L88 38L118 70Z" fill="#a8260f"/><path d="${d}" fill="#ee6a45"/>${grid(16,74,88,172,c,r,pick('#fdf6e2','#f7c544','#7a1e0c','#fdf6e2'),.36)}${shade(d)}`}],
+ mx:[120,250,(c,r)=>{return `<path d="M8 250V34H60V250Z" fill="#2f66c8"/><path d="M60 250V34L88 10L116 40V250Z" fill="#e2452b"/>${grid(12,60,46,186,2,r,pick('#cfe0fb','#16356e'))}${grid(64,60,46,186,2,r,pick('#f7c544','#fdf6e2'))}`}],
+ b1:[120,250,(c,r)=>{const d='M8 250V30H112V250Z';return `<path d="${d}" fill="#f7f2e4"/>${grid(14,40,92,206,c,r,()=>'#8f897b',.42)}${shade(d)}`}],
+ b2:[120,250,(c,r)=>{const d='M8 250V64H36V24H84V64H112V250Z';return `<path d="${d}" fill="#efe8d6"/>${grid(14,72,92,174,c,r,()=>'#8f897b',.42)}${shade(d)}`}],
+ b3:[120,250,(c,r)=>{const d='M8 250V70L112 26V250Z';return `<path d="${d}" fill="#f7f2e4"/>${grid(14,80,92,166,c,r,()=>'#8f897b',.42)}${shade(d)}`}]};
+const rope=()=>{let s='';for(let x=-60;x<2460;x+=26)s+=`<path d="M${x} 40C${x+4} 26 ${x+22} 14 ${x+40} 4C${x+56} 6 ${x+60} 14 ${x+54} 20C${x+40} 26 ${x+26} 34 ${x+18} 42Z" fill="#d2a469" stroke="#5a3a17" stroke-width="2.4"/><path d="M${x+16} 32C${x+24} 22 ${x+34} 15 ${x+46} 10" stroke="#fff3d6" stroke-width="3.4" fill="none" opacity=".75"/>`;return `<clipPath id="r"><rect y="5" width="2400" height="36" /></clipPath><g clip-path="url(#r)">${s}</g><linearGradient id="rg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient><rect y="5" width="2400" height="36" fill="url(#rg)"/>`};
+const jobs=[['suit_b',420,600,2.4,()=>suit],['suit_l',134,400,2.4,()=>sleeve(0)],['suit_r',134,400,2.4,()=>sleeve(1)],['rope',2400,46,1,rope]];
+for(const k in T){const [w,h,f]=T[k];jobs.push(['u_'+k,w,h,2,()=>f(3,6)],['t_'+k,w,h,4,()=>f(6,14)])}
+(async()=>{const b=await chromium.launch(),p=await b.newPage();
+for(const [n,w,h,k,f] of jobs){await p.setViewportSize({width:Math.ceil(w*k),height:Math.ceil(h*k)});await p.setContent(`<body style="margin:0"><svg width="${w*k}" height="${h*k}" viewBox="0 0 ${w} ${h}">${D}${f()}</svg>`);await p.screenshot({path:path.join(__dirname,'out',n+'.png'),omitBackground:true})}
+await b.close()})();

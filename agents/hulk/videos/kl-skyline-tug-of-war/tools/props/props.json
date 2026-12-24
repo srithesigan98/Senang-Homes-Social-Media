@@ -1,0 +1,6 @@
+[{"name":"brief","prop":"brief","w":800,"h":760,"view":[0,0.15,2.1],"rot":[0.12,0,0]},
+ {"name":"briefo","prop":"brief","open":1,"w":800,"h":860,"view":[0,0.4,2.1],"rot":[0.12,0,0]},
+ {"name":"bell","prop":"bell","w":800,"h":660,"view":[0,0.6,2.3],"rot":[0.3,0,0]},
+ {"name":"cook","prop":"cook","w":800,"h":760,"view":[0,0.05,2.2],"rot":[0.16,0,0]},
+ {"name":"cooko","prop":"cook","open":1,"w":800,"h":1000,"view":[0,0.7,2.2],"rot":[0.3,0,0]},
+ {"name":"sofa","prop":"sofa","w":900,"h":640,"view":[0,0.1,2.45],"rot":[0.22,0,0]}]

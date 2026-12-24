@@ -2,7 +2,7 @@
 
 **Style: paper collage, Vox style, animated (owner's standing choice). No filming.** Logo top right for the whole video.
 
-Script only: not voiced, not built, no date yet. Length: about 32 s (estimate from the voice speed of trx-vs-merdeka-118).
+Built 24 Dec 2026, 28.5 s. Not scheduled yet.
 
 One picture carries the whole video: a tug-of-war over a paper KL skyline. Team Work has briefcases and hotel bells for heads, team Home has sofas and rice cookers for heads. **The flag on the rope is the data: one step = one skyscraper.** It starts 24 steps on the office side and ends 24 steps on the home side.
 
@@ -17,17 +17,17 @@ One picture carries the whole video: a tug-of-war over a paper KL skyline. Team 
 |---|---|---|---|---|
 | vo01 | hook | KL's skyscrapers. More offices, or more homes? | OFFICES OR HOMES? | Frame 0 is already mid-pull: both teams lean back, the rope shakes over the skyline |
 | vo02 | start | Start of two thousand? Twenty five to one. | START OF 2000: 25 vs 1 | 25 paper towers stand behind team Work. Team Home is one person in slippers, dragged along the ground. Flag 24 steps left |
-| vo03 | build-up | Then came a hundred and seventy eight more. | +178 SINCE 2000 | The skyline opens like a pop-up book, towers keep unfolding |
-| vo04 | build-up | Offices and hotels still led, for over twenty years. | 2015: 54 vs 17. 2022: 76 vs 73 | Year pages flip. More neighbours join team Home; the flag slides out to 37, then back to 3 |
+| vo03 | build-up | Then came a hundred and seventy eight more. | 178 SKYSCRAPERS SINCE 2000 | The skyline opens like a pop-up book, towers keep unfolding |
+| vo04 | build-up | Offices and hotels still led, for over twenty years. | END OF 2015: 54 vs 17. END OF 2022: 76 vs 73 | The years count up and each tower stands up in its own year. More neighbours join team Home; the flag slides out to 37, then back to 3 |
 | vo05 | second loop | So when did homes win? | WHAT YEAR DID HOMES WIN? | Freeze. The flag trembles just short of the middle line, everyone looks at us |
-| vo06 | close | Twenty twenty three. The year KL finished twenty two. | 2023! HOMES 87 vs 79 | The flag snaps across, team Work falls over in a pile of paper, 22 small towers pop up |
+| vo06 | close | Twenty twenty three. The year KL finished twenty two. | 2023! HOMES 87 vs 79. 22 IN ONE YEAR | The flag snaps across, team Work falls over in a pile of paper, 22 small towers pop up |
 | vo07 | today | Today? A hundred and five to eighty one. | TODAY: HOMES 105 vs 81 | The flag stops 24 steps right, the exact mirror of vo02 |
 | vo08 | lesson | So before you pay for a view, check what's coming next door. | PAYING FOR THE VIEW? CHECK NEXT DOOR | A sofa-head opens the curtains on the skyline; a new paper tower slides up and fills the window |
 | vo09 | CTA | Follow Senang Homes, for more information like this. | Follow senanghomes for more information like this | Both teams wave from the opening frame and pick the rope up again |
 
-Small print, vo02 to vo07: "KL towers of 150 m and up, by main use. Homes include serviced apartments and SOHO. 18 mixed towers not counted. Source: Skyscraper Center, Dec 2026."
+Small print, vo02 to vo07: "KL towers 150 m+, by main use. Homes include serviced apartments, SOHO. 18 mixed: no side. Source: Skyscraper Center, Dec 2026."
 
-The 18 mixed towers can stand at the side as the referee, half sofa and half briefcase.
+The 18 mixed towers are inside the 178 and the 22, but pull for neither side.
 
 ## Where each claim comes from
 
