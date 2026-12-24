@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "That",
+  "start": 0.03,
+  "end": 0.305
+ },
+ {
+  "id": "w1",
+  "text": "phone",
+  "start": 0.305,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "call",
+  "start": 0.65,
+  "end": 0.994
+ },
+ {
+  "id": "w3",
+  "text": "costs",
+  "start": 0.994,
+  "end": 1.407
+ },
+ {
+  "id": "w4",
+  "text": "nothing.",
+  "start": 1.407,
+  "end": 1.82
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.279
+ },
+ {
+  "id": "w1",
+  "text": "some",
+  "start": 0.279,
+  "end": 0.528
+ },
+ {
+  "id": "w2",
+  "text": "loans",
+  "start": 0.528,
+  "end": 0.901
+ },
+ {
+  "id": "w3",
+  "text": "have",
+  "start": 0.901,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "no",
+  "start": 1.15,
+  "end": 1.399
+ },
+ {
+  "id": "w5",
+  "text": "lock-in",
+  "start": 1.399,
+  "end": 1.834
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 1.834,
+  "end": 2.021
+ },
+ {
+  "id": "w7",
+  "text": "all.",
+  "start": 2.021,
+  "end": 2.27
+ }
+]
