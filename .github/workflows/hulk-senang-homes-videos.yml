@@ -2,16 +2,21 @@ name: Hulk (Senang Homes) animated videos
 
 # Daily at 20:30 MYT (12:30 UTC), an hour after the daily post: publish the next video in
 # agents/hulk/profiles/senang-homes/video_plan.yaml that is status "ready" and due (post_video.py).
-# Videos are produced ahead of time (script, render, topic cover, upload to the explainer-videos
-# release) — this job only posts, so it needs no laptop and no rendering tools. Auto-approved by the
+# Cloudflare also dispatches custom slots with video_slot. They never enter the daily queue.
+# This job publishes the prepared assets to all five channels without a local runner. Auto-approved by the
 # user (2026-11-11): no review step. Manual "Run workflow" posts the next due video now.
 
 on:
   # Started at the exact time by the Cloudflare Worker (cloudflare/reply-trigger/worker.js, workflow_dispatch):
   # GitHub's own cron ran these ~11 h late on 2026-12-08. Don't add a schedule back, or posts double up.
   workflow_dispatch:
+    inputs:
+      video_slot:
+        description: "Optional exact MYT calendar slot (YYYY-MM-DDTHH:MM). Blank runs the daily queue."
+        type: string
+        required: false
 
-env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py); the repo is private
+env:   # media is served from the public R2 bucket (agents/hulk/scripts/media.py)
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
@@ -38,6 +43,7 @@ jobs:
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Post the next ready video
         env:
+          VIDEO_SLOT: ${{ inputs.video_slot }}
           SENANG_THREADS_USER_ID: ${{ secrets.SENANG_THREADS_USER_ID }}
           SENANG_THREADS_ACCESS_TOKEN: ${{ secrets.SENANG_THREADS_ACCESS_TOKEN }}
           SENANG_IG_USER_ID: ${{ secrets.SENANG_IG_USER_ID }}
