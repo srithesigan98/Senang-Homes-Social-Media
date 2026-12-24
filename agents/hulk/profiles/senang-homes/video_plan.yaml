@@ -89,7 +89,7 @@ calendar:
        note: "Three.js paper collage, 38 s seamless loop, Kokoro voice; owner asked for it to go out today, so condo-layout-fit moved to 12-29", status: posted}
     - {date: 2026-12-24, slug: move-in-ready-kl, type: property, angle: by-the-numbers,
        title: "Move-in ready in KL", sheet_projects: [Cappella Embassy, Quill Residences, 38 Bangsar Residensi],
-       project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: ready}
+       project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: posted}
     - {date: 2026-12-25, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}

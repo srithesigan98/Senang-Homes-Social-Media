@@ -1841,6 +1841,41 @@
           "at": "2026-12-23T12:33:20.735597+00:00",
           "platform": "instagram",
           "post_id": "18121326284112713"
+        },
+        {
+          "at": "2026-12-24T12:34:28.404657+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7722847534666140949"
+        }
+      ]
+    },
+    "video-move-in-ready-kl": {
+      "last_posted": "2026-12-24T12:40:47.418120+00:00",
+      "posts": [
+        {
+          "at": "2026-12-24T12:37:45.875890+00:00",
+          "platform": "threads",
+          "post_id": "17882729595651058"
+        },
+        {
+          "at": "2026-12-24T12:37:51.043384+00:00",
+          "platform": "facebook",
+          "post_id": "1391984962903135"
+        },
+        {
+          "at": "2026-12-24T12:37:53.874113+00:00",
+          "platform": "youtube",
+          "post_id": "Jt_HCDrmHsU"
+        },
+        {
+          "at": "2026-12-24T12:38:47.419474+00:00",
+          "platform": "instagram",
+          "post_id": "18115210664619431"
+        },
+        {
+          "at": "2026-12-24T12:40:47.418131+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7722849180900691220"
         }
       ]
     },
