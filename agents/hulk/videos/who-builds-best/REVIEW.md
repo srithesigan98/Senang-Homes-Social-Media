@@ -1,5 +1,5 @@
 # Review: Who builds Malaysia's best homes?
-- **Status:** built 24 Dec 2026, on `main`. No date in `video_plan.yaml` yet, so it does not post.
+- **Status:** built 24 Dec 2026, queued for 22 Jan 2027, 20:30 MYT, as the normal video on every platform.
 - **Built:** one drawn world with camera moves instead of cuts. A crown visits three planets (EcoWorld, Scientex, Sime Darby Property), fits none, falls to one small building, then: the check-up, the ruler, the contract, the empty plot, back to space and into the first frame. Helpers and birds are reused from `kl-skyline-planet`; the crown, planets, building, check-up, ruler and contract are new. Not copied from Kurzgesagt's own videos, and no company logos.
 - **Measured:** 1080x1920, 30 fps, 34.0 s, 9.4 MB, -15.0 LUFS, peak -3.2 dBFS, no black or frozen stretches. The voice sits about 15 dB above the music and 4 to 15 dB above the effects. A speech-to-text pass on the mixed audio gives the script back with every figure right ("Sime Darby" is heard as "Saim Derby", "Senang" as "Sanang"). First and last frames match.
 - **Drawn to scale:** the 48/44/8 slices, one house per 1,000 homes (48 and a three-quarter one), the 0 to 100 ruler and the four scores at 77.8, 82.33, 84 and 85.5. The check-up dial never shows a made-up score.

@@ -200,6 +200,10 @@ calendar:
        title: "This tree cost RM430,000", object: "a sleeping tree with a price tag, and KL Tower tiptoes around it",
        project: videos/the-rm430000-tree,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; RM430,000 is what it cost to save the tree, not a home price", status: ready}
+    - {date: 2027-01-22, slug: who-builds-best, type: education, angle: curiosity-loop,
+       title: "Who builds Malaysia's best homes?", object: "a crown that tries on three developers as planets and fits one small building",
+       project: videos/who-builds-best,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 34 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices; names EcoWorld, Scientex and Sime Darby Property in plain text; on the day recheck that Scientex is still just under 50,000 homes and that neither SP Setia nor Sime Darby Property has reported 2026 sales above EcoWorld's, if either moved set status back to approved", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
