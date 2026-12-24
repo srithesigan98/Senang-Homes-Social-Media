@@ -1,6 +1,6 @@
 # This phone call costs RM15,000.
 
-51.6 s · 9:16 · 30 fps · flat-vector science-explainer look (the owner asked for "Kurzgesagt style"; drawing kit from `late-keys`, new banker owl) ·
+51.7 s · 9:16 · 30 fps · flat-vector science-explainer look (the owner asked for "Kurzgesagt style"; drawing kit from `late-keys`, new banker owl) ·
 logo top right throughout · voice: Kokoro bm_george (local, free) · English voice and captions
 
 **For:** owners about to refinance or sell.
