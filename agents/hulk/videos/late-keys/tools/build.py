@@ -18,7 +18,7 @@ SFX = [  # file, time, volume: each one lands on something visible
     ("pop-a", W("vo05", 0), .4), ("coins", W("vo05", 2), .5), ("impact-soft", W("vo05", 5) + .35, .5), ("whoosh-b", W("vo06", 0) - .42, .4), ("pop-b", W("vo06", 3), .5), ("tick", W("vo06", 8), .5),
     ("impact", W("vo07", 0) + .06, .85), ("pop-a", W("vo07", 5), .4), ("paper", W("vo07", 9), .55), ("pop-b", W("vo07", 10), .45), ("whoosh-b", W("vo08", 0) - .42, .4), ("pop-a", W("vo08", 1), .4),
     ("whoosh-a", W("vo08", 6), .4), ("impact-soft", W("vo08", 6) + 1.0, .5), ("coins", W("vo08", 11), .6), ("whoosh-b", W("vo09", 0) - .42, .4), ("pop-a", W("vo09", 4), .45),
-    ("ding", W("vo09", 5) + .12, .45), ("coins", W("vo09", 5) + .16, .4), ("pop-b", words["vo09"][-1][2] + .15, .5)]
+    ("ding", W("vo09", 5) + .12, .45), ("coins", W("vo09", 5) + .16, .4), ("pop-b", words["vo09"][-1][2] + .31, .5)]
 
 
 def dur(f):

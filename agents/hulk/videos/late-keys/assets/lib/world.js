@@ -183,8 +183,8 @@
     if (end) {
       receiptCard(826, 916, pop(t, e0 + 0.1) * 0.94, 0.05 + Math.sin(t * 2.4) * 0.015);
       big("KEEP THE", 350, 74, C.cream, C.ink, { k: pop(t, at("vo09", 2)) }); big("RECEIPT", 478, 140, C.yel, "#B3541E", { k: pop(t, at("vo09", 4)) });
-      const c = pop(t, fin("vo09") + 0.15, 0.4); if (c > 0) at2(540, 1204, () => { rect(-318, -62, 636, 134, C.coralS, 40); rect(-318, -72, 636, 134, C.coral, 40); text("Comment \u201CKEYS\u201D", 0, 24, 72, "#FFF"); }, { s: c, r: -0.02 });
-      g.globalAlpha = pr(t, fin("vo09") + 0.4, 0.3); note("General information, not legal advice", 1330); g.globalAlpha = 1;
+      const c = pop(t, fin("vo09") + 0.31, 0.4); if (c > 0) at2(540, 1204, () => { rect(-318, -62, 636, 134, C.coralS, 40); rect(-318, -72, 636, 134, C.coral, 40); text("Comment \u201CKEYS\u201D", 0, 24, 72, "#FFF"); }, { s: c, r: -0.02 });
+      g.globalAlpha = pr(t, fin("vo09") + 0.5, 0.3); note("General information, not legal advice", 1330); g.globalAlpha = 1;
     } else if (t < at("vo02", 0) - 0.08) {
       big("YOUR KEYS ARE LATE", 344, 80, C.cream, C.ink); cheer(t, num, 520, 1); big("RM164 A DAY", 470, 140, C.yel, "#B3541E", { k: 1 + 0.12 * hit(t, num, 0.5) }); at2(540, 538, () => { rect(-196, -28, 392, 56, C.ink, 18); text("on a RM600,000 condo", 0, 11, 34, C.cream); });
     } else if (t < pay - 0.05) { big("YOU DON\u2019T", 350, 84, C.cream, C.ink, { k: pop(t, at("vo02", 1)) }); big("PAY IT", 478, 140, C.coralL, "#6B1634", { k: pop(t, at("vo02", 3)) }); }
