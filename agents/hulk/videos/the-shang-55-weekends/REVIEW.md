@@ -1,6 +1,6 @@
 # Review: 55 Weekends
 - **Built:** owner said "next" on 2026-12-24 after The Shang Residence was suggested; house style for new videos (paper collage, Vox style).
-- **Measured:** final render still running, numbers to follow with the delivery copy.
+- **Measured:** 1080x1920, 30 fps, 38.8 s, 1164 frames; no black or frozen stretches; delivery copy 23.7 MB, -14.7 LUFS, -1.5 dBFS peak; the last frame runs into the first.
 - **`hyperframes check`:** no errors. Warnings kept: the calendar, the top headlines and the small print sit left of or above the strictest safe areas; quick labels on the jokes; the calendar has 55 real pages stacked on each other, so most are hidden on purpose; sound effects overlap on purpose.
 - **Looked at:** two frames per second of the whole film, every move between rooms, the lift ride, the closing list, the loop join. Fixed on the way: waves spilling out of the pool, the table hiding the podcast, steam over the dog's face, fireworks below the frame, a caption covering the first ten stickers, the closing list stopping at 52. A second look at full size found the landing on level 38 cutting through the lift, rails hanging in the air behind the pool and a crane rope that touched nothing; all fixed and rendered again.
 - **Speech:** a speech-to-text pass on the mix read back every line. "Pickleball" was masked by the ball at first, so the paddle and the bonk are quieter now. Nobody has listened to it yet. Voice is local Kokoro.
