@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Yours",
+  "start": 0.03,
+  "end": 0.326
+ },
+ {
+  "id": "w1",
+  "text": "may",
+  "start": 0.326,
+  "end": 0.523
+ },
+ {
+  "id": "w2",
+  "text": "not",
+  "start": 0.523,
+  "end": 0.77
+ },
+ {
+  "id": "w3",
+  "text": "be",
+  "start": 0.77,
+  "end": 0.967
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 0.967,
+  "end": 1.165
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.165,
+  "end": 1.313
+ },
+ {
+  "id": "w6",
+  "text": "them.",
+  "start": 1.313,
+  "end": 1.51
+ }
+]

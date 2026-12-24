@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.03,
+  "end": 0.42
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.42,
+  "end": 0.68
+ },
+ {
+  "id": "w2",
+  "text": "day,",
+  "start": 0.68,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 1.12,
+  "end": 1.323
+ },
+ {
+  "id": "w4",
+  "text": "might",
+  "start": 1.323,
+  "end": 1.576
+ },
+ {
+  "id": "w5",
+  "text": "look",
+  "start": 1.576,
+  "end": 1.778
+ },
+ {
+  "id": "w6",
+  "text": "up...",
+  "start": 1.778,
+  "end": 1.93
+ }
+]

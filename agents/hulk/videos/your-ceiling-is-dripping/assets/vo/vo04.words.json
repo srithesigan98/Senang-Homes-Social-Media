@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "sometimes,",
+  "start": 0.28,
+  "end": 0.82
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.95,
+  "end": 1.107
+ },
+ {
+  "id": "w3",
+  "text": "didn\u2019t.",
+  "start": 1.107,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "It",
+  "start": 1.72,
+  "end": 1.861
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.861,
+  "end": 2.05
+ },
+ {
+  "id": "w6",
+  "text": "be",
+  "start": 2.05,
+  "end": 2.238
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.238,
+  "end": 2.379
+ },
+ {
+  "id": "w8",
+  "text": "shared",
+  "start": 2.379,
+  "end": 2.615
+ },
+ {
+  "id": "w9",
+  "text": "pipe.",
+  "start": 2.615,
+  "end": 2.85
+ },
+ {
+  "id": "w10",
+  "text": "Then",
+  "start": 3.21,
+  "end": 3.407
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.407,
+  "end": 3.555
+ },
+ {
+  "id": "w12",
+  "text": "building",
+  "start": 3.555,
+  "end": 3.901
+ },
+ {
+  "id": "w13",
+  "text": "has",
+  "start": 3.901,
+  "end": 4.098
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 4.098,
+  "end": 4.295
+ },
+ {
+  "id": "w15",
+  "text": "fix",
+  "start": 4.295,
+  "end": 4.542
+ },
+ {
+  "id": "w16",
+  "text": "it.",
+  "start": 4.542,
+  "end": 4.69
+ }
+]

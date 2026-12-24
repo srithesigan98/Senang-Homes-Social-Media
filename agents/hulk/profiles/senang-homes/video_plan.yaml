@@ -216,6 +216,18 @@ calendar:
        title: "Cheras may be named after a pair of trousers", object: "an empty pair of silat trousers sprints past shophouses at night, then stands in a line-up with a rice sack and a log", sheet_projects: [Binastra Cochrane],
        project: videos/cheras-trousers,
        note: "How KL got its names, part 5 (after ampang-river-behind); paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists Binastra Cochrane and nothing else in Cheras (the voice says 'the home'), and set up a CHERAS reply in Zernio and switch it on", status: ready}
+    - {date: 2027-01-26, slug: the-other-14, type: education, angle: curiosity-loop,
+       title: "Where did the other 14 points go?", object: "fourteen lost points jump off a building's score of 86 and hide behind its doors, paint and tiles",
+       project: videos/the-other-14,
+       note: "part 2 of who-builds-best, so it must post after it (if that one is held back, hold this too); flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices, project names or developer names; pass and fail figures are CIDB, 2018, all building types", status: ready}
+    - {date: 2027-01-27, slug: racetrack-under-klcc, type: property, angle: curiosity-loop,
+       title: "There's a racetrack under the Twin Towers", object: "a hand lifts the Twin Towers off the ground and paper horses gallop underneath", sheet_projects: [Armani Hallson KLCC, The Conlay, Quill Residences, Cappella Embassy, The Ashbourne (U-Thant), Pavilion Square, Golden Crown Residence, Beverly Residence, SUTERA],
+       project: videos/racetrack-under-klcc,
+       note: "paper collage, Vox style, 36 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices, project names covered on screen; before it posts: recheck that senanghomes.com still lists exactly nine projects in KLCC / City Centre (the voice says nine), and set up a HORSE reply in Zernio with the nine names and switch it on", status: ready}
+    - {date: 2027-01-28, slug: your-ceiling-is-dripping, type: education, angle: curiosity-loop,
+       title: "Your ceiling is dripping. The law already has a suspect", object: "a detective with a bucket for a head catches the drops under his hat, and a front door stands in a police line-up",
+       project: videos/your-ceiling-is-dripping,
+       note: "paper collage, Vox style, 33 s seamless loop, Kokoro voice, ends with 'Follow Senang Homes for more info' (no comment keyword); owner said queue it for 26 January on 2026-12-24, but the-other-14 had just taken that day, so it went to the first free one; no prices; strata law from law-firm summaries, worth a lawyer's or building manager's look before it posts", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

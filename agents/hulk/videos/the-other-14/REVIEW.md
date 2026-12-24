@@ -1,0 +1,11 @@
+# Review: Where did the other 14 points go?
+- **Status:** built 24 Dec 2026. Queued for 26 Jan 2027, 20:30 MYT, as the normal video on every platform. Part 2 of `who-builds-best`, so it posts after 22 Jan 2027.
+- **Built:** one drawn world. Fourteen lost points jump off a score and hide in the building. We follow them: 200 doors, ten strips of wall, a hundred tiles, the painter who is too late, 3,500 rooms with 600 lit, one dark flat, key day, home, and into the first frame. Helpers, birds, crown and building are reused from part 1; the runaways, score board, doors, wall, floor, towers and flat are new. Not copied from Kurzgesagt's own videos. No company, project or developer names.
+- **Measured:** 1080x1920, 30 fps, 36.0 s, 8.7 MB, -15.0 LUFS, peak -3.1 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 11 dB above the effects (medians). A speech-to-text pass on the mixed audio gives the script back with every figure right ("Senang" is heard as "Sanang"). First and last frames match.
+- **Drawn to scale, checked in code:** 14 runaways, the score 100 to 86 and back, 197 of 200 doors working (98.5%), 7 of 10 strips, 37 of 100 tiles, exactly 600 of 3,500 windows, and the window we enter is a dark one.
+- **`hyperframes check`:** 0 errors, 13 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track; one caption a little wide for TikTok's right edge).
+- **Looked at:** one frame per second of the render, larger stills of every scene, and every camera move in close steps.
+- **Fixed on the way:** titles were lost on the yellow doors and behind the lamp, runaways stood on a subtitle, the paint patch touched the building's eye, the smile jumped at the loop, and a caption said 98.5% of "door checks" when the figure is only for doors that work.
+- **Not done:** nobody has listened to it. Voice is local Kokoro.
+- **Weakest fact:** the pass and fail figures are from 2018 and cover all building types. The year is in the big text.
+- **Weakest shot:** the neighbour downstairs is the same drawing in three colours.

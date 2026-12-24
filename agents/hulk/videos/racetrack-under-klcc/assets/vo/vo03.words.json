@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "About",
+  "start": 0.04,
+  "end": 0.359
+ },
+ {
+  "id": "w1",
+  "text": "100",
+  "start": 0.359,
+  "end": 0.945
+ },
+ {
+  "id": "w2",
+  "text": "acres",
+  "start": 0.945,
+  "end": 1.264
+ },
+ {
+  "id": "w3",
+  "text": "of",
+  "start": 1.264,
+  "end": 1.424
+ },
+ {
+  "id": "w4",
+  "text": "grass,",
+  "start": 1.424,
+  "end": 1.69
+ },
+ {
+  "id": "w5",
+  "text": "just",
+  "start": 1.93,
+  "end": 2.35
+ },
+ {
+  "id": "w6",
+  "text": "off",
+  "start": 2.35,
+  "end": 2.56
+ },
+ {
+  "id": "w7",
+  "text": "Jalan",
+  "start": 2.56,
+  "end": 3.05
+ },
+ {
+  "id": "w8",
+  "text": "Ampang.",
+  "start": 3.05,
+  "end": 3.47
+ }
+]
