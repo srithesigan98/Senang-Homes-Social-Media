@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Watch.",
+  "start": 0.03,
+  "end": 0.379
+ },
+ {
+  "id": "w1",
+  "text": "A",
+  "start": 0.379,
+  "end": 0.553
+ },
+ {
+  "id": "w2",
+  "text": "wheelchair",
+  "start": 0.553,
+  "end": 1.077
+ },
+ {
+  "id": "w3",
+  "text": "rolls",
+  "start": 1.077,
+  "end": 1.426
+ },
+ {
+  "id": "w4",
+  "text": "in.",
+  "start": 1.426,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.91,
+  "end": 2.081
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 2.081,
+  "end": 2.21
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.21,
+  "end": 2.339
+ },
+ {
+  "id": "w8",
+  "text": "small",
+  "start": 2.339,
+  "end": 2.596
+ },
+ {
+  "id": "w9",
+  "text": "lift,",
+  "start": 2.596,
+  "end": 2.81
+ },
+ {
+  "id": "w10",
+  "text": "there's",
+  "start": 3.05,
+  "end": 3.293
+ },
+ {
+  "id": "w11",
+  "text": "no",
+  "start": 3.293,
+  "end": 3.488
+ },
+ {
+  "id": "w12",
+  "text": "room",
+  "start": 3.488,
+  "end": 3.731
+ },
+ {
+  "id": "w13",
+  "text": "to",
+  "start": 3.731,
+  "end": 3.926
+ },
+ {
+  "id": "w14",
+  "text": "turn",
+  "start": 3.926,
+  "end": 4.169
+ },
+ {
+  "id": "w15",
+  "text": "around.",
+  "start": 4.169,
+  "end": 4.51
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "cup",
+  "start": 0.221,
+  "end": 0.462
+ },
+ {
+  "id": "w2",
+  "text": "of",
+  "start": 0.462,
+  "end": 0.643
+ },
+ {
+  "id": "w3",
+  "text": "water",
+  "start": 0.643,
+  "end": 1.004
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.004,
+  "end": 1.185
+ },
+ {
+  "id": "w5",
+  "text": "guarding",
+  "start": 1.185,
+  "end": 1.667
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.667,
+  "end": 1.909
+ },
+ {
+  "id": "w7",
+  "text": "home.",
+  "start": 1.909,
+  "end": 2.21
+ }
+]
