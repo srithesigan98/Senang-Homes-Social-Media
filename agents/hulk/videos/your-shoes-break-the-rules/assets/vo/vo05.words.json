@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.02,
+  "end": 0.149
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.149,
+  "end": 0.32
+ },
+ {
+  "id": "w2",
+  "text": "block",
+  "start": 0.32,
+  "end": 0.578
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.578,
+  "end": 0.707
+ },
+ {
+  "id": "w4",
+  "text": "way",
+  "start": 0.707,
+  "end": 0.878
+ },
+ {
+  "id": "w5",
+  "text": "out,",
+  "start": 0.878,
+  "end": 1.05
+ },
+ {
+  "id": "w6",
+  "text": "they",
+  "start": 1.21,
+  "end": 1.443
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 1.443,
+  "end": 1.675
+ },
+ {
+  "id": "w8",
+  "text": "take",
+  "start": 1.675,
+  "end": 1.966
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 1.966,
+  "end": 2.199
+ },
+ {
+  "id": "w10",
+  "text": "things.",
+  "start": 2.199,
+  "end": 2.49
+ },
+ {
+  "id": "w11",
+  "text": "No",
+  "start": 2.77,
+  "end": 3.0
+ },
+ {
+  "id": "w12",
+  "text": "warning.",
+  "start": 3.0,
+  "end": 3.46
+ }
+]

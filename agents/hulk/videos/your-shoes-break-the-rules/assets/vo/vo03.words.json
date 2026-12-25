@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.181
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.181,
+  "end": 0.323
+ },
+ {
+  "id": "w2",
+  "text": "condo,",
+  "start": 0.323,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.88,
+  "end": 1.068
+ },
+ {
+  "id": "w4",
+  "text": "home",
+  "start": 1.068,
+  "end": 1.303
+ },
+ {
+  "id": "w5",
+  "text": "stops",
+  "start": 1.303,
+  "end": 1.633
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 1.633,
+  "end": 1.774
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.774,
+  "end": 1.915
+ },
+ {
+  "id": "w8",
+  "text": "door.",
+  "start": 1.915,
+  "end": 2.15
+ },
+ {
+  "id": "w9",
+  "text": "The",
+  "start": 2.52,
+  "end": 2.677
+ },
+ {
+  "id": "w10",
+  "text": "corridor",
+  "start": 2.677,
+  "end": 3.147
+ },
+ {
+  "id": "w11",
+  "text": "belongs",
+  "start": 3.147,
+  "end": 3.513
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.513,
+  "end": 3.722
+ },
+ {
+  "id": "w13",
+  "text": "everyone.",
+  "start": 3.722,
+  "end": 4.14
+ }
+]

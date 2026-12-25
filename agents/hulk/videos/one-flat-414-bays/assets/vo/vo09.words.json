@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.312
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.312,
+  "end": 0.448
+ },
+ {
+  "id": "w2",
+  "text": "condo?",
+  "start": 0.448,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "Look",
+  "start": 1.04,
+  "end": 1.212
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.212,
+  "end": 1.428
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.428,
+  "end": 1.557
+ },
+ {
+  "id": "w6",
+  "text": "bay",
+  "start": 1.557,
+  "end": 1.73
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 1.73,
+  "end": 1.859
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 1.859,
+  "end": 1.988
+ },
+ {
+  "id": "w9",
+  "text": "title.",
+  "start": 1.988,
+  "end": 2.29
+ },
+ {
+  "id": "w10",
+  "text": "Not",
+  "start": 2.5,
+  "end": 2.794
+ },
+ {
+  "id": "w11",
+  "text": "there?",
+  "start": 2.794,
+  "end": 3.03
+ },
+ {
+  "id": "w12",
+  "text": "Ask",
+  "start": 3.14,
+  "end": 3.38
+ },
+ {
+  "id": "w13",
+  "text": "whose",
+  "start": 3.38,
+  "end": 3.68
+ },
+ {
+  "id": "w14",
+  "text": "it",
+  "start": 3.68,
+  "end": 3.86
+ },
+ {
+  "id": "w15",
+  "text": "is.",
+  "start": 3.86,
+  "end": 4.04
+ }
+]

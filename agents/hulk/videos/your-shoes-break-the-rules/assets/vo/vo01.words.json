@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.277
+ },
+ {
+  "id": "w1",
+  "text": "shoes",
+  "start": 0.277,
+  "end": 0.585
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.585,
+  "end": 0.832
+ },
+ {
+  "id": "w3",
+  "text": "breaking",
+  "start": 0.832,
+  "end": 1.325
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.325,
+  "end": 1.51
+ },
+ {
+  "id": "w5",
+  "text": "rules.",
+  "start": 1.51,
+  "end": 1.88
+ }
+]

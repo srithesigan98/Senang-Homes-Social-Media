@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.219
+ },
+ {
+  "id": "w1",
+  "text": "address",
+  "start": 0.219,
+  "end": 0.501
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.501,
+  "end": 0.69
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.69,
+  "end": 0.831
+ },
+ {
+  "id": "w4",
+  "text": "story",
+  "start": 0.831,
+  "end": 1.161
+ },
+ {
+  "id": "w5",
+  "text": "too.",
+  "start": 1.161,
+  "end": 1.35
+ },
+ {
+  "id": "w6",
+  "text": "Bukit",
+  "start": 1.58,
+  "end": 1.993
+ },
+ {
+  "id": "w7",
+  "text": "means",
+  "start": 1.993,
+  "end": 2.303
+ },
+ {
+  "id": "w8",
+  "text": "hill.",
+  "start": 2.303,
+  "end": 2.51
+ },
+ {
+  "id": "w9",
+  "text": "Lembah",
+  "start": 2.73,
+  "end": 3.097
+ },
+ {
+  "id": "w10",
+  "text": "means",
+  "start": 3.097,
+  "end": 3.464
+ },
+ {
+  "id": "w11",
+  "text": "valley.",
+  "start": 3.464,
+  "end": 3.77
+ },
+ {
+  "id": "w12",
+  "text": "And",
+  "start": 3.97,
+  "end": 4.188
+ },
+ {
+  "id": "w13",
+  "text": "Paya?",
+  "start": 4.188,
+  "end": 4.46
+ },
+ {
+  "id": "w14",
+  "text": "Swamp.",
+  "start": 4.58,
+  "end": 4.91
+ }
+]

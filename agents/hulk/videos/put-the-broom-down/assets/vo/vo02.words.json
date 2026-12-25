@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "It\u2019s",
+  "start": 0.03,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "Chinese",
+  "start": 0.272,
+  "end": 0.816
+ },
+ {
+  "id": "w2",
+  "text": "New",
+  "start": 0.816,
+  "end": 1.118
+ },
+ {
+  "id": "w3",
+  "text": "Year.",
+  "start": 1.118,
+  "end": 1.36
+ },
+ {
+  "id": "w4",
+  "text": "Luck",
+  "start": 1.62,
+  "end": 1.873
+ },
+ {
+  "id": "w5",
+  "text": "just",
+  "start": 1.873,
+  "end": 2.252
+ },
+ {
+  "id": "w6",
+  "text": "moved",
+  "start": 2.252,
+  "end": 2.631
+ },
+ {
+  "id": "w7",
+  "text": "in.",
+  "start": 2.631,
+  "end": 2.82
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "bridge",
+  "start": 0.278,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.65,
+  "end": 0.898
+ },
+ {
+  "id": "w3",
+  "text": "slide.",
+  "start": 0.898,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.5,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "you're",
+  "start": 1.7,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "standing",
+  "start": 1.9,
+  "end": 2.3
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 2.3,
+  "end": 2.45
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 2.45,
+  "end": 2.6
+ }
+]

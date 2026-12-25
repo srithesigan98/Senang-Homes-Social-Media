@@ -1,0 +1,6 @@
+[{"name":"goat","prop":"goat","w":1100,"h":1350,"view":[1.0,-1.7,4.0]},{"name":"jaw","prop":"jaw","w":1100,"h":1350,"view":[1.0,-1.7,4.0]},
+{"name":"brh","prop":"brh","w":160,"h":1800,"view":[0,5.1,0.47]},{"name":"brb","prop":"brb","w":1000,"h":1150,"view":[0,-1.95,2.4]},
+{"name":"robot","prop":"robot","w":1200,"h":800,"view":[0,0,2.9],"rot":[0.72,0,0]},{"name":"belly","prop":"belly","w":1200,"h":1000,"view":[0,0,2.6],"rot":[1.15,0,0]},{"name":"wheel","prop":"wheel","w":400,"h":400,"view":[0,0,1.35],"rot":[0.1,0.5,0]},
+{"name":"bag","prop":"bag","w":1000,"h":1150,"view":[0,0.25,2.5],"env":0.9,"kp":3.4},{"name":"dust","prop":"dust","w":800,"h":700,"view":[0,0,2.0]},
+{"name":"orange","prop":"orange","w":600,"h":600,"view":[0.1,0.35,1.95],"seed":4},{"name":"coin","prop":"coin","w":500,"h":500,"view":[0,0,1.7]},{"name":"lantern","prop":"lantern","w":700,"h":1180,"view":[0,-0.05,2.2]},
+{"name":"fu","flat":"fu"},{"name":"dao1","flat":"dao1"},{"name":"dao2","flat":"dao2"}]

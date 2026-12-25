@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.212,
+  "end": 0.355
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.355,
+  "end": 0.547
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.547,
+  "end": 0.834
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 0.834,
+  "end": 1.169
+ },
+ {
+  "id": "w5",
+  "text": "forget",
+  "start": 1.169,
+  "end": 1.457
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.457,
+  "end": 1.648
+ },
+ {
+  "id": "w7",
+  "text": "hair.",
+  "start": 1.648,
+  "end": 1.84
+ },
+ {
+  "id": "w8",
+  "text": "Check",
+  "start": 1.98,
+  "end": 2.245
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.245,
+  "end": 2.405
+ },
+ {
+  "id": "w10",
+  "text": "lift.",
+  "start": 2.405,
+  "end": 2.67
+ },
+ {
+  "id": "w11",
+  "text": "A",
+  "start": 2.97,
+  "end": 3.135
+ },
+ {
+  "id": "w12",
+  "text": "mirror?",
+  "start": 3.135,
+  "end": 3.41
+ },
+ {
+  "id": "w13",
+  "text": "Bumps?",
+  "start": 3.41,
+  "end": 3.74
+ },
+ {
+  "id": "w14",
+  "text": "A",
+  "start": 3.92,
+  "end": 4.107
+ },
+ {
+  "id": "w15",
+  "text": "voice?",
+  "start": 4.107,
+  "end": 4.42
+ }
+]
