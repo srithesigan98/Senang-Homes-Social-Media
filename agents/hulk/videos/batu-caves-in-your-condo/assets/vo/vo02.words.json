@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.18,
+  "end": 0.37
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.38,
+  "end": 0.47
+ },
+ {
+  "id": "w3",
+  "text": "real",
+  "start": 0.48,
+  "end": 0.78
+ },
+ {
+  "id": "w4",
+  "text": "one.",
+  "start": 0.79,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "272",
+  "start": 1.39,
+  "end": 2.88
+ },
+ {
+  "id": "w6",
+  "text": "steps.",
+  "start": 2.89,
+  "end": 3.45
+ }
+]

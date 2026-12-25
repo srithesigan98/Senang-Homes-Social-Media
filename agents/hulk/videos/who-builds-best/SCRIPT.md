@@ -1,6 +1,6 @@
 # Who builds Malaysia's best homes? (the crown that fits nobody)
 
-**Status: built 24 Dec 2026, 34 s.** Queued in `video_plan.yaml` for 22 Jan 2027, 20:30 MYT. How it turned out: `REVIEW.md`. Captions: `post.yaml`.
+**Status: built 24 Dec 2026, 34 s.** Queued in `video_plan.yaml` for 26 Jan 2027, 20:30 MYT. How it turned out: `REVIEW.md`. Captions: `post.yaml`.
 
 **Style (owner, 2026-12-24): "write the script for kurzgesagt style".** Flat, colourful science-cartoon look: deep space, saturated colours, round planets with faces, soft glows, one long zoom from space down to a front door. World, characters and copy are our own. Logo top right for the whole video.
 

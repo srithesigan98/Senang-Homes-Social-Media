@@ -1,0 +1,12 @@
+# Review: There's a Batu Caves inside your condo
+- **Scheduled for Friday 22 January 2027, 20:30 MYT**, which is Thaipusam (owner, 2026-12-25). `who-builds-best` moved to 26 January and `the-other-14` to 11 February to make room.
+- **Built:** paper collage, Vox style (owner, 2026-12-25), fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 43.2 s, 16.5 MB, -16.2 LUFS, peak -1.4 dB, no black or frozen stretches. `hyperframes check`: passed, no errors. It warns that headlines and some step numbers sit outside the apps' safe areas, as in the earlier collage films.
+- **Looked at:** two frames a second across the first full render, then the changed parts again in the final one, and the first frame against the last.
+- **Loop:** the last frame has the same pose as the first. Only the paper grain differs, as it does all through the film.
+- **Fixed on the way:** the monkey's head floated off its body; a small hill showed up one scene early; a gap beside the shut fire door; the end of the sweeping arm was in view; a closing line was unreadable over the trees.
+- **Respect:** no monkey, joke or drums in the two Thaipusam scenes; the Murugan statue is left out on purpose. Worth a look by someone who celebrates Thaipusam before it posts.
+- **Voice:** computer voice. No person has listened to it. "Thaipusam" was given its own pronunciation (tie-POO-sum), worth a listen.
+- **Facts:** see the table in SCRIPT.md. The step rule (18 cm) and the fire-door rule were read through search only, not on the page. The 3 metre floor is our example, and the small print says so.
+- **Before it posts:** set up a BATU reply in Zernio and switch it on; recheck that Minest, Alaia and Tuju Residences are still listed with these sizes.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names. The trial-reel caption is written but not on the calendar.

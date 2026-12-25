@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "There's",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.18,
+  "end": 0.22
+ },
+ {
+  "id": "w2",
+  "text": "Batu",
+  "start": 0.23,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "Caves",
+  "start": 0.67,
+  "end": 1.14
+ },
+ {
+  "id": "w4",
+  "text": "inside",
+  "start": 1.3,
+  "end": 1.75
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.76,
+  "end": 1.96
+ },
+ {
+  "id": "w6",
+  "text": "condo.",
+  "start": 1.97,
+  "end": 2.55
+ }
+]
