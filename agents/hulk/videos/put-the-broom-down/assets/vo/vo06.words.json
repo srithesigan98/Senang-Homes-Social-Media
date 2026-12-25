@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.303
+ },
+ {
+  "id": "w1",
+  "text": "so",
+  "start": 0.303,
+  "end": 0.566
+ },
+ {
+  "id": "w2",
+  "text": "does",
+  "start": 0.566,
+  "end": 0.829
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.829,
+  "end": 1.026
+ },
+ {
+  "id": "w4",
+  "text": "rubbish.",
+  "start": 1.026,
+  "end": 1.42
+ }
+]

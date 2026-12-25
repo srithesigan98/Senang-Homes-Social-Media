@@ -1,0 +1,14 @@
+# Review: Put the broom down (Chinese New Year)
+- **Not on the calendar yet.** The owner asked on 2026-12-25 for it to post during Chinese New Year. Day 1 is Saturday 6 February 2027, and that day has no normal video. After 10 February (day 5) it makes no sense any more.
+- **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no people except a paper hand.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 33.4 s, 33 MB, -15.3 LUFS, peak -2.1 dB, no black or frozen stretches. `hyperframes check`: passed, no errors.
+- **Warnings kept:** things that slide in from outside the frame, and the hook coming back for half a second at the end. That is the loop.
+- **Marked as intended:** the calendar pages and the FOLLOW / FOLLOWING button. Each one fully covers the one below.
+- **Looked at:** two frames a second across the full render, every pose of the three fastest moments, larger stills on the way, and the first frame against the last.
+- **Loop:** the last frame has the same pose as the first. Only the paper grain differs.
+- **Logo:** top right for the whole film (owner's rule).
+- **Ends on:** "Follow Senang Homes for more info" (owner's rule for educational videos), then one line that leads back to the hook.
+- **Voice:** a speech recogniser (Whisper large-v3-turbo) got every English word of the finished mix right. It spelled the names its own way: "Kung Xi Fa Zai", "Sanang Holmes". No person has listened to it, and the Mandarin greeting is spoken by an English voice.
+- **Fixed on the way:** the broom's head came off its stick when it swung back; in the loophole scene the broom stood on the wrong side of Luck, so it was not sweeping it in; "NEVER OUT" had a line through it, which said the opposite; captions covered the faces, so those lines became headlines.
+- **Facts:** see the table in SCRIPT.md. They rest on search summaries of news and travel pages, because the pages are blocked in the cloud session. It is worth a look by someone who keeps the custom, the characters and the greeting included.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The captions have no money amounts and no project names.
