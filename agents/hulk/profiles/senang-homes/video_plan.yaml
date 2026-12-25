@@ -265,7 +265,7 @@ calendar:
     - {date: 2027-01-22, slug: batu-caves-in-your-condo, type: property, angle: curiosity-loop,
        title: "There's a Batu Caves inside your condo", object: "a giant hand pulls the front off a condo and the Batu Caves hill is inside, then its 272 steps become the fire staircase", sheet_projects: [Minest (Sentul), Alaia, Tuju Residences],
        project: videos/batu-caves-in-your-condo,
-       note: "for Thaipusam, which is this day, so do not move it; paper collage, Vox style (owner, 2026-12-25), English Kokoro voice, 43 s seamless loop; owner chose the date 2026-12-25; no prices, no project names on screen or on TikTok; no jokes about devotees, kavadi or deities, in replies too; before it posts: set up a BATU reply in Zernio and switch it on, and recheck on senanghomes.com that Minest, Alaia and Tuju Residences are still listed with these sizes", status: ready}
+       note: "for Thaipusam, which is this day, so do not move it; paper collage, Vox style (owner, 2026-12-25), English Kokoro voice, 43 s seamless loop; owner chose the date 2026-12-25; no prices, no project names on screen or on TikTok; no jokes about devotees, kavadi or deities, in replies too; before it posts: switch on the BATU reply in Zernio (made 2026-12-25, paused), and recheck on senanghomes.com that Minest, Alaia and Tuju Residences are still listed with these sizes", status: ready}
     - {date: 2027-01-22, slug: jail-wall-rainforest-trial, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest (trial reel)", project: videos/jail-wall-rainforest, trial: true,
        note: "the video of 2027-02-21 with its own caption (captions.trial in its post.yaml); not during Chinese New Year (6 to 20 February 2027)", status: ready}
