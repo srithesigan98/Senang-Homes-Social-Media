@@ -95,10 +95,10 @@ calendar:
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
     - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney, type: education, angle: festive,
        title: "How does Santa get into a condo?", project: videos/santa-no-chimney,
-       note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: ready}
+       note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: posted}
     - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney-trial, type: education, angle: festive,
        title: "How does Santa get into a condo? (trial reel)", project: videos/santa-no-chimney-trial, trial: true,
-       note: "same film, different caption; trial: true = Instagram trial reel only (owner, 2026-12-25)", status: ready}
+       note: "same film, different caption; trial: true = Instagram trial reel only (owner, 2026-12-25)", status: posted}
     - {date: 2026-12-26, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
        campaign: campaigns/eskala.yaml,
@@ -283,6 +283,26 @@ calendar:
        title: "What if nobody lived next door?", object: "a giant paper hand lifts, flicks and crumples the noisy neighbours out of a condo floor", sheet_projects: [6 Kapas],
        project: videos/six-kapas-next-door,
        note: "paper collage, Vox style (owner: 'paper cut vox style'), English Kokoro voice, 38 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the KAPAS reply in Zernio is switched on, the developer confirms the advertising permit covers it and which homes are still for sale, and recheck RM8,160,500 in the IG caption on senanghomes.com; never promise silence", status: ready}
+    - {date: 2027-02-12, slug: mosquito-on-floor-21, type: education, angle: curiosity-loop,
+       title: "This mosquito lives on floor 21", object: "a mosquito in sunglasses on a sunbed at a floor 21 window",
+       project: videos/mosquito-on-floor-21,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 32 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the nine-site study and the 7 to 10 days were read through search only", status: ready}
+    - {date: 2027-02-13, slug: kl-lost-30-minutes, type: education, angle: curiosity-loop,
+       title: "KL lost 30 minutes", object: "half of a clock face runs away from the clock tower",
+       project: videos/kl-lost-30-minutes,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 35 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the clock changes were checked against Wikipedia and the time-zone database, the sunset times are our own calculation", status: ready}
+    - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
+       title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
+       project: videos/pool-with-no-edge,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36.5 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the edge and the pump come from Wikipedia, the balance tank from a pool builder read through search", status: ready}
+    - {date: 2027-02-17, slug: crane-on-the-roof, type: education, angle: curiosity-loop,
+       title: "How does the crane get down?", object: "three cranes with faces, each one taken apart by a smaller one",
+       project: videos/crane-on-the-roof,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; very tall towers only, said on screen; the last step comes from trade articles read through search", status: ready}
+    - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
+       title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
+       project: videos/is-floor-20-quieter,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the two-tower study is from Varanasi, India, read through search only, and other studies differ, both said on screen", status: ready}
     - {date: 2027-02-21, slug: jail-wall-rainforest, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,
@@ -334,12 +354,6 @@ backlog:   # pull from here when a slot frees up or for January
        note: "comic version rendered 2026-12-23, kept as it is by the owner; 2027-01-06 suggested, HOLD until LHDN or a tax agent confirms the one-day cut-off; set up the TAX keyword in LinkDM before it posts", status: scripted}
     - {slug: december-or-january, title: "December or January? First-home stamp duty", angle: two-sides-story, project: videos/december-or-january,
        note: "paper-collage version rendered 2026-12-24 (30 s, RM12,000 vs RM1,500 transfer duty on RM600K); HOLD until the first-home exemption order (up to RM750K) is gazetted, then recheck every figure in SCRIPT.md and ask the owner for a date; set up the FIRSTHOME keyword in LinkDM before it posts", status: scripted}
-    # Built 2026-12-25 ("next content batch"), flat science-cartoon look, finished and tested. Dates are suggestions, the owner has not approved any.
-    - {slug: mosquito-on-floor-21, title: "This mosquito lives on floor 21", angle: curiosity-loop, project: videos/mosquito-on-floor-21, note: "2027-02-12 suggested", status: scripted}
-    - {slug: kl-lost-30-minutes, title: "KL lost 30 minutes", angle: curiosity-loop, project: videos/kl-lost-30-minutes, note: "2027-02-13 suggested", status: scripted}
-    - {slug: pool-with-no-edge, title: "This pool is falling off the building", angle: curiosity-loop, project: videos/pool-with-no-edge, note: "2027-02-15 suggested", status: scripted}
-    - {slug: crane-on-the-roof, title: "How does the crane get down?", angle: curiosity-loop, project: videos/crane-on-the-roof, note: "2027-02-17 suggested", status: scripted}
-    - {slug: is-floor-20-quieter, title: "You bought floor 20 for the quiet", angle: curiosity-loop, project: videos/is-floor-20-quieter, note: "2027-02-19 suggested", status: scripted}
   property:
     - {slug: what-rm600k-buys, title: "What ~RM600K buys in KL right now",
        sheet_projects: [The Shang Residence, 38 Bangsar Residensi, One Seputeh Residence, SUTERA (KL City Gateway), Riana Trees Residences],

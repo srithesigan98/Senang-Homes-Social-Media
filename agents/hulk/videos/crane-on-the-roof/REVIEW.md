@@ -1,5 +1,5 @@
 # Review: How does the crane get down?
-- **Status:** built 25 Dec 2026, not scheduled. Suggested date: 17 February 2027.
+- **Status:** built 25 Dec 2026, on the calendar for 17 February 2027.
 - **Measured (the finished file):** 1080x1920, 30 fps, 37 s, 5.8 MB, -14.5 LUFS, peak -2.4 dBFS, no black or frozen stretches. The last frame leads into the first (SSIM 0.98).
 - **Listened to by speech-to-text only:** the mixed audio gives every word back right.
 - **`hyperframes check`:** 0 errors. Warnings kept: sound tails overlap in the editor's lanes, dense captions track.

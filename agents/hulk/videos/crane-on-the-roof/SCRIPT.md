@@ -1,6 +1,6 @@
 # How does the crane get down?
 
-**Status: built 25 Dec 2026, not scheduled.** Suggested date: 17 February 2027. Nothing posts until the owner approves a date.
+**Status: built 25 Dec 2026, on the calendar for 17 February 2027** (owner approved the date on 25 Dec 2026).
 
 **Style:** the flat, colourful science-cartoon look the owner asked for on 24 Dec 2026, same voice and birds as `lightning-hit-this-condo`. World, characters and copy are our own. Logo top right for the whole video.
 

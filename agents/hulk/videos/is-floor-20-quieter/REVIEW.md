@@ -1,5 +1,5 @@
 # Review: You bought floor 20 for the quiet
-- **Status:** built 25 Dec 2026, not scheduled. Suggested date: 19 February 2027.
+- **Status:** built 25 Dec 2026, on the calendar for 19 February 2027.
 - **Measured (the finished file):** 1080x1920, 30 fps, 36 s, 7.3 MB, -15.2 LUFS, peak -3.4 dBFS, no black or frozen stretches. The last frame leads into the first (SSIM 0.94).
 - **Listened to by speech-to-text only:** the mixed audio gives every word back right except "less vroom, more hum", heard as "less room, more hung". The words are on screen in large letters. Worth a listen.
 - **`hyperframes check`:** 0 errors. Warnings kept: sound tails overlap in the editor's lanes, dense captions track.
