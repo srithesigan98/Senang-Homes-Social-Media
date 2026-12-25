@@ -464,10 +464,30 @@ calendar:
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; do not move it into Chinese New Year (6 to 20 February 2027), it shows a jail and an old cemetery; no prices, mall or developer names; Wikipedia read in full, 'one night' and 'more than 300 people' come from search summaries", status: ready}
+    - {date: 2027-02-22, slug: kl-wrong-name, type: education, angle: curiosity-loop,
+       title: "KL might have the wrong name", object: "three buildings hold up a name sticker that says Kuala Lumpur, with a question mark",
+       project: videos/kl-wrong-name,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36.7 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the naming custom and the lost river come from one Wikipedia page, said as 'might' and 'nobody knows for sure'; the owner was asked to listen to the Malay words", status: ready}
     - {date: 2027-02-23, slug: floor-88-is-46, type: education, angle: curiosity-loop,
        title: "Floor 88 is really floor 46", object: "a goose on a balcony above fake clouds on sticks, and a lift panel whose buttons fall out",
        project: videos/floor-88-is-46,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38.4 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; do not move it into Chinese New Year (6 to 20 February 2027), it says why four is unlucky; no prices, the Hong Kong tower and its developer are not named; how strata titles number floors was read through search only, see SCRIPT.md", status: ready}
+    - {date: 2027-02-24, slug: bridge-that-slides, type: education, angle: curiosity-loop,
+       title: "This bridge can slide", object: "a skybridge with a face slides left and right between two towers",
+       project: videos/bridge-that-slides,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the Twin Towers are named as a landmark; never say the bridge is not attached; the turning joints were read through search only", status: ready}
+    - {date: 2027-02-25, slug: water-guards-your-home, type: education, angle: curiosity-loop,
+       title: "A cup of water guards your home", object: "a cup of water in a guard cap stands in a bend of pipe",
+       project: videos/water-guards-your-home,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; 'months' until the trap dries out comes from an American article read through search only", status: ready}
+    - {date: 2027-02-26, slug: shophouse-that-sings, type: education, angle: curiosity-loop,
+       title: "This shophouse sings all day", object: "a shophouse with a wide open mouth and two loudspeakers",
+       project: videos/shophouse-that-sings,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the number of bird houses in George Town and the order to leave come from The Star, 2010 and 2014, read through search only", status: ready}
+    - {date: 2027-02-27, slug: mirror-in-the-lift, type: education, angle: curiosity-loop,
+       title: "The lift mirror isn't for your hair", object: "a goose combs a purple quiff in the lift mirror",
+       project: videos/mirror-in-the-lift,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the Malaysian standard (MS 1184) was read through search only; the video does not say every lift must have a mirror", status: ready}
   2027-03:
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",

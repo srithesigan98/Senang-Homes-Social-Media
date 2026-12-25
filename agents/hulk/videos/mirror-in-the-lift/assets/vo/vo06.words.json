@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.183
+ },
+ {
+  "id": "w1",
+  "text": "voice",
+  "start": 0.183,
+  "end": 0.439
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.439,
+  "end": 0.643
+ },
+ {
+  "id": "w3",
+  "text": "calls",
+  "start": 0.643,
+  "end": 0.949
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 0.949,
+  "end": 1.154
+ },
+ {
+  "id": "w5",
+  "text": "floor?",
+  "start": 1.154,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "It's",
+  "start": 1.75,
+  "end": 1.929
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 1.929,
+  "end": 2.153
+ },
+ {
+  "id": "w8",
+  "text": "someone",
+  "start": 2.153,
+  "end": 2.466
+ },
+ {
+  "id": "w9",
+  "text": "who",
+  "start": 2.466,
+  "end": 2.645
+ },
+ {
+  "id": "w10",
+  "text": "can't",
+  "start": 2.645,
+  "end": 2.868
+ },
+ {
+  "id": "w11",
+  "text": "see",
+  "start": 2.868,
+  "end": 3.047
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.047,
+  "end": 3.182
+ },
+ {
+  "id": "w13",
+  "text": "number.",
+  "start": 3.182,
+  "end": 3.45
+ }
+]

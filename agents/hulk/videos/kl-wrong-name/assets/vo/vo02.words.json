@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Lumpur",
+  "start": 0.02,
+  "end": 0.502
+ },
+ {
+  "id": "w1",
+  "text": "means",
+  "start": 0.502,
+  "end": 0.915
+ },
+ {
+  "id": "w2",
+  "text": "mud.",
+  "start": 0.915,
+  "end": 1.19
+ },
+ {
+  "id": "w3",
+  "text": "And",
+  "start": 1.5,
+  "end": 1.72
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.72,
+  "end": 1.885
+ },
+ {
+  "id": "w5",
+  "text": "kuala",
+  "start": 1.885,
+  "end": 2.27
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 2.27,
+  "end": 2.435
+ },
+ {
+  "id": "w7",
+  "text": "where",
+  "start": 2.435,
+  "end": 2.655
+ },
+ {
+  "id": "w8",
+  "text": "two",
+  "start": 2.655,
+  "end": 2.875
+ },
+ {
+  "id": "w9",
+  "text": "rivers",
+  "start": 2.875,
+  "end": 3.205
+ },
+ {
+  "id": "w10",
+  "text": "meet.",
+  "start": 3.205,
+  "end": 3.48
+ }
+]

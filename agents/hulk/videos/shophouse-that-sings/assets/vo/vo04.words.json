@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Before",
+  "start": 0.04,
+  "end": 0.412
+ },
+ {
+  "id": "w1",
+  "text": "dark,",
+  "start": 0.412,
+  "end": 0.73
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.85,
+  "end": 1.016
+ },
+ {
+  "id": "w3",
+  "text": "they",
+  "start": 1.016,
+  "end": 1.238
+ },
+ {
+  "id": "w4",
+  "text": "come.",
+  "start": 1.238,
+  "end": 1.46
+ },
+ {
+  "id": "w5",
+  "text": "Swiftlets.",
+  "start": 1.68,
+  "end": 2.31
+ },
+ {
+  "id": "w6",
+  "text": "They",
+  "start": 2.57,
+  "end": 2.731
+ },
+ {
+  "id": "w7",
+  "text": "find",
+  "start": 2.731,
+  "end": 2.973
+ },
+ {
+  "id": "w8",
+  "text": "their",
+  "start": 2.973,
+  "end": 3.135
+ },
+ {
+  "id": "w9",
+  "text": "way",
+  "start": 3.135,
+  "end": 3.296
+ },
+ {
+  "id": "w10",
+  "text": "in",
+  "start": 3.296,
+  "end": 3.417
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.417,
+  "end": 3.538
+ },
+ {
+  "id": "w12",
+  "text": "dark,",
+  "start": 3.538,
+  "end": 3.78
+ },
+ {
+  "id": "w13",
+  "text": "by",
+  "start": 3.89,
+  "end": 4.083
+ },
+ {
+  "id": "w14",
+  "text": "listening.",
+  "start": 4.083,
+  "end": 4.47
+ }
+]

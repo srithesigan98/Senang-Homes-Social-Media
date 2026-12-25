@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Hold",
+  "start": 0.04,
+  "end": 0.349
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.349,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "bridge",
+  "start": 0.504,
+  "end": 0.813
+ },
+ {
+  "id": "w3",
+  "text": "tight",
+  "start": 0.813,
+  "end": 1.07
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 1.07,
+  "end": 1.225
+ },
+ {
+  "id": "w5",
+  "text": "both",
+  "start": 1.225,
+  "end": 1.482
+ },
+ {
+  "id": "w6",
+  "text": "ends,",
+  "start": 1.482,
+  "end": 1.74
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 1.99,
+  "end": 2.193
+ },
+ {
+  "id": "w8",
+  "text": "something",
+  "start": 2.193,
+  "end": 2.55
+ },
+ {
+  "id": "w9",
+  "text": "has",
+  "start": 2.55,
+  "end": 2.753
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 2.753,
+  "end": 2.957
+ },
+ {
+  "id": "w11",
+  "text": "give.",
+  "start": 2.957,
+  "end": 3.16
+ }
+]

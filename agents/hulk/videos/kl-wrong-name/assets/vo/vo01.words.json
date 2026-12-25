@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "KL",
+  "start": 0.04,
+  "end": 0.491
+ },
+ {
+  "id": "w1",
+  "text": "might",
+  "start": 0.491,
+  "end": 0.867
+ },
+ {
+  "id": "w2",
+  "text": "have",
+  "start": 0.867,
+  "end": 1.168
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.168,
+  "end": 1.393
+ },
+ {
+  "id": "w4",
+  "text": "wrong",
+  "start": 1.393,
+  "end": 1.694
+ },
+ {
+  "id": "w5",
+  "text": "name.",
+  "start": 1.694,
+  "end": 2.07
+ }
+]

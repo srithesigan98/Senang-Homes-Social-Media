@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.186
+ },
+ {
+  "id": "w1",
+  "text": "smell",
+  "start": 0.186,
+  "end": 0.447
+ },
+ {
+  "id": "w2",
+  "text": "from",
+  "start": 0.447,
+  "end": 0.707
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.707,
+  "end": 0.863
+ },
+ {
+  "id": "w4",
+  "text": "sewer",
+  "start": 0.863,
+  "end": 1.123
+ },
+ {
+  "id": "w5",
+  "text": "comes",
+  "start": 1.123,
+  "end": 1.384
+ },
+ {
+  "id": "w6",
+  "text": "up.",
+  "start": 1.384,
+  "end": 1.54
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.9,
+  "end": 2.142
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.142,
+  "end": 2.323
+ },
+ {
+  "id": "w9",
+  "text": "water",
+  "start": 2.323,
+  "end": 2.686
+ },
+ {
+  "id": "w10",
+  "text": "says,",
+  "start": 2.686,
+  "end": 2.928
+ },
+ {
+  "id": "w11",
+  "text": "no.",
+  "start": 2.928,
+  "end": 3.17
+ }
+]

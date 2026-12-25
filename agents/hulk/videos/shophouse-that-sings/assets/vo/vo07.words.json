@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.226,
+  "end": 0.366
+ },
+ {
+  "id": "w2",
+  "text": "birds",
+  "start": 0.366,
+  "end": 0.645
+ },
+ {
+  "id": "w3",
+  "text": "were",
+  "start": 0.645,
+  "end": 0.831
+ },
+ {
+  "id": "w4",
+  "text": "told",
+  "start": 0.831,
+  "end": 1.11
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.11,
+  "end": 1.297
+ },
+ {
+  "id": "w6",
+  "text": "move",
+  "start": 1.297,
+  "end": 1.529
+ },
+ {
+  "id": "w7",
+  "text": "out",
+  "start": 1.529,
+  "end": 1.715
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 1.715,
+  "end": 1.855
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 1.855,
+  "end": 1.995
+ },
+ {
+  "id": "w10",
+  "text": "old",
+  "start": 1.995,
+  "end": 2.227
+ },
+ {
+  "id": "w11",
+  "text": "town.",
+  "start": 2.227,
+  "end": 2.46
+ },
+ {
+  "id": "w12",
+  "text": "Nobody",
+  "start": 2.8,
+  "end": 3.356
+ },
+ {
+  "id": "w13",
+  "text": "asked",
+  "start": 3.356,
+  "end": 3.664
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 3.664,
+  "end": 3.85
+ },
+ {
+  "id": "w15",
+  "text": "birds.",
+  "start": 3.85,
+  "end": 4.22
+ }
+]
