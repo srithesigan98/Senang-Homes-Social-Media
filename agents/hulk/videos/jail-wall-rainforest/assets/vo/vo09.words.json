@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.21,
+  "end": 0.525
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.525,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "jail?",
+  "start": 0.66,
+  "end": 0.93
+ },
+ {
+  "id": "w4",
+  "text": "A",
+  "start": 1.19,
+  "end": 1.357
+ },
+ {
+  "id": "w5",
+  "text": "cemetery,",
+  "start": 1.357,
+  "end": 1.86
+ },
+ {
+  "id": "w6",
+  "text": "deep",
+  "start": 1.86,
+  "end": 2.139
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.139,
+  "end": 2.306
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.306,
+  "end": 2.474
+ },
+ {
+  "id": "w9",
+  "text": "jungle.",
+  "start": 2.474,
+  "end": 2.92
+ }
+]

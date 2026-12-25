@@ -1,0 +1,13 @@
+# Review: This prison wall was a rainforest
+- **Status:** built 25 Dec 2026. Not queued, waiting for the owner's date.
+- **Built:** one drawn world. A paintbrush stands for the inmates, and we follow it: painting, rewind to 1984, 100 tins of paint, set free, the half-painted tiger, back again, round a small planet, the night the wall falls, the mall, down through the cells to the old jungle, one plot with every layer, and into the first frame. Helpers, birds and flats are reused from `who-builds-best`; the brush, tiger, painted jungle, wall, gate, digger and layers are new. Not copied from Kurzgesagt's own videos, and not a copy of the real mural.
+- **Handled with care:** a real person. He is named and credited in the small print, never drawn as a person. Nothing on why he was in prison. The cemetery is shown calmly and in neutral words. No hangings, no ghosts.
+- **No names:** no mall, developer, project or price.
+- **Measured:** 1080x1920, 30 fps, 38.0 s, 21.9 MB, -15.0 LUFS, peak -2.8 dBTP, no black or frozen stretches. The voice sits about 17 dB above the music and 10 dB above the effects (medians). A speech-to-text pass on the final file gives the script back (it spells Senang "Sonang").
+- **Loop:** the last and first frames differ no more than any two neighbouring frames there (similarity 0.88 at the joint, 0.82 and 0.88 on either side).
+- **`hyperframes check`:** 0 errors, 13 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** two frames per second of the render, larger stills of every scene, and the three big camera moves and the falling wall in close steps.
+- **Fixed on the way:** effects masked "Follow Senang Homes" in the closing line, the brush dipped its head into the ground while somersaulting, it jumped one word early, the planet sat behind the captions, the night scene was empty below, flat-cut treetops, and "2010" touched the logo.
+- **Not done:** nobody has listened to it. Voice is local Kokoro.
+- **Weakest fact:** "one night" and "more than 300 people" come from search summaries of The Star and Malaysiakini. The rest was read on Wikipedia, not in the newspapers it cites.
+- **Weakest shot:** the mall holds for four seconds with only small movements.

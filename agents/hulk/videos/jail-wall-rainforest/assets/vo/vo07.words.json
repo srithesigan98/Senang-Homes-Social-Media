@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.02,
+  "end": 0.239
+ },
+ {
+  "id": "w1",
+  "text": "night",
+  "start": 0.239,
+  "end": 0.513
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.513,
+  "end": 0.677
+ },
+ {
+  "id": "w3",
+  "text": "2010,",
+  "start": 0.677,
+  "end": 1.28
+ },
+ {
+  "id": "w4",
+  "text": "it",
+  "start": 1.44,
+  "end": 1.627
+ },
+ {
+  "id": "w5",
+  "text": "came",
+  "start": 1.627,
+  "end": 1.938
+ },
+ {
+  "id": "w6",
+  "text": "down.",
+  "start": 1.938,
+  "end": 2.25
+ },
+ {
+  "id": "w7",
+  "text": "For",
+  "start": 2.53,
+  "end": 2.772
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.772,
+  "end": 2.917
+ },
+ {
+  "id": "w9",
+  "text": "wider",
+  "start": 2.917,
+  "end": 3.208
+ },
+ {
+  "id": "w10",
+  "text": "road.",
+  "start": 3.208,
+  "end": 3.45
+ }
+]

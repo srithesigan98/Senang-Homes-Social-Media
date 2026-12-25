@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.24,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.59,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 0.79,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.99,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "home,",
+  "start": 1.14,
+  "end": 1.39
+ },
+ {
+  "id": "w6",
+  "text": "ask.",
+  "start": 1.5,
+  "end": 1.84
+ },
+ {
+  "id": "w7",
+  "text": "What",
+  "start": 2.11,
+  "end": 2.302
+ },
+ {
+  "id": "w8",
+  "text": "was",
+  "start": 2.302,
+  "end": 2.493
+ },
+ {
+  "id": "w9",
+  "text": "here",
+  "start": 2.493,
+  "end": 2.685
+ },
+ {
+  "id": "w10",
+  "text": "before?",
+  "start": 2.685,
+  "end": 3.02
+ }
+]

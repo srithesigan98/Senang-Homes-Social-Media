@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.159
+ },
+ {
+  "id": "w1",
+  "text": "1984,",
+  "start": 0.159,
+  "end": 1.04
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 1.32,
+  "end": 1.489
+ },
+ {
+  "id": "w3",
+  "text": "inmate",
+  "start": 1.489,
+  "end": 1.882
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 1.882,
+  "end": 2.05
+ },
+ {
+  "id": "w5",
+  "text": "Pudu",
+  "start": 2.05,
+  "end": 2.444
+ },
+ {
+  "id": "w6",
+  "text": "Jail",
+  "start": 2.444,
+  "end": 2.781
+ },
+ {
+  "id": "w7",
+  "text": "picked",
+  "start": 2.781,
+  "end": 3.062
+ },
+ {
+  "id": "w8",
+  "text": "up",
+  "start": 3.062,
+  "end": 3.23
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.23,
+  "end": 3.399
+ },
+ {
+  "id": "w10",
+  "text": "brush.",
+  "start": 3.399,
+  "end": 3.68
+ }
+]

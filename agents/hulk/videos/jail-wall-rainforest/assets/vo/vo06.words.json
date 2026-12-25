@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Guinness",
+  "start": 0.05,
+  "end": 0.38
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.38,
+  "end": 0.71
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.71,
+  "end": 0.875
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.875,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "longest",
+  "start": 1.04,
+  "end": 1.48
+ },
+ {
+  "id": "w5",
+  "text": "mural",
+  "start": 1.48,
+  "end": 1.92
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.92,
+  "end": 2.085
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.085,
+  "end": 2.25
+ },
+ {
+  "id": "w8",
+  "text": "world.",
+  "start": 2.25,
+  "end": 2.58
+ }
+]
