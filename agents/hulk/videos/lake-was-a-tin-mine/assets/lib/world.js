@@ -100,7 +100,8 @@
 
     // ---------- a spread ----------
     function spread(front, back, hole) { const o = new T.Group(); o.matrixAutoUpdate = false; S.add(o); o.add(frontPage("", front, hole), backPage(back)); return o; }
-    const fold = (o, aB, aF) => { const b = Math.max(aB, aF + 0.03); o.matrix.set(1, 0, 0, 0, 0, Math.sin(b), Math.sin(aF), 0, 0, Math.cos(b), Math.cos(aF), 0, 0, 0, 0, 1); o.matrixWorldNeedsUpdate = true; };
+    // g: how tall the cut-outs stand (they shrink while folded, so nothing sticks out of the book); up: lifts them off the page, so nothing pokes through the next one
+    const fold = (o, aB, aF, g = 1, up = 0) => { const b = Math.max(aB, aF + 0.03), sb = Math.sin(b), cb = Math.cos(b); o.matrix.set(1, 0, 0, 0, 0, sb * g, Math.sin(aF), sb * up, 0, cb * g, Math.cos(aF), cb * up, 0, 0, 0, 1); const back = o.children[1]; back.scale.y = 1 / g; back.position.y = -up / g; o.matrixWorldNeedsUpdate = true; };
 
     // the lake today
     const A = spread((x, a, b) => { grass(x, a, b); lakePrint(x); x.setLineDash([26, 20]); x.lineWidth = 8; x.strokeStyle = "rgba(255,250,230,.8)"; P(curve(1.19).map(([q, r]) => [a / 2 + q * PX, ZC * PX + r * PX]))(x); x.stroke(); x.setLineDash([]); }, sky("sky", "rgba(59,111,181,.55)"));
@@ -161,7 +162,7 @@
     const bob = (t, i = 0) => Math.sin(t * 2.2 + i * 1.7);
 
     function lakeAt(t, mode) { // mode 0: the opening and the ending, everything up. mode 1: "today", one thing at a time
-      const s = (a) => (mode ? pr(t, a - 0.1, 0.42, E.back) : 1); a_hot.forEach((o, i) => hinge(o, s(HOT + i * 0.16))); hinge(a_mall, s(MAL)); hinge(a_golf, s(GOL)); a_home.forEach((o, i) => hinge(o, s(HOM + i * 0.07))); a_w.forEach((m, i) => { m.position.x = 0.035 * bob(t, i) * i; m.position.z = ZC + 0.02 * bob(t * 0.8, i + 3) * i; });
+      const s = (a) => (mode ? pr(t, a - 0.1, 0.42, E.back) : 1); const rise = (o, p) => { o.visible = p > 0.01; o.scale.y = Math.max(p, 0.01); }; /* tall ones grow straight up: tipping would cut through the hills */ a_hot.forEach((o, i) => rise(o, s(HOT + i * 0.16))); rise(a_mall, s(MAL)); hinge(a_golf, s(GOL)); a_home.forEach((o, i) => hinge(o, s(HOM + i * 0.07))); a_w.forEach((m, i) => { m.position.x = 0.035 * bob(t, i) * i; m.position.z = ZC + 0.02 * bob(t * 0.8, i + 3) * i; });
       const u = mode ? t - TOD : t > FOL - 1 ? t - F : t, p = pr(t, MINE - 0.12, 0.4, E.back) * (1 - pr(t, TURN[0] - 0.1, 0.2)) * (mode ? 0 : 1); a_boat.visible = true; a_boat.position.set(lerp(0.4, 0.2, clamp(u / 3)) - 1.7 * pr(t, MINE - 0.3, 0.5) * (p > 0 || (t > MINE - 0.3 && t < DUG1) ? 1 : 0), 0.2 + 0.04 * bob(t * 1.6), ZC + 0.25); a_boat.rotation.z = 0.05 * bob(t * 1.3);
       a_min.visible = p > 0; a_min.position.y = lerp(-2.0, 0.12, p); a_pick.rotation.z = 0.25 + 0.5 * Math.sin((t - MINE) * 9) * hit(t, MINE, 2.4); a_ring.forEach((m, i) => { const q = clamp((t - MINE + 0.05 - i * 0.12) / 0.8); m.visible = !mode && q > 0 && q < 1; m.scale.set(0.5 + q * 1.5, 1, 0.5 + q * 1.5); }); a_cl.forEach((o, i) => (o.position.x = [-2.0, 0.7][i] + 0.12 * bob(t * 0.4, i))); a_sun.rotation.z = t * 0.15;
       const gk = mode ? clamp((t - GOL - 0.35) / 0.8) : 1; a_ball.visible = mode ? gk > 0 : true; a_ball.position.set(lerp(1.0, 2.62, gk), 0.35 + 1.5 * Math.sin(gk * Math.PI), lerp(6.2, 5.45, gk));
@@ -180,8 +181,8 @@
     function askAt(t) { const lift = pr(t, HOW - 0.1, 0.5, E.back), er = t > HOW + 0.2; q_cur.position.y = 0.02 + 1.0 * lift; q_co.position.y = 0.75 + 0.03 * bob(t * 2); q_co.rotation.z = er ? 0.035 * Math.sin(t * 16) : 0; q_boot.forEach((o, i) => { o.position.x = [-0.45, 0.45][i] * (er ? 0.72 : 1); o.scale.x = i ? 1 : -1; }); q_buy.rotation.z = 0.04 * bob(t * 2.4); q_ag[0].visible = !er; q_ag[1].visible = er; q_ag[1].position.x = 2.3 + 0.03 * Math.sin(t * 25); q_b2.scale.setScalar(Math.max(0.001, 0.72 * pr(t, GO - 0.35, 0.3, E.back))); q_b2.visible = t > GO - 0.35; q_doc.visible = t > w("vo08", 2) - 0.1; q_doc.rotation.x = -(1 - pr(t, w("vo08", 2) - 0.1, 0.45, E.back)) * 0.9; q_lens.position.set(lerp(2.6, 1.15, pr(t, HOW, 0.6)) + 0.1 * bob(t * 2), 0.4, 6.35 + 0.05 * bob(t * 3)); }
     const UPD = new Map([[B, pitAt], [D, cityAt], [C, legsAt], [D2, askAt]]), ALL = [A, B, D, C, D2];
     function book(t) {
-      let i = 0; while (i < TURN.length && t >= TURN[i]) i++; const k = i ? E.io(clamp((t - TURN[i - 1]) / TD)) : 1, now = SEQ[i], was = i && k < 1 ? SEQ[i - 1] : null; ALL.forEach((o) => (o.visible = o === now || o === was)); const al = OPEN * k, over = k > 0.999 && i ? 0.05 * hit(t, TURN[i - 1] + TD, 0.35) * Math.sin((t - TURN[i - 1] - TD) * 22) : 0;
-      fold(now, was ? al : OPEN - over, 0); if (was) fold(was, OPEN, al); [now, was].forEach((o) => { if (!o) return; if (o === A) lakeAt(t, (o === now ? i : i - 1) === 2 ? 1 : 0); else UPD.get(o)(t); });
+      let i = 0; while (i < TURN.length && t >= TURN[i]) i++; const k = i ? E.io(clamp((t - TURN[i - 1]) / TD)) : 1, now = SEQ[i], was = i && k < 1 ? SEQ[i - 1] : null; ALL.forEach((o) => (o.visible = o === now || o === was)); const al = OPEN * k, over = k > 0.999 && i ? 0.05 * hit(t, TURN[i - 1] + TD, 0.35) * Math.abs(Math.sin((t - TURN[i - 1] - TD) * 14)) : 0;
+      fold(now, was ? al : OPEN - over, 0, was ? lerp(0.2, 1, clamp(k / 0.75)) : 1); if (was) fold(was, OPEN, al, lerp(1, 0.2, clamp((k - 0.15) / 0.6)), (was === B ? 0.5 : 0.16) * k); [now, was].forEach((o) => { if (!o) return; if (o === A) lakeAt(t, (o === now ? i : i - 1) === 2 ? 1 : 0); else UPD.get(o)(t); });
       const c = keys(t, CAMK), e = (c[4] / 180) * Math.PI, z = (c[5] / 180) * Math.PI, d = c[3]; cam.position.set(c[0] + d * Math.sin(z) * Math.cos(e), c[1] + d * Math.sin(e), c[2] + d * Math.cos(z) * Math.cos(e)); cam.lookAt(c[0], c[1], c[2]); R.render(S, cam);
     }
 
