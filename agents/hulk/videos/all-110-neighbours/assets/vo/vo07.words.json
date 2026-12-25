@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.177
+ },
+ {
+  "id": "w1",
+  "text": "MRT",
+  "start": 0.177,
+  "end": 0.618
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.618,
+  "end": 0.765
+ },
+ {
+  "id": "w3",
+  "text": "right",
+  "start": 0.765,
+  "end": 1.011
+ },
+ {
+  "id": "w4",
+  "text": "next",
+  "start": 1.011,
+  "end": 1.305
+ },
+ {
+  "id": "w5",
+  "text": "door.",
+  "start": 1.305,
+  "end": 1.55
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 1.85,
+  "end": 2.026
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.026,
+  "end": 2.158
+ },
+ {
+  "id": "w8",
+  "text": "land",
+  "start": 2.158,
+  "end": 2.378
+ },
+ {
+  "id": "w9",
+  "text": "is",
+  "start": 2.378,
+  "end": 2.51
+ },
+ {
+  "id": "w10",
+  "text": "freehold.",
+  "start": 2.51,
+  "end": 2.95
+ }
+]
