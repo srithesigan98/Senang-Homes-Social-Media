@@ -5,8 +5,8 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 
 | # | Reel | Folder | State |
 |---|---|---|---|
-| 1 | Who builds Malaysia's best homes? | `who-builds-best` | on `main`, 22 Jan 2027 |
-| 2 | Where did the other 14 points go? | `the-other-14` | on `main`, 26 Jan 2027 |
+| 1 | Who builds Malaysia's best homes? | `who-builds-best` | on `main`, 26 Jan 2027 |
+| 2 | Where did the other 14 points go? | `the-other-14` | on `main`, 11 Feb 2027 |
 | 3 | The best view can have the weakest shower | `weakest-shower` | on `main`, 30 Jan 2027 |
 | 4 | You own half of this wall | `half-this-wall` | on `main`, 3 Feb 2027 |
 | 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | on `main`, 5 Feb 2027 |

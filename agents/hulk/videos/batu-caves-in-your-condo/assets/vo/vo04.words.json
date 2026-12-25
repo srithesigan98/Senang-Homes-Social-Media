@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Now,",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.3,
+  "end": 0.36
+ },
+ {
+  "id": "w2",
+  "text": "condo.",
+  "start": 0.37,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "By",
+  "start": 1.2,
+  "end": 1.32
+ },
+ {
+  "id": "w4",
+  "text": "law,",
+  "start": 1.33,
+  "end": 1.62
+ },
+ {
+  "id": "w5",
+  "text": "one",
+  "start": 1.63,
+  "end": 1.93
+ },
+ {
+  "id": "w6",
+  "text": "step",
+  "start": 1.94,
+  "end": 2.21
+ },
+ {
+  "id": "w7",
+  "text": "can't",
+  "start": 2.22,
+  "end": 2.49
+ },
+ {
+  "id": "w8",
+  "text": "be",
+  "start": 2.5,
+  "end": 2.58
+ },
+ {
+  "id": "w9",
+  "text": "higher",
+  "start": 2.59,
+  "end": 2.9
+ },
+ {
+  "id": "w10",
+  "text": "than",
+  "start": 2.91,
+  "end": 3.11
+ },
+ {
+  "id": "w11",
+  "text": "18",
+  "start": 3.12,
+  "end": 3.52
+ },
+ {
+  "id": "w12",
+  "text": "centimetres.",
+  "start": 3.53,
+  "end": 4.41
+ }
+]
