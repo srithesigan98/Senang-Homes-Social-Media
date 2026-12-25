@@ -426,6 +426,10 @@ calendar:
     - {date: 2027-02-15, slug: skip-the-condo-fee-trial, type: education, angle: curiosity-loop,
        title: "Skip your condo fee, lose your TV (trial reel)", project: videos/skip-the-condo-fee, trial: true, after: skip-the-condo-fee,
        note: "the video of 2027-02-09 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-16, slug: banana-does-70, type: property, angle: curiosity-loop,
+       title: "This banana skin is about to do 70 km/h", object: "a banana skin in a crash helmet on an open rubbish hatch, then flying through a pipe under the road", sheet_projects: [M Aspira],
+       project: videos/banana-does-70,
+       note: "paper collage, Vox style, English Kokoro voice, 38.4 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the ASPIRA reply in Zernio is switched on, Mah Sing confirms which homes are still for sale and that the advertising permit covers agents' posts and the picture, and recheck RM538,800 in the IG caption on senanghomes.com; never promise no smell or no lorries", status: ready}
     - {date: 2027-02-16, slug: your-ceiling-is-dripping-trial, type: education, angle: curiosity-loop,
        title: "Your ceiling is dripping. The law already has a suspect (trial reel)", project: videos/your-ceiling-is-dripping, trial: true, after: your-ceiling-is-dripping,
        note: "the video of 2027-01-28 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
@@ -436,6 +440,10 @@ calendar:
     - {date: 2027-02-17, slug: six-kapas-next-door-trial, type: property, angle: curiosity-loop,
        title: "What if nobody lived next door? (trial reel)", project: videos/six-kapas-next-door, trial: true, after: six-kapas-next-door,
        note: "the video of 2027-02-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-18, slug: court-in-the-sky, type: property, angle: curiosity-loop,
+       title: "There's a pickleball court up here", object: "two model people play pickleball on a court that floats in the sky, until a tower rises under it", sheet_projects: [Beverly Residence],
+       project: videos/court-in-the-sky,
+       note: "clean architect's 3D model (owner: 'architect 3d clean model'), English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: a BEVERLY reply in Zernio is switched on (only the general one on 2026-12-25), Beverly Group confirms 53 storeys, the court and pool on level 52, Q2 2032 and that agents may advertise it, and recheck RM1,712,270 in the IG caption on senanghomes.com; not built yet, never promise the view or the completion date", status: ready}
     - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
        title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
        project: videos/is-floor-20-quieter,
