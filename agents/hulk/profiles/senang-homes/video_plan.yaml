@@ -128,6 +128,9 @@ calendar:
        title: "New year, new me: landlord", object: "twelve calendar pages of rent, eight left, and a loan that wants almost twelve, drawn to scale",
        project: videos/new-year-new-landlord,
        note: "New Year's Day greeting about getting into property investment, paper collage, Vox style, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-25: 'new year new me, getting into property investment'; one made-up example (RM500,000, RM2,000 rent), no real project, no promise of returns; the LANDLORD reply in Zernio is on (made 2026-12-25)", status: ready}
+    - {date: 2027-01-01, slug: new-year-new-landlord-trial, type: education, angle: reality-check,
+       title: "New year, new me: landlord (trial reel)", project: videos/new-year-new-landlord, trial: true,
+       note: "same film as the day's normal video, own caption (captions.trial); trial: true = Instagram trial reel only (owner, 2026-12-26); no after:, or it would be held to 2 January and share that day with another trial", status: ready}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
        note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
