@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.04,
+  "end": 0.302
+ },
+ {
+  "id": "w1",
+  "text": "how",
+  "start": 0.302,
+  "end": 0.511
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.511,
+  "end": 0.668
+ },
+ {
+  "id": "w3",
+  "text": "tallest",
+  "start": 0.668,
+  "end": 1.086
+ },
+ {
+  "id": "w4",
+  "text": "towers",
+  "start": 1.086,
+  "end": 1.4
+ },
+ {
+  "id": "w5",
+  "text": "say",
+  "start": 1.4,
+  "end": 1.609
+ },
+ {
+  "id": "w6",
+  "text": "goodbye",
+  "start": 1.609,
+  "end": 1.975
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 1.975,
+  "end": 2.185
+ },
+ {
+  "id": "w8",
+  "text": "their",
+  "start": 2.185,
+  "end": 2.394
+ },
+ {
+  "id": "w9",
+  "text": "cranes.",
+  "start": 2.394,
+  "end": 2.76
+ }
+]

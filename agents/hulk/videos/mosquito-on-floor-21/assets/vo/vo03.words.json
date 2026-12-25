@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "busiest",
+  "start": 0.21,
+  "end": 0.663
+ },
+ {
+  "id": "w2",
+  "text": "floors?",
+  "start": 0.663,
+  "end": 1.06
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.24,
+  "end": 1.409
+ },
+ {
+  "id": "w4",
+  "text": "first",
+  "start": 1.409,
+  "end": 1.748
+ },
+ {
+  "id": "w5",
+  "text": "three.",
+  "start": 1.748,
+  "end": 2.03
+ }
+]

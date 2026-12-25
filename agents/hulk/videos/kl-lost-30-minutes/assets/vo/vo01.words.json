@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.613
+ },
+ {
+  "id": "w1",
+  "text": "night,",
+  "start": 0.613,
+  "end": 1.33
+ },
+ {
+  "id": "w2",
+  "text": "KL",
+  "start": 1.47,
+  "end": 1.64
+ },
+ {
+  "id": "w3",
+  "text": "lost",
+  "start": 1.64,
+  "end": 1.782
+ },
+ {
+  "id": "w4",
+  "text": "30",
+  "start": 1.782,
+  "end": 1.952
+ },
+ {
+  "id": "w5",
+  "text": "minutes.",
+  "start": 1.952,
+  "end": 2.15
+ }
+]

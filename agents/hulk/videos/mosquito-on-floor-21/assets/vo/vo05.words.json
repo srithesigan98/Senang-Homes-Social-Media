@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "in",
+  "start": 0.251,
+  "end": 0.409
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.409,
+  "end": 0.621
+ },
+ {
+  "id": "w3",
+  "text": "building,",
+  "start": 0.621,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.24,
+  "end": 1.391
+ },
+ {
+  "id": "w5",
+  "text": "top",
+  "start": 1.391,
+  "end": 1.643
+ },
+ {
+  "id": "w6",
+  "text": "floor",
+  "start": 1.643,
+  "end": 1.945
+ },
+ {
+  "id": "w7",
+  "text": "had",
+  "start": 1.945,
+  "end": 2.147
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.147,
+  "end": 2.298
+ },
+ {
+  "id": "w9",
+  "text": "most.",
+  "start": 2.298,
+  "end": 2.6
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.248
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.248,
+  "end": 0.403
+ },
+ {
+  "id": "w2",
+  "text": "does",
+  "start": 0.403,
+  "end": 0.611
+ },
+ {
+  "id": "w3",
+  "text": "one",
+  "start": 0.611,
+  "end": 0.819
+ },
+ {
+  "id": "w4",
+  "text": "last",
+  "start": 0.819,
+  "end": 1.078
+ },
+ {
+  "id": "w5",
+  "text": "job.",
+  "start": 1.078,
+  "end": 1.39
+ },
+ {
+  "id": "w6",
+  "text": "It",
+  "start": 1.67,
+  "end": 1.825
+ },
+ {
+  "id": "w7",
+  "text": "lifts",
+  "start": 1.825,
+  "end": 2.136
+ },
+ {
+  "id": "w8",
+  "text": "up",
+  "start": 2.136,
+  "end": 2.291
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.291,
+  "end": 2.447
+ },
+ {
+  "id": "w10",
+  "text": "smaller",
+  "start": 2.447,
+  "end": 2.809
+ },
+ {
+  "id": "w11",
+  "text": "crane.",
+  "start": 2.809,
+  "end": 3.12
+ }
+]

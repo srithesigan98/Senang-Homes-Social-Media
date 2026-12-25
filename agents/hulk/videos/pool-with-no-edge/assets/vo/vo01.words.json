@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "pool",
+  "start": 0.25,
+  "end": 0.512
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.512,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "falling",
+  "start": 0.67,
+  "end": 1.037
+ },
+ {
+  "id": "w4",
+  "text": "off",
+  "start": 1.037,
+  "end": 1.195
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.195,
+  "end": 1.352
+ },
+ {
+  "id": "w6",
+  "text": "building.",
+  "start": 1.352,
+  "end": 1.72
+ },
+ {
+  "id": "w7",
+  "text": "All",
+  "start": 1.98,
+  "end": 2.233
+ },
+ {
+  "id": "w8",
+  "text": "day",
+  "start": 2.233,
+  "end": 2.487
+ },
+ {
+  "id": "w9",
+  "text": "long.",
+  "start": 2.487,
+  "end": 2.74
+ }
+]

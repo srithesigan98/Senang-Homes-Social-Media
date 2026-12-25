@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.184
+ },
+ {
+  "id": "w1",
+  "text": "won't",
+  "start": 0.184,
+  "end": 0.491
+ },
+ {
+  "id": "w2",
+  "text": "fit",
+  "start": 0.491,
+  "end": 0.696
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.696,
+  "end": 0.85
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.85,
+  "end": 1.004
+ },
+ {
+  "id": "w5",
+  "text": "lift.",
+  "start": 1.004,
+  "end": 1.26
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 1.55,
+  "end": 1.752
+ },
+ {
+  "id": "w7",
+  "text": "no",
+  "start": 1.752,
+  "end": 1.954
+ },
+ {
+  "id": "w8",
+  "text": "crane",
+  "start": 1.954,
+  "end": 2.257
+ },
+ {
+  "id": "w9",
+  "text": "on",
+  "start": 2.257,
+  "end": 2.408
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.408,
+  "end": 2.56
+ },
+ {
+  "id": "w11",
+  "text": "ground",
+  "start": 2.56,
+  "end": 2.913
+ },
+ {
+  "id": "w12",
+  "text": "can",
+  "start": 2.913,
+  "end": 3.115
+ },
+ {
+  "id": "w13",
+  "text": "reach",
+  "start": 3.115,
+  "end": 3.418
+ },
+ {
+  "id": "w14",
+  "text": "it.",
+  "start": 3.418,
+  "end": 3.57
+ }
+]

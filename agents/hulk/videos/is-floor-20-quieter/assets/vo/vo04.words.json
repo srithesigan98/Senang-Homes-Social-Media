@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.204
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.204,
+  "end": 0.422
+ },
+ {
+  "id": "w2",
+  "text": "study",
+  "start": 0.422,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "of",
+  "start": 0.75,
+  "end": 0.914
+ },
+ {
+  "id": "w4",
+  "text": "two",
+  "start": 0.914,
+  "end": 1.132
+ },
+ {
+  "id": "w5",
+  "text": "towers,",
+  "start": 1.132,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.72,
+  "end": 1.876
+ },
+ {
+  "id": "w7",
+  "text": "loudest",
+  "start": 1.876,
+  "end": 2.292
+ },
+ {
+  "id": "w8",
+  "text": "floors",
+  "start": 2.292,
+  "end": 2.656
+ },
+ {
+  "id": "w9",
+  "text": "were",
+  "start": 2.656,
+  "end": 2.864
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.864,
+  "end": 3.02
+ },
+ {
+  "id": "w11",
+  "text": "third,",
+  "start": 3.02,
+  "end": 3.28
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 3.57,
+  "end": 3.752
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.752,
+  "end": 3.888
+ },
+ {
+  "id": "w14",
+  "text": "sixth.",
+  "start": 3.888,
+  "end": 4.16
+ }
+]

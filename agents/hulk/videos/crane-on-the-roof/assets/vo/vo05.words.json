@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.286
+ },
+ {
+  "id": "w1",
+  "text": "comes",
+  "start": 0.286,
+  "end": 0.592
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 0.592,
+  "end": 0.777
+ },
+ {
+  "id": "w3",
+  "text": "even",
+  "start": 0.777,
+  "end": 1.145
+ },
+ {
+  "id": "w4",
+  "text": "smaller",
+  "start": 1.145,
+  "end": 1.574
+ },
+ {
+  "id": "w5",
+  "text": "one.",
+  "start": 1.574,
+  "end": 1.82
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.11,
+  "end": 2.312
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.312,
+  "end": 2.463
+ },
+ {
+  "id": "w8",
+  "text": "does",
+  "start": 2.463,
+  "end": 2.665
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.665,
+  "end": 2.816
+ },
+ {
+  "id": "w10",
+  "text": "same",
+  "start": 2.816,
+  "end": 3.068
+ },
+ {
+  "id": "w11",
+  "text": "again.",
+  "start": 3.068,
+  "end": 3.32
+ }
+]

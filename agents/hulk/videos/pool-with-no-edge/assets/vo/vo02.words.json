@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "On",
+  "start": 0.04,
+  "end": 0.238
+ },
+ {
+  "id": "w1",
+  "text": "purpose.",
+  "start": 0.238,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "One",
+  "start": 0.98,
+  "end": 1.196
+ },
+ {
+  "id": "w3",
+  "text": "side",
+  "start": 1.196,
+  "end": 1.465
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.465,
+  "end": 1.627
+ },
+ {
+  "id": "w5",
+  "text": "built",
+  "start": 1.627,
+  "end": 1.896
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.896,
+  "end": 2.058
+ },
+ {
+  "id": "w7",
+  "text": "few",
+  "start": 2.058,
+  "end": 2.327
+ },
+ {
+  "id": "w8",
+  "text": "millimetres",
+  "start": 2.327,
+  "end": 2.92
+ },
+ {
+  "id": "w9",
+  "text": "lower",
+  "start": 2.92,
+  "end": 3.189
+ },
+ {
+  "id": "w10",
+  "text": "than",
+  "start": 3.189,
+  "end": 3.405
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.405,
+  "end": 3.567
+ },
+ {
+  "id": "w12",
+  "text": "water.",
+  "start": 3.567,
+  "end": 3.89
+ }
+]

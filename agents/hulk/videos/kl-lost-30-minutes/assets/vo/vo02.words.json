@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "New",
+  "start": 0.03,
+  "end": 0.279
+ },
+ {
+  "id": "w1",
+  "text": "Year's",
+  "start": 0.279,
+  "end": 0.591
+ },
+ {
+  "id": "w2",
+  "text": "Eve,",
+  "start": 0.591,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "1981.",
+  "start": 0.96,
+  "end": 1.85
+ },
+ {
+  "id": "w4",
+  "text": "11.30.",
+  "start": 2.15,
+  "end": 2.96
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 3.23,
+  "end": 3.427
+ },
+ {
+  "id": "w6",
+  "text": "suddenly,",
+  "start": 3.427,
+  "end": 3.82
+ },
+ {
+  "id": "w7",
+  "text": "it's",
+  "start": 3.91,
+  "end": 4.147
+ },
+ {
+  "id": "w8",
+  "text": "midnight.",
+  "start": 4.147,
+  "end": 4.62
+ }
+]

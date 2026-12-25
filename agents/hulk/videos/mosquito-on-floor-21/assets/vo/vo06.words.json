@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "She",
+  "start": 0.04,
+  "end": 0.192
+ },
+ {
+  "id": "w1",
+  "text": "doesn't",
+  "start": 0.192,
+  "end": 0.459
+ },
+ {
+  "id": "w2",
+  "text": "need",
+  "start": 0.459,
+  "end": 0.649
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.649,
+  "end": 0.763
+ },
+ {
+  "id": "w4",
+  "text": "swamp.",
+  "start": 0.763,
+  "end": 1.03
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.31,
+  "end": 1.465
+ },
+ {
+  "id": "w6",
+  "text": "plant",
+  "start": 1.465,
+  "end": 1.776
+ },
+ {
+  "id": "w7",
+  "text": "tray",
+  "start": 1.776,
+  "end": 2.035
+ },
+ {
+  "id": "w8",
+  "text": "will",
+  "start": 2.035,
+  "end": 2.243
+ },
+ {
+  "id": "w9",
+  "text": "do.",
+  "start": 2.243,
+  "end": 2.45
+ }
+]
