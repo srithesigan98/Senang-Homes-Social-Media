@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "14",
+  "start": 0.04,
+  "end": 0.503
+ },
+ {
+  "id": "w1",
+  "text": "days",
+  "start": 0.503,
+  "end": 0.761
+ },
+ {
+  "id": "w2",
+  "text": "later,",
+  "start": 0.761,
+  "end": 1.07
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 1.26,
+  "end": 1.409
+ },
+ {
+  "id": "w4",
+  "text": "can",
+  "start": 1.409,
+  "end": 1.607
+ },
+ {
+  "id": "w5",
+  "text": "all",
+  "start": 1.607,
+  "end": 1.805
+ },
+ {
+  "id": "w6",
+  "text": "be",
+  "start": 1.805,
+  "end": 2.003
+ },
+ {
+  "id": "w7",
+  "text": "sold.",
+  "start": 2.003,
+  "end": 2.3
+ }
+]

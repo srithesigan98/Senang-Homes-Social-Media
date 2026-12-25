@@ -11,10 +11,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 4 | You own half of this wall | `half-this-wall` | ready, waiting for a date |
 | 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | ready, waiting for a date |
 | 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | ready, waiting for a date (not next to a post that says a project allows short stays) |
+| 7 | Skip your condo fee, lose your TV | `skip-the-condo-fee` | ready, waiting for a date (look for news on the October 2026 court ruling first) |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
 - **Where did floor 4 go?** 3A, 13A and what the lift buttons hide. Needs a Malaysian source with a figure.
-- **Don't pay the fee, lose your TV.** What a building may do when an owner does not pay the monthly charges: Act 757, "warrant of attachment". Read the sections again first, and look for the steps before it.
 - **You can't sell the parking bay on its own.** Accessory parcels, Strata Titles Act 1985 (Act 318). To check in the Act.
+- **Your building is insured. Your sofa is not.** Act 757 makes the management insure the building; what that leaves out. Read the insurance sections first.

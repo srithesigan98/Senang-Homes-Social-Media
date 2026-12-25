@@ -1,0 +1,49 @@
+# Post copy for "Skip your condo fee, lose your TV" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# Not scheduled. When the owner gives a date, add it to video_plan.yaml on main. Look for news on the October 2026 court ruling first.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-skip-the-condo-fee.mp4
+cover: senang-homes-video-skip-the-condo-fee-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Skip your condo fee, and they can take your TV. 📺
+    First, a letter: 14 days to pay. After that: 10% interest a year, your name on the notice board, a dead access card, no pool.
+    Still not paid? With a warrant, they can walk in and take your things.
+    But they can't lock you out of your own home. A court said so in 2026.
+    Short of money? Ask to pay bit by bit.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    📺 SKIP YOUR CONDO FEE, LOSE YOUR TV
+
+    It starts with a LETTER. You get 14 DAYS to pay.
+
+    ⏰ AFTER THAT, YOUR BUILDING CAN:
+    1. Charge 10% INTEREST a year
+    2. Put your NAME on the notice board
+    3. Switch off your ACCESS CARD
+    4. Stop you using the POOL
+    Renting it out? It hits your TENANT too.
+
+    🚪 STILL NOT PAID? With a warrant, they can walk in and take your things. In 2017, they took TVs and even RICE COOKERS. 14 days later, it can all be sold.
+
+    🔑 But they CAN'T LOCK YOU OUT of your own home. A court said so in 2026.
+
+    💛 Short of money? ASK TO PAY BIT BY BIT, in writing. The rules allow it, if your building agrees.
+
+    Send this to someone who ignores the letter. Follow senanghomes for more information like this.
+
+    For strata homes in Peninsular Malaysia. General information, not legal advice. Sources: Strata Management Act 2013, sections 34, 35, 78 and 79; Strata Management Regulations 2015, by-law 6; Court of Appeal, 26 October 2026; news reports, 2017.
+
+    #klproperty #malaysiaproperty #condoliving #maintenancefee #senanghomes
+  tiktok: |-
+    📺 Skip your condo fee, and they can take your TV. First a letter: 14 days to pay. Then interest, your name on the notice board, a dead access card and no pool.
+
+    But they can't lock you out of your own home. A court said so in 2026.
+
+    Short of money? Ask to pay bit by bit.
+
+    Follow senanghomes for more information like this.
+
+    Strata homes in Peninsular Malaysia. General information, not legal advice.
+
+    #klproperty #malaysiaproperty #condoliving #maintenancefee #senanghomes

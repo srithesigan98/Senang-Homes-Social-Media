@@ -1,0 +1,12 @@
+# Review: Skip your condo fee, lose your TV
+- **Status:** built 25 Dec 2026 (Malaysian time). Not scheduled, waiting for the owner's date.
+- **Built:** one TV that gets carried off, and the steps that lead there. A living room with a surfing goose on TV, a letter with a 14-day clock, a lobby notice board, a card reader next to a pool behind glass, a tenant at a door that stays shut, a warrant, a lorry of TVs and rice cookers, an auction, a chained door that bursts open, a bill that splits into five. At the end the camera pulls back out of the TV screen. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company names or logos, no ringgit amounts.
+- **Measured:** 1080x1920, 30 fps, 42.0 s, 7.2 MB, -15.0 LUFS, peak -2.8 dBFS, no black or frozen stretches. The voice sits about 15 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (37 dB).
+- **`hyperframes check`:** 0 errors, 12 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** one frame per second of the render, the cover, and every camera move.
+- **Fixed on the way:** a mover's wing over its face, the card in front of the hornbill's beak, the warrant over the officer's cap, chain links falling through the small print, five "paid" ticks on the clerk's head, two auction paddles on top of each other, and the line under the follow button touching the ceiling.
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The TikTok check runs by itself before posting.
+- **Strongest facts:** the 14 days, the interest, the notice board, the card, the pool, the tenant, the warrant, the auction and the instalments are quoted from the official text of the Act and its by-laws.
+- **Weakest facts:** the 2026 court ruling and the 2017 raids come from news pages seen in search results, because this session cannot open them.
+- **Easy to get wrong:** the steps are not a fixed order, and a building may refuse instalments. The voice says "can" and "ask"; the small print says the rest.
+- **Weakest shot:** the lorry stands empty for more than a second before the first TV lands.
