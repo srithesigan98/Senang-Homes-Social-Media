@@ -82,8 +82,8 @@ def head(i, rows, size, top=300, cls=''):
       out("#hook", 1.9);
       inn("#small", 2.2); inn("#nothing", 3.25); out("#small", 4.62); out("#nothing", 4.62);
       inn("#acre", 5.9); inn("#free", 7.2); inn("#trx", 7.75); for (const i of ["#acre", "#free", "#trx"]) out(i, 8.95); haze(9.0, 0);
-      haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); for (const i of ["#count", "#homes"]) out(i, 17.4);
-      const n = {{ v: 0 }}; tl.to(n, {{ v: 1, duration: {HIT + .1 - 13.75:.2f}, ease: "none", onUpdate: () => {{ const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 53)); }} }}, 13.75);
+      haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); out("#homes", 17.4); out("#count", 17.95);
+      const n = {{ v: 0 }}; tl.to(n, {{ v: 1, duration: {HIT + .1 - 13.75:.2f}, ease: "none", onUpdate: () => {{ const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 55.5)); }} }}, 13.75);
       haze(18.0, .8); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
       inn("#name", 23.55, .75); fade("#where", 23.85); out("#name", 25.32); out("#where", 25.32);
       inn("#early", 26.6); fade("#oneq", 25.75); out("#early", 28.35); out("#oneq", 28.35);
