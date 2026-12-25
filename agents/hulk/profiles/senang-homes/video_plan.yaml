@@ -451,7 +451,7 @@ calendar:
     - {date: 2027-02-18, slug: court-in-the-sky, type: property, angle: curiosity-loop,
        title: "There's a pickleball court up here", object: "two model people play pickleball on a court that floats in the sky, until a tower rises under it", sheet_projects: [Beverly Residence],
        project: videos/court-in-the-sky,
-       note: "clean architect's 3D model (owner: 'architect 3d clean model'), English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: a BEVERLY reply in Zernio is switched on (only the general one on 2026-12-25), Beverly Group confirms 53 storeys, the court and pool on level 52, Q2 2032 and that agents may advertise it, and recheck RM1,712,270 in the IG caption on senanghomes.com; not built yet, never promise the view or the completion date", status: ready}
+       note: "clean architect's 3D model (owner: 'architect 3d clean model'), English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the BEVERLY reply in Zernio is still switched on (set up 2026-12-25), Beverly Group confirms 53 storeys, the court and pool on level 52, Q2 2032 and that agents may advertise it, and recheck RM1,712,270 in the IG caption on senanghomes.com; not built yet, never promise the view or the completion date", status: ready}
     - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
        title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
        project: videos/is-floor-20-quieter,
