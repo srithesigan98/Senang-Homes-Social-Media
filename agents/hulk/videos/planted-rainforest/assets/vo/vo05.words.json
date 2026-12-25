@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.05,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "first,",
+  "start": 0.237,
+  "end": 0.517
+ },
+ {
+  "id": "w2",
+  "text": "he",
+  "start": 0.517,
+  "end": 0.703
+ },
+ {
+  "id": "w3",
+  "text": "planted",
+  "start": 0.703,
+  "end": 1.077
+ },
+ {
+  "id": "w4",
+  "text": "babysitters.",
+  "start": 1.077,
+  "end": 1.59
+ },
+ {
+  "id": "w5",
+  "text": "Other",
+  "start": 1.96,
+  "end": 2.161
+ },
+ {
+  "id": "w6",
+  "text": "trees,",
+  "start": 2.161,
+  "end": 2.463
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.463,
+  "end": 2.664
+ },
+ {
+  "id": "w8",
+  "text": "give",
+  "start": 2.664,
+  "end": 2.865
+ },
+ {
+  "id": "w9",
+  "text": "them",
+  "start": 2.865,
+  "end": 3.066
+ },
+ {
+  "id": "w10",
+  "text": "shade",
+  "start": 3.066,
+  "end": 3.317
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.317,
+  "end": 3.519
+ },
+ {
+  "id": "w12",
+  "text": "food.",
+  "start": 3.519,
+  "end": 3.77
+ }
+]

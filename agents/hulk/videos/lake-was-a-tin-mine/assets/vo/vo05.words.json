@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Today,",
+  "start": 0.04,
+  "end": 0.45
+ },
+ {
+  "id": "w1",
+  "text": "it's",
+  "start": 0.45,
+  "end": 0.723
+ },
+ {
+  "id": "w2",
+  "text": "hotels,",
+  "start": 0.723,
+  "end": 1.27
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 1.51,
+  "end": 1.683
+ },
+ {
+  "id": "w4",
+  "text": "mall,",
+  "start": 1.683,
+  "end": 1.97
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 2.08,
+  "end": 2.235
+ },
+ {
+  "id": "w6",
+  "text": "golf",
+  "start": 2.235,
+  "end": 2.544
+ },
+ {
+  "id": "w7",
+  "text": "course,",
+  "start": 2.544,
+  "end": 2.854
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.854,
+  "end": 3.06
+ },
+ {
+  "id": "w9",
+  "text": "homes.",
+  "start": 3.06,
+  "end": 3.37
+ }
+]

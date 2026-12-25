@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Then,",
+  "start": 0.04,
+  "end": 0.271
+ },
+ {
+  "id": "w1",
+  "text": "it's",
+  "start": 0.271,
+  "end": 0.502
+ },
+ {
+  "id": "w2",
+  "text": "over.",
+  "start": 0.502,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "One",
+  "start": 0.94,
+  "end": 1.177
+ },
+ {
+  "id": "w4",
+  "text": "moves",
+  "start": 1.177,
+  "end": 1.533
+ },
+ {
+  "id": "w5",
+  "text": "out.",
+  "start": 1.533,
+  "end": 1.77
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 1.97,
+  "end": 2.177
+ },
+ {
+  "id": "w7",
+  "text": "stops",
+  "start": 2.177,
+  "end": 2.539
+ },
+ {
+  "id": "w8",
+  "text": "paying.",
+  "start": 2.539,
+  "end": 2.85
+ }
+]

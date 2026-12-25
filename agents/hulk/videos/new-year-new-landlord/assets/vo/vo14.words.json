@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "id": "w1",
+  "text": "\u201cLANDLORD\u201d",
+  "start": 0.32,
+  "end": 0.89
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 1.15,
+  "end": 1.24
+ },
+ {
+  "id": "w3",
+  "text": "we'll",
+  "start": 1.25,
+  "end": 1.35
+ },
+ {
+  "id": "w4",
+  "text": "do",
+  "start": 1.36,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.55,
+  "end": 1.61
+ },
+ {
+  "id": "w6",
+  "text": "sum",
+  "start": 1.62,
+  "end": 1.96
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 1.97,
+  "end": 2.08
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.09,
+  "end": 2.13
+ },
+ {
+  "id": "w9",
+  "text": "home",
+  "start": 2.14,
+  "end": 2.49
+ },
+ {
+  "id": "w10",
+  "text": "you",
+  "start": 2.5,
+  "end": 2.61
+ },
+ {
+  "id": "w11",
+  "text": "like.",
+  "start": 2.62,
+  "end": 3.04
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.248
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.248,
+  "end": 0.613
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.613,
+  "end": 0.822
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.822,
+  "end": 1.03
+ },
+ {
+  "id": "w4",
+  "text": "ask",
+  "start": 1.19,
+  "end": 1.432
+ },
+ {
+  "id": "w5",
+  "text": "one",
+  "start": 1.432,
+  "end": 1.675
+ },
+ {
+  "id": "w6",
+  "text": "question.",
+  "start": 1.675,
+  "end": 2.22
+ },
+ {
+  "id": "w7",
+  "text": "How",
+  "start": 2.55,
+  "end": 2.772
+ },
+ {
+  "id": "w8",
+  "text": "deep",
+  "start": 2.772,
+  "end": 3.048
+ },
+ {
+  "id": "w9",
+  "text": "do",
+  "start": 3.048,
+  "end": 3.27
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.27,
+  "end": 3.436
+ },
+ {
+  "id": "w11",
+  "text": "piles",
+  "start": 3.436,
+  "end": 3.768
+ },
+ {
+  "id": "w12",
+  "text": "go?",
+  "start": 3.768,
+  "end": 3.99
+ }
+]

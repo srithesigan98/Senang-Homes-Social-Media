@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Eight",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "left.",
+  "start": 0.18,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "And",
+  "start": 0.77,
+  "end": 0.87
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.88,
+  "end": 0.93
+ },
+ {
+  "id": "w4",
+  "text": "loan",
+  "start": 0.94,
+  "end": 1.31
+ },
+ {
+  "id": "w5",
+  "text": "wants",
+  "start": 1.32,
+  "end": 1.57
+ },
+ {
+  "id": "w6",
+  "text": "almost",
+  "start": 1.58,
+  "end": 1.97
+ },
+ {
+  "id": "w7",
+  "text": "twelve.",
+  "start": 1.98,
+  "end": 2.55
+ }
+]

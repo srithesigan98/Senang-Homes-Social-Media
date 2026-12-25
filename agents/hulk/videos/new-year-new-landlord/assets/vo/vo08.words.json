@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.0,
+  "end": 0.11
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.12,
+  "end": 0.19
+ },
+ {
+  "id": "w2",
+  "text": "gap",
+  "start": 0.2,
+  "end": 0.49
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 0.5,
+  "end": 0.66
+ },
+ {
+  "id": "w4",
+  "text": "yours.",
+  "start": 0.67,
+  "end": 1.13
+ },
+ {
+  "id": "w5",
+  "text": "About",
+  "start": 1.36,
+  "end": 1.57
+ },
+ {
+  "id": "w6",
+  "text": "RM600",
+  "start": 1.58,
+  "end": 2.7
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.71,
+  "end": 2.75
+ },
+ {
+  "id": "w8",
+  "text": "month.",
+  "start": 2.76,
+  "end": 3.3
+ }
+]

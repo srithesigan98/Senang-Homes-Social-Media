@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Pay",
+  "start": 0.04,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.234,
+  "end": 0.379
+ },
+ {
+  "id": "w2",
+  "text": "all,",
+  "start": 0.379,
+  "end": 0.573
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 0.573,
+  "end": 0.767
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 0.767,
+  "end": 0.961
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 0.961,
+  "end": 1.155
+ },
+ {
+  "id": "w6",
+  "text": "chase",
+  "start": 1.155,
+  "end": 1.446
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.446,
+  "end": 1.64
+ },
+ {
+  "id": "w8",
+  "text": "ex",
+  "start": 1.64,
+  "end": 1.834
+ },
+ {
+  "id": "w9",
+  "text": "for",
+  "start": 1.834,
+  "end": 2.076
+ },
+ {
+  "id": "w10",
+  "text": "half.",
+  "start": 2.076,
+  "end": 2.27
+ },
+ {
+  "id": "w11",
+  "text": "Good",
+  "start": 2.57,
+  "end": 2.755
+ },
+ {
+  "id": "w12",
+  "text": "luck.",
+  "start": 2.755,
+  "end": 2.94
+ }
+]

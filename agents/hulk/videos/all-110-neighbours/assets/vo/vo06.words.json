@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "that's",
+  "start": 0.218,
+  "end": 0.441
+ },
+ {
+  "id": "w2",
+  "text": "everyone",
+  "start": 0.441,
+  "end": 0.798
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.798,
+  "end": 0.976
+ },
+ {
+  "id": "w4",
+  "text": "share",
+  "start": 0.976,
+  "end": 1.154
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.154,
+  "end": 1.288
+ },
+ {
+  "id": "w6",
+  "text": "rooftop",
+  "start": 1.288,
+  "end": 1.689
+ },
+ {
+  "id": "w7",
+  "text": "pool",
+  "start": 1.689,
+  "end": 1.912
+ },
+ {
+  "id": "w8",
+  "text": "with.",
+  "start": 1.912,
+  "end": 2.09
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.242,
+  "end": 0.401
+ },
+ {
+  "id": "w2",
+  "text": "One",
+  "start": 0.401,
+  "end": 0.613
+ },
+ {
+  "id": "w3",
+  "text": "Eleven",
+  "start": 0.613,
+  "end": 0.984
+ },
+ {
+  "id": "w4",
+  "text": "Menerung,",
+  "start": 0.984,
+  "end": 1.407
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.407,
+  "end": 1.566
+ },
+ {
+  "id": "w6",
+  "text": "Bangsar.",
+  "start": 1.566,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "1",
+  "start": 2.42,
+  "end": 2.687
+ },
+ {
+  "id": "w8",
+  "text": "tower.",
+  "start": 2.687,
+  "end": 3.02
+ },
+ {
+  "id": "w9",
+  "text": "111",
+  "start": 3.3,
+  "end": 4.402
+ },
+ {
+  "id": "w10",
+  "text": "homes.",
+  "start": 4.402,
+  "end": 4.69
+ }
+]

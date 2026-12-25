@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Nearly",
+  "start": 0.06,
+  "end": 0.383
+ },
+ {
+  "id": "w1",
+  "text": "17",
+  "start": 0.383,
+  "end": 0.921
+ },
+ {
+  "id": "w2",
+  "text": "hours.",
+  "start": 0.921,
+  "end": 1.19
+ },
+ {
+  "id": "w3",
+  "text": "Bring",
+  "start": 1.42,
+  "end": 1.656
+ },
+ {
+  "id": "w4",
+  "text": "more",
+  "start": 1.656,
+  "end": 1.892
+ },
+ {
+  "id": "w5",
+  "text": "biscuits.",
+  "start": 1.892,
+  "end": 2.27
+ }
+]

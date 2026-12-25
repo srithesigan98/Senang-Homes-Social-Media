@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Meet",
+  "start": 0.04,
+  "end": 0.281
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.281,
+  "end": 0.473
+ },
+ {
+  "id": "w2",
+  "text": "neighbours.",
+  "start": 0.473,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "All",
+  "start": 1.06,
+  "end": 1.23
+ },
+ {
+  "id": "w4",
+  "text": "110",
+  "start": 1.23,
+  "end": 2.082
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 2.082,
+  "end": 2.21
+ },
+ {
+  "id": "w6",
+  "text": "them.",
+  "start": 2.21,
+  "end": 2.38
+ }
+]

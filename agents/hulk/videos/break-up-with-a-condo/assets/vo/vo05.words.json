@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.04,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "law,",
+  "start": 0.242,
+  "end": 0.444
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.444,
+  "end": 0.596
+ },
+ {
+  "id": "w3",
+  "text": "bank",
+  "start": 0.596,
+  "end": 0.848
+ },
+ {
+  "id": "w4",
+  "text": "can",
+  "start": 0.848,
+  "end": 1.05
+ },
+ {
+  "id": "w5",
+  "text": "ask",
+  "start": 1.05,
+  "end": 1.252
+ },
+ {
+  "id": "w6",
+  "text": "either",
+  "start": 1.252,
+  "end": 1.504
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 1.504,
+  "end": 1.706
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 1.706,
+  "end": 1.858
+ },
+ {
+  "id": "w9",
+  "text": "you,",
+  "start": 1.858,
+  "end": 2.06
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 2.27,
+  "end": 2.48
+ },
+ {
+  "id": "w11",
+  "text": "all",
+  "start": 2.48,
+  "end": 2.648
+ },
+ {
+  "id": "w12",
+  "text": "of",
+  "start": 2.648,
+  "end": 2.774
+ },
+ {
+  "id": "w13",
+  "text": "it.",
+  "start": 2.774,
+  "end": 2.9
+ }
+]
