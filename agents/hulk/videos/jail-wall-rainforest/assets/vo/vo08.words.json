@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Today,",
+  "start": 0.04,
+  "end": 0.362
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.362,
+  "end": 0.631
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.631,
+  "end": 0.792
+ },
+ {
+  "id": "w3",
+  "text": "mall.",
+  "start": 0.792,
+  "end": 1.06
+ },
+ {
+  "id": "w4",
+  "text": "Only",
+  "start": 1.38,
+  "end": 1.697
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.697,
+  "end": 1.856
+ },
+ {
+  "id": "w6",
+  "text": "gate,",
+  "start": 1.856,
+  "end": 2.12
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 2.28,
+  "end": 2.476
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.476,
+  "end": 2.623
+ },
+ {
+  "id": "w9",
+  "text": "bit",
+  "start": 2.623,
+  "end": 2.819
+ },
+ {
+  "id": "w10",
+  "text": "of",
+  "start": 2.819,
+  "end": 2.966
+ },
+ {
+  "id": "w11",
+  "text": "wall,",
+  "start": 2.966,
+  "end": 3.211
+ },
+ {
+  "id": "w12",
+  "text": "still",
+  "start": 3.211,
+  "end": 3.456
+ },
+ {
+  "id": "w13",
+  "text": "stand.",
+  "start": 3.456,
+  "end": 3.75
+ }
+]

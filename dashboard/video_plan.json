@@ -40,7 +40,7 @@
    "date": "2026-12-24",
    "title": "Move-in ready in KL",
    "type": "property",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2026-12-25",
@@ -68,7 +68,7 @@
   },
   {
    "date": "2026-12-29",
-   "title": "Will your sofa fit?",
+   "title": "Where is RM600K biggest?",
    "type": "education",
    "status": "ready"
   },
@@ -83,6 +83,102 @@
    "title": "This signature costs RM96,000",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pavilion Square: longer than a football pitch?",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Your floor changes your interest",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Your keys are late. That's RM164 a day.",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Your keys are late (paper version, trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "Will your sofa fit?",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "One Seputeh Residence: cut your condo in two?",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "TRX or Merdeka 118?",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "This phone call costs RM15,000.",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Bangsar is two men's names",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Count the lifts before you buy",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "Offices or homes?",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Don't pull this brick (Brickfields)",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-12",
+   "title": "Most of this isn't yours",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "You can eat Sentul",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Offices or homes? The KL skyline tug-of-war",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Who blew out 20 candles?",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -92,7 +188,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-24T01:00:46+00:00"
+   "value": "2026-12-25T00:58:07+00:00"
   }
  ]
 }

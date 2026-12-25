@@ -2,15 +2,23 @@
  "rows": [
   {
    "platform": "Instagram",
-   "posts": 36
+   "posts": 38
   },
   {
    "platform": "Threads (Senang Homes)",
-   "posts": 34
+   "posts": 36
   },
   {
    "platform": "TikTok",
-   "posts": 24
+   "posts": 27
+  },
+  {
+   "platform": "Facebook",
+   "posts": 1
+  },
+  {
+   "platform": "YouTube",
+   "posts": 1
   }
  ],
  "meta": [
@@ -20,7 +28,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-24T01:00:46+00:00"
+   "value": "2026-12-25T00:58:07+00:00"
   }
  ]
 }

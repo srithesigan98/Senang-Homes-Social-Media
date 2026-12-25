@@ -2,25 +2,25 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 8,
+   "queued": 23,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: Move-in ready in KL (24 Dec), Bangsar South: more than a condo (25 Dec), Eskala Residence by the numbers (26 Dec)."
+   "detail": "One video a day at 20:30 MYT. Next: Bangsar South: more than a condo (25 Dec), Eskala Residence by the numbers (26 Dec), Near the LRT on the map? Walk the last mile (27 Dec)."
   },
   {
    "platform": "YouTube",
    "queued": 29,
-   "not_posted": "14 scheduled, 15 waiting",
+   "not_posted": "17 scheduled, 12 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
    "platform": "Facebook",
-   "queued": 29,
-   "not_posted": "29 scheduled",
+   "queued": 30,
+   "not_posted": "30 scheduled",
    "detail": "Posts held in Facebook's own schedule, one a day at 12:00 MYT."
   },
   {
    "platform": "TikTok",
-   "queued": 1,
+   "queued": 0,
    "not_posted": "Left in the backlog queue",
    "detail": "Old reels in tiktok_queue.yaml not posted yet. New videos go out through Buffer the day they are made."
   }
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-24T01:00:46+00:00"
+   "value": "2026-12-25T00:58:07+00:00"
   }
  ]
 }

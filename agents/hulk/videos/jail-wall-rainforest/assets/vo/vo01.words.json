@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "prison",
+  "start": 0.269,
+  "end": 0.687
+ },
+ {
+  "id": "w2",
+  "text": "wall",
+  "start": 0.687,
+  "end": 0.985
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 0.985,
+  "end": 1.224
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.224,
+  "end": 1.403
+ },
+ {
+  "id": "w5",
+  "text": "rainforest.",
+  "start": 1.403,
+  "end": 2.12
+ }
+]
