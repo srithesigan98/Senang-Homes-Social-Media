@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Light?",
+  "start": 0.04,
+  "end": 0.26
+ },
+ {
+  "id": "w1",
+  "text": "This",
+  "start": 0.39,
+  "end": 0.629
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.629,
+  "end": 0.867
+ },
+ {
+  "id": "w3",
+  "text": "comes",
+  "start": 0.867,
+  "end": 1.166
+ },
+ {
+  "id": "w4",
+  "text": "with",
+  "start": 1.166,
+  "end": 1.404
+ },
+ {
+  "id": "w5",
+  "text": "solar",
+  "start": 1.404,
+  "end": 1.762
+ },
+ {
+  "id": "w6",
+  "text": "panels.",
+  "start": 1.762,
+  "end": 2.18
+ }
+]

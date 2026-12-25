@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.26
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.26,
+  "end": 0.425
+ },
+ {
+  "id": "w2",
+  "text": "moon",
+  "start": 0.425,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "base",
+  "start": 0.7,
+  "end": 0.975
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 0.975,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "real.",
+  "start": 1.14,
+  "end": 1.47
+ },
+ {
+  "id": "w6",
+  "text": "It's",
+  "start": 1.72,
+  "end": 1.9
+ },
+ {
+  "id": "w7",
+  "text": "just",
+  "start": 1.9,
+  "end": 2.17
+ },
+ {
+  "id": "w8",
+  "text": "not",
+  "start": 2.17,
+  "end": 2.395
+ },
+ {
+  "id": "w9",
+  "text": "on",
+  "start": 2.395,
+  "end": 2.53
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.53,
+  "end": 2.665
+ },
+ {
+  "id": "w11",
+  "text": "moon.",
+  "start": 2.665,
+  "end": 2.89
+ }
+]

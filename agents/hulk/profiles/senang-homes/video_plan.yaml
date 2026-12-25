@@ -228,6 +228,10 @@ calendar:
        title: "Your ceiling is dripping. The law already has a suspect", object: "a detective with a bucket for a head catches the drops under his hat, and a front door stands in a police line-up",
        project: videos/your-ceiling-is-dripping,
        note: "paper collage, Vox style, 33 s seamless loop, Kokoro voice, ends with 'Follow Senang Homes for more info' (no comment keyword); owner said queue it for 26 January on 2026-12-24, but the-other-14 had just taken that day, so it went to the first free one; no prices; strata law from law-firm summaries, worth a lawyer's or building manager's look before it posts", status: ready}
+    - {date: 2027-01-29, slug: lunar-moon-base, type: property, angle: curiosity-loop,
+       title: "There's a moon base on Old Klang Road", object: "a hornbill in a space helmet hammers the Jalan Klang Lama sign into the moon, and the moon turns out to hang over a condo", sheet_projects: [Lunar Residence],
+       project: videos/lunar-moon-base,
+       note: "flat-vector science-explainer look, English Kokoro voice, 36 s seamless loop; owner approved the date 2026-12-24; no prices on screen; before it posts: the LUNAR reply in Zernio is switched on, the developer confirms the advertising permit covers it, recheck RM547,020 in the IG caption on senanghomes.com, and open the NASA link in SCRIPT.md once", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

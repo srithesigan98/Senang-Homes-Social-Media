@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.406
+ },
+ {
+  "id": "w1",
+  "text": "\u201cLUNAR\u201d",
+  "start": 0.406,
+  "end": 0.681
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.681,
+  "end": 0.91
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.91,
+  "end": 1.048
+ },
+ {
+  "id": "w4",
+  "text": "details,",
+  "start": 1.048,
+  "end": 1.46
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.66,
+  "end": 1.893
+ },
+ {
+  "id": "w6",
+  "text": "follow",
+  "start": 1.893,
+  "end": 2.301
+ },
+ {
+  "id": "w7",
+  "text": "senanghomes.",
+  "start": 2.301,
+  "end": 3.0
+ },
+ {
+  "id": "w8",
+  "text": "Because...",
+  "start": 3.32,
+  "end": 3.82
+ }
+]
