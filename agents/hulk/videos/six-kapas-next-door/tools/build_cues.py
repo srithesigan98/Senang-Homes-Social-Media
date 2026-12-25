@@ -31,7 +31,7 @@ c("paper-flip.mp3", 20.04, .36); c("count.wav", q("count"), .26); c("paper-riffl
 # cotton
 c("thump.wav", 24.24, .36); c("whoosh-short.mp3", 25.02, .26); c("paper-flip.mp3", 25.22, .34); c("tape.wav", 26.24, .24); c("whoosh-short.mp3", 26.66, .28); c("pop.mp3", 28.1, .42); c("pop.mp3", 28.17, .34); c("whoosh-short.mp3", 28.56, .24)
 # the facts, then nothing
-c("paper-flip.mp3", 29.18, .42); c("whoosh-short.mp3", 29.28, .22); c("tape.wav", 29.62, .3); c("thump.wav", 30.22, .34); c("whoosh-cinematic.mp3", q("open") - .1, .24); c("birds.wav", 31.42, .3)
+c("paper-flip.mp3", 29.18, .42); c("whoosh-short.mp3", 29.28, .22); c("tape.wav", 29.62, .3); c("thump.wav", 29.96, .34); c("whoosh-cinematic.mp3", q("open") - .1, .24); c("birds.wav", 31.42, .3)
 # the ask, and back to bed
 c("whoosh-short.mp3", 32.98, .3); c("paper-flip.mp3", 33.3, .4); c("thump.wav", 33.74, .34); c("pop.mp3", 33.66, .2); c("paper-flip.mp3", 34.08, .34); c("thump.wav", 35.3, .28); c("latch.wav", 35.3, .2); c("whoosh-short.mp3", 36.2, .3); c("paper-flip.mp3", 37.0, .36); c("paper-flip.mp3", 37.5, .36)
 (R / "tools/cues.json").write_text("[" + ",\n ".join(json.dumps(x) for x in sorted(C, key=lambda x: x[1])) + "]\n"); print(len(C), "cues")

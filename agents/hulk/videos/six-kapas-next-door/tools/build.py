@@ -73,7 +73,7 @@ for n, (x0, dx, dy) in enumerate(((312, -200, -90), (584, 200, -90))):
 # the facts and the developer's picture
 H.append(strip("fh", "FREEHOLD", X + 8, 548, 104, "mustard")); show("fh", 29.16, 30.66, .9)
 H.append('<div id="photo" class="ph" style="left:92px;top:716px" data-layout-allow-overlap><i class="phs"></i><img src="assets/img/photo.webp" alt=""><i class="tp" style="left:180px;top:-20px;transform:rotate(-3deg)"></i><span class="cr">ARTIST’S IMPRESSION</span></div>'); show("photo", 29.3, 30.68, -2.2, "drop")
-H.append(strip("fi", "FINISHED IN 2021", X + 40, 1176, 96, "red", CREAM, pad=(28, 10, 18))); show("fi", 30.04, 30.7, -1.4, "slam")
+H.append(strip("fi", "FINISHED IN 2021", X + 40, 1176, 96, "red", CREAM, pad=(28, 10, 18))); show("fi", 29.78, 31.16, -1.4, "slam")
 H.append(strip("wi", "WALK IN", X, 300, 112, "cream")); show("wi", 31.24, 33.24, -1.2); H.append(strip("li", "AND LISTEN", X + 8, 438, 112, "cream")); show("li", 31.76, 33.28, .8)
 # the ask
 rag = lambda w, h, j=26: "polygon(" + ",".join([f"{x}px {rnd.uniform(0, j):.0f}px" for x in range(0, w + 1, 52)] + [f"{w - rnd.uniform(0, j):.0f}px {y}px" for y in range(40, h, 52)] + [f"{w - x}px {h - rnd.uniform(0, j):.0f}px" for x in range(0, w + 1, 52)] + [f"{rnd.uniform(0, j):.0f}px {h - y}px" for y in range(40, h, 52)]) + ")"
@@ -82,7 +82,7 @@ H.append(f'<div id="cta" class="sheet" data-layout-allow-overflow><i class="ps" 
 T.append(f'tl.set("#cta", {{ opacity: 0 }}, 0); tl.set("#cta", {{ opacity: 1 }}, {A0}); tl.fromTo("#cta", {{ x: 1320, rotation: 3 }}, {{ x: 0, rotation: 0, duration: .42, ease: "power3.out" }}, {A0}); tl.to("#cta", {{ x: -1420, rotation: -3, duration: .42, ease: "power2.in" }}, {A1});')
 H.append(strip("cta0", "COMMENT", X, 300, 100, "cream")); show("cta0", 33.3, 36.4, -1.4); H.append(strip("word", "“KAPAS”", X + 4, 428, 206, "mustard", pad=(34, 12, 28))); show("word", 33.56, 36.42, -2, "slam")
 H.append(strip("det", "FOR THE DETAILS", X + 12, 690, 84, "ink", CREAM)); show("det", 34.06, 36.44, 1)
-pic("host", "me_ear", 36, 818, 640, 33.62, 36.46, 0, "y:800", "x:-1200", .36); T.append('tl.to("#host", { rotation: 3, duration: .24, ease: "steps(3)", yoyo: true, repeat: 5 }, 34.1);')
+pic("host", "me_ear", 36, 818, 640, 33.62, 36.46, 0, "y:800", "x:-1200", .36); T.append('tl.to("#host", { rotation: 3, duration: .24, ease: "steps(3)", yoyo: true, repeat: 9 }, 34.0);')
 H.append('<div id="fol" class="card" data-layout-allow-overlap><span><img src="assets/img/logo.svg" alt="senanghomes"></span><b>FOLLOW</b></div>'); show("fol", 35.12, 36.48, -2.4, "slam")
 for n, (t, y, s, bg, ink, q) in enumerate(hk): H.append(strip(f"loop{n}", t, X + 6 * n, y, s, bg, ink)); show(f"loop{n}", round(36.98 + n * .5, 2), 99, q)
 (R / "compositions/heads.html").write_text(f'''<template>
