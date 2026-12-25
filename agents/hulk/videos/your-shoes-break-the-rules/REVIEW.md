@@ -1,0 +1,11 @@
+# Review: Your shoes are breaking the rules
+- **Status:** built 25 Dec 2026. Not scheduled: the owner has not seen it yet.
+- **Built:** a pair of slippers as suspects in a police line-up that turns out to be your own front door. Then paint that stops at the doorstep, three crossed-out suspects, a signed letter, a guard with a trolley, a cell with a 14-day calendar, a bin, a run down a smoky corridor to the KELUAR sign, and a viewing where a messy corridor is wiped clean. The floors below show the same shoes outside every door. At the end the slippers sneak back out and get caught again. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company names or logos, no ringgit amounts.
+- **Measured:** @@
+- **`hyperframes check`:** 0 errors, 17 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** stills of every scene and every camera move, one frame per second of the render, and the cover.
+- **Fixed on the way:** the slippers blinked on the opening frame, the padlock hid their faces, they flew through the bin's open lid, "No warning" touched the exit sign, a pale wall sat behind the title, and the speech check heard "Lock" for "Block", so that line now starts with "If you block".
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The TikTok check runs by itself before posting.
+- **Strongest facts:** all of them. Every rule is quoted from the official text of the Regulations and the Act.
+- **Easy to get wrong:** the taking stands in the by-law on blocked escape routes, so the voice ties it to blocking the way. Buildings can do it; they don't have to. The tip about looking down the corridor is ours, and the screen says so.
+- **Weakest shot:** the opening frame has a quiet lower third until the small print comes in.

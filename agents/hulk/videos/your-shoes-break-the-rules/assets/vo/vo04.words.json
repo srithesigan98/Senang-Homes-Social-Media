@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.03,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "no",
+  "start": 0.262,
+  "end": 0.495
+ },
+ {
+  "id": "w2",
+  "text": "shoes",
+  "start": 0.495,
+  "end": 0.785
+ },
+ {
+  "id": "w3",
+  "text": "out",
+  "start": 0.785,
+  "end": 1.018
+ },
+ {
+  "id": "w4",
+  "text": "there.",
+  "start": 1.018,
+  "end": 1.25
+ },
+ {
+  "id": "w5",
+  "text": "No",
+  "start": 1.5,
+  "end": 1.718
+ },
+ {
+  "id": "w6",
+  "text": "plants.",
+  "start": 1.718,
+  "end": 2.1
+ },
+ {
+  "id": "w7",
+  "text": "No",
+  "start": 2.29,
+  "end": 2.546
+ },
+ {
+  "id": "w8",
+  "text": "shelves.",
+  "start": 2.546,
+  "end": 2.93
+ },
+ {
+  "id": "w9",
+  "text": "Unless",
+  "start": 3.22,
+  "end": 3.578
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.578,
+  "end": 3.757
+ },
+ {
+  "id": "w11",
+  "text": "building",
+  "start": 3.757,
+  "end": 4.175
+ },
+ {
+  "id": "w12",
+  "text": "says",
+  "start": 4.175,
+  "end": 4.414
+ },
+ {
+  "id": "w13",
+  "text": "yes,",
+  "start": 4.414,
+  "end": 4.653
+ },
+ {
+  "id": "w14",
+  "text": "in",
+  "start": 4.653,
+  "end": 4.832
+ },
+ {
+  "id": "w15",
+  "text": "writing.",
+  "start": 4.832,
+  "end": 5.25
+ }
+]
