@@ -124,10 +124,10 @@ calendar:
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
   2027-01:   # free slots (01-08 E, 01-09 P ...): filled at the Sunday 2026-12-27 intake
-    - {date: 2027-01-01, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
-       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
-       project: videos/pavilion-square-the-fold,
-       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-01, slug: new-year-new-landlord, type: education, angle: reality-check,
+       title: "New year, new me: landlord", object: "twelve calendar pages of rent, eight left, and a loan that wants almost twelve, drawn to scale",
+       project: videos/new-year-new-landlord,
+       note: "New Year's Day greeting about getting into property investment, paper collage, Vox style, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-25: 'new year new me, getting into property investment'; one made-up example (RM500,000, RM2,000 rent), no real project, no promise of returns; before it posts: a LANDLORD reply in Zernio, switched on", status: ready}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
        note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
@@ -497,6 +497,10 @@ calendar:
        title: "Meet your neighbours. All 110 of them.", object: "a wall of 110 paper doors with a different neighbour waving in each one", sheet_projects: [One Eleven Menerung],
        project: videos/all-110-neighbours,
        note: "paper cut, Vox style, English Kokoro voice, 37 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the ELEVEN reply in Zernio is still switched on, check whether the building has been handed over (the film says 'Under construction (Dec 2026)', keys expected in the first quarter of 2027), recheck RM1,605,400 in the IG caption on senanghomes.com, and that agents may advertise it; never say how many homes are left", status: ready}
+    - {date: 2027-03-02, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
+       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
+       project: videos/pavilion-square-the-fold,
+       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25)", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,

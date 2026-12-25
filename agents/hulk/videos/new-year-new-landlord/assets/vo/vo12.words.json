@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Do",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.11,
+  "end": 0.17
+ },
+ {
+  "id": "w2",
+  "text": "sum",
+  "start": 0.18,
+  "end": 0.62
+ },
+ {
+  "id": "w3",
+  "text": "with",
+  "start": 0.63,
+  "end": 0.85
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.86,
+  "end": 0.89
+ },
+ {
+  "id": "w5",
+  "text": "month",
+  "start": 0.9,
+  "end": 1.34
+ },
+ {
+  "id": "w6",
+  "text": "empty.",
+  "start": 1.35,
+  "end": 1.95
+ }
+]

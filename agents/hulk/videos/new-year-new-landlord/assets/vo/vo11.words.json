@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Look",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "id": "w1",
+  "text": "up",
+  "start": 0.16,
+  "end": 0.34
+ },
+ {
+  "id": "w2",
+  "text": "what",
+  "start": 0.35,
+  "end": 0.51
+ },
+ {
+  "id": "w3",
+  "text": "similar",
+  "start": 0.52,
+  "end": 0.93
+ },
+ {
+  "id": "w4",
+  "text": "homes",
+  "start": 0.94,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "really",
+  "start": 1.5,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "rent",
+  "start": 1.77,
+  "end": 1.98
+ },
+ {
+  "id": "w7",
+  "text": "for.",
+  "start": 1.99,
+  "end": 2.38
+ }
+]
