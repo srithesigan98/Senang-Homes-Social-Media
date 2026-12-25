@@ -1,5 +1,5 @@
 # Review: Skip your condo fee, lose your TV
-- **Status:** built 25 Dec 2026 (Malaysian time). Not scheduled, waiting for the owner's date.
+- **Status:** built 25 Dec 2026 (Malaysian time). Scheduled for 9 February 2027, 20:30 MYT.
 - **Built:** one TV that gets carried off, and the steps that lead there. A living room with a surfing goose on TV, a letter with a 14-day clock, a lobby notice board, a card reader next to a pool behind glass, a tenant at a door that stays shut, a warrant, a lorry of TVs and rice cookers, an auction, a chained door that bursts open, a bill that splits into five. At the end the camera pulls back out of the TV screen. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 42.0 s, 7.2 MB, -15.0 LUFS, peak -2.8 dBFS, no black or frozen stretches. The voice sits about 15 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (37 dB).
 - **`hyperframes check`:** 0 errors, 12 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

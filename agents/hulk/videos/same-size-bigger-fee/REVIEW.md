@@ -1,5 +1,5 @@
 # Review: Same size, same pool, 30% more
-- **Status:** built 24 Dec 2026. Not scheduled, waiting for the owner's date.
+- **Status:** built 24 Dec 2026. Scheduled for 5 February 2027, 20:30 MYT.
 - **Built:** one gold coin per point. Two towers with a longer and a shorter bill, a law book that shoots out coins, a floor plan that turns into 100 coins, then the same coins as a scoreboard through a frozen corridor, a staircase and a parking bay. The bill as a pie, a piggy bank that sinks, and a sales gallery. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No company, project or developer names, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 40.0 s, 7.7 MB, -15.0 LUFS, peak -3.1 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (40 dB).
 - **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

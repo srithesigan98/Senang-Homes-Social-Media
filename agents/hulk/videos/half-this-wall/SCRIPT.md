@@ -1,6 +1,6 @@
 # You own half of this wall
 
-**Status: built 24 Dec 2026, not scheduled.** Waiting for the owner's date.
+**Status: built 24 Dec 2026, scheduled for 3 February 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`, `the-other-14` and `weakest-shower`, same voice and birds. World, characters and copy are our own. Logo top right for the whole video.
 

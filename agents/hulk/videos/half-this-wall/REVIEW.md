@@ -1,5 +1,5 @@
 # Review: You own half of this wall
-- **Status:** built 24 Dec 2026. Not scheduled, waiting for the owner's date.
+- **Status:** built 24 Dec 2026. Scheduled for 3 February 2027, 20:30 MYT.
 - **Built:** one golden line that cuts a wall between two flats, runs round one of them, and stays in the sky when the building falls away. Then the shared parts, the outside half, a porthole and pink paint, a hammer under a whole tower, and a picture over a hidden pipe. Birds and helpers are reused; the cut-open building, the box of air, the front with its letter, the tower and the x-ray wall are new. Not copied from Kurzgesagt's own videos. No company, project or developer names.
 - **Measured:** 1080x1920, 30 fps, 38.0 s, 8.5 MB, -15.0 LUFS, peak -3.1 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 9.5 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (38 dB).
 - **`hyperframes check`:** 0 errors, 10 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track; one caption close to TikTok's right-hand buttons).

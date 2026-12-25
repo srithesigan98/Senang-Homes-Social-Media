@@ -232,11 +232,31 @@ calendar:
        title: "There's a moon base on Old Klang Road", object: "a hornbill in a space helmet hammers the Jalan Klang Lama sign into the moon, and the moon turns out to hang over a condo", sheet_projects: [Lunar Residence],
        project: videos/lunar-moon-base,
        note: "flat-vector science-explainer look, English Kokoro voice, 36 s seamless loop; owner approved the date 2026-12-24; no prices on screen; before it posts: the LUNAR reply in Zernio is switched on, the developer confirms the advertising permit covers it, recheck RM547,020 in the IG caption on senanghomes.com, and open the NASA link in SCRIPT.md once", status: ready}
+    - {date: 2027-01-30, slug: weakest-shower, type: education, angle: curiosity-loop,
+       title: "The best view can have the weakest shower", object: "a drop of water climbs 30 floors to a shower with a view and arrives as a drip",
+       project: videos/weakest-shower,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 'top three or four floors' comes from a pump maker, named on screen", status: ready}
   2027-02:
     - {date: 2027-02-01, slug: selangor-gave-up-capital, type: education, angle: curiosity-loop,
        title: "Selangor gave up its own capital", object: "KL climbs out of the map of Selangor with the capital's gold star on its towers, and leaves a hole",
        project: videos/selangor-gave-up-capital,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 40 s seamless loop, ends with 'Follow senanghomes for more info' (no comment keyword); owner approved the date 2026-12-25; made for Federal Territory Day, so do not move it past 1 February; no prices, project or developer names; dates of the capital, the arch and the holiday come from search summaries", status: ready}
+    - {date: 2027-02-03, slug: half-this-wall, type: education, angle: curiosity-loop,
+       title: "You own half of this wall", object: "a golden line cuts the wall between two flats in half, then runs round everything the owner really owns",
+       project: videos/half-this-wall,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names", status: ready}
+    - {date: 2027-02-05, slug: same-size-bigger-fee, type: education, angle: curiosity-loop,
+       title: "Same size, same pool, 30% more", object: "one gold coin per share unit, counted out for two towers with the same pool",
+       project: videos/same-size-bigger-fee,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 30% is for two towers in one project, one with cooled corridors (in the small print, not in the voice)", status: ready}
+    - {date: 2027-02-07, slug: neighbours-vote-airbnb, type: education, angle: curiosity-loop,
+       title: "Your neighbours can vote out your Airbnb", object: "a red suitcase and the goose it belongs to get thrown out by a spring",
+       project: videos/neighbours-vote-airbnb,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; keep posts that say a project allows short stays off this day", status: ready}
+    - {date: 2027-02-09, slug: skip-the-condo-fee, type: education, angle: curiosity-loop,
+       title: "Skip your condo fee, lose your TV", object: "two movers carry off a hornbill's TV, and at the end the whole story was on its screen",
+       project: videos/skip-the-condo-fee,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; before it posts: look for news on the Court of Appeal ruling of 26 October 2026 on lock-outs, if it was overturned set status back to approved", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

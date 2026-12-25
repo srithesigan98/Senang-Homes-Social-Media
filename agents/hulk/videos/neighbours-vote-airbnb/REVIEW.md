@@ -1,5 +1,5 @@
 # Review: Your neighbours can vote out your Airbnb
-- **Status:** built 25 Dec 2026 (Malaysian time). Not scheduled, waiting for the owner's date.
+- **Status:** built 25 Dec 2026 (Malaysian time). Scheduled for 7 February 2027, 20:30 MYT.
 - **Built:** one red suitcase that has to leave. A condo with a holiday flat and a spring under the guest, a court with a scale, a rainy night where an umbrella called THE LAW covers a lease but not a holiday, a barrier with a queue of suitcases, a vote on benches with a 21-day calendar, a claw that takes the paddle from an owner who has not paid, and a house-rules board that flips from yes to no. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company logos, no ringgit amounts. "Airbnb" is said and written as the everyday word, without its logo.
 - **Measured:** 1080x1920, 30 fps, 36.0 s, 7.3 MB, -15.0 LUFS, peak -2.9 dBFS, no black or frozen stretches. The voice sits about 16 dB above the music and 12 dB above the effects (medians). A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (40 dB).
 - **`hyperframes check`:** 0 errors, 8 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

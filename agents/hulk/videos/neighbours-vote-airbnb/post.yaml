@@ -1,5 +1,5 @@
 # Post copy for "Your neighbours can vote out your Airbnb" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
-# Not scheduled. When the owner gives a date, add it to video_plan.yaml on main. Not on the same day as a post that says a project allows short stays.
+# Scheduled for 7 February 2027, 20:30 MYT, in video_plan.yaml. Not on the same day as a post that says a project allows short stays.
 # post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-neighbours-vote-airbnb.mp4
 cover: senang-homes-video-neighbours-vote-airbnb-cover.png

@@ -1,6 +1,6 @@
 # Skip your condo fee, lose your TV
 
-**Status: built 25 Dec 2026, not scheduled.** Waiting for the owner's date.
+**Status: built 25 Dec 2026, scheduled for 9 February 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and the reels after it, same voice and birds. World, characters and copy are our own. Logo top right for the whole video.
 

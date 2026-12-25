@@ -7,11 +7,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 |---|---|---|---|
 | 1 | Who builds Malaysia's best homes? | `who-builds-best` | on `main`, 22 Jan 2027 |
 | 2 | Where did the other 14 points go? | `the-other-14` | on `main`, 26 Jan 2027 |
-| 3 | The best view can have the weakest shower | `weakest-shower` | ready, waiting for a date |
-| 4 | You own half of this wall | `half-this-wall` | ready, waiting for a date |
-| 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | ready, waiting for a date |
-| 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | ready, waiting for a date (not next to a post that says a project allows short stays) |
-| 7 | Skip your condo fee, lose your TV | `skip-the-condo-fee` | ready, waiting for a date (look for news on the October 2026 court ruling first) |
+| 3 | The best view can have the weakest shower | `weakest-shower` | on `main`, 30 Jan 2027 |
+| 4 | You own half of this wall | `half-this-wall` | on `main`, 3 Feb 2027 |
+| 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | on `main`, 5 Feb 2027 |
+| 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | on `main`, 7 Feb 2027 |
+| 7 | Skip your condo fee, lose your TV | `skip-the-condo-fee` | on `main`, 9 Feb 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
