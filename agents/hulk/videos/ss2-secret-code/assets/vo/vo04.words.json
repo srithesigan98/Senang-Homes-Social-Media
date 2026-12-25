@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "PJS?",
+  "start": 0.04,
+  "end": 0.79
+ },
+ {
+  "id": "w1",
+  "text": "Petaling",
+  "start": 0.92,
+  "end": 1.466
+ },
+ {
+  "id": "w2",
+  "text": "Jaya,",
+  "start": 1.466,
+  "end": 1.831
+ },
+ {
+  "id": "w3",
+  "text": "Selatan.",
+  "start": 1.831,
+  "end": 2.316
+ },
+ {
+  "id": "w4",
+  "text": "South.",
+  "start": 2.316,
+  "end": 2.62
+ },
+ {
+  "id": "w5",
+  "text": "PJU?",
+  "start": 2.8,
+  "end": 3.49
+ },
+ {
+  "id": "w6",
+  "text": "Utara.",
+  "start": 3.59,
+  "end": 4.04
+ },
+ {
+  "id": "w7",
+  "text": "North.",
+  "start": 4.32,
+  "end": 4.63
+ }
+]

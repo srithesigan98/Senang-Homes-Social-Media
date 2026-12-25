@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "where",
+  "start": 0.217,
+  "end": 0.405
+ },
+ {
+  "id": "w2",
+  "text": "does",
+  "start": 0.405,
+  "end": 0.592
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 0.592,
+  "end": 0.733
+ },
+ {
+  "id": "w4",
+  "text": "go?",
+  "start": 0.733,
+  "end": 0.92
+ },
+ {
+  "id": "w5",
+  "text": "Not",
+  "start": 1.11,
+  "end": 1.36
+ },
+ {
+  "id": "w6",
+  "text": "through",
+  "start": 1.36,
+  "end": 1.61
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.61,
+  "end": 1.81
+ },
+ {
+  "id": "w8",
+  "text": "bed.",
+  "start": 1.81,
+  "end": 2.01
+ },
+ {
+  "id": "w9",
+  "text": "Look",
+  "start": 2.1,
+  "end": 2.351
+ },
+ {
+  "id": "w10",
+  "text": "up.",
+  "start": 2.351,
+  "end": 2.54
+ }
+]

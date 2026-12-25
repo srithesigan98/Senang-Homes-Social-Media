@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Not",
+  "start": 0.04,
+  "end": 0.327
+ },
+ {
+  "id": "w1",
+  "text": "sub",
+  "start": 0.327,
+  "end": 0.557
+ },
+ {
+  "id": "w2",
+  "text": "section.",
+  "start": 0.557,
+  "end": 0.96
+ },
+ {
+  "id": "w3",
+  "text": "It's",
+  "start": 1.12,
+  "end": 1.353
+ },
+ {
+  "id": "w4",
+  "text": "two",
+  "start": 1.353,
+  "end": 1.585
+ },
+ {
+  "id": "w5",
+  "text": "places.",
+  "start": 1.585,
+  "end": 2.05
+ },
+ {
+  "id": "w6",
+  "text": "Sungai",
+  "start": 2.37,
+  "end": 2.847
+ },
+ {
+  "id": "w7",
+  "text": "Way,",
+  "start": 2.847,
+  "end": 3.119
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 3.119,
+  "end": 3.391
+ },
+ {
+  "id": "w9",
+  "text": "Subang.",
+  "start": 3.391,
+  "end": 3.8
+ }
+]

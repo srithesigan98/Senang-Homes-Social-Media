@@ -253,6 +253,10 @@ calendar:
        title: "You own half of this wall", object: "a golden line cuts the wall between two flats in half, then runs round everything the owner really owns",
        project: videos/half-this-wall,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names", status: ready}
+    - {date: 2027-02-04, slug: lightning-hit-this-condo, type: education, angle: curiosity-loop,
+       title: "Lightning just hit this condo", object: "a lightning bolt slides down the side of a condo into the ground while everyone sleeps",
+       project: videos/lightning-hit-this-condo,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 34 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 294 days in Subang and the weather service's plug advice were read through search only", status: ready}
     - {date: 2027-02-05, slug: same-size-bigger-fee, type: education, angle: curiosity-loop,
        title: "Same size, same pool, 30% more", object: "one gold coin per share unit, counted out for two towers with the same pool",
        project: videos/same-size-bigger-fee,
@@ -261,6 +265,10 @@ calendar:
        title: "Your neighbours can vote out your Airbnb", object: "a red suitcase and the goose it belongs to get thrown out by a spring",
        project: videos/neighbours-vote-airbnb,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; keep posts that say a project allows short stays off this day", status: ready}
+    - {date: 2027-02-08, slug: ss2-secret-code, type: education, angle: curiosity-loop,
+       title: "What does the SS in SS2 stand for?", object: "the letters SS as a secret code that a hornbill has to crack",
+       project: videos/ss2-secret-code,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices or home projects; it names United Estates Projects, the developer behind the U in USJ, as history; The Star's article was read through search only, Wikipedia pages opened", status: ready}
     - {date: 2027-02-09, slug: skip-the-condo-fee, type: education, angle: curiosity-loop,
        title: "Skip your condo fee, lose your TV", object: "two movers carry off a hornbill's TV, and at the end the whole story was on its screen",
        project: videos/skip-the-condo-fee,

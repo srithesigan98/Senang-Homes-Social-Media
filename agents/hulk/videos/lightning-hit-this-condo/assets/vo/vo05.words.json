@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.03,
+  "end": 0.305
+ },
+ {
+  "id": "w1",
+  "text": "30,000",
+  "start": 0.305,
+  "end": 1.075
+ },
+ {
+  "id": "w2",
+  "text": "amps.",
+  "start": 1.075,
+  "end": 1.35
+ },
+ {
+  "id": "w3",
+  "text": "Your",
+  "start": 1.52,
+  "end": 1.732
+ },
+ {
+  "id": "w4",
+  "text": "wall",
+  "start": 1.732,
+  "end": 1.998
+ },
+ {
+  "id": "w5",
+  "text": "socket?",
+  "start": 1.998,
+  "end": 2.37
+ },
+ {
+  "id": "w6",
+  "text": "13.",
+  "start": 2.63,
+  "end": 3.14
+ }
+]
