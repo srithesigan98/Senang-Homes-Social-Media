@@ -1,0 +1,50 @@
+# Post copy for "You can break up by text. Not with a condo". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# NOT queued: add to video_plan.yaml with a date when the owner says so.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-break-up-with-a-condo.mp4
+cover: senang-homes-video-break-up-with-a-condo-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You can break up by text. Not with a condo. 💔
+    Two people, one home, one loan. Then it's over, one moves out and stops paying.
+    So you only owe half? Wrong. By law, the bank can ask either one of you for all of it.
+    Want your name off the loan? The bank has to agree.
+    Before you sign, write down 3 things: who pays what, who can buy the other out, and when you sell.
+    Follow Senang Homes for more info.
+  instagram: |-
+    💔 YOU CAN BREAK UP BY TEXT. NOT WITH A CONDO.
+
+    Two people. One home. One loan. Both names on it.
+    Then it's over. One moves out, and stops paying.
+
+    So you only owe half? WRONG.
+    ⚖️ By law, the bank can ask EITHER of you for ALL of it, unless your loan agreement says otherwise (Contracts Act 1950, section 44).
+    Pay it all, and you can claim half back from your ex. Good luck.
+    Want your name off the loan? The BANK has to agree.
+
+    📝 Before you sign with anyone (partner, sibling or friend), write down 3 things:
+    1. Who pays what
+    2. Who can buy the other out
+    3. When you sell
+
+    Love is a feeling. A home loan can be 35 years.
+
+    Would you buy a home with someone else? Tell us below. 👇
+    Follow Senang Homes for more info.
+
+    General info, not legal advice. Ask a lawyer about your own agreement.
+
+    #klproperty #kualalumpur #homeloan #homebuyertips #senanghomes
+  tiktok: |-
+    💔 You can break up by text. Not with a condo.
+
+    Two names on one home loan? By law, the bank can ask either of you for all of it.
+
+    Before you sign, write down 3 things: who pays what, who can buy the other out, and when you sell.
+
+    Follow Senang Homes for more info.
+
+    General info, not legal advice.
+
+    #klproperty #kualalumpur #homeloan #homebuyertips #senanghomes

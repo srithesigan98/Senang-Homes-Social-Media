@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Two",
+  "start": 0.03,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "people.",
+  "start": 0.234,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "One",
+  "start": 0.7,
+  "end": 0.976
+ },
+ {
+  "id": "w3",
+  "text": "home.",
+  "start": 0.976,
+  "end": 1.32
+ },
+ {
+  "id": "w4",
+  "text": "One",
+  "start": 1.57,
+  "end": 1.85
+ },
+ {
+  "id": "w5",
+  "text": "loan.",
+  "start": 1.85,
+  "end": 2.2
+ },
+ {
+  "id": "w6",
+  "text": "Both",
+  "start": 2.32,
+  "end": 2.585
+ },
+ {
+  "id": "w7",
+  "text": "names",
+  "start": 2.585,
+  "end": 2.902
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.902,
+  "end": 3.061
+ },
+ {
+  "id": "w9",
+  "text": "it.",
+  "start": 3.061,
+  "end": 3.22
+ }
+]

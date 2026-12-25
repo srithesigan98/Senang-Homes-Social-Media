@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.05,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.23,
+  "end": 0.37
+ },
+ {
+  "id": "w2",
+  "text": "botanist",
+  "start": 0.37,
+  "end": 0.82
+ },
+ {
+  "id": "w3",
+  "text": "called",
+  "start": 0.82,
+  "end": 1.1
+ },
+ {
+  "id": "w4",
+  "text": "Foxworthy",
+  "start": 1.1,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "had",
+  "start": 1.6,
+  "end": 1.78
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.78,
+  "end": 1.91
+ },
+ {
+  "id": "w7",
+  "text": "wild",
+  "start": 1.91,
+  "end": 2.19
+ },
+ {
+  "id": "w8",
+  "text": "idea.",
+  "start": 2.19,
+  "end": 2.75
+ },
+ {
+  "id": "w9",
+  "text": "Grow",
+  "start": 2.75,
+  "end": 3.0
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.0,
+  "end": 3.1
+ },
+ {
+  "id": "w11",
+  "text": "rainforest,",
+  "start": 3.1,
+  "end": 3.93
+ },
+ {
+  "id": "w12",
+  "text": "from",
+  "start": 3.93,
+  "end": 4.05
+ },
+ {
+  "id": "w13",
+  "text": "scratch.",
+  "start": 4.05,
+  "end": 4.436999999999999
+ }
+]

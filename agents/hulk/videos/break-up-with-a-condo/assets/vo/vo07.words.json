@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Want",
+  "start": 0.03,
+  "end": 0.282
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.282,
+  "end": 0.484
+ },
+ {
+  "id": "w2",
+  "text": "name",
+  "start": 0.484,
+  "end": 0.736
+ },
+ {
+  "id": "w3",
+  "text": "off",
+  "start": 0.736,
+  "end": 0.887
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.887,
+  "end": 1.038
+ },
+ {
+  "id": "w5",
+  "text": "loan?",
+  "start": 1.038,
+  "end": 1.29
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 1.54,
+  "end": 1.694
+ },
+ {
+  "id": "w7",
+  "text": "bank",
+  "start": 1.694,
+  "end": 1.951
+ },
+ {
+  "id": "w8",
+  "text": "has",
+  "start": 1.951,
+  "end": 2.156
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.156,
+  "end": 2.362
+ },
+ {
+  "id": "w10",
+  "text": "agree.",
+  "start": 2.362,
+  "end": 2.67
+ }
+]

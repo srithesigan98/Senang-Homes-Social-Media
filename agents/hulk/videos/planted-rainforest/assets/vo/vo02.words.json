@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "1926,",
+  "start": 0.17,
+  "end": 1.05
+ },
+ {
+  "id": "w2",
+  "text": "this",
+  "start": 1.05,
+  "end": 1.23
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 1.23,
+  "end": 1.4
+ },
+ {
+  "id": "w4",
+  "text": "wasteland.",
+  "start": 1.4,
+  "end": 2.2
+ },
+ {
+  "id": "w5",
+  "text": "Old",
+  "start": 2.2,
+  "end": 2.45
+ },
+ {
+  "id": "w6",
+  "text": "tin",
+  "start": 2.45,
+  "end": 2.65
+ },
+ {
+  "id": "w7",
+  "text": "mine",
+  "start": 2.65,
+  "end": 3.05
+ },
+ {
+  "id": "w8",
+  "text": "ponds,",
+  "start": 3.05,
+  "end": 3.6
+ },
+ {
+  "id": "w9",
+  "text": "vegetable",
+  "start": 3.6,
+  "end": 3.95
+ },
+ {
+  "id": "w10",
+  "text": "farms,",
+  "start": 3.95,
+  "end": 4.3
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 4.3,
+  "end": 4.42
+ },
+ {
+  "id": "w12",
+  "text": "almost",
+  "start": 4.42,
+  "end": 4.8
+ },
+ {
+  "id": "w13",
+  "text": "no",
+  "start": 4.8,
+  "end": 5.1
+ },
+ {
+  "id": "w14",
+  "text": "trees.",
+  "start": 5.1,
+  "end": 5.6739999999999995
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.299
+ },
+ {
+  "id": "w1",
+  "text": "scan",
+  "start": 0.299,
+  "end": 0.636
+ },
+ {
+  "id": "w2",
+  "text": "first.",
+  "start": 0.636,
+  "end": 1.04
+ },
+ {
+  "id": "w3",
+  "text": "Pay",
+  "start": 1.27,
+  "end": 1.542
+ },
+ {
+  "id": "w4",
+  "text": "later.",
+  "start": 1.542,
+  "end": 1.95
+ }
+]

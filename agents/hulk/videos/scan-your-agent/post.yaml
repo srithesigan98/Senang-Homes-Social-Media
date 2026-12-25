@@ -1,0 +1,43 @@
+# Post copy for "Don't trust your property agent. Scan them". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# NOT queued: add to video_plan.yaml with a date when the owner says so.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-scan-your-agent.mp4
+cover: senang-homes-video-scan-your-agent-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Don't trust your property agent. Not even ours. Scan them. 📱
+    In Malaysia, every real negotiator carries a tag with a photo, a number and a QR code. Scan it. Same face, same name, same agency?
+    Then check the web address: the real register ends in .gov.my. Scammers make QR codes too.
+    And your deposit never goes into the agent's own account.
+    Scan first. Pay later.
+    Follow Senang Homes for more info.
+  instagram: |-
+    📱 DON'T TRUST YOUR PROPERTY AGENT. NOT EVEN OURS. SCAN THEM.
+
+    In Malaysia, every real negotiator carries a TAG with a photo, a number and a QR code.
+
+    ✅ Scan it. It should open the official register.
+    ✅ SAME face, name and agency?
+    ✅ Check the web address: the real one ends in .GOV.MY. Scammers make QR codes too.
+    🚫 No tag, no number? That's an illegal broker.
+    🚫 NEVER pay a deposit into the agent's own account. It goes to the agency's client account, the lawyer or the developer.
+
+    Scan first. Pay later.
+
+    Send this to someone who is house hunting. 👇
+    Follow Senang Homes for more info.
+
+    The tag and code in the video are our own drawings.
+
+    #klproperty #kualalumpur #scamalert #homebuyertips #senanghomes
+  tiktok: |-
+    📱 Don't trust your property agent. Not even ours. Scan them.
+
+    Every real negotiator in Malaysia carries a tag with a photo, a number and a QR code. Same face, same name, same agency? And does the web address end in .gov.my?
+
+    Scan first. Pay later.
+
+    Follow Senang Homes for more info.
+
+    #klproperty #kualalumpur #scamalert #homebuyertips #senanghomes

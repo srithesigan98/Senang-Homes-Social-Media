@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Scan",
+  "start": 0.05,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "it.",
+  "start": 0.3,
+  "end": 0.45
+ },
+ {
+  "id": "w2",
+  "text": "It",
+  "start": 0.45,
+  "end": 0.6
+ },
+ {
+  "id": "w3",
+  "text": "should",
+  "start": 0.6,
+  "end": 0.8
+ },
+ {
+  "id": "w4",
+  "text": "open",
+  "start": 0.8,
+  "end": 1.1
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.1,
+  "end": 1.25
+ },
+ {
+  "id": "w6",
+  "text": "official",
+  "start": 1.25,
+  "end": 1.6
+ },
+ {
+  "id": "w7",
+  "text": "register.",
+  "start": 1.6,
+  "end": 2.05
+ },
+ {
+  "id": "w8",
+  "text": "Same",
+  "start": 2.29,
+  "end": 2.68
+ },
+ {
+  "id": "w9",
+  "text": "face.",
+  "start": 2.68,
+  "end": 3.07
+ },
+ {
+  "id": "w10",
+  "text": "Same",
+  "start": 3.32,
+  "end": 3.68
+ },
+ {
+  "id": "w11",
+  "text": "name.",
+  "start": 3.68,
+  "end": 4.04
+ },
+ {
+  "id": "w12",
+  "text": "Same",
+  "start": 4.19,
+  "end": 4.526
+ },
+ {
+  "id": "w13",
+  "text": "agency.",
+  "start": 4.526,
+  "end": 5.13
+ }
+]
