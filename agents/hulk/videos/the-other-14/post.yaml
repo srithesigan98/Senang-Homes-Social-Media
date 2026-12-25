@@ -1,5 +1,5 @@
 # Post copy for "Where did the other 14 points go?" (part 2 of who-builds-best, same flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
-# Queued in video_plan.yaml for 26 Jan 2027, 20:30 MYT. It has to post after part 1 (22 Jan 2027).
+# Queued in video_plan.yaml for 11 Feb 2027, 20:30 MYT. It has to post after part 1 (26 Jan 2027).
 # post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-the-other-14.mp4
 cover: senang-homes-video-the-other-14-cover.png
