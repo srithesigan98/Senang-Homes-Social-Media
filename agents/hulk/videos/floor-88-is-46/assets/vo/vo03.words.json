@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "More",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "id": "w1",
+  "text": "than",
+  "start": 0.2,
+  "end": 0.33
+ },
+ {
+  "id": "w2",
+  "text": "40",
+  "start": 0.34,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "numbers,",
+  "start": 0.68,
+  "end": 1.23
+ },
+ {
+  "id": "w4",
+  "text": "just",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "gone.",
+  "start": 1.61,
+  "end": 2.12
+ }
+]

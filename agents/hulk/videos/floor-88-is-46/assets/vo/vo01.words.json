@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.16,
+  "end": 0.3
+ },
+ {
+  "id": "w2",
+  "text": "floor",
+  "start": 0.31,
+  "end": 0.69
+ },
+ {
+  "id": "w3",
+  "text": "88.",
+  "start": 0.7,
+  "end": 1.34
+ },
+ {
+  "id": "w4",
+  "text": "Except,",
+  "start": 1.5,
+  "end": 1.98
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 1.99,
+  "end": 2.14
+ },
+ {
+  "id": "w6",
+  "text": "isn't.",
+  "start": 2.15,
+  "end": 2.52
+ },
+ {
+  "id": "w7",
+  "text": "It's",
+  "start": 2.76,
+  "end": 2.91
+ },
+ {
+  "id": "w8",
+  "text": "floor",
+  "start": 2.92,
+  "end": 3.19
+ },
+ {
+  "id": "w9",
+  "text": "46.",
+  "start": 3.2,
+  "end": 4.04
+ }
+]

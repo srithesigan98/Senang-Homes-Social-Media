@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Some",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "go",
+  "start": 0.21,
+  "end": 0.36
+ },
+ {
+  "id": "w2",
+  "text": "missing",
+  "start": 0.37,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "because",
+  "start": 1.03,
+  "end": 1.35
+ },
+ {
+  "id": "w4",
+  "text": "they're",
+  "start": 1.36,
+  "end": 1.57
+ },
+ {
+  "id": "w5",
+  "text": "unlucky.",
+  "start": 1.58,
+  "end": 2.14
+ },
+ {
+  "id": "w6",
+  "text": "In",
+  "start": 2.5,
+  "end": 2.6
+ },
+ {
+  "id": "w7",
+  "text": "Chinese,",
+  "start": 2.61,
+  "end": 3.26
+ },
+ {
+  "id": "w8",
+  "text": "four",
+  "start": 3.27,
+  "end": 3.55
+ },
+ {
+  "id": "w9",
+  "text": "sounds",
+  "start": 3.56,
+  "end": 3.86
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.87,
+  "end": 3.9
+ },
+ {
+  "id": "w11",
+  "text": "lot",
+  "start": 3.91,
+  "end": 4.16
+ },
+ {
+  "id": "w12",
+  "text": "like",
+  "start": 4.17,
+  "end": 4.41
+ },
+ {
+  "id": "w13",
+  "text": "death.",
+  "start": 4.42,
+  "end": 4.85
+ }
+]
