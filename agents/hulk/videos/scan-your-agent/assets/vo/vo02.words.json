@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia,",
+  "start": 0.189,
+  "end": 0.64
+ },
+ {
+  "id": "w2",
+  "text": "every",
+  "start": 0.77,
+  "end": 1.046
+ },
+ {
+  "id": "w3",
+  "text": "real",
+  "start": 1.046,
+  "end": 1.378
+ },
+ {
+  "id": "w4",
+  "text": "negotiator",
+  "start": 1.378,
+  "end": 2.041
+ },
+ {
+  "id": "w5",
+  "text": "carries",
+  "start": 2.041,
+  "end": 2.373
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 2.373,
+  "end": 2.539
+ },
+ {
+  "id": "w7",
+  "text": "tag.",
+  "start": 2.539,
+  "end": 2.76
+ },
+ {
+  "id": "w8",
+  "text": "A",
+  "start": 3.13,
+  "end": 3.304
+ },
+ {
+  "id": "w9",
+  "text": "photo.",
+  "start": 3.304,
+  "end": 3.71
+ },
+ {
+  "id": "w10",
+  "text": "A",
+  "start": 3.95,
+  "end": 4.103
+ },
+ {
+  "id": "w11",
+  "text": "number.",
+  "start": 4.103,
+  "end": 4.41
+ },
+ {
+  "id": "w12",
+  "text": "And",
+  "start": 4.6,
+  "end": 4.8
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 4.8,
+  "end": 4.95
+ },
+ {
+  "id": "w14",
+  "text": "QR",
+  "start": 4.95,
+  "end": 5.35
+ },
+ {
+  "id": "w15",
+  "text": "code.",
+  "start": 5.35,
+  "end": 5.6
+ }
+]

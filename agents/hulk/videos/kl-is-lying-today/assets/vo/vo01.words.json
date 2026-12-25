@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "KL",
+  "start": 0.04,
+  "end": 0.443
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.443,
+  "end": 0.645
+ },
+ {
+  "id": "w2",
+  "text": "lying",
+  "start": 0.645,
+  "end": 1.049
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 1.049,
+  "end": 1.318
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 1.318,
+  "end": 1.587
+ },
+ {
+  "id": "w5",
+  "text": "today.",
+  "start": 1.587,
+  "end": 1.99
+ }
+]

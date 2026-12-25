@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.208
+ },
+ {
+  "id": "w1",
+  "text": "lake",
+  "start": 0.208,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "was",
+  "start": 0.55,
+  "end": 0.789
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.789,
+  "end": 0.968
+ },
+ {
+  "id": "w4",
+  "text": "biggest",
+  "start": 0.968,
+  "end": 1.387
+ },
+ {
+  "id": "w5",
+  "text": "open",
+  "start": 1.387,
+  "end": 1.745
+ },
+ {
+  "id": "w6",
+  "text": "tin",
+  "start": 1.745,
+  "end": 1.984
+ },
+ {
+  "id": "w7",
+  "text": "mine",
+  "start": 1.984,
+  "end": 2.283
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.283,
+  "end": 2.462
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.462,
+  "end": 2.641
+ },
+ {
+  "id": "w10",
+  "text": "world.",
+  "start": 2.641,
+  "end": 3.0
+ }
+]

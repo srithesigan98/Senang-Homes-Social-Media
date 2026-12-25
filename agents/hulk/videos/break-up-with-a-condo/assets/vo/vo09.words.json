@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Love",
+  "start": 0.04,
+  "end": 0.264
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.264,
+  "end": 0.431
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.431,
+  "end": 0.599
+ },
+ {
+  "id": "w3",
+  "text": "feeling.",
+  "start": 0.599,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "A",
+  "start": 1.29,
+  "end": 1.472
+ },
+ {
+  "id": "w5",
+  "text": "home",
+  "start": 1.472,
+  "end": 1.776
+ },
+ {
+  "id": "w6",
+  "text": "loan",
+  "start": 1.776,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 2.18,
+  "end": 2.397
+ },
+ {
+  "id": "w8",
+  "text": "be",
+  "start": 2.397,
+  "end": 2.613
+ },
+ {
+  "id": "w9",
+  "text": "35",
+  "start": 2.613,
+  "end": 3.209
+ },
+ {
+  "id": "w10",
+  "text": "years.",
+  "start": 3.209,
+  "end": 3.48
+ }
+]

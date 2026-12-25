@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "Before",
+  "start": 0.04,
+  "end": 0.354
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.354,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "pay",
+  "start": 0.534,
+  "end": 0.714
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.714,
+  "end": 0.938
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.938,
+  "end": 1.073
+ },
+ {
+  "id": "w5",
+  "text": "view,",
+  "start": 1.073,
+  "end": 1.297
+ },
+ {
+  "id": "w6",
+  "text": "check",
+  "start": 1.297,
+  "end": 1.522
+ },
+ {
+  "id": "w7",
+  "text": "who",
+  "start": 1.522,
+  "end": 1.701
+ },
+ {
+  "id": "w8",
+  "text": "owns",
+  "start": 1.701,
+  "end": 1.926
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 1.926,
+  "end": 2.061
+ },
+ {
+  "id": "w10",
+  "text": "trees.",
+  "start": 2.061,
+  "end": 2.33
+ },
+ {
+  "id": "w11",
+  "text": "And",
+  "start": 2.66,
+  "end": 2.844
+ },
+ {
+  "id": "w12",
+  "text": "check",
+  "start": 2.844,
+  "end": 3.073
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.073,
+  "end": 3.211
+ },
+ {
+  "id": "w14",
+  "text": "city",
+  "start": 3.211,
+  "end": 3.44
+ },
+ {
+  "id": "w15",
+  "text": "plan.",
+  "start": 3.44,
+  "end": 3.67
+ },
+ {
+  "id": "w16",
+  "text": "It's",
+  "start": 3.93,
+  "end": 4.101
+ },
+ {
+  "id": "w17",
+  "text": "public.",
+  "start": 4.101,
+  "end": 4.4
+ }
+]

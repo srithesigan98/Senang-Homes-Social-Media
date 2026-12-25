@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.04,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "1928,",
+  "start": 0.22,
+  "end": 1.0
+ },
+ {
+  "id": "w2",
+  "text": "42",
+  "start": 1.0,
+  "end": 1.4
+ },
+ {
+  "id": "w3",
+  "text": "hectares.",
+  "start": 1.4,
+  "end": 2.25
+ },
+ {
+  "id": "w4",
+  "text": "That's",
+  "start": 2.25,
+  "end": 2.5
+ },
+ {
+  "id": "w5",
+  "text": "59",
+  "start": 2.5,
+  "end": 3.05
+ },
+ {
+  "id": "w6",
+  "text": "football",
+  "start": 3.05,
+  "end": 3.45
+ },
+ {
+  "id": "w7",
+  "text": "fields.",
+  "start": 3.45,
+  "end": 4.25
+ },
+ {
+  "id": "w8",
+  "text": "By",
+  "start": 4.25,
+  "end": 4.42
+ },
+ {
+  "id": "w9",
+  "text": "1957,",
+  "start": 4.42,
+  "end": 5.2
+ },
+ {
+  "id": "w10",
+  "text": "220.",
+  "start": 5.2,
+  "end": 6.569999999999999
+ }
+]

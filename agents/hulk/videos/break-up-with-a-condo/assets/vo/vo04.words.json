@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.25,
+  "end": 0.47
+ },
+ {
+  "id": "w2",
+  "text": "only",
+  "start": 0.47,
+  "end": 0.8
+ },
+ {
+  "id": "w3",
+  "text": "owe",
+  "start": 0.8,
+  "end": 0.965
+ },
+ {
+  "id": "w4",
+  "text": "half,",
+  "start": 0.965,
+  "end": 1.185
+ },
+ {
+  "id": "w5",
+  "text": "right?",
+  "start": 1.185,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "Wrong.",
+  "start": 1.71,
+  "end": 2.1
+ }
+]
