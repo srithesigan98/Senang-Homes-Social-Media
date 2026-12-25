@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Original 35.5 s bed, synthesised here with the synths of the-other-14, new tune: a small brave march in D minor for a guard made of water, a drip in every corner, a slow dry middle and a bright refill. 18 bars; the last bar leads back into the first.
+"""Original 36.05 s bed, synthesised here with the synths of the-other-14, new tune: a small brave march in D minor for a guard made of water, a drip in every corner, a slow dry middle and a bright refill. 18 bars; the last bar leads back into the first.
 Usage: music.py <bed.wav>, then encode it to assets/bgm/track.mp3"""
 import json, re, sys
 import numpy as np, soundfile as sf
 from pathlib import Path
 from scipy.signal import butter, sosfilt, fftconvolve
-R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 35.5; BAR = DUR / 18; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(97)
+R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 36.05; BAR = DUR / 18; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(97)
 NM = dict(C=0, Db=1, D=2, Eb=3, E=4, F=5, Gb=6, G=7, Ab=8, A=9, Bb=10, B=11); hz = lambda s: 440 * 2 ** ((3 + NM[s[:-1]] + 12 * (int(s[-1]) + 1) - 69) / 12)
 filt = lambda x, fc, kind='low', o=2: sosfilt(butter(o, fc, kind, fs=SR, output='sos'), x, axis=0)
 bus = {k: np.zeros((T, 2)) for k in ('mar', 'bass', 'perc', 'brass', 'glock', 'pad')}

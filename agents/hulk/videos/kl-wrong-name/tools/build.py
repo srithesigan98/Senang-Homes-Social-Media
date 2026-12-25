@@ -16,6 +16,14 @@ POP = lambda i: ("pop-a", "pop-b")[i % 2]
 CUT = {"vo02": .34, "vo03": .32, "vo04": .34, "vo05": .32, "vo06": .32, "vo07": .32, "vo08": .32, "vo09": .34}  # how long before the first word the camera leaves, as in scenes.js
 SFX = [  # file, time, volume: each one lands on something visible
     *[("whoosh-b" if i % 2 else "whoosh-a", W(v, 0) - c - .02, .36) for i, (v, c) in enumerate(CUT.items())],
+    ("tick", .02, .2), ("boing", W("vo01", 4), .34), ("pop-a", W("vo01", 5), .26),
+    ("impact-soft", W("vo02", 2), .5), ("splash", W("vo02", 2), .4), ("pop-a", W("vo02", 5), .4), ("pop-b", W("vo02", 8), .32), ("pop-a", W("vo02", 8) + .24, .32), ("ding", W("vo02", 10), .34),
+    ("rumble", W("vo03", 0), .18), ("pop-b", W("vo03", 6), .26), ("ding", W("vo03", 9), .34), ("tap", W("vo03", 9) + .3, .5), ("splash", W("vo03", 14), .5),
+    ("pop-a", W("vo04", 3), .4), ("tock", W("vo04", 8), .24), ("impact", W("vo04", 11) + .14, .55), ("tap", W("vo04", 11) + .16, .4),
+    *[(POP(i), W("vo05", 3) + i * .16, .3) for i in range(3)], ("tock", W("vo05", 7), .28), ("ding", W("vo05", 10), .34), ("pop-b", W("vo05", 12), .4),
+    ("pop-a", W("vo06", 1), .34), *[("tick", W("vo06", 1) + .3 + i * .22, .2) for i in range(4)], ("ding", W("vo06", 6), .34), ("whoosh-a", W("vo06", 8) + .1, .42), ("pop-b", W("vo06", 9), .34), ("boing", W("vo06", 11) + .1, .34), ("splash", W("vo06", 14), .6), ("impact-soft", W("vo06", 14), .4),
+    ("tock", W("vo07", 0) - .1, .3), ("pop-a", W("vo07", 1) + .12, .36), ("pop-b", W("vo07", 3) + .12, .36), ("impact-soft", W("vo07", 6), .5), ("ding", W("vo07", 8), .3), ("boing", W("vo07", 10), .34),
+    ("tap", W("vo08", 5), .3), ("ding", W("vo08", 7), .38), ("pop-a", W("vo08", 10), .4), ("tock", W("vo08", 11), .3), ("tock", W("vo08", 11) + .16, .3), ("rumble", W("vo08", 13), .3), ("splash", W("vo08", 15) + .25, .4),
     ("pop-b", W("vo09", 0), .45), ("tap", E("vo09") + .0, .5), ("pop-b", FILM - .3, .25)]
 SFX = [x for x in SFX if x[1] < FILM - .1]
 

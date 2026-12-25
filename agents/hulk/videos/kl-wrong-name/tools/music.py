@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Original 37 s bed, synthesised here with the synths of the-other-14, new tune: a heavy-footed march in G whose tune is passed down an octave each time a smaller crane takes over. 18 bars; the last bar leads back into the first.
+"""Original 36.7 s bed, synthesised here with the synths of the-other-14, new tune: a strolling detective tune in F for a city that lost its name, a bicycle run down the hill, an old slow voice for the sign, rain at the end. 18 bars; the last bar leads back into the first.
 Usage: music.py <bed.wav>, then encode it to assets/bgm/track.mp3"""
 import json, re, sys
 import numpy as np, soundfile as sf
 from pathlib import Path
 from scipy.signal import butter, sosfilt, fftconvolve
-R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 37.0; BAR = DUR / 18; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(37)
+R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 36.7; BAR = DUR / 18; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(113)
 NM = dict(C=0, Db=1, D=2, Eb=3, E=4, F=5, Gb=6, G=7, Ab=8, A=9, Bb=10, B=11); hz = lambda s: 440 * 2 ** ((3 + NM[s[:-1]] + 12 * (int(s[-1]) + 1) - 69) / 12)
 filt = lambda x, fc, kind='low', o=2: sosfilt(butter(o, fc, kind, fs=SR, output='sos'), x, axis=0)
 bus = {k: np.zeros((T, 2)) for k in ('mar', 'bass', 'perc', 'brass', 'glock', 'pad')}
@@ -54,9 +54,8 @@ def bounce(i, c, w=1., lead=()):
     for q in (1, 3): clap(t + q * B, .45 * w)
     for q, n in lead: glock(t + q * B, n, .24 * w)
 CH.update({'Am': ('A2', 'E2', ['A3', 'C4', 'E4', 'A4']), 'Em': ('E2', 'B2', ['G3', 'B3', 'E4', 'G4']), 'E': ('E2', 'B2', ['Ab3', 'B3', 'E4', 'Ab4']), 'G': ('G2', 'D2', ['G3', 'B3', 'D4', 'G4']), 'D7': ('D2', 'A2', ['A3', 'C4', 'Gb4', 'A4'])})
-CH.update({'Eb': ('Eb2', 'Bb2', ['G3', 'Bb3', 'Eb4', 'G4'])})
-BARS = ['G', 'C', 'Em', 'D7', 'G', 'C', 'G', 'D7', 'Em', 'C', 'Am', 'D7', 'G', 'C', 'G', 'C', 'Am', 'D7']
-for i, c in enumerate(BARS): pad(i * BAR, BAR, CH[c][2][:3], [0.9, 0.9, 0.7, 0.8, 0.9, 1.0, 0.9, 0.9, 0.7, 0.8, 0.7, 0.9, 1.1, 1.1, 1.0, 0.8, 0.8, 0.9][i])
+BARS = ['F', 'Dm', 'Bb', 'C', 'Gm', 'C', 'F', 'Dm', 'Gm', 'F', 'Bb', 'C', 'Dm', 'Bb', 'F', 'Gm', 'C', 'C']
+for i, c in enumerate(BARS): pad(i * BAR, BAR, CH[c][2][:3], [1.0, 0.9, 0.95, 1.0, 0.9, 0.95, 1.05, 0.75, 0.75, 0.95, 1.05, 1.05, 0.75, 0.85, 0.95, 0.85, 1.0, 1.0][i])
 def sneak(i, c, w=1., lead=()):   # tiptoe: a walking bass, off-beat plucks, brushes
     t = i * BAR; a, b, ch = CH[c]
     for q, n, v in ((0, a, .85), (1, b, .6), (2, a, .75), (2.75, b, .45), (3.25, a, .55)): tuba(t + q * B, n, v * w, .2)
@@ -64,16 +63,15 @@ def sneak(i, c, w=1., lead=()):   # tiptoe: a walking bass, off-beat plucks, bru
     for q in range(8): shaker(t + q * B / 2, (.4 if q % 2 else .18) * w)
     for q in (1, 3): clap(t + q * B, .22 * w)
     for q, n in lead: glock(t + q * B, n, .24 * w)
-HOOK = [(0, 'D6'), (.75, 'B5'), (1.5, 'G5'), (2, 'A5'), (2.5, 'B5'), (3, 'D6')]
-chase(0, 'G', 1.05, HOOK)   # stuck on the roof
-sneak(1, 'C', 1., [(0, 'E6'), (1.5, 'C6')]); sneak(2, 'Em', .95, [(0, 'B5'), (1, 'G5'), (2, 'E5')]); chase(3, 'D7', .95, [(0, 'A5'), (1, 'C6'), (2, 'Gb6')])   # not the lift, not the ground
-bounce(4, 'G', 1., HOOK); bounce(5, 'C', 1., [(0, 'E6'), (1.5, 'G6'), (2.5, 'E6')])   # one last job
-chase(6, 'G', 1., [(0, 'D6'), (1, 'B5'), (2, 'G5')]); chase(7, 'D7', 1., [(0, 'C6'), (1, 'A5'), (2, 'Gb5')])   # piece by piece
-bounce(8, 'Em', .95, [(0, 'B5'), (.75, 'G5'), (1.5, 'E5'), (2, 'Gb5'), (2.5, 'G5'), (3, 'B5')]); sneak(9, 'C', .95, [(0, 'G5'), (1, 'E5'), (2, 'C5')])   # smaller, and again
-sneak(10, 'Am', .95, [(0, 'E5'), (1, 'C5'), (2, 'A5')]); bounce(11, 'D7', 1., [(0, 'D5'), (1, 'Gb5'), (2, 'A5'), (3, 'C6')])   # by hand, down inside
-brass(12 * BAR, 1.2, ['G2', 'D3', 'G3', 'B3'], .85); bounce(12, 'G', 1.05, [(0, 'D6'), (1, 'G6'), (2, 'B6')]); brass(13 * BAR, .9, ['C3', 'G3', 'C4', 'E4'], .6); bounce(13, 'C', 1.05, [(0, 'E6'), (1.5, 'G6')])   # the tallest towers
-bounce(14, 'G', 1., HOOK); sneak(15, 'C', .85, [(0, 'E5'), (2, 'G5')])   # smile, but wait
-bounce(16, 'Am', .95, [(0, 'C6'), (1.5, 'A5')]); chase(17, 'D7', 1., [(0, 'A5'), (1, 'C6'), (2, 'Gb6'), (3, 'A5'), (3.5, 'C6')])
+HOOK = [(0, 'C6'), (.5, 'A5'), (1, 'F5'), (2, 'G5'), (2.5, 'A5'), (3, 'C6')]
+chase(0, 'F', 1.05, HOOK); sneak(1, 'Dm', .95, [(0, 'D5'), (1, 'F5'), (2, 'A5')])   # the sticker; mud
+bounce(2, 'Bb', 1., [(0, 'D6'), (1.5, 'Bb5'), (2.5, 'F5')]); bounce(3, 'C', .95, [(0, 'E6'), (1, 'C6'), (2, 'G5')])   # two rivers; the small one
+sneak(4, 'Gm', .95, [(0, 'Bb5'), (1.5, 'D6')]); bounce(5, 'C', 1., [(0, 'G5'), (.75, 'C6'), (1.5, 'E6')])
+chase(6, 'F', 1.1, [(0, 'A5'), (1, 'C6'), (2, 'F6')]); sneak(7, 'Dm', .8, [(0, 'A5'), (2, 'F5')]); sneak(8, 'Gm', .8, [(0, 'D6'), (1.5, 'Bb5')])   # Gombak; the missing river
+bounce(9, 'F', 1., [(0, 'C6'), (.5, 'A5'), (1, 'C6'), (2, 'F6')]); chase(10, 'Bb', 1.05, [(0, 'F6'), (.5, 'D6'), (1, 'Bb5'), (1.5, 'F5'), (2, 'D5')]); bounce(11, 'C', 1.05, [(0, 'E5'), (1, 'G5'), (2, 'C6')])   # up, down, splash
+sneak(12, 'Dm', .8, [(0, 'F5'), (2, 'A5')]); sneak(13, 'Bb', .85, [(0, 'D6'), (1.5, 'F6')])   # the old sign
+bounce(14, 'F', 1., [(0, 'A5'), (.75, 'C6'), (2, 'F6')]); sneak(15, 'Gm', .9, [(0, 'D6'), (.5, 'Bb5'), (1.5, 'G5')])   # read, ask
+bounce(16, 'C', 1., [(0, 'C6'), (1, 'E6'), (2, 'G6')]); chase(17, 'C', 1., [(0, 'G5'), (1, 'E5'), (2, 'C5'), (3, 'G5')])
 n = int(.9 * SR); ir = rng.standard_normal((n, 2)) * np.exp(-np.arange(n) / SR * 7)[:, None]; ir = filt(filt(ir, 6000), 300, 'high'); ir /= np.sqrt((ir ** 2).sum(0))
 send = bus['mar'] * .6 + bus['pad'] * .3 + bus['glock'] * .7 + bus['perc'] * .2 + bus['brass'] * .4; wet = np.stack([fftconvolve(send[:, c], ir[:, c])[:T] for c in (0, 1)], 1)
 mix = bus['mar'] * .8 + bus['bass'] * .42 + bus['perc'] * .5 + bus['glock'] * .5 + bus['brass'] * .4 + bus['pad'] * .26 + wet * .3

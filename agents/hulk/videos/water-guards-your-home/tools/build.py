@@ -3,8 +3,8 @@
 import html, json, subprocess
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
-FILM = 35.5
-START = {"vo01": 0.1, "vo02": 2.6, "vo03": 7.35, "vo04": 10.81, "vo05": 14.94, "vo06": 20.13, "vo07": 22.29, "vo08": 27.65, "vo09": 32.27}
+FILM = 36.05
+START = {"vo01": 0.1, "vo02": 2.6, "vo03": 7.35, "vo04": 11.36, "vo05": 15.49, "vo06": 20.68, "vo07": 22.84, "vo08": 28.2, "vo09": 32.82}
 
 words = {v: [(w["text"], round(s + w["start"], 2), round(s + w["end"], 2)) for w in json.loads((R / f"assets/vo/{v}.words.json").read_text())] for v, s in START.items()}
 W = lambda v, i: words[v][i][1]
