@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Follow",
+  "start": 0.05,
+  "end": 0.488
+ },
+ {
+  "id": "w1",
+  "text": "senanghomes,",
+  "start": 0.488,
+  "end": 1.24
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 1.47,
+  "end": 1.736
+ },
+ {
+  "id": "w3",
+  "text": "more",
+  "start": 1.736,
+  "end": 2.001
+ },
+ {
+  "id": "w4",
+  "text": "info.",
+  "start": 2.001,
+  "end": 2.32
+ }
+]

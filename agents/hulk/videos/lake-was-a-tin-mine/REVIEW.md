@@ -1,0 +1,9 @@
+# Review: This lake was a tin mine
+- **Status:** built 25 Dec 2026, not queued. Suggested: any free day in February 2027.
+- **Measured:** Render still running when this was written. A speech-to-text pass on the mix gives the script back.
+- **`hyperframes check`:** 0 errors, 9 warnings. The warnings are kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** stills of every scene and every page or scene change, and a contact sheet of the render.
+- **Fixed on the way:** the pit showed its colours before anyone dug, it hung out of the page while turning, the piles did not reach the condo, signs hid the water.
+- **Handled with care:** The lake is named only in the small print, as a place. No hotel, mall, developer or project is named. It does not say that any building is unsafe.
+- **Weakest fact:** "A third of the city" and "90 metres" come from one engineering paper, read only as a search summary.
+- **Not done:** nobody has listened to it. The voice is local Kokoro.

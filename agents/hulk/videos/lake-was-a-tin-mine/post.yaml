@@ -1,0 +1,42 @@
+# Post copy for "This lake was a tin mine". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# NOT queued: add to video_plan.yaml with a date when the owner says so.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-lake-was-a-tin-mine.mp4
+cover: senang-homes-video-lake-was-a-tin-mine-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    This lake was the biggest open tin mine in the world. ⛏️
+    More than 100 metres down: deep enough to hide a 30-storey condo. In the 1980s the tin ran out, and water filled the hole.
+    Today it's hotels, a mall, a golf course and homes.
+    KL was full of tin mines. Under about a third of the city, the ground is deep and soft. So good buildings stand on piles.
+    Before you buy, ask: how deep do the piles go?
+    Follow Senang Homes for more info.
+  instagram: |-
+    ⛏️ THIS LAKE WAS THE BIGGEST OPEN TIN MINE IN THE WORLD
+
+    They dug more than 100 METRES down, at Sungai Besi. Deep enough to hide a 30-storey condo.
+    In the 1980s, the tin ran out. The digging stopped, and WATER FILLED THE HOLE.
+    Today: hotels, a mall, a golf course and homes. 🦢
+
+    But KL was full of tin mines. Under about A THIRD of the city, the ground is deep and soft.
+    So good buildings stand on legs: PILES that go down through the mud. Some in KL go 90 metres down.
+
+    🔍 Before you buy, ask one question: HOW DEEP DO THE PILES GO? Ask for the soil report and the piling record.
+
+    Did you know this lake was a mine? 👇
+    Follow Senang Homes for more info.
+
+    Every site is different. Ask an engineer about yours.
+
+    #klproperty #kualalumpur #klhistory #tinmine #senanghomes
+  tiktok: |-
+    ⛏️ This lake was the biggest open tin mine in the world. Deep enough to hide a 30-storey condo.
+
+    Before you buy a home, ask one question: how deep do the piles go?
+
+    Follow Senang Homes for more info.
+
+    Sungai Besi, near Kuala Lumpur. Every site is different.
+
+    #klproperty #kualalumpur #klhistory #tinmine #senanghomes
