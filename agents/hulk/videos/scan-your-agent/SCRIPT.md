@@ -1,6 +1,6 @@
 # Don't trust your property agent. Scan them
 
-**Status: built 25 Dec 2026, not queued.** Any free day works.
+**Status: built 25 Dec 2026, queued for 6 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own. Logo top right for the whole video.
 

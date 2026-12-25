@@ -1,6 +1,6 @@
 # KL is lying to you today
 
-**Status: built 25 Dec 2026, not queued.** Only for Chinese New Year 2027 (6 to 8 February), because the film says "today". The calendar in the film shows 6, then Tuesday 9.
+**Status: built 25 Dec 2026, queued for 7 February 2027, 20:30 MYT.** Only for Chinese New Year 2027 (6 to 8 February), because the film says "today". The calendar in the film shows 7, then Tuesday 9.
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and `jail-wall-rainforest`. World and characters are our own. Logo top right for the whole video.
 
@@ -13,7 +13,7 @@
 | vo03 | In the old story, a monster comes every New Year. | THE OLD STORY, a monster comes every New Year | The Nian rises over a village at night, firecrackers |
 | vo04 | In KL, the monster leaves. His name is Traffic. | IN KL... the monster LEAVES, HIS NAME IS TRAFFIC | A red monster with luggage on its head follows the "Kampung" sign out of town |
 | vo05 | So today, every condo looks perfect. Town in 10 minutes. The lift, all yours. The pool, all yours. | TODAY every condo looks perfect, 10 MINUTES to town, THE LIFT all yours, THE POOL all yours | A stopwatch, the goose alone in the lift, then alone in the rooftop pool |
-| vo06 | Then the holiday ends. And he comes home. | HOLIDAY OVER, HE'S BACK | The calendar turns from 6 to 9. The monster looks over the pool |
+| vo06 | Then the holiday ends. And he comes home. | HOLIDAY OVER, HE'S BACK | The calendar turns from 7 to 9. The monster looks over the pool |
 | vo07 | In 2025, a KL driver lost 84 hours to rush hour. That's 3 and a half days. | 2025, one KL driver lost 84 HOURS to rush hour, 3½ DAYS | Five lanes of cars, days and nights pass, the goose grows a beard. Three and a half suns |
 | vo08 | So never fall in love on a holiday. Go back on a weekday. At 6 p.m. | NEVER FALL IN LOVE on a holiday, GO ON A WEEKDAY at 6 PM | A smiling condo, crossed out. Then Wednesday, 6 o'clock, traffic |
 | vo09 | Drive it. Wait for the lift. Find parking. Still in love? | DO 3 TESTS, STILL IN LOVE? | Three strips tick off while a heart collects plasters |

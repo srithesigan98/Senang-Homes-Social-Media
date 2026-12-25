@@ -1,6 +1,6 @@
 # This lake was a tin mine
 
-**Status: built 25 Dec 2026, not queued.** Any free day works.
+**Status: built 25 Dec 2026, queued for 4 March 2027, 20:30 MYT.**
 
 **Style:** a real pop-up book (owner: "pop up paper style"), built live in 3D with three.js: turn a page and one spread folds flat while the next stands up. Paper textures from `cheras-trousers`; book, scenes and copy are our own. Headline font: Lilita One (open licence, in `assets/fonts`). Logo top right for the whole video.
 
