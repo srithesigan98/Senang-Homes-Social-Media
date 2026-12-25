@@ -72,7 +72,7 @@ def head(i, rows, size=98, top=300, cls=''):
   <script>
     (function () {{
       const tl = gsap.timeline({{ paused: true }}), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
-      const inn = (id, a, d = .5) => {{ tl.set(id, {{ autoAlpha: 1, y: 0 }}, a); tl.fromTo(id + " .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }}, a); }};
+      const inn = (id, a, d = .5) => {{ tl.set(id + " .ln > span", {{ yPercent: 108 }}, a - .1); tl.set(id, {{ autoAlpha: 1, y: 0 }}, a); tl.fromTo(id + " .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }}, a); }};
       const out = (id, b) => {{ tl.to(id, {{ opacity: 0, y: -24, duration: .24, ease: "power2.in" }}, b); tl.set(id, {{ autoAlpha: 0 }}, b + .25); }};
       const haze = (a, v, d = .4) => tl.to("#haze", {{ opacity: v, duration: d, ease: "none" }}, a), say = (id, a, b, d) => {{ inn(id, a, d); out(id, b); }};
       out("#hook", 2.1); haze(2.3, .2); say("#level", 2.42, 3.98); haze(4.4, .92); say("#alot", 4.26, 6.2); say("#oly", 6.5, 8.0); say("#fifty", 8.3, 9.85); say("#short", 10.14, 11.4); haze(11.7, .2);
@@ -80,7 +80,7 @@ def head(i, rows, size=98, top=300, cls=''):
       const n = {{ v: 0 }}; tl.to(n, {{ v: 1, duration: {HIT - 12.15:.2f}, ease: "none", onUpdate: () => {{ const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(78, Math.round(p * 78)); }} }}, 12.15);
       haze(15.9, 1); say("#onsen", 16.05, 17.86); say("#gym", 18.1, 19.55); say("#sky", 19.8, 21.75); haze(20.6, .3); inn("#free", 22.2); inn("#kl", 22.95); inn("#site", 24.35); for (const i of ["#free", "#kl", "#site"]) out(i, 25.5);
       say("#which", 25.8, 27.2); say("#cta", 27.36, 29.1); haze(29.2, .8); say("#back", 29.4, 31.72); inn("#ready", 31.95); inn("#go", 32.62, .2); out("#ready", 32.78); out("#go", 32.78);
-      tl.set("#hook", {{ autoAlpha: 1, y: 0 }}, 33.0); tl.fromTo("#hook .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }}, 33.0);
+      tl.set("#hook .ln > span", {{ yPercent: 108 }}, 32.9); tl.set("#hook", {{ autoAlpha: 1, y: 0 }}, 33.0); tl.fromTo("#hook .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }}, 33.0);
       tl.fromTo("#n2", {{ opacity: 0 }}, {{ opacity: 1, duration: .3, immediateRender: false }}, 22.2); tl.to("#n2", {{ opacity: 0, duration: .25 }}, 29.0);
       // plates follow the camera
       const PIN = {json.dumps([[i, k, a, b, x, y, w] for i, n, t, k, a, b, x, y, w in PIN])}, W = {{}};
