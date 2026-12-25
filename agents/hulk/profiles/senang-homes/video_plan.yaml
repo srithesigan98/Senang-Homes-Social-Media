@@ -9,6 +9,8 @@
 # status: planned -> scripted -> approved -> ready -> posted
 # trial: true = Instagram trial reel only (non-followers first), posted next to the day's normal video
 # instagram: trial = the day's normal video on every platform, but a trial reel on Instagram (owner, 2026-12-24)
+# <slug>-trial entries, one a day in shuffled order = the owner's trial reels for the videos from 2 January 2027 on (owner, 2026-12-25);
+#   their caption is captions.trial in the same post.yaml. after: <slug> = held until that normal video is out, so holding it back holds this too
 
 rotation: {start: 2026-12-21, order: [education, property]}   # was [education, property, town-story] from 2026-12-18
 cadence: {daily: true, time: "20:30"}   # posted by .github/workflows/hulk-senang-homes-videos.yml (Worker-triggered daily)
@@ -93,6 +95,12 @@ calendar:
     - {date: 2026-12-25, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+    - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney, type: education, angle: festive,
+       title: "How does Santa get into a condo?", project: videos/santa-no-chimney,
+       note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: posted}
+    - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney-trial, type: education, angle: festive,
+       title: "How does Santa get into a condo? (trial reel)", project: videos/santa-no-chimney-trial, trial: true,
+       note: "same film, different caption; trial: true = Instagram trial reel only (owner, 2026-12-25)", status: posted}
     - {date: 2026-12-26, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
        campaign: campaigns/eskala.yaml,
@@ -123,6 +131,9 @@ calendar:
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
        note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-02, slug: weakest-shower-trial, type: education, angle: curiosity-loop,
+       title: "The best view can have the weakest shower (trial reel)", project: videos/weakest-shower, trial: true,
+       note: "the video of 2027-01-30 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-03, slug: late-keys, type: education, angle: by-the-numbers,
        title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
        project: videos/late-keys,
@@ -133,42 +144,72 @@ calendar:
     - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
        title: "Will your sofa fit?", project: videos/condo-layout-fit,
        note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
+    - {date: 2027-01-04, slug: selangor-gave-up-capital-trial, type: education, angle: curiosity-loop,
+       title: "Selangor gave up its own capital (trial reel)", project: videos/selangor-gave-up-capital, trial: true,
+       note: "the video of 2027-02-01 with its own caption (captions.trial in its post.yaml); not after 1 February 2027", status: ready}
     - {date: 2027-01-05, slug: one-seputeh-dotted-line, type: property, angle: curiosity-loop,
        title: "One Seputeh Residence: cut your condo in two?", object: "scissors cut a paper flat along the wall between the two sides of the dual-key plan", sheet_projects: [One Seputeh Residence],
        project: videos/one-seputeh-dotted-line, campaign: campaigns/oneseputeh.yaml,
        note: "paper collage, Vox style (Three.js), 34.9 s seamless loop, Kokoro voice; no prices on screen, never imply short stays; recheck the two RM prices in the IG caption and the SEPUTEH keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-05, slug: neighbours-vote-airbnb-trial, type: education, angle: curiosity-loop,
+       title: "Your neighbours can vote out your Airbnb (trial reel)", project: videos/neighbours-vote-airbnb, trial: true,
+       note: "the video of 2027-02-07 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
        note: "flat-vector science-explainer look, English voice, 32.7 s, follow CTA (no LinkDM keyword); on the day recheck that Merdeka 118 homes are still not on sale, if they are the hook is wrong: set status back to approved", status: ready}
+    - {date: 2027-01-06, slug: the-rm430000-tree-trial, type: education, angle: curiosity-loop,
+       title: "This tree cost RM430,000 (trial reel)", project: videos/the-rm430000-tree, trial: true,
+       note: "the video of 2027-01-21 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-07, slug: lock-in-refinance, type: education, angle: by-the-numbers,
        title: "This phone call costs RM15,000.", object: "savings drained down a phone line, a lock-in force field and a pit 100 coins deep, drawn to scale",
        project: videos/lock-in-refinance,
        note: "flat-vector science-explainer look, English voice, 52 s; RM500,000 at 3% is an example; set up the LOCK keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-07, slug: crane-on-the-roof-trial, type: education, angle: curiosity-loop,
+       title: "How does the crane get down? (trial reel)", project: videos/crane-on-the-roof, trial: true,
+       note: "the video of 2027-02-17 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-08, slug: bangsar-two-names, type: property, angle: curiosity-loop,
        title: "Bangsar is two men's names", object: "a paper street sign torn in two, and one paper word cut from Bunge-Grisar down to Bangsar", sheet_projects: [Parkside Residences, 38 Bangsar Residensi, Khaya Residences, The Lantern Bangsar, Viia Residence, Bangsar Hill Park (Tower B - Talisa), One Eleven Menerung, Pinnacle Bangsar, 6 Kapas],
        project: videos/bangsar-two-names,
        note: "paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; the name story is disputed, small print says so; on the day recheck that senanghomes.com still lists nine Bangsar projects, and set up the BANGSAR keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-08, slug: half-this-wall-trial, type: education, angle: curiosity-loop,
+       title: "You own half of this wall (trial reel)", project: videos/half-this-wall, trial: true,
+       note: "the video of 2027-02-03 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-09, slug: count-the-lifts, type: education, angle: checklist,
        title: "Count the lifts before you buy", object: "a tower with 600 windows, a lift that fills from the top, and piles of 25, 50 and 300 houses, drawn to scale",
        project: videos/count-the-lifts,
        note: "flat-vector science-explainer look, English voice, 51 s; owner approved the date 2026-12-24; asks for a comment, no LinkDM keyword; 600 homes and 2 lifts is an example, not a real building", status: ready}
+    - {date: 2027-01-09, slug: ss2-secret-code-trial, type: education, angle: curiosity-loop,
+       title: "What does the SS in SS2 stand for? (trial reel)", project: videos/ss2-secret-code, trial: true,
+       note: "the video of 2027-02-08 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-10, slug: kl-skyline-planet, type: education, angle: by-the-numbers,
        title: "Offices or homes?", object: "two towers with faces, one floor for each KL skyscraper, and a planet with all 204",
        project: videos/kl-skyline-planet,
        note: "flat-vector science-explainer look, English voice, 28 s seamless loop, follow CTA (no LinkDM keyword); same script as kl-skyline-tug-of-war; on the day recount 105, 81, 18 and 178 on the Skyscraper Center page, if they moved set status back to approved", status: ready}
+    - {date: 2027-01-10, slug: pool-with-no-edge-trial, type: education, angle: curiosity-loop,
+       title: "This pool is falling off the building (trial reel)", project: videos/pool-with-no-edge, trial: true,
+       note: "the video of 2027-02-15 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-11, slug: brickfields-dont-pull, type: property, angle: curiosity-loop,
        title: "Don't pull this brick (Brickfields)", object: "a clock-tower building standing on one paper brick that a hand is pulling out", sheet_projects: [Sentral Suites, One Seputeh Residence],
        project: videos/brickfields-dont-pull,
        note: "How KL got its names, part 2 (after bangsar-two-names); paper collage, Vox style, 34.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; on the day recheck that senanghomes.com still lists both homes, and set up the BRICKFIELDS keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-11, slug: same-size-bigger-fee-trial, type: education, angle: curiosity-loop,
+       title: "Same size, same pool, 30% more (trial reel)", project: videos/same-size-bigger-fee, trial: true,
+       note: "the video of 2027-02-05 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-12, slug: not-yours-yet, type: education, angle: reality-check,
        title: "Most of this isn't yours", object: "a home loan slip cut to scale, a see-saw of RM100 discs and a 35-year receipt",
        project: videos/not-yours-yet,
        note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; RM600,000 is an example, not a listing; before it posts: a banker confirms the 'tell your bank' line (SCRIPT.md) and the EXTRA keyword is set up in LinkDM", status: ready}
+    - {date: 2027-01-12, slug: twin-towers-moved-60m-trial, type: education, angle: curiosity-loop,
+       title: "They moved the Twin Towers 60 metres (trial reel)", project: videos/twin-towers-moved-60m, trial: true,
+       note: "the video of 2027-01-24 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-13, slug: sentul-you-can-eat, type: property, angle: curiosity-loop,
        title: "You can eat Sentul", object: "a paper gentleman bites the end off the SENTUL station sign, and six fruits spell the name", sheet_projects: [Minest (Sentul)],
        project: videos/sentul-you-can-eat,
        note: "How KL got its names, part 3 (after brickfields-dont-pull); paper collage, Vox style, 34.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: ask a Tamil speaker about the 'senggul tul' card, recheck that Minest is still listed, and set up the SENTUL keyword in LinkDM", status: ready}
+    - {date: 2027-01-13, slug: is-floor-20-quieter-trial, type: education, angle: curiosity-loop,
+       title: "You bought floor 20 for the quiet (trial reel)", project: videos/is-floor-20-quieter, trial: true,
+       note: "the video of 2027-02-19 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-14, slug: kl-skyline-tug-of-war, type: education, angle: by-the-numbers,
        title: "Offices or homes? The KL skyline tug-of-war", object: "two teams of paper towers pull a rope over a ruler, one step is one tower",
        project: videos/kl-skyline-tug-of-war, instagram: trial,
@@ -176,107 +217,229 @@ calendar:
     - {date: 2027-01-15, slug: who-blew-20-candles, type: education, angle: curiosity-loop,
        title: "Who blew out 20 candles?", object: "a new condo on a birthday cake with 99 candles, 20 already out", project: videos/who-blew-20-candles,
        note: "paper collage, Vox style, 28.4 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; the 2106 lease is an example, not a listing; on the day rerun tools/lease-years.cjs (79 to 97 years left at handover, middle 94), and set up the LEASE keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-15, slug: bangsar-two-names-trial, type: property, angle: curiosity-loop,
+       title: "Bangsar is two men's names (trial reel)", project: videos/bangsar-two-names, trial: true, after: bangsar-two-names,
+       note: "the video of 2027-01-08 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-16, slug: the-shang-55-weekends, type: property, angle: curiosity-loop,
        title: "This condo takes more than a year to finish", object: "a tear-off calendar counts 55 weekends up a cut-open paper condo; the dog wins everything", sheet_projects: [The Shang Residence],
        project: videos/the-shang-55-weekends,
        note: "paper collage, Vox style, 38.8 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen, never say pets are allowed; before it posts: the SHANG keyword in LinkDM sends the list of 55 facilities, recheck RM580,446 in the IG caption and the 2029 completion on senanghomes.com", status: ready}
+    - {date: 2027-01-16, slug: city-lost-its-tree-trial, type: education, angle: curiosity-loop,
+       title: "This city lost its own tree (trial reel)", project: videos/city-lost-its-tree, trial: true,
+       note: "the video of 2027-02-02 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-17, slug: road-turns-into-river, type: education, angle: by-the-numbers,
        title: "This road turns into a river", object: "KL's SMART tunnel cut open, 11 drops, 2,000 pools and a condo's electrical room under water",
        project: videos/road-turns-into-river,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; on the day recheck that the tunnel has still been opened to floodwater 11 times (as of 2026-10-29), if it moved set status back to approved", status: ready}
+    - {date: 2027-01-17, slug: lightning-hit-this-condo-trial, type: education, angle: curiosity-loop,
+       title: "Lightning just hit this condo (trial reel)", project: videos/lightning-hit-this-condo, trial: true,
+       note: "the video of 2027-02-04 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-18, slug: planes-used-to-land-here, type: property, angle: curiosity-loop,
        title: "Planes used to land here", object: "KL's old airport, 275 football pitches to scale, and a chick that becomes a grandfather", sheet_projects: [Ambience Residence, Aricia Residences, One Residences],
        project: videos/planes-used-to-land-here,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 44 s, ends with 'Follow Senang Homes for more info'; owner approved the date 2026-12-24; no prices; the three homes are around Sungai Besi, not on the old airfield; on the day recheck that all three are still listed with the same dates and titles, and set up the RUNWAY keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-18, slug: your-floor-your-interest-trial, type: education, angle: two-sides-story,
+       title: "Your floor changes your interest (trial reel)", project: videos/your-floor-your-interest, trial: true, after: your-floor-your-interest,
+       note: "the video of 2027-01-02 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-19, slug: ampang-river-behind, type: property, angle: curiosity-loop,
        title: "There's a river behind this word (Ampang)", object: "the word AMPANG nailed to a leaking plank wall with a river behind it and a traffic jam in front", sheet_projects: [Trinity Sensoria, Cappella Embassy, Armani Hallson KLCC, The Ashbourne (U-Thant)],
        project: videos/ampang-river-behind,
        note: "How KL got its names, part 4 (after sentul-you-can-eat); paper collage, Vox style, 34.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists all four homes, and set up an AMPANG reply in Zernio and switch it on", status: ready}
+    - {date: 2027-01-19, slug: kl-lost-30-minutes-trial, type: education, angle: curiosity-loop,
+       title: "KL lost 30 minutes (trial reel)", project: videos/kl-lost-30-minutes, trial: true,
+       note: "the video of 2027-02-13 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-20, slug: mont-kiara-half-french, type: property, angle: curiosity-loop,
        title: "Mont Kiara is half French", object: "a road sign with a beret, and Bukit Kiara goes through a French machine", sheet_projects: ["AOSIS Mont' Kiara", The Minh],
        project: videos/mont-kiara-half-french,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 43 s, ends with 'Follow Senang Homes for more info'; owner approved the date 2026-12-24; no prices; on the day recheck that senanghomes.com still lists exactly these two in Mont Kiara, both freehold, and set up the KIARA keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-20, slug: kl-has-no-shadows-trial, type: education, angle: curiosity-loop,
+       title: "The day KL has no shadows (trial reel)", project: videos/kl-has-no-shadows, trial: true,
+       note: "the video of 2027-03-22 with its own caption (captions.trial in its post.yaml); must post before 29 March 2027", status: ready}
     - {date: 2027-01-21, slug: the-rm430000-tree, type: education, angle: curiosity-loop,
        title: "This tree cost RM430,000", object: "a sleeping tree with a price tag, and KL Tower tiptoes around it",
        project: videos/the-rm430000-tree,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; RM430,000 is what it cost to save the tree, not a home price", status: ready}
+    - {date: 2027-01-21, slug: condo-layout-fit-trial, type: education, angle: checklist,
+       title: "Will your sofa fit? (trial reel)", project: videos/condo-layout-fit, trial: true, after: condo-layout-fit,
+       note: "the video of 2027-01-04 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-22, slug: who-builds-best, type: education, angle: curiosity-loop,
        title: "Who builds Malaysia's best homes?", object: "a crown that tries on three developers as planets and fits one small building",
        project: videos/who-builds-best,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 34 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices; names EcoWorld, Scientex and Sime Darby Property in plain text; on the day recheck that Scientex is still just under 50,000 homes and that neither SP Setia nor Sime Darby Property has reported 2026 sales above EcoWorld's, if either moved set status back to approved", status: ready}
+    - {date: 2027-01-22, slug: jail-wall-rainforest-trial, type: education, angle: curiosity-loop,
+       title: "This prison wall was a rainforest (trial reel)", project: videos/jail-wall-rainforest, trial: true,
+       note: "the video of 2027-02-21 with its own caption (captions.trial in its post.yaml); not during Chinese New Year (6 to 20 February 2027)", status: ready}
     - {date: 2027-01-23, slug: the-lantern-cut-corners, type: property, angle: curiosity-loop,
        title: "This condo cut off its 4 corners. Now it has 8", object: "giant scissors snip a square paper tower into a cross, and the four cut-off pieces fold into the lantern on its roof", sheet_projects: [The Lantern Bangsar],
        project: videos/the-lantern-cut-corners,
        note: "paper collage, Vox style, 32.9 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices on screen; before it posts: the LANTERN reply in Zernio is switched on and gives the floor plans, the developer confirms 174 corner homes out of 180, and recheck RM704,520 in the IG caption on senanghomes.com", status: ready}
+    - {date: 2027-01-23, slug: lock-in-refinance-trial, type: education, angle: by-the-numbers,
+       title: "This phone call costs RM15,000. (trial reel)", project: videos/lock-in-refinance, trial: true, after: lock-in-refinance,
+       note: "the video of 2027-01-07 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-24, slug: twin-towers-moved-60m, type: education, angle: curiosity-loop,
        title: "They moved the Twin Towers 60 metres", object: "a giant hand slides the towers off a hidden cliff, then a 35 storey condo is buried upside down",
        project: videos/twin-towers-moved-60m,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 47 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner moved it off 19 January on 2026-12-24 to make room for ampang-river-behind; 24 January was the first free day", status: ready}
+    - {date: 2027-01-24, slug: mosquito-on-floor-21-trial, type: education, angle: curiosity-loop,
+       title: "This mosquito lives on floor 21 (trial reel)", project: videos/mosquito-on-floor-21, trial: true,
+       note: "the video of 2027-02-12 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-25, slug: cheras-trousers, type: property, angle: curiosity-loop,
        title: "Cheras may be named after a pair of trousers", object: "an empty pair of silat trousers sprints past shophouses at night, then stands in a line-up with a rice sack and a log", sheet_projects: [Binastra Cochrane],
        project: videos/cheras-trousers,
        note: "How KL got its names, part 5 (after ampang-river-behind); paper collage, Vox style, 34.5 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices; before it posts: recheck that senanghomes.com still lists Binastra Cochrane and nothing else in Cheras (the voice says 'the home'), and set up a CHERAS reply in Zernio and switch it on", status: ready}
+    - {date: 2027-01-25, slug: one-seputeh-dotted-line-trial, type: property, angle: curiosity-loop,
+       title: "One Seputeh Residence: cut your condo in two? (trial reel)", project: videos/one-seputeh-dotted-line, trial: true, after: one-seputeh-dotted-line,
+       note: "the video of 2027-01-05 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-26, slug: the-other-14, type: education, angle: curiosity-loop,
        title: "Where did the other 14 points go?", object: "fourteen lost points jump off a building's score of 86 and hide behind its doors, paint and tiles",
        project: videos/the-other-14,
        note: "part 2 of who-builds-best, so it must post after it (if that one is held back, hold this too); flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no LinkDM keyword); owner approved the date 2026-12-24; no prices, project names or developer names; pass and fail figures are CIDB, 2018, all building types", status: ready}
+    - {date: 2027-01-26, slug: late-keys-trial, type: education, angle: by-the-numbers,
+       title: "Your keys are late. That's RM164 a day. (trial reel)", project: videos/late-keys, trial: true, after: late-keys,
+       note: "the video of 2027-01-03 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-27, slug: racetrack-under-klcc, type: property, angle: curiosity-loop,
        title: "There's a racetrack under the Twin Towers", object: "a hand lifts the Twin Towers off the ground and paper horses gallop underneath", sheet_projects: [Armani Hallson KLCC, The Conlay, Quill Residences, Cappella Embassy, The Ashbourne (U-Thant), Pavilion Square, Golden Crown Residence, Beverly Residence, SUTERA],
        project: videos/racetrack-under-klcc,
        note: "paper collage, Vox style, 36 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; no prices, project names covered on screen; before it posts: recheck that senanghomes.com still lists exactly nine projects in KLCC / City Centre (the voice says nine), and set up a HORSE reply in Zernio with the nine names and switch it on", status: ready}
+    - {date: 2027-01-27, slug: ampang-river-behind-trial, type: property, angle: curiosity-loop,
+       title: "There's a river behind this word (Ampang) (trial reel)", project: videos/ampang-river-behind, trial: true, after: ampang-river-behind,
+       note: "the video of 2027-01-19 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-28, slug: your-ceiling-is-dripping, type: education, angle: curiosity-loop,
        title: "Your ceiling is dripping. The law already has a suspect", object: "a detective with a bucket for a head catches the drops under his hat, and a front door stands in a police line-up",
        project: videos/your-ceiling-is-dripping,
        note: "paper collage, Vox style, 33 s seamless loop, Kokoro voice, ends with 'Follow Senang Homes for more info' (no comment keyword); owner said queue it for 26 January on 2026-12-24, but the-other-14 had just taken that day, so it went to the first free one; no prices; strata law from law-firm summaries, worth a lawyer's or building manager's look before it posts", status: ready}
+    - {date: 2027-01-28, slug: road-turns-into-river-trial, type: education, angle: by-the-numbers,
+       title: "This road turns into a river (trial reel)", project: videos/road-turns-into-river, trial: true, after: road-turns-into-river,
+       note: "the video of 2027-01-17 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-29, slug: lunar-moon-base, type: property, angle: curiosity-loop,
        title: "There's a moon base on Old Klang Road", object: "a hornbill in a space helmet hammers the Jalan Klang Lama sign into the moon, and the moon turns out to hang over a condo", sheet_projects: [Lunar Residence],
        project: videos/lunar-moon-base,
        note: "flat-vector science-explainer look, English Kokoro voice, 36 s seamless loop; owner approved the date 2026-12-24; no prices on screen; before it posts: the LUNAR reply in Zernio is switched on, the developer confirms the advertising permit covers it, recheck RM547,020 in the IG caption on senanghomes.com, and open the NASA link in SCRIPT.md once", status: ready}
+    - {date: 2027-01-29, slug: count-the-lifts-trial, type: education, angle: checklist,
+       title: "Count the lifts before you buy (trial reel)", project: videos/count-the-lifts, trial: true, after: count-the-lifts,
+       note: "the video of 2027-01-09 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-30, slug: weakest-shower, type: education, angle: curiosity-loop,
        title: "The best view can have the weakest shower", object: "a drop of water climbs 30 floors to a shower with a view and arrives as a drip",
        project: videos/weakest-shower,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 'top three or four floors' comes from a pump maker, named on screen", status: ready}
+    - {date: 2027-01-30, slug: mont-kiara-half-french-trial, type: property, angle: curiosity-loop,
+       title: "Mont Kiara is half French (trial reel)", project: videos/mont-kiara-half-french, trial: true, after: mont-kiara-half-french,
+       note: "the video of 2027-01-20 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-01-31, slug: damansara-was-a-harbour, type: education, angle: curiosity-loop,
        title: "Damansara used to be a harbour", object: "the name DAMANSARA on a jetty, which packs a suitcase, walks north and multiplies",
        project: videos/damansara-was-a-harbour,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the facts rest on Wikipedia pages, opened", status: ready}
+    - {date: 2027-01-31, slug: cheras-trousers-trial, type: property, angle: curiosity-loop,
+       title: "Cheras may be named after a pair of trousers (trial reel)", project: videos/cheras-trousers, trial: true, after: cheras-trousers,
+       note: "the video of 2027-01-25 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
   2027-02:
     - {date: 2027-02-01, slug: selangor-gave-up-capital, type: education, angle: curiosity-loop,
        title: "Selangor gave up its own capital", object: "KL climbs out of the map of Selangor with the capital's gold star on its towers, and leaves a hole",
        project: videos/selangor-gave-up-capital,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 40 s seamless loop, ends with 'Follow senanghomes for more info' (no comment keyword); owner approved the date 2026-12-25; made for Federal Territory Day, so do not move it past 1 February; no prices, project or developer names; dates of the capital, the arch and the holiday come from search summaries", status: ready}
+    - {date: 2027-02-01, slug: racetrack-under-klcc-trial, type: property, angle: curiosity-loop,
+       title: "There's a racetrack under the Twin Towers (trial reel)", project: videos/racetrack-under-klcc, trial: true, after: racetrack-under-klcc,
+       note: "the video of 2027-01-27 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-02, slug: city-lost-its-tree, type: education, angle: curiosity-loop,
        title: "This city lost its own tree", object: "a petaling tree on a MISSING poster",
        project: videos/city-lost-its-tree,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; source pages read through search only", status: ready}
+    - {date: 2027-02-02, slug: who-blew-20-candles-trial, type: education, angle: curiosity-loop,
+       title: "Who blew out 20 candles? (trial reel)", project: videos/who-blew-20-candles, trial: true, after: who-blew-20-candles,
+       note: "the video of 2027-01-15 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-03, slug: half-this-wall, type: education, angle: curiosity-loop,
        title: "You own half of this wall", object: "a golden line cuts the wall between two flats in half, then runs round everything the owner really owns",
        project: videos/half-this-wall,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names", status: ready}
+    - {date: 2027-02-03, slug: planes-used-to-land-here-trial, type: property, angle: curiosity-loop,
+       title: "Planes used to land here (trial reel)", project: videos/planes-used-to-land-here, trial: true, after: planes-used-to-land-here,
+       note: "the video of 2027-01-18 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-04, slug: lightning-hit-this-condo, type: education, angle: curiosity-loop,
        title: "Lightning just hit this condo", object: "a lightning bolt slides down the side of a condo into the ground while everyone sleeps",
        project: videos/lightning-hit-this-condo,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 34 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 294 days in Subang and the weather service's plug advice were read through search only", status: ready}
+    - {date: 2027-02-04, slug: lunar-moon-base-trial, type: property, angle: curiosity-loop,
+       title: "There's a moon base on Old Klang Road (trial reel)", project: videos/lunar-moon-base, trial: true, after: lunar-moon-base,
+       note: "the video of 2027-01-29 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-05, slug: same-size-bigger-fee, type: education, angle: curiosity-loop,
        title: "Same size, same pool, 30% more", object: "one gold coin per share unit, counted out for two towers with the same pool",
        project: videos/same-size-bigger-fee,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the 30% is for two towers in one project, one with cooled corridors (in the small print, not in the voice)", status: ready}
+    - {date: 2027-02-05, slug: sentul-you-can-eat-trial, type: property, angle: curiosity-loop,
+       title: "You can eat Sentul (trial reel)", project: videos/sentul-you-can-eat, trial: true, after: sentul-you-can-eat,
+       note: "the video of 2027-01-13 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-06, slug: kl-skyline-planet-trial, type: education, angle: by-the-numbers,
+       title: "Offices or homes? (trial reel)", project: videos/kl-skyline-planet, trial: true, after: kl-skyline-planet,
+       note: "the video of 2027-01-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-07, slug: neighbours-vote-airbnb, type: education, angle: curiosity-loop,
        title: "Your neighbours can vote out your Airbnb", object: "a red suitcase and the goose it belongs to get thrown out by a spring",
        project: videos/neighbours-vote-airbnb,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; keep posts that say a project allows short stays off this day", status: ready}
+    - {date: 2027-02-07, slug: the-lantern-cut-corners-trial, type: property, angle: curiosity-loop,
+       title: "This condo cut off its 4 corners. Now it has 8 (trial reel)", project: videos/the-lantern-cut-corners, trial: true, after: the-lantern-cut-corners,
+       note: "the video of 2027-01-23 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-08, slug: ss2-secret-code, type: education, angle: curiosity-loop,
        title: "What does the SS in SS2 stand for?", object: "the letters SS as a secret code that a hornbill has to crack",
        project: videos/ss2-secret-code,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices or home projects; it names United Estates Projects, the developer behind the U in USJ, as history; The Star's article was read through search only, Wikipedia pages opened", status: ready}
+    - {date: 2027-02-08, slug: brickfields-dont-pull-trial, type: property, angle: curiosity-loop,
+       title: "Don't pull this brick (Brickfields) (trial reel)", project: videos/brickfields-dont-pull, trial: true, after: brickfields-dont-pull,
+       note: "the video of 2027-01-11 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-09, slug: skip-the-condo-fee, type: education, angle: curiosity-loop,
        title: "Skip your condo fee, lose your TV", object: "two movers carry off a hornbill's TV, and at the end the whole story was on its screen",
        project: videos/skip-the-condo-fee,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; before it posts: look for news on the Court of Appeal ruling of 26 October 2026 on lock-outs, if it was overturned set status back to approved", status: ready}
+    - {date: 2027-02-09, slug: who-builds-best-trial, type: education, angle: curiosity-loop,
+       title: "Who builds Malaysia's best homes? (trial reel)", project: videos/who-builds-best, trial: true, after: who-builds-best,
+       note: "the video of 2027-01-22 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
     - {date: 2027-02-10, slug: six-kapas-next-door, type: property, angle: curiosity-loop,
        title: "What if nobody lived next door?", object: "a giant paper hand lifts, flicks and crumples the noisy neighbours out of a condo floor", sheet_projects: [6 Kapas],
        project: videos/six-kapas-next-door,
        note: "paper collage, Vox style (owner: 'paper cut vox style'), English Kokoro voice, 38 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the KAPAS reply in Zernio is switched on, the developer confirms the advertising permit covers it and which homes are still for sale, and recheck RM8,160,500 in the IG caption on senanghomes.com; never promise silence", status: ready}
+    - {date: 2027-02-10, slug: not-yours-yet-trial, type: education, angle: reality-check,
+       title: "Most of this isn't yours (trial reel)", project: videos/not-yours-yet, trial: true, after: not-yours-yet,
+       note: "the video of 2027-01-12 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-11, slug: the-shang-55-weekends-trial, type: property, angle: curiosity-loop,
+       title: "This condo takes more than a year to finish (trial reel)", project: videos/the-shang-55-weekends, trial: true, after: the-shang-55-weekends,
+       note: "the video of 2027-01-16 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-12, slug: mosquito-on-floor-21, type: education, angle: curiosity-loop,
+       title: "This mosquito lives on floor 21", object: "a mosquito in sunglasses on a sunbed at a floor 21 window",
+       project: videos/mosquito-on-floor-21,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 32 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the nine-site study and the 7 to 10 days were read through search only", status: ready}
+    - {date: 2027-02-12, slug: trx-vs-merdeka-118-trial, type: education, angle: by-the-numbers,
+       title: "TRX or Merdeka 118? (trial reel)", project: videos/trx-vs-merdeka-118, trial: true, after: trx-vs-merdeka-118,
+       note: "the video of 2027-01-06 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-13, slug: kl-lost-30-minutes, type: education, angle: curiosity-loop,
+       title: "KL lost 30 minutes", object: "half of a clock face runs away from the clock tower",
+       project: videos/kl-lost-30-minutes,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 35 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the clock changes were checked against Wikipedia and the time-zone database, the sunset times are our own calculation", status: ready}
+    - {date: 2027-02-13, slug: the-other-14-trial, type: education, angle: curiosity-loop,
+       title: "Where did the other 14 points go? (trial reel)", project: videos/the-other-14, trial: true, after: the-other-14,
+       note: "the video of 2027-01-26 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note; after who-builds-best-trial", status: ready}
+    - {date: 2027-02-14, slug: damansara-was-a-harbour-trial, type: education, angle: curiosity-loop,
+       title: "Damansara used to be a harbour (trial reel)", project: videos/damansara-was-a-harbour, trial: true, after: damansara-was-a-harbour,
+       note: "the video of 2027-01-31 with its own caption (captions.trial in its post.yaml)", status: ready}
+    - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
+       title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
+       project: videos/pool-with-no-edge,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36.5 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the edge and the pump come from Wikipedia, the balance tank from a pool builder read through search", status: ready}
+    - {date: 2027-02-15, slug: skip-the-condo-fee-trial, type: education, angle: curiosity-loop,
+       title: "Skip your condo fee, lose your TV (trial reel)", project: videos/skip-the-condo-fee, trial: true, after: skip-the-condo-fee,
+       note: "the video of 2027-02-09 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-16, slug: your-ceiling-is-dripping-trial, type: education, angle: curiosity-loop,
+       title: "Your ceiling is dripping. The law already has a suspect (trial reel)", project: videos/your-ceiling-is-dripping, trial: true, after: your-ceiling-is-dripping,
+       note: "the video of 2027-01-28 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-17, slug: crane-on-the-roof, type: education, angle: curiosity-loop,
+       title: "How does the crane get down?", object: "three cranes with faces, each one taken apart by a smaller one",
+       project: videos/crane-on-the-roof,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; very tall towers only, said on screen; the last step comes from trade articles read through search", status: ready}
+    - {date: 2027-02-17, slug: six-kapas-next-door-trial, type: property, angle: curiosity-loop,
+       title: "What if nobody lived next door? (trial reel)", project: videos/six-kapas-next-door, trial: true, after: six-kapas-next-door,
+       note: "the video of 2027-02-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
+       title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
+       project: videos/is-floor-20-quieter,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the two-tower study is from Varanasi, India, read through search only, and other studies differ, both said on screen", status: ready}
     - {date: 2027-02-21, slug: jail-wall-rainforest, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.03,
+  "end": 0.388
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.388,
+  "end": 0.568
+ },
+ {
+  "id": "w2",
+  "text": "home",
+  "start": 0.568,
+  "end": 0.866
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 0.866,
+  "end": 1.105
+ },
+ {
+  "id": "w4",
+  "text": "never",
+  "start": 1.105,
+  "end": 1.404
+ },
+ {
+  "id": "w5",
+  "text": "about",
+  "start": 1.404,
+  "end": 1.763
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.763,
+  "end": 1.942
+ },
+ {
+  "id": "w7",
+  "text": "chimney.",
+  "start": 1.942,
+  "end": 2.36
+ },
+ {
+  "id": "w8",
+  "text": "It's",
+  "start": 2.71,
+  "end": 2.929
+ },
+ {
+  "id": "w9",
+  "text": "about",
+  "start": 2.929,
+  "end": 3.258
+ },
+ {
+  "id": "w10",
+  "text": "who",
+  "start": 3.258,
+  "end": 3.478
+ },
+ {
+  "id": "w11",
+  "text": "opens",
+  "start": 3.478,
+  "end": 3.861
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.861,
+  "end": 4.026
+ },
+ {
+  "id": "w13",
+  "text": "door.",
+  "start": 4.026,
+  "end": 4.3
+ }
+]

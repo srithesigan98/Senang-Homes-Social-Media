@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.185
+ },
+ {
+  "id": "w1",
+  "text": "last",
+  "start": 0.185,
+  "end": 0.443
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.443,
+  "end": 0.649
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 0.649,
+  "end": 0.804
+ },
+ {
+  "id": "w4",
+  "text": "so",
+  "start": 0.804,
+  "end": 1.01
+ },
+ {
+  "id": "w5",
+  "text": "small,",
+  "start": 1.01,
+  "end": 1.32
+ },
+ {
+  "id": "w6",
+  "text": "people",
+  "start": 1.52,
+  "end": 1.893
+ },
+ {
+  "id": "w7",
+  "text": "take",
+  "start": 1.893,
+  "end": 2.159
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.159,
+  "end": 2.318
+ },
+ {
+  "id": "w9",
+  "text": "apart",
+  "start": 2.318,
+  "end": 2.691
+ },
+ {
+  "id": "w10",
+  "text": "by",
+  "start": 2.691,
+  "end": 2.904
+ },
+ {
+  "id": "w11",
+  "text": "hand.",
+  "start": 2.904,
+  "end": 3.17
+ },
+ {
+  "id": "w12",
+  "text": "And",
+  "start": 3.57,
+  "end": 3.803
+ },
+ {
+  "id": "w13",
+  "text": "down",
+  "start": 3.803,
+  "end": 4.094
+ },
+ {
+  "id": "w14",
+  "text": "it",
+  "start": 4.094,
+  "end": 4.269
+ },
+ {
+  "id": "w15",
+  "text": "goes,",
+  "start": 4.269,
+  "end": 4.56
+ },
+ {
+  "id": "w16",
+  "text": "inside",
+  "start": 4.71,
+  "end": 5.085
+ },
+ {
+  "id": "w17",
+  "text": "the",
+  "start": 5.085,
+  "end": 5.245
+ },
+ {
+  "id": "w18",
+  "text": "building.",
+  "start": 5.245,
+  "end": 5.62
+ }
+]

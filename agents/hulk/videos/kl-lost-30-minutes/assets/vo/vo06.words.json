@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.254
+ },
+ {
+  "id": "w1",
+  "text": "today,",
+  "start": 0.254,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.81,
+  "end": 0.957
+ },
+ {
+  "id": "w3",
+  "text": "runs",
+  "start": 0.957,
+  "end": 1.203
+ },
+ {
+  "id": "w4",
+  "text": "73",
+  "start": 1.203,
+  "end": 1.84
+ },
+ {
+  "id": "w5",
+  "text": "minutes",
+  "start": 1.84,
+  "end": 2.184
+ },
+ {
+  "id": "w6",
+  "text": "ahead",
+  "start": 2.184,
+  "end": 2.429
+ },
+ {
+  "id": "w7",
+  "text": "of",
+  "start": 2.429,
+  "end": 2.577
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.577,
+  "end": 2.724
+ },
+ {
+  "id": "w9",
+  "text": "sun.",
+  "start": 2.724,
+  "end": 2.92
+ }
+]

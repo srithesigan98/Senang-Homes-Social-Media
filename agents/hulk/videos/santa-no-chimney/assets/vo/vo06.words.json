@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.105
+ },
+ {
+  "id": "w1",
+  "text": "up",
+  "start": 0.105,
+  "end": 0.155
+ },
+ {
+  "id": "w2",
+  "text": "there,",
+  "start": 0.155,
+  "end": 0.22
+ },
+ {
+  "id": "w3",
+  "text": "someone",
+  "start": 0.31,
+  "end": 0.84
+ },
+ {
+  "id": "w4",
+  "text": "left",
+  "start": 0.84,
+  "end": 1.218
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.218,
+  "end": 1.445
+ },
+ {
+  "id": "w6",
+  "text": "light",
+  "start": 1.445,
+  "end": 1.823
+ },
+ {
+  "id": "w7",
+  "text": "on.",
+  "start": 1.823,
+  "end": 2.05
+ }
+]

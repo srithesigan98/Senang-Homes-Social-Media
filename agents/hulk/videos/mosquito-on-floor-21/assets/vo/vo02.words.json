@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Scientists",
+  "start": 0.04,
+  "end": 0.597
+ },
+ {
+  "id": "w1",
+  "text": "went",
+  "start": 0.597,
+  "end": 0.85
+ },
+ {
+  "id": "w2",
+  "text": "looking",
+  "start": 0.85,
+  "end": 1.154
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 1.154,
+  "end": 1.408
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.408,
+  "end": 1.56
+ },
+ {
+  "id": "w5",
+  "text": "dengue",
+  "start": 1.56,
+  "end": 1.863
+ },
+ {
+  "id": "w6",
+  "text": "mosquito,",
+  "start": 1.863,
+  "end": 2.37
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.69,
+  "end": 2.896
+ },
+ {
+  "id": "w8",
+  "text": "nine",
+  "start": 2.896,
+  "end": 3.239
+ },
+ {
+  "id": "w9",
+  "text": "high-rise",
+  "start": 3.239,
+  "end": 3.788
+ },
+ {
+  "id": "w10",
+  "text": "homes.",
+  "start": 3.788,
+  "end": 4.2
+ }
+]

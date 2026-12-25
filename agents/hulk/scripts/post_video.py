@@ -39,10 +39,12 @@ def entry_targets(entry: dict, targets: list[str]) -> list[str]:
 
 
 def due_entries(plan: dict, posted: dict, today: str, targets: list[str], slot: str = "") -> list[dict]:
-    """Earlier videos still missing somewhere, then the one new video of the day and any new trial reels."""
+    """Earlier videos still missing somewhere, then the one new video of the day and any new trial reels.
+    `after: <slug>` holds an entry until that video is out."""
     state = lambda e: posted.get(f"video-{e['slug']}", {})
     due = sorted((e for month in plan.get("calendar", {}).values() for e in month
                   if e.get("status") == "ready" and str(e["date"]) <= today
+                  and ("after" not in e or state({"slug": e["after"]}).get("last_posted"))
                   and ("time" not in e if not slot else f"{e['date']}T{e.get('time')}" == slot)
                   and not all(common.platform_done(state(e), p) for p in entry_targets(e, targets))), key=lambda e: str(e["date"]))
     if slot:
@@ -110,7 +112,8 @@ def post_entry(cfg: dict, args, plan_path: Path, entry: dict, targets: list[str]
     state = lambda: common.read_state(cfg, "posted").get("listings", {}).get(ref, {})
     for platform in [p for p in targets if not common.platform_done(state(), p)]:
         fallback = "threads" if platform in ("facebook", "youtube") else "instagram"
-        caption = post["captions"].get(platform) or post["captions"].get(fallback) or post["captions"]["instagram"]
+        caption = entry.get("trial") and post["captions"].get("trial")   # a trial reel's own wording, else the normal one
+        caption = caption or post["captions"].get(platform) or post["captions"].get(fallback) or post["captions"]["instagram"]
         if platform == "tiktok":
             caption = tiktok_guard.clean_caption(caption)   # owner's rule: no money amounts in TikTok captions
         text = caption.rstrip() + ("\n\n" + cta if cta else "")   # Threads over 500 chars is chained as replies

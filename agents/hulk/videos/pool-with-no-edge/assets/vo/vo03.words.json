@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.245,
+  "end": 0.399
+ },
+ {
+  "id": "w2",
+  "text": "water",
+  "start": 0.399,
+  "end": 0.706
+ },
+ {
+  "id": "w3",
+  "text": "slips",
+  "start": 0.706,
+  "end": 1.014
+ },
+ {
+  "id": "w4",
+  "text": "over.",
+  "start": 1.014,
+  "end": 1.27
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.55,
+  "end": 1.756
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.756,
+  "end": 1.963
+ },
+ {
+  "id": "w7",
+  "text": "eyes",
+  "start": 1.963,
+  "end": 2.169
+ },
+ {
+  "id": "w8",
+  "text": "can't",
+  "start": 2.169,
+  "end": 2.427
+ },
+ {
+  "id": "w9",
+  "text": "find",
+  "start": 2.427,
+  "end": 2.737
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.737,
+  "end": 2.892
+ },
+ {
+  "id": "w11",
+  "text": "wall.",
+  "start": 2.892,
+  "end": 3.15
+ }
+]

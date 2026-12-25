@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Sound",
+  "start": 0.04,
+  "end": 0.358
+ },
+ {
+  "id": "w1",
+  "text": "doesn't",
+  "start": 0.358,
+  "end": 0.73
+ },
+ {
+  "id": "w2",
+  "text": "take",
+  "start": 0.73,
+  "end": 0.995
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.995,
+  "end": 1.155
+ },
+ {
+  "id": "w4",
+  "text": "lift.",
+  "start": 1.155,
+  "end": 1.42
+ },
+ {
+  "id": "w5",
+  "text": "It",
+  "start": 1.66,
+  "end": 1.842
+ },
+ {
+  "id": "w6",
+  "text": "just",
+  "start": 1.842,
+  "end": 2.206
+ },
+ {
+  "id": "w7",
+  "text": "flies.",
+  "start": 2.206,
+  "end": 2.57
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.215
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.215,
+  "end": 0.346
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.346,
+  "end": 0.521
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.521,
+  "end": 0.784
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 0.784,
+  "end": 1.09
+ },
+ {
+  "id": "w5",
+  "text": "look",
+  "start": 1.21,
+  "end": 1.468
+ },
+ {
+  "id": "w6",
+  "text": "down.",
+  "start": 1.468,
+  "end": 1.79
+ },
+ {
+  "id": "w7",
+  "text": "Is",
+  "start": 2.09,
+  "end": 2.252
+ },
+ {
+  "id": "w8",
+  "text": "there",
+  "start": 2.252,
+  "end": 2.469
+ },
+ {
+  "id": "w9",
+  "text": "water",
+  "start": 2.469,
+  "end": 2.793
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 2.793,
+  "end": 2.955
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.955,
+  "end": 3.117
+ },
+ {
+  "id": "w12",
+  "text": "balcony?",
+  "start": 3.117,
+  "end": 3.55
+ }
+]

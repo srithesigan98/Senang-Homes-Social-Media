@@ -91,6 +91,21 @@ broken_on.clear()
 assert run("2026-01-06") == (["d", "e", "d-paper"], ["instagram", "threads", "instagram", "trial"])
 assert run("2026-01-07") == ([], []) and plan_path.read_text().count("status: posted") == 3
 
+# A trial entry uses its own caption, and `after: <slug>` holds it until that video is out.
+texts, plain = [], post_video.platforms.instagram_publish_reel
+post_video.platforms.instagram_publish_reel = lambda c, text, *a, **k: (texts.append(text), plain(c, text, *a, **k))[1]
+own = common.STATE_DIR / "own"
+own.mkdir()
+(own / "post.yaml").write_text("{video_url: v.mp4, cover: c.png, append_whatsapp_cta: false, captions: {instagram: hi, trial: psst}}")
+plan_path.write_text(f'- {{date: 2026-01-09, slug: g, title: "g", project: {own}, status: approved}}\n'
+                     f'- {{date: 2026-01-07, slug: g-trial, title: "g", project: {own}, trial: true, after: g, status: ready}}')
+assert run("2026-01-07") == ([], []) and run("2026-01-09") == ([], [])          # g is held back, so its trial waits
+plan_path.write_text(plan_path.read_text().replace("approved", "ready"))
+assert run("2026-01-09") == (["g"], ["threads", "instagram"]) and texts == ["hi"]
+assert run("2026-01-10") == (["g-trial"], ["trial"]) and texts == ["hi", "psst"]
+assert plan_path.read_text().count("status: posted") == 2 and run("2026-01-11") == ([], [])
+post_video.platforms.instagram_publish_reel = plain
+
 # `instagram: trial` = the day's normal video on every platform, a trial reel on Instagram; it takes the day's one slot.
 post_video.tiktok_guard.problems = lambda *a: []
 plan_path.write_text("\n".join(f'- {{date: 2026-01-08, slug: {n}, title: "{n}", project: {folder}, {x}status: ready}}' for n, x in (("f", "instagram: trial, "), ("h", ""))))

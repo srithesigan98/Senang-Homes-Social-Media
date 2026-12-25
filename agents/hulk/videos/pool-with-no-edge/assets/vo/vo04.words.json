@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.267
+ },
+ {
+  "id": "w1",
+  "text": "look",
+  "start": 0.267,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "below.",
+  "start": 0.504,
+  "end": 0.86
+ },
+ {
+  "id": "w3",
+  "text": "There's",
+  "start": 1.13,
+  "end": 1.41
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.41,
+  "end": 1.577
+ },
+ {
+  "id": "w5",
+  "text": "gutter,",
+  "start": 1.577,
+  "end": 1.857
+ },
+ {
+  "id": "w6",
+  "text": "waiting",
+  "start": 1.857,
+  "end": 2.249
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.249,
+  "end": 2.472
+ },
+ {
+  "id": "w8",
+  "text": "catch",
+  "start": 2.472,
+  "end": 2.752
+ },
+ {
+  "id": "w9",
+  "text": "it.",
+  "start": 2.752,
+  "end": 2.92
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.179
+ },
+ {
+  "id": "w1",
+  "text": "wasn't",
+  "start": 0.179,
+  "end": 0.476
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.476,
+  "end": 0.625
+ },
+ {
+  "id": "w3",
+  "text": "first",
+  "start": 0.625,
+  "end": 0.922
+ },
+ {
+  "id": "w4",
+  "text": "jump.",
+  "start": 0.922,
+  "end": 1.22
+ },
+ {
+  "id": "w5",
+  "text": "Our",
+  "start": 1.53,
+  "end": 1.748
+ },
+ {
+  "id": "w6",
+  "text": "clock",
+  "start": 1.748,
+  "end": 2.074
+ },
+ {
+  "id": "w7",
+  "text": "has",
+  "start": 2.074,
+  "end": 2.292
+ },
+ {
+  "id": "w8",
+  "text": "been",
+  "start": 2.292,
+  "end": 2.51
+ },
+ {
+  "id": "w9",
+  "text": "moved",
+  "start": 2.51,
+  "end": 2.837
+ },
+ {
+  "id": "w10",
+  "text": "seven",
+  "start": 2.837,
+  "end": 3.163
+ },
+ {
+  "id": "w11",
+  "text": "times.",
+  "start": 3.163,
+  "end": 3.49
+ }
+]

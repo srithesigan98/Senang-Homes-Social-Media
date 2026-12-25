@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.176
+ },
+ {
+  "id": "w1",
+  "text": "small",
+  "start": 0.176,
+  "end": 0.468
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.468,
+  "end": 0.662
+ },
+ {
+  "id": "w3",
+  "text": "takes",
+  "start": 0.662,
+  "end": 0.954
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.954,
+  "end": 1.1
+ },
+ {
+  "id": "w5",
+  "text": "big",
+  "start": 1.1,
+  "end": 1.295
+ },
+ {
+  "id": "w6",
+  "text": "one",
+  "start": 1.295,
+  "end": 1.489
+ },
+ {
+  "id": "w7",
+  "text": "apart,",
+  "start": 1.489,
+  "end": 1.83
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.08,
+  "end": 2.268
+ },
+ {
+  "id": "w9",
+  "text": "lowers",
+  "start": 2.268,
+  "end": 2.549
+ },
+ {
+  "id": "w10",
+  "text": "it,",
+  "start": 2.549,
+  "end": 2.69
+ },
+ {
+  "id": "w11",
+  "text": "piece",
+  "start": 2.97,
+  "end": 3.277
+ },
+ {
+  "id": "w12",
+  "text": "by",
+  "start": 3.277,
+  "end": 3.523
+ },
+ {
+  "id": "w13",
+  "text": "piece.",
+  "start": 3.523,
+  "end": 3.83
+ }
+]

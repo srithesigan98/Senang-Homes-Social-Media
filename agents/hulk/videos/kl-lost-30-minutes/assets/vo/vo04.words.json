@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.163
+ },
+ {
+  "id": "w1",
+  "text": "clocks",
+  "start": 0.163,
+  "end": 0.473
+ },
+ {
+  "id": "w2",
+  "text": "had",
+  "start": 0.473,
+  "end": 0.65
+ },
+ {
+  "id": "w3",
+  "text": "jumped,",
+  "start": 0.65,
+  "end": 0.96
+ },
+ {
+  "id": "w4",
+  "text": "so",
+  "start": 1.26,
+  "end": 1.494
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.494,
+  "end": 1.669
+ },
+ {
+  "id": "w6",
+  "text": "whole",
+  "start": 1.669,
+  "end": 1.961
+ },
+ {
+  "id": "w7",
+  "text": "country",
+  "start": 1.961,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "could",
+  "start": 2.37,
+  "end": 2.604
+ },
+ {
+  "id": "w9",
+  "text": "share",
+  "start": 2.604,
+  "end": 2.837
+ },
+ {
+  "id": "w10",
+  "text": "one",
+  "start": 2.837,
+  "end": 3.071
+ },
+ {
+  "id": "w11",
+  "text": "time",
+  "start": 3.071,
+  "end": 3.363
+ },
+ {
+  "id": "w12",
+  "text": "with",
+  "start": 3.363,
+  "end": 3.597
+ },
+ {
+  "id": "w13",
+  "text": "Sabah",
+  "start": 3.597,
+  "end": 3.889
+ },
+ {
+  "id": "w14",
+  "text": "and",
+  "start": 3.889,
+  "end": 4.123
+ },
+ {
+  "id": "w15",
+  "text": "Sarawak.",
+  "start": 4.123,
+  "end": 4.59
+ }
+]

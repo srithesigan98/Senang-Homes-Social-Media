@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "floor",
+  "start": 0.237,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "20",
+  "start": 0.534,
+  "end": 0.879
+ },
+ {
+  "id": "w3",
+  "text": "isn't",
+  "start": 0.879,
+  "end": 1.175
+ },
+ {
+  "id": "w4",
+  "text": "silent.",
+  "start": 1.175,
+  "end": 1.57
+ },
+ {
+  "id": "w5",
+  "text": "It's",
+  "start": 1.77,
+  "end": 1.941
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.941,
+  "end": 2.07
+ },
+ {
+  "id": "w7",
+  "text": "different",
+  "start": 2.07,
+  "end": 2.413
+ },
+ {
+  "id": "w8",
+  "text": "sound.",
+  "start": 2.413,
+  "end": 2.67
+ },
+ {
+  "id": "w9",
+  "text": "Less",
+  "start": 2.95,
+  "end": 3.202
+ },
+ {
+  "id": "w10",
+  "text": "vroom.",
+  "start": 3.202,
+  "end": 3.58
+ },
+ {
+  "id": "w11",
+  "text": "More",
+  "start": 3.68,
+  "end": 3.963
+ },
+ {
+  "id": "w12",
+  "text": "hum.",
+  "start": 3.963,
+  "end": 4.19
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.173
+ },
+ {
+  "id": "w1",
+  "text": "water",
+  "start": 0.173,
+  "end": 0.458
+ },
+ {
+  "id": "w2",
+  "text": "goes",
+  "start": 0.458,
+  "end": 0.696
+ },
+ {
+  "id": "w3",
+  "text": "into",
+  "start": 0.696,
+  "end": 0.934
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.934,
+  "end": 1.077
+ },
+ {
+  "id": "w5",
+  "text": "hidden",
+  "start": 1.077,
+  "end": 1.362
+ },
+ {
+  "id": "w6",
+  "text": "tank,",
+  "start": 1.362,
+  "end": 1.6
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 1.85,
+  "end": 2.045
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.045,
+  "end": 2.192
+ },
+ {
+  "id": "w9",
+  "text": "pump",
+  "start": 2.192,
+  "end": 2.436
+ },
+ {
+  "id": "w10",
+  "text": "sends",
+  "start": 2.436,
+  "end": 2.728
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 2.728,
+  "end": 2.875
+ },
+ {
+  "id": "w12",
+  "text": "back.",
+  "start": 2.875,
+  "end": 3.07
+ },
+ {
+  "id": "w13",
+  "text": "Round",
+  "start": 3.43,
+  "end": 3.801
+ },
+ {
+  "id": "w14",
+  "text": "and",
+  "start": 3.801,
+  "end": 4.049
+ },
+ {
+  "id": "w15",
+  "text": "round.",
+  "start": 4.049,
+  "end": 4.42
+ }
+]

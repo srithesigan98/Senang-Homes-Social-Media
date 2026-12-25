@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Then,",
+  "start": 0.04,
+  "end": 0.31
+ },
+ {
+  "id": "w1",
+  "text": "parking.",
+  "start": 0.31,
+  "end": 0.85
+ },
+ {
+  "id": "w2",
+  "text": "Nine",
+  "start": 1.15,
+  "end": 1.477
+ },
+ {
+  "id": "w3",
+  "text": "reindeer,",
+  "start": 1.477,
+  "end": 2.0
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 2.0,
+  "end": 2.261
+ },
+ {
+  "id": "w5",
+  "text": "visitor",
+  "start": 2.261,
+  "end": 2.719
+ },
+ {
+  "id": "w6",
+  "text": "bay.",
+  "start": 2.719,
+  "end": 2.98
+ }
+]
