@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.255,
+  "end": 0.576
+ },
+ {
+  "id": "w2",
+  "text": "6",
+  "start": 0.576,
+  "end": 0.845
+ },
+ {
+  "id": "w3",
+  "text": "Kapas.",
+  "start": 0.845,
+  "end": 1.22
+ },
+ {
+  "id": "w4",
+  "text": "Kapas",
+  "start": 1.6,
+  "end": 1.997
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 1.997,
+  "end": 2.167
+ },
+ {
+  "id": "w6",
+  "text": "Malay",
+  "start": 2.167,
+  "end": 2.507
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 2.507,
+  "end": 2.79
+ },
+ {
+  "id": "w8",
+  "text": "cotton.",
+  "start": 2.79,
+  "end": 3.13
+ },
+ {
+  "id": "w9",
+  "text": "Yes.",
+  "start": 3.32,
+  "end": 3.71
+ },
+ {
+  "id": "w10",
+  "text": "The",
+  "start": 3.88,
+  "end": 4.032
+ },
+ {
+  "id": "w11",
+  "text": "stuff",
+  "start": 4.032,
+  "end": 4.284
+ },
+ {
+  "id": "w12",
+  "text": "in",
+  "start": 4.284,
+  "end": 4.436
+ },
+ {
+  "id": "w13",
+  "text": "your",
+  "start": 4.436,
+  "end": 4.638
+ },
+ {
+  "id": "w14",
+  "text": "ears.",
+  "start": 4.638,
+  "end": 4.84
+ }
+]

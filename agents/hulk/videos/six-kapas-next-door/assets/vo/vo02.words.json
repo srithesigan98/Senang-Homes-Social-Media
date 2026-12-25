@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "Remove",
+  "start": 0.05,
+  "end": 0.384
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.384,
+  "end": 0.527
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.527,
+  "end": 0.718
+ },
+ {
+  "id": "w3",
+  "text": "with",
+  "start": 0.718,
+  "end": 0.908
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.908,
+  "end": 1.052
+ },
+ {
+  "id": "w5",
+  "text": "drill.",
+  "start": 1.052,
+  "end": 1.29
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 1.69,
+  "end": 1.84
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 1.84,
+  "end": 2.04
+ },
+ {
+  "id": "w8",
+  "text": "with",
+  "start": 2.04,
+  "end": 2.24
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.24,
+  "end": 2.39
+ },
+ {
+  "id": "w10",
+  "text": "karaoke.",
+  "start": 2.39,
+  "end": 2.84
+ },
+ {
+  "id": "w11",
+  "text": "And",
+  "start": 3.18,
+  "end": 3.358
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.358,
+  "end": 3.491
+ },
+ {
+  "id": "w13",
+  "text": "one",
+  "start": 3.491,
+  "end": 3.668
+ },
+ {
+  "id": "w14",
+  "text": "who",
+  "start": 3.668,
+  "end": 3.846
+ },
+ {
+  "id": "w15",
+  "text": "moves",
+  "start": 3.846,
+  "end": 4.112
+ },
+ {
+  "id": "w16",
+  "text": "furniture",
+  "start": 4.112,
+  "end": 4.512
+ },
+ {
+  "id": "w17",
+  "text": "at",
+  "start": 4.512,
+  "end": 4.645
+ },
+ {
+  "id": "w18",
+  "text": "midnight.",
+  "start": 4.645,
+  "end": 5.0
+ }
+]

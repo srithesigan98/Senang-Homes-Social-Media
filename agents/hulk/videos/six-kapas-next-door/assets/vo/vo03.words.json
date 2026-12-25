@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.174
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.174,
+  "end": 0.379
+ },
+ {
+  "id": "w2",
+  "text": "upstairs?",
+  "start": 0.379,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "Sorry.",
+  "start": 0.94,
+  "end": 1.4
+ },
+ {
+  "id": "w4",
+  "text": "Nobody",
+  "start": 1.55,
+  "end": 1.955
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.955,
+  "end": 2.135
+ },
+ {
+  "id": "w6",
+  "text": "fix",
+  "start": 2.135,
+  "end": 2.36
+ },
+ {
+  "id": "w7",
+  "text": "that.",
+  "start": 2.36,
+  "end": 2.54
+ }
+]

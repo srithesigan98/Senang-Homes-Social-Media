@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "freehold,",
+  "start": 0.234,
+  "end": 0.721
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.721,
+  "end": 0.915
+ },
+ {
+  "id": "w3",
+  "text": "it's",
+  "start": 0.915,
+  "end": 1.11
+ },
+ {
+  "id": "w4",
+  "text": "finished.",
+  "start": 1.11,
+  "end": 1.45
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.77,
+  "end": 1.949
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.949,
+  "end": 2.127
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 2.127,
+  "end": 2.306
+ },
+ {
+  "id": "w8",
+  "text": "walk",
+  "start": 2.306,
+  "end": 2.529
+ },
+ {
+  "id": "w9",
+  "text": "in,",
+  "start": 2.529,
+  "end": 2.663
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 2.663,
+  "end": 2.842
+ },
+ {
+  "id": "w11",
+  "text": "listen.",
+  "start": 2.842,
+  "end": 3.11
+ }
+]

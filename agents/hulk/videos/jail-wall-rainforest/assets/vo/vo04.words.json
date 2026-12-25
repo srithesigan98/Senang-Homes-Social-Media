@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Then,",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "he",
+  "start": 0.251,
+  "end": 0.463
+ },
+ {
+  "id": "w2",
+  "text": "was",
+  "start": 0.463,
+  "end": 0.674
+ },
+ {
+  "id": "w3",
+  "text": "set",
+  "start": 0.674,
+  "end": 0.886
+ },
+ {
+  "id": "w4",
+  "text": "free.",
+  "start": 0.886,
+  "end": 1.15
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.4,
+  "end": 1.611
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.611,
+  "end": 1.77
+ },
+ {
+  "id": "w7",
+  "text": "wall",
+  "start": 1.77,
+  "end": 2.034
+ },
+ {
+  "id": "w8",
+  "text": "wasn't",
+  "start": 2.034,
+  "end": 2.35
+ },
+ {
+  "id": "w9",
+  "text": "finished.",
+  "start": 2.35,
+  "end": 2.72
+ }
+]

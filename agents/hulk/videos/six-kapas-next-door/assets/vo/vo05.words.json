@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.233,
+  "end": 0.377
+ },
+ {
+  "id": "w2",
+  "text": "lift",
+  "start": 0.377,
+  "end": 0.618
+ },
+ {
+  "id": "w3",
+  "text": "opens",
+  "start": 0.618,
+  "end": 0.955
+ },
+ {
+  "id": "w4",
+  "text": "into",
+  "start": 0.955,
+  "end": 1.196
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.196,
+  "end": 1.388
+ },
+ {
+  "id": "w6",
+  "text": "own",
+  "start": 1.388,
+  "end": 1.581
+ },
+ {
+  "id": "w7",
+  "text": "lobby.",
+  "start": 1.581,
+  "end": 1.87
+ }
+]
