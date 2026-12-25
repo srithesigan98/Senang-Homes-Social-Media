@@ -13,9 +13,17 @@ W = lambda v, i: words[v][i][1]
 (R / "assets/lib/world.js").write_text("".join((R / f"tools/{f}.js").read_text(encoding="utf-8") for f in ("kit", "scenes", "kit-end")), encoding="utf-8")
 E = lambda v: words[v][-1][2]
 POP = lambda i: ("pop-a", "pop-b")[i % 2]
-CUT = {"vo02": .34, "vo03": .32, "vo04": .34, "vo05": .32, "vo06": .32, "vo07": .32, "vo08": .32, "vo09": .34}  # how long before the first word the camera leaves, as in scenes.js
+CUT = {"vo02": .34, "vo03": .32, "vo04": .34, "vo05": .32, "vo07": .32, "vo08": .32, "vo09": .34}  # how long before the first word the camera leaves, as in scenes.js
 SFX = [  # file, time, volume: each one lands on something visible
     *[("whoosh-b" if i % 2 else "whoosh-a", W(v, 0) - c - .02, .36) for i, (v, c) in enumerate(CUT.items())],
+    ("tick", .02, .2), ("impact-soft", W("vo01", 5), .4), ("ding", W("vo01", 5) + .04, .3), ("pop-a", W("vo01", 7), .24),
+    ("boing", W("vo02", 4), .28), ("pop-a", W("vo02", 8), .4), ("ding", W("vo02", 8) + .05, .26), ("pop-b", W("vo02", 11), .4), ("ding", W("vo02", 11) + .05, .28), ("pop-a", W("vo02", 14), .4), ("ding", W("vo02", 14) + .05, .3),
+    ("rumble", W("vo03", 1) - .2, .3), *[(POP(i), W("vo03", 1) + i * .22, .2) for i in range(5)], ("impact", W("vo03", 11), .5), ("splash", W("vo03", 11), .42), ("boing", W("vo03", 11) + .12, .3),
+    *[("tick" if i % 2 == 0 else "tock", (W("vo04", 0) - .3) + .25 * i, .24) for i in range(16)], ("ding", W("vo04", 5), .34), ("impact", W("vo04", 7), .42), ("tap", W("vo04", 7) + .03, .4),
+    ("tock", W("vo05", 5), .3), *[("tap", W("vo05", 8) + i / 2.6, .26) for i in range(8)], ("boing", W("vo05", 15), .34), ("impact-soft", W("vo05", 15) + .3, .3),
+    ("rumble", W("vo06", 2) - .2, .3), *[(POP(i), W("vo06", 2) + .32 + i * .3, .34) for i in range(4)],
+    ("boing", W("vo07", 2), .24), ("tock", W("vo07", 6), .5), ("pop-a", W("vo07", 13), .34), ("splash", W("vo07", 14), .5), ("ding", W("vo07", 14) + .95, .42), ("whoosh-a", W("vo07", 14) + .3, .24),
+    *[("tap", W("vo08", 5) + i * .35, .2) for i in range(4)], ("pop-b", W("vo08", 8), .36), ("tock", W("vo08", 14) - .02, .5), ("splash", W("vo08", 14) + .08, .5),
     ("pop-b", W("vo09", 0), .45), ("tap", E("vo09") + .0, .5), ("pop-b", FILM - .3, .25)]
 SFX = [x for x in SFX if x[1] < FILM - .1]
 
@@ -30,7 +38,7 @@ for ws in words.values():
     for n, w in enumerate(ws):
         cur.append(w)
         nxt = len(ws[n + 1][0]) if n + 1 < len(ws) else 99
-        if w[0][-1] in ".?!:" or (w[0][-1] in "," and len(cur) > 1) or sum(len(x[0]) + 1 for x in cur) + nxt > 25:
+        if w[0][-1] in ".?!:" or (w[0][-1] in "," and len(cur) > 1) or sum(len(x[0]) + 1 for x in cur) + nxt > 22:
             if len(cur) == 1 and len(groups) and len(groups[-1]) > 2 and groups[-1][-1][0][-1] not in ".?!:,": cur.insert(0, groups[-1].pop())  # never a lone word
             groups.append(cur); cur = []
 B, J = [], []

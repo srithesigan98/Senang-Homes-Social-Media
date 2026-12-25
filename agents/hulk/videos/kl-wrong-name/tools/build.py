@@ -30,7 +30,7 @@ for ws in words.values():
     for n, w in enumerate(ws):
         cur.append(w)
         nxt = len(ws[n + 1][0]) if n + 1 < len(ws) else 99
-        if w[0][-1] in ".?!:" or (w[0][-1] in "," and len(cur) > 1) or sum(len(x[0]) + 1 for x in cur) + nxt > 25:
+        if w[0][-1] in ".?!:" or (w[0][-1] in "," and len(cur) > 1) or sum(len(x[0]) + 1 for x in cur) + nxt > 22:
             if len(cur) == 1 and len(groups) and len(groups[-1]) > 2 and groups[-1][-1][0][-1] not in ".?!:,": cur.insert(0, groups[-1].pop())  # never a lone word
             groups.append(cur); cur = []
 B, J = [], []
