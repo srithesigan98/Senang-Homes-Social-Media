@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Local Kokoro voice (free, no credits). Usage: tts.py <kokoro-v1.0.onnx> <voices-v1.0.bin> [voice] [speed]
+say.tsv gives the Malay names their local sound."""
+import sys
+from pathlib import Path
+import soundfile as sf
+from kokoro_onnx import Kokoro
+R = Path(__file__).resolve().parent.parent
+k = Kokoro(sys.argv[1], sys.argv[2])
+voice = sys.argv[3] if len(sys.argv) > 3 else "af_heart"
+speed = float(sys.argv[4]) if len(sys.argv) > 4 else 1.1
+SAY = dict(l.split("\t") for l in (R / "tools/say.tsv").read_text().splitlines())
+for l in (R / "tools/lines.tsv").read_text().splitlines():
+    i, t = l.split("\t"); p = k.tokenizer.phonemize(t, "en-us")
+    for w, s in SAY.items():
+        if w in t:
+            heard = k.tokenizer.phonemize(w, "en-us").strip(); assert heard in p, (w, heard, p); p = p.replace(heard, s)
+    a, sr = k.create(p, voice=voice, speed=speed, is_phonemes=True)
+    sf.write(R / f"assets/vo/{i}.wav", a, sr); print(i, round(len(a) / sr, 2), p)
