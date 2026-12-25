@@ -1,0 +1,12 @@
+# Review: Meet your neighbours. All 110 of them.
+- **Built:** owner said "do both" on 2026-12-25 (this one and the pool on level 76). One Eleven Menerung was picked for its small number of homes. All characters and drawings are our own.
+- **Measured:** 1080x1920, 30 fps, 37.2 s, 1,116 frames; no black or frozen stretches; delivery copy 32.4 MB, -14.0 LUFS, -1.7 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** 0 errors. Warnings kept: the small print is under 28 px and sits near the top edge, the counting digits, sound effects that overlap on purpose. The run of doors was slowed down a little after the first check so that "1 H 50 MIN" can be read.
+- **Looked at:** two frames per second of the finished render, stills of every scene change, the joins between the three rendered parts, the loop join, and the pull-back at 12.4 s frame by frame.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; "Menerung" and "Bangsar" come back by sound. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 1,116 (owner rule, 2026-12-23).
+- **Checked against the source:** 111 homes, one tower, freehold, commercial title under HDA, rooftop pool, BRDB, from senanghomes.com; the train station and the shopping centre from the press (SCRIPT.md).
+- **Confirm with the developer:** that agents' posts are covered by the project's advertising permit, the use of the picture, and which homes are still for sale.
+- **Before posting:** the ELEVEN reply in Zernio is switched on (it was on 2026-12-25). Check whether the building has been handed over: keys are expected in the first quarter of 2027, and the film says "Under construction (Dec 2026)". Recheck the price in the Instagram caption, or take that line out.
+- **Never:** say how many homes are left, why it is called One Eleven, or how many minutes it takes to walk to the train. Never use the sales kit marked for internal use.
+- **Render:** in three parts (`--start`, `--end`) of 372 frames, joined in the delivery copy. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

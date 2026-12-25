@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Say",
+  "start": 0.03,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "hello",
+  "start": 0.245,
+  "end": 0.567
+ },
+ {
+  "id": "w2",
+  "text": "at",
+  "start": 0.567,
+  "end": 0.728
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 0.728,
+  "end": 0.996
+ },
+ {
+  "id": "w4",
+  "text": "door,",
+  "start": 0.996,
+  "end": 1.265
+ },
+ {
+  "id": "w5",
+  "text": "1",
+  "start": 1.265,
+  "end": 1.479
+ },
+ {
+  "id": "w6",
+  "text": "minute",
+  "start": 1.479,
+  "end": 1.802
+ },
+ {
+  "id": "w7",
+  "text": "each,",
+  "start": 1.802,
+  "end": 2.07
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.35,
+  "end": 2.541
+ },
+ {
+  "id": "w9",
+  "text": "you're",
+  "start": 2.541,
+  "end": 2.731
+ },
+ {
+  "id": "w10",
+  "text": "home",
+  "start": 2.731,
+  "end": 2.97
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 2.97,
+  "end": 3.113
+ },
+ {
+  "id": "w12",
+  "text": "under",
+  "start": 3.113,
+  "end": 3.351
+ },
+ {
+  "id": "w13",
+  "text": "2",
+  "start": 3.351,
+  "end": 3.542
+ },
+ {
+  "id": "w14",
+  "text": "hours.",
+  "start": 3.542,
+  "end": 3.78
+ }
+]

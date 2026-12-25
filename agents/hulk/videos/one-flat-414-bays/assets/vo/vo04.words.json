@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Sell",
+  "start": 0.03,
+  "end": 0.277
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.277,
+  "end": 0.462
+ },
+ {
+  "id": "w2",
+  "text": "flat,",
+  "start": 0.462,
+  "end": 0.77
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 0.99,
+  "end": 1.185
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.185,
+  "end": 1.331
+ },
+ {
+  "id": "w5",
+  "text": "bay",
+  "start": 1.331,
+  "end": 1.526
+ },
+ {
+  "id": "w6",
+  "text": "goes",
+  "start": 1.526,
+  "end": 1.769
+ },
+ {
+  "id": "w7",
+  "text": "with",
+  "start": 1.769,
+  "end": 1.964
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 1.964,
+  "end": 2.11
+ }
+]

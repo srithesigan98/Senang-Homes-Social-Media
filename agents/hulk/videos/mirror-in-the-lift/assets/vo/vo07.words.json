@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.204
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.204,
+  "end": 0.368
+ },
+ {
+  "id": "w2",
+  "text": "day,",
+  "start": 0.368,
+  "end": 0.531
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 0.531,
+  "end": 0.654
+ },
+ {
+  "id": "w4",
+  "text": "could",
+  "start": 0.654,
+  "end": 0.818
+ },
+ {
+  "id": "w5",
+  "text": "be",
+  "start": 0.818,
+  "end": 0.982
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 0.982,
+  "end": 1.186
+ },
+ {
+  "id": "w7",
+  "text": "you.",
+  "start": 1.186,
+  "end": 1.35
+ },
+ {
+  "id": "w8",
+  "text": "A",
+  "start": 1.65,
+  "end": 1.845
+ },
+ {
+  "id": "w9",
+  "text": "pram.",
+  "start": 1.845,
+  "end": 2.17
+ },
+ {
+  "id": "w10",
+  "text": "A",
+  "start": 2.39,
+  "end": 2.55
+ },
+ {
+  "id": "w11",
+  "text": "broken",
+  "start": 2.55,
+  "end": 2.977
+ },
+ {
+  "id": "w12",
+  "text": "leg.",
+  "start": 2.977,
+  "end": 3.19
+ },
+ {
+  "id": "w13",
+  "text": "Two",
+  "start": 3.37,
+  "end": 3.624
+ },
+ {
+  "id": "w14",
+  "text": "bags",
+  "start": 3.624,
+  "end": 3.942
+ },
+ {
+  "id": "w15",
+  "text": "of",
+  "start": 3.942,
+  "end": 4.132
+ },
+ {
+  "id": "w16",
+  "text": "rice.",
+  "start": 4.132,
+  "end": 4.45
+ }
+]

@@ -1,0 +1,11 @@
+# Review: New year, new me: landlord
+- **Scheduled for New Year's Day, Friday 1 January 2027, 20:30 MYT** (owner, 2026-12-25). `pavilion-square-the-fold` moved to 14 February, the next free day (owner, 2026-12-25).
+- **Built:** paper collage, Vox style, fully animated, no real person.
+- **Measured on the final mp4:** 1080x1920, 30 fps, 43.2 s, H.264 and AAC, 15.7 MB; -16.7 LUFS, peak -1.6 dB; no black or frozen part; last frame matches the first (similarity 0.955, the difference is paper grain).
+- **Looked at:** 48 stills while building, then two frames a second across the finished film, and the first frame against the last.
+- **Fixed on the way:** the house went behind the old head instead of over it; "RM600 A MONTH" and the price tag ran off their paper; the year-one strip fell behind the landlord; stray red lines before the loan bar and the cut; the scissors cut below the line.
+- **Sums:** one made-up example, worked out in SCRIPT.md and checked twice. The film says "in our example" in the small print, not in the voice.
+- **Voice:** computer voice. No person has listened to it.
+- **Facts:** no market figure is claimed. The advice (check real rents, count an empty month, save for the gap) is ours. Worth a look by whoever answers the comments, because people will send real homes and ask for the sum.
+- **Before it posts:** a LANDLORD reply in Zernio, switched on. Without it the comment gets no answer. It was not made on 2026-12-25: the owner was asked.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post; its money-amount check passed. The trial-reel caption is written but not on the calendar.

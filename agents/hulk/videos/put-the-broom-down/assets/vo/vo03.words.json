@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.243,
+  "end": 0.403
+ },
+ {
+  "id": "w2",
+  "text": "broom",
+  "start": 0.403,
+  "end": 0.722
+ },
+ {
+  "id": "w3",
+  "text": "can\u2019t",
+  "start": 0.722,
+  "end": 1.042
+ },
+ {
+  "id": "w4",
+  "text": "tell",
+  "start": 1.042,
+  "end": 1.255
+ },
+ {
+  "id": "w5",
+  "text": "luck",
+  "start": 1.255,
+  "end": 1.468
+ },
+ {
+  "id": "w6",
+  "text": "from",
+  "start": 1.468,
+  "end": 1.734
+ },
+ {
+  "id": "w7",
+  "text": "dust.",
+  "start": 1.734,
+  "end": 2.0
+ }
+]

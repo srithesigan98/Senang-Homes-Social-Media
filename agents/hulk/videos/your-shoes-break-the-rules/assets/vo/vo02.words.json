@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Yes,",
+  "start": 0.04,
+  "end": 0.44
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.44,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "ones",
+  "start": 0.56,
+  "end": 0.76
+ },
+ {
+  "id": "w3",
+  "text": "outside",
+  "start": 0.76,
+  "end": 1.2
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 1.2,
+  "end": 1.46
+ },
+ {
+  "id": "w5",
+  "text": "front",
+  "start": 1.46,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "door.",
+  "start": 1.76,
+  "end": 2.12
+ }
+]

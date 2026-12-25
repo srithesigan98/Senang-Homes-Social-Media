@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.225
+ },
+ {
+  "id": "w1",
+  "text": "then?",
+  "start": 0.225,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.57,
+  "end": 0.747
+ },
+ {
+  "id": "w3",
+  "text": "smell",
+  "start": 0.747,
+  "end": 1.043
+ },
+ {
+  "id": "w4",
+  "text": "walks",
+  "start": 1.043,
+  "end": 1.397
+ },
+ {
+  "id": "w5",
+  "text": "right",
+  "start": 1.397,
+  "end": 1.693
+ },
+ {
+  "id": "w6",
+  "text": "in.",
+  "start": 1.693,
+  "end": 1.87
+ }
+]

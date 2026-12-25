@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.181
+ },
+ {
+  "id": "w1",
+  "text": "George",
+  "start": 0.181,
+  "end": 0.611
+ },
+ {
+  "id": "w2",
+  "text": "Town,",
+  "start": 0.611,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "hundreds",
+  "start": 1.11,
+  "end": 1.623
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.623,
+  "end": 1.793
+ },
+ {
+  "id": "w5",
+  "text": "old",
+  "start": 1.793,
+  "end": 2.078
+ },
+ {
+  "id": "w6",
+  "text": "shophouses",
+  "start": 2.078,
+  "end": 2.648
+ },
+ {
+  "id": "w7",
+  "text": "became",
+  "start": 2.648,
+  "end": 3.047
+ },
+ {
+  "id": "w8",
+  "text": "bird",
+  "start": 3.047,
+  "end": 3.331
+ },
+ {
+  "id": "w9",
+  "text": "houses.",
+  "start": 3.331,
+  "end": 3.73
+ },
+ {
+  "id": "w10",
+  "text": "The",
+  "start": 4.12,
+  "end": 4.279
+ },
+ {
+  "id": "w11",
+  "text": "neighbours",
+  "start": 4.279,
+  "end": 4.649
+ },
+ {
+  "id": "w12",
+  "text": "did",
+  "start": 4.649,
+  "end": 4.86
+ },
+ {
+  "id": "w13",
+  "text": "not",
+  "start": 4.86,
+  "end": 5.124
+ },
+ {
+  "id": "w14",
+  "text": "sing",
+  "start": 5.124,
+  "end": 5.336
+ },
+ {
+  "id": "w15",
+  "text": "along.",
+  "start": 5.336,
+  "end": 5.6
+ }
+]

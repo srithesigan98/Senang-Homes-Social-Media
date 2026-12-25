@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "id": "w1",
+  "text": "living",
+  "start": 0.11,
+  "end": 0.41
+ },
+ {
+  "id": "w2",
+  "text": "near",
+  "start": 0.42,
+  "end": 0.59
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.6,
+  "end": 0.72
+ },
+ {
+  "id": "w4",
+  "text": "real",
+  "start": 0.73,
+  "end": 1.04
+ },
+ {
+  "id": "w5",
+  "text": "one?",
+  "start": 1.05,
+  "end": 1.39
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 1.61,
+  "end": 1.66
+ },
+ {
+  "id": "w7",
+  "text": "train",
+  "start": 1.67,
+  "end": 2.04
+ },
+ {
+  "id": "w8",
+  "text": "stops",
+  "start": 2.05,
+  "end": 2.39
+ },
+ {
+  "id": "w9",
+  "text": "right",
+  "start": 2.4,
+  "end": 2.69
+ },
+ {
+  "id": "w10",
+  "text": "at",
+  "start": 2.7,
+  "end": 2.77
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.78,
+  "end": 2.84
+ },
+ {
+  "id": "w12",
+  "text": "hill.",
+  "start": 2.85,
+  "end": 3.3
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Follow",
+  "start": 0.03,
+  "end": 0.465
+ },
+ {
+  "id": "w1",
+  "text": "senanghomes,",
+  "start": 0.465,
+  "end": 1.21
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 1.5,
+  "end": 1.747
+ },
+ {
+  "id": "w3",
+  "text": "more",
+  "start": 1.747,
+  "end": 1.993
+ },
+ {
+  "id": "w4",
+  "text": "information",
+  "start": 1.993,
+  "end": 2.536
+ },
+ {
+  "id": "w5",
+  "text": "like",
+  "start": 2.536,
+  "end": 2.783
+ },
+ {
+  "id": "w6",
+  "text": "this.",
+  "start": 2.783,
+  "end": 2.98
+ }
+]

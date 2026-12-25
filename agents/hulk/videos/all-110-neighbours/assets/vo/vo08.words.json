@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "by",
+  "start": 0.253,
+  "end": 0.467
+ },
+ {
+  "id": "w2",
+  "text": "BRDB.",
+  "start": 0.467,
+  "end": 1.16
+ },
+ {
+  "id": "w3",
+  "text": "They",
+  "start": 1.56,
+  "end": 1.769
+ },
+ {
+  "id": "w4",
+  "text": "built",
+  "start": 1.769,
+  "end": 2.031
+ },
+ {
+  "id": "w5",
+  "text": "Bangsar",
+  "start": 2.031,
+  "end": 2.45
+ },
+ {
+  "id": "w6",
+  "text": "Shopping",
+  "start": 2.45,
+  "end": 2.816
+ },
+ {
+  "id": "w7",
+  "text": "Centre,",
+  "start": 2.816,
+  "end": 3.13
+ },
+ {
+  "id": "w8",
+  "text": "back",
+  "start": 3.32,
+  "end": 3.496
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 3.496,
+  "end": 3.627
+ },
+ {
+  "id": "w10",
+  "text": "1990.",
+  "start": 3.627,
+  "end": 4.33
+ }
+]

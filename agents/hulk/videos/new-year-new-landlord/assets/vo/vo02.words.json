@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "id": "w1",
+  "text": "tenant",
+  "start": 0.09,
+  "end": 0.47
+ },
+ {
+  "id": "w2",
+  "text": "pays",
+  "start": 0.48,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "my",
+  "start": 0.82,
+  "end": 0.98
+ },
+ {
+  "id": "w4",
+  "text": "loan.",
+  "start": 0.99,
+  "end": 1.43
+ },
+ {
+  "id": "w5",
+  "text": "Easy,",
+  "start": 1.62,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "right?",
+  "start": 1.91,
+  "end": 2.38
+ }
+]

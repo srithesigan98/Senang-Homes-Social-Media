@@ -1,0 +1,11 @@
+# Review: One flat. 414 parking bays
+- **Status:** built 25 Dec 2026. On the calendar for 28 February 2027, 8:30pm (owner, 2026-12-25).
+- **Built:** one parking bay on a red rope that always leads back to a flat. A flat over all 414 bays, a goose that tries to drag a bay away, a crane that lifts the sold flat with the bay swinging below it, scissors stopped by the Act, a heap of bays with a counter, a car park with a barrier, two courts, and a strata title under a magnifying glass. At the end the camera pulls back out of a picture on the flat's wall. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, company or developer names or logos, no ringgit amounts.
+- **Measured:** 1080x1920, 30 fps, 42.0 s, 21 MB, -15.0 LUFS, peak -2.7 dBFS, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.8 dB. A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (36 dB).
+- **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** stills of every scene and every camera move, one frame per second of the render, and the cover.
+- **Fixed on the way:** the raised wing covered the hornbill's eye on the cover, the second judge's head touched the title, the hornbill's beak covered the small flat in court, the falling book crossed the title, and the lower half of the indoor scenes was empty (the car park now runs under every scene).
+- **Not done:** nobody has listened to it. Voice is local Kokoro. The TikTok check runs by itself before posting.
+- **Strongest facts:** the rule itself. Sections 4, 34(2) and 69 and the title form were read in the official text of the Strata Titles Act 1985.
+- **Weakest facts:** the court case. The year, the number of bays and both outcomes come from law firm pages seen only as search summaries, because this session cannot open them. One article says two flats, the others say one.
+- **Easy to get wrong:** the 2024 ruling is about drivers who pay to park. It does not settle whether you may rent your own bay to a neighbour, and the small print says so.

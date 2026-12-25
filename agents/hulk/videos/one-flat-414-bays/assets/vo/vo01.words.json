@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.02,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "flat.",
+  "start": 0.278,
+  "end": 0.6
+ },
+ {
+  "id": "w2",
+  "text": "414",
+  "start": 0.82,
+  "end": 1.84
+ },
+ {
+  "id": "w3",
+  "text": "parking",
+  "start": 1.84,
+  "end": 2.28
+ },
+ {
+  "id": "w4",
+  "text": "bays.",
+  "start": 2.28,
+  "end": 2.78
+ }
+]

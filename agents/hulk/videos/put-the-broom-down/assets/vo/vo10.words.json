@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.289
+ },
+ {
+  "id": "w1",
+  "text": "until",
+  "start": 0.289,
+  "end": 0.677
+ },
+ {
+  "id": "w2",
+  "text": "day",
+  "start": 0.677,
+  "end": 0.936
+ },
+ {
+  "id": "w3",
+  "text": "five\u2026",
+  "start": 0.936,
+  "end": 1.26
+ }
+]

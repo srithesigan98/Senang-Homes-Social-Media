@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.15,
+  "end": 0.3
+ },
+ {
+  "id": "w2",
+  "text": "fire",
+  "start": 0.31,
+  "end": 0.68
+ },
+ {
+  "id": "w3",
+  "text": "staircase.",
+  "start": 0.69,
+  "end": 1.38
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.63,
+  "end": 1.73
+ },
+ {
+  "id": "w5",
+  "text": "when",
+  "start": 1.74,
+  "end": 1.86
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.87,
+  "end": 1.93
+ },
+ {
+  "id": "w7",
+  "text": "lift",
+  "start": 1.94,
+  "end": 2.18
+ },
+ {
+  "id": "w8",
+  "text": "stops,",
+  "start": 2.19,
+  "end": 2.62
+ },
+ {
+  "id": "w9",
+  "text": "it's",
+  "start": 2.79,
+  "end": 2.94
+ },
+ {
+  "id": "w10",
+  "text": "your",
+  "start": 2.95,
+  "end": 3.15
+ },
+ {
+  "id": "w11",
+  "text": "way",
+  "start": 3.16,
+  "end": 3.37
+ },
+ {
+  "id": "w12",
+  "text": "home.",
+  "start": 3.38,
+  "end": 3.87
+ }
+]

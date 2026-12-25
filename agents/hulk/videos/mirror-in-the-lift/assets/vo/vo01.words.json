@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.205
+ },
+ {
+  "id": "w1",
+  "text": "mirror",
+  "start": 0.205,
+  "end": 0.496
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.496,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.67,
+  "end": 0.903
+ },
+ {
+  "id": "w4",
+  "text": "lift",
+  "start": 0.903,
+  "end": 1.194
+ },
+ {
+  "id": "w5",
+  "text": "isn't",
+  "start": 1.194,
+  "end": 1.543
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.543,
+  "end": 1.834
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.834,
+  "end": 2.067
+ },
+ {
+  "id": "w8",
+  "text": "hair.",
+  "start": 2.067,
+  "end": 2.3
+ }
+]

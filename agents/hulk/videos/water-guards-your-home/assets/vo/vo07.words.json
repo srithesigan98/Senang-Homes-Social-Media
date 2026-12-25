@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.206
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.206,
+  "end": 0.345
+ },
+ {
+  "id": "w2",
+  "text": "smelly",
+  "start": 0.345,
+  "end": 0.624
+ },
+ {
+  "id": "w3",
+  "text": "empty",
+  "start": 0.624,
+  "end": 0.903
+ },
+ {
+  "id": "w4",
+  "text": "condo",
+  "start": 0.903,
+  "end": 1.274
+ },
+ {
+  "id": "w5",
+  "text": "may",
+  "start": 1.274,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "not",
+  "start": 1.46,
+  "end": 1.692
+ },
+ {
+  "id": "w7",
+  "text": "be",
+  "start": 1.692,
+  "end": 1.878
+ },
+ {
+  "id": "w8",
+  "text": "broken.",
+  "start": 1.878,
+  "end": 2.25
+ },
+ {
+  "id": "w9",
+  "text": "It",
+  "start": 2.55,
+  "end": 2.692
+ },
+ {
+  "id": "w10",
+  "text": "may",
+  "start": 2.692,
+  "end": 2.882
+ },
+ {
+  "id": "w11",
+  "text": "just",
+  "start": 2.882,
+  "end": 3.167
+ },
+ {
+  "id": "w12",
+  "text": "be",
+  "start": 3.167,
+  "end": 3.357
+ },
+ {
+  "id": "w13",
+  "text": "thirsty.",
+  "start": 3.357,
+  "end": 3.69
+ },
+ {
+  "id": "w14",
+  "text": "Pour",
+  "start": 3.97,
+  "end": 4.276
+ },
+ {
+  "id": "w15",
+  "text": "in",
+  "start": 4.276,
+  "end": 4.459
+ },
+ {
+  "id": "w16",
+  "text": "some",
+  "start": 4.459,
+  "end": 4.703
+ },
+ {
+  "id": "w17",
+  "text": "water.",
+  "start": 4.703,
+  "end": 5.07
+ }
+]

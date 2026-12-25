@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "tall",
+  "start": 0.263,
+  "end": 0.542
+ },
+ {
+  "id": "w2",
+  "text": "towers",
+  "start": 0.542,
+  "end": 0.877
+ },
+ {
+  "id": "w3",
+  "text": "sway",
+  "start": 0.877,
+  "end": 1.156
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.156,
+  "end": 1.324
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.324,
+  "end": 1.491
+ },
+ {
+  "id": "w6",
+  "text": "wind.",
+  "start": 1.491,
+  "end": 1.77
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.12,
+  "end": 2.323
+ },
+ {
+  "id": "w8",
+  "text": "each",
+  "start": 2.323,
+  "end": 2.576
+ },
+ {
+  "id": "w9",
+  "text": "one",
+  "start": 2.576,
+  "end": 2.779
+ },
+ {
+  "id": "w10",
+  "text": "sways",
+  "start": 2.779,
+  "end": 3.083
+ },
+ {
+  "id": "w11",
+  "text": "on",
+  "start": 3.083,
+  "end": 3.235
+ },
+ {
+  "id": "w12",
+  "text": "its",
+  "start": 3.235,
+  "end": 3.437
+ },
+ {
+  "id": "w13",
+  "text": "own.",
+  "start": 3.437,
+  "end": 3.64
+ }
+]
