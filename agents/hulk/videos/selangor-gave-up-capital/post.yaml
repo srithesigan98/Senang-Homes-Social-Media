@@ -1,5 +1,5 @@
 # Post copy for "Selangor gave up its own capital" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names.
-# Not queued. Best day: 1 Feb 2027 (Federal Territory Day), 20:30 MYT.
+# Queued in video_plan.yaml for 1 Feb 2027 (Federal Territory Day), 20:30 MYT.
 # post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-selangor-gave-up-capital.mp4
 cover: senang-homes-video-selangor-gave-up-capital-cover.png

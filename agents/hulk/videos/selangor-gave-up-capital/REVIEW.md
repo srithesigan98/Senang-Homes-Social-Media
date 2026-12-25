@@ -1,5 +1,5 @@
 # Review: Selangor gave up its own capital
-- **Status:** built 24 Dec 2026. Not queued. Best day: 1 Feb 2027 (Federal Territory Day), 20:30 MYT.
+- **Status:** built 24 Dec 2026. Queued for 1 Feb 2027 (Federal Territory Day), 20:30 MYT, as the normal video on every platform.
 - **Built:** one drawn world. A gold star marks the state capital, and we follow it: KL climbs out of the map, rewind to 1880, 1974, the hole, Shah Alam, a dive into the border, the arch, 1 February, two condos, Cheras, the land title, and into the first frame. Helpers, birds and flats are reused from `who-builds-best`; the map, KL, star, arch, road and land title are new. Not copied from Kurzgesagt's own videos. No company, project or developer names. No royal figures, no crown.
 - **Measured:** 1080x1920, 30 fps, 40.0 s, 18.6 MB, -15.0 LUFS, peak -3.6 dBFS, no black or frozen stretches. The voice sits about 17 dB above the music and 10 dB above the effects (medians). A speech-to-text pass on the mixed audio gives the script back with every year right (it spells Selangor "Solangor", Cheras "Chiras" and Senang "Sanang"). First and last frames match, apart from the last caption.
 - **Real shapes:** the outlines of Selangor and KL are map data (Natural Earth, simplified). KL is drawn 1.6 times its size and the film says so. Putrajaya, a second hole since 2001, is not drawn.

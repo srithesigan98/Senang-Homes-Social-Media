@@ -1,6 +1,6 @@
 # Selangor gave up its own capital
 
-**Status: built 24 Dec 2026, not queued.** Best day to post: 1 February 2027 (Federal Territory Day, a Monday).
+**Status: built 24 Dec 2026, queued for 1 Feb 2027, 20:30 MYT** (Federal Territory Day, a Monday).
 
 **Style:** the flat, colourful science-cartoon look, voice and birds of `who-builds-best` and `the-other-14`. World, characters and copy are our own. Logo top right for the whole video.
 
