@@ -1,5 +1,5 @@
 # Review: This prison wall was a rainforest
-- **Status:** built 25 Dec 2026. Not queued, waiting for the owner's date.
+- **Status:** built 25 Dec 2026. Queued for 21 Feb 2027, 20:30 MYT, as the normal video on every platform.
 - **Built:** one drawn world. A paintbrush stands for the inmates, and we follow it: painting, rewind to 1984, 100 tins of paint, set free, the half-painted tiger, back again, round a small planet, the night the wall falls, the mall, down through the cells to the old jungle, one plot with every layer, and into the first frame. Helpers, birds and flats are reused from `who-builds-best`; the brush, tiger, painted jungle, wall, gate, digger and layers are new. Not copied from Kurzgesagt's own videos, and not a copy of the real mural.
 - **Handled with care:** a real person. He is named and credited in the small print, never drawn as a person. Nothing on why he was in prison. The cemetery is shown calmly and in neutral words. No hangings, no ghosts.
 - **No names:** no mall, developer, project or price.
