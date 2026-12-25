@@ -94,7 +94,7 @@ calendar:
        project: videos/move-in-ready-kl, note: "trial: 4 Seedance 2.0 Mini clips (20 Higgsfield credits) + HyperFrames", status: posted}
     - {date: 2026-12-25, slug: bangsar-south-routine, type: education, angle: neighbourhood,
        title: "Bangsar South: more than a condo", project: videos/bangsar-south-routine,
-       note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
+       note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: posted}
     - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney, type: education, angle: festive,
        title: "How does Santa get into a condo?", project: videos/santa-no-chimney,
        note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: posted}
