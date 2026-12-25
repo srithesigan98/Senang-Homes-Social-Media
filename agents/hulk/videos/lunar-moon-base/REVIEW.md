@@ -1,0 +1,13 @@
+# Review: There's a moon base on Old Klang Road
+- **Built:** owner said "next content" on 2026-12-24; Lunar picked for it. Flat, colourful science-cartoon look, the owner's newest choice of style. All characters and drawings are our own.
+- **Measured:** 1080x1920, 30 fps, 36.0 s, 1,080 frames; no black or frozen stretches; delivery copy 11.3 MB, -14.7 LUFS, -2.1 dBFS peak; the last frame runs into the first (only the caption clears and the goose and the tail move a little).
+- **`hyperframes check`:** no errors. Warnings kept: sound effects overlap on purpose; the sound list is long for one file; the widest caption, "So the moon base is real.", reaches slightly into the TikTok button column.
+- **Looked at:** two frames per second of the finished render, twelve frames larger, fifty frames of the scene changes, the loop join. Fixed on the way: "LUNAR" running under the logo, "1 EV CHARGERS", a rocket landing on a dome, a goose behind the headline, Mid Valley's label under a beak, an empty lower half in the lift scene.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; "Lunar" comes back as "Luna", "KL Sentral" as "KL Central" (same sound). Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 1,080 (owner rule, 2026-12-23).
+- **Checked against the source:** solar panels, rainwater harvesting, 12 EV bays, pets, 483 homes and the price for 683 sq ft on senanghomes.com, 2026-12-24; 700 m from the developer's e-brochure; 50 storeys from the press.
+- **Not read directly:** NASA's page is out of reach from here, so "light, water and elevation" rests on the article's title and search summaries. Open the link in SCRIPT.md once before posting.
+- **Confirm with the developer:** that agents' posts are covered by the project's advertising permit; the completion date (our page says Q4 2030, the brochure January 2031); the price (our page has RM547,020 after rebate for 683 sq ft, the press "from around RM608,000").
+- **Before posting:** the LUNAR reply is switched on; recheck RM547,020 in the Instagram caption, or take that line out.
+- **Never:** say the panels power the homes or cut bills, promise that any pet is fine, give a completion date from memory, or claim a view, a yield or a rent. Never suggest NASA has anything to do with it.
+- **Sound in the delivery copy:** mixed from the voice, music and effects at the levels in `index.html`.

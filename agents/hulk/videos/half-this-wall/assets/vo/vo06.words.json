@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Knocking",
+  "start": 0.04,
+  "end": 0.439
+ },
+ {
+  "id": "w1",
+  "text": "down",
+  "start": 0.439,
+  "end": 0.724
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.724,
+  "end": 0.896
+ },
+ {
+  "id": "w3",
+  "text": "wall",
+  "start": 0.896,
+  "end": 1.181
+ },
+ {
+  "id": "w4",
+  "text": "inside?",
+  "start": 1.181,
+  "end": 1.58
+ },
+ {
+  "id": "w5",
+  "text": "Ask",
+  "start": 1.85,
+  "end": 2.104
+ },
+ {
+  "id": "w6",
+  "text": "first,",
+  "start": 2.104,
+  "end": 2.486
+ },
+ {
+  "id": "w7",
+  "text": "too.",
+  "start": 2.486,
+  "end": 2.74
+ },
+ {
+  "id": "w8",
+  "text": "It",
+  "start": 3.0,
+  "end": 3.114
+ },
+ {
+  "id": "w9",
+  "text": "could",
+  "start": 3.114,
+  "end": 3.267
+ },
+ {
+  "id": "w10",
+  "text": "be",
+  "start": 3.267,
+  "end": 3.419
+ },
+ {
+  "id": "w11",
+  "text": "holding",
+  "start": 3.419,
+  "end": 3.724
+ },
+ {
+  "id": "w12",
+  "text": "up",
+  "start": 3.724,
+  "end": 3.839
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.839,
+  "end": 3.953
+ },
+ {
+  "id": "w14",
+  "text": "building.",
+  "start": 3.953,
+  "end": 4.22
+ }
+]

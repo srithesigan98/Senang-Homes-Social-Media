@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Still",
+  "start": 0.03,
+  "end": 0.307
+ },
+ {
+  "id": "w1",
+  "text": "not",
+  "start": 0.307,
+  "end": 0.583
+ },
+ {
+  "id": "w2",
+  "text": "paid?",
+  "start": 0.583,
+  "end": 0.86
+ },
+ {
+  "id": "w3",
+  "text": "With",
+  "start": 1.16,
+  "end": 1.32
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.32,
+  "end": 1.44
+ },
+ {
+  "id": "w5",
+  "text": "warrant,",
+  "start": 1.44,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "they",
+  "start": 1.93,
+  "end": 2.13
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 2.13,
+  "end": 2.33
+ },
+ {
+  "id": "w8",
+  "text": "walk",
+  "start": 2.33,
+  "end": 2.58
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.58,
+  "end": 2.73
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 2.73,
+  "end": 2.93
+ },
+ {
+  "id": "w11",
+  "text": "take",
+  "start": 2.93,
+  "end": 3.18
+ },
+ {
+  "id": "w12",
+  "text": "your",
+  "start": 3.18,
+  "end": 3.38
+ },
+ {
+  "id": "w13",
+  "text": "things.",
+  "start": 3.38,
+  "end": 3.63
+ }
+]

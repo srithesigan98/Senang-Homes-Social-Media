@@ -1,0 +1,20 @@
+[
+ {
+  "id": "w0",
+  "text": "Elevation?",
+  "start": 0.03,
+  "end": 0.71
+ },
+ {
+  "id": "w1",
+  "text": "50",
+  "start": 0.86,
+  "end": 1.233
+ },
+ {
+  "id": "w2",
+  "text": "storeys.",
+  "start": 1.233,
+  "end": 1.73
+ }
+]

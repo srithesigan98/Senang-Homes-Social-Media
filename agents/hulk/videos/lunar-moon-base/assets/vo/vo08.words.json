@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.24,
+  "end": 0.39
+ },
+ {
+  "id": "w2",
+  "text": "condo",
+  "start": 0.39,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "called",
+  "start": 0.79,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "Lunar,",
+  "start": 1.09,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "from",
+  "start": 1.68,
+  "end": 1.971
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.971,
+  "end": 2.146
+ },
+ {
+  "id": "w7",
+  "text": "developer",
+  "start": 2.146,
+  "end": 2.669
+ },
+ {
+  "id": "w8",
+  "text": "behind",
+  "start": 2.669,
+  "end": 3.135
+ },
+ {
+  "id": "w9",
+  "text": "KL",
+  "start": 3.135,
+  "end": 3.484
+ },
+ {
+  "id": "w10",
+  "text": "Sentral.",
+  "start": 3.484,
+  "end": 3.95
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.182
+ },
+ {
+  "id": "w1",
+  "text": "2017,",
+  "start": 0.182,
+  "end": 1.04
+ },
+ {
+  "id": "w2",
+  "text": "they",
+  "start": 1.26,
+  "end": 1.511
+ },
+ {
+  "id": "w3",
+  "text": "took",
+  "start": 1.511,
+  "end": 1.761
+ },
+ {
+  "id": "w4",
+  "text": "TVs,",
+  "start": 1.761,
+  "end": 2.2
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 2.41,
+  "end": 2.64
+ },
+ {
+  "id": "w6",
+  "text": "even",
+  "start": 2.64,
+  "end": 2.986
+ },
+ {
+  "id": "w7",
+  "text": "rice",
+  "start": 2.986,
+  "end": 3.274
+ },
+ {
+  "id": "w8",
+  "text": "cookers.",
+  "start": 3.274,
+  "end": 3.62
+ }
+]

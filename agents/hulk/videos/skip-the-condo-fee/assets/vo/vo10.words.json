@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Short",
+  "start": 0.03,
+  "end": 0.313
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.313,
+  "end": 0.454
+ },
+ {
+  "id": "w2",
+  "text": "money?",
+  "start": 0.454,
+  "end": 0.69
+ },
+ {
+  "id": "w3",
+  "text": "Ask",
+  "start": 0.84,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.04,
+  "end": 1.24
+ },
+ {
+  "id": "w5",
+  "text": "pay",
+  "start": 1.24,
+  "end": 1.44
+ },
+ {
+  "id": "w6",
+  "text": "bit",
+  "start": 1.44,
+  "end": 1.64
+ },
+ {
+  "id": "w7",
+  "text": "by",
+  "start": 1.64,
+  "end": 1.84
+ },
+ {
+  "id": "w8",
+  "text": "bit.",
+  "start": 1.84,
+  "end": 2.04
+ },
+ {
+  "id": "w9",
+  "text": "The",
+  "start": 2.29,
+  "end": 2.463
+ },
+ {
+  "id": "w10",
+  "text": "rules",
+  "start": 2.463,
+  "end": 2.809
+ },
+ {
+  "id": "w11",
+  "text": "allow",
+  "start": 2.809,
+  "end": 3.097
+ },
+ {
+  "id": "w12",
+  "text": "it.",
+  "start": 3.097,
+  "end": 3.27
+ }
+]

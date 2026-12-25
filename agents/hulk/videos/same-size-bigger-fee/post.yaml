@@ -1,0 +1,48 @@
+# Post copy for "Same size, same pool, 30% more" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# Scheduled for 5 February 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-same-size-bigger-fee.mp4
+cover: senang-homes-video-same-size-bigger-fee-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Two homes. Same size, same pool. One pays 30% more every month. 🧾
+    By law, every condo home gets points, called share units. One square metre, one point.
+    Air-conditioned corridors? Times 1.3. No lift? Times 0.85. Your parking bay counts too.
+    More points, bigger slice of the bill.
+    So before you buy, ask: how many share units?
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🧾 SAME SIZE, SAME POOL, 30% MORE
+
+    Two towers, one project. Why does one home pay more every month?
+
+    🪙 By law, every home gets POINTS, called SHARE UNITS. The monthly bill is split by them.
+
+    HOW YOU GET POINTS:
+    1. SIZE: one square metre, one point
+    2. AIR-CONDITIONED corridors, lobbies and foyers: TIMES 1.3
+    3. NO LIFT: TIMES 0.85
+    4. Your own PARKING BAY inside the building: HALF POINTS
+
+    🐷 Then add at least 10% for the SINKING FUND. It pays for big jobs like new lifts and new paint.
+
+    ❓ Before you buy, ask: HOW MANY SHARE UNITS?
+
+    Save this for your next viewing. Follow senanghomes for more information like this.
+
+    Condos and flats in Peninsular Malaysia. The 30% is for two homes in one project, both with lifts, before parking bays. Older buildings may split the bill another way. Source: Strata Management Act 2013, First Schedule and sections 25 and 61.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes
+  tiktok: |-
+    🧾 Two homes. Same size, same pool. One pays 30% more every month.
+
+    By law, every condo home gets points, called share units. Air-conditioned corridors? Times 1.3.
+
+    Before you buy, ask: how many share units?
+
+    Follow senanghomes for more information like this.
+
+    Example: two towers in one project, both with lifts, before parking bays. Strata Management Act 2013.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes

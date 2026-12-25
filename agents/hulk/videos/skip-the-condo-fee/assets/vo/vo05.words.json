@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Renting",
+  "start": 0.04,
+  "end": 0.41
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.41,
+  "end": 0.569
+ },
+ {
+  "id": "w2",
+  "text": "out?",
+  "start": 0.569,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "It",
+  "start": 0.99,
+  "end": 1.154
+ },
+ {
+  "id": "w4",
+  "text": "hits",
+  "start": 1.154,
+  "end": 1.428
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.428,
+  "end": 1.647
+ },
+ {
+  "id": "w6",
+  "text": "tenant",
+  "start": 1.647,
+  "end": 2.031
+ },
+ {
+  "id": "w7",
+  "text": "too.",
+  "start": 2.031,
+  "end": 2.25
+ }
+]

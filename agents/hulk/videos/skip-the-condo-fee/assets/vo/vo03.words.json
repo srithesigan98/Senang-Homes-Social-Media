@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "After",
+  "start": 0.04,
+  "end": 0.323
+ },
+ {
+  "id": "w1",
+  "text": "that,",
+  "start": 0.323,
+  "end": 0.55
+ },
+ {
+  "id": "w2",
+  "text": "10%",
+  "start": 0.69,
+  "end": 1.35
+ },
+ {
+  "id": "w3",
+  "text": "interest",
+  "start": 1.35,
+  "end": 1.83
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.83,
+  "end": 2.01
+ },
+ {
+  "id": "w5",
+  "text": "year.",
+  "start": 2.01,
+  "end": 2.25
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.6,
+  "end": 2.79
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 2.79,
+  "end": 2.98
+ },
+ {
+  "id": "w8",
+  "text": "name",
+  "start": 2.98,
+  "end": 3.217
+ },
+ {
+  "id": "w9",
+  "text": "can",
+  "start": 3.217,
+  "end": 3.407
+ },
+ {
+  "id": "w10",
+  "text": "go",
+  "start": 3.407,
+  "end": 3.596
+ },
+ {
+  "id": "w11",
+  "text": "up",
+  "start": 3.596,
+  "end": 3.739
+ },
+ {
+  "id": "w12",
+  "text": "on",
+  "start": 3.739,
+  "end": 3.881
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.881,
+  "end": 4.023
+ },
+ {
+  "id": "w14",
+  "text": "notice",
+  "start": 4.023,
+  "end": 4.355
+ },
+ {
+  "id": "w15",
+  "text": "board.",
+  "start": 4.355,
+  "end": 4.64
+ }
+]

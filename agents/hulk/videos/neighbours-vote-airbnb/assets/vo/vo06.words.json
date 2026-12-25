@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Owe",
+  "start": 0.04,
+  "end": 0.207
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.207,
+  "end": 0.373
+ },
+ {
+  "id": "w2",
+  "text": "building",
+  "start": 0.373,
+  "end": 0.762
+ },
+ {
+  "id": "w3",
+  "text": "money?",
+  "start": 0.762,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "You",
+  "start": 1.25,
+  "end": 1.414
+ },
+ {
+  "id": "w5",
+  "text": "don't",
+  "start": 1.414,
+  "end": 1.659
+ },
+ {
+  "id": "w6",
+  "text": "get",
+  "start": 1.659,
+  "end": 1.823
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.823,
+  "end": 1.945
+ },
+ {
+  "id": "w8",
+  "text": "vote.",
+  "start": 1.945,
+  "end": 2.15
+ }
+]

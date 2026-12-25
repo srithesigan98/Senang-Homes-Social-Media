@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "There's",
+  "start": 0.04,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.357,
+  "end": 0.547
+ },
+ {
+  "id": "w2",
+  "text": "moon",
+  "start": 0.547,
+  "end": 0.863
+ },
+ {
+  "id": "w3",
+  "text": "base",
+  "start": 0.863,
+  "end": 1.18
+ },
+ {
+  "id": "w4",
+  "text": "on",
+  "start": 1.18,
+  "end": 1.37
+ },
+ {
+  "id": "w5",
+  "text": "Old",
+  "start": 1.37,
+  "end": 1.687
+ },
+ {
+  "id": "w6",
+  "text": "Klang",
+  "start": 1.687,
+  "end": 2.003
+ },
+ {
+  "id": "w7",
+  "text": "Road.",
+  "start": 2.003,
+  "end": 2.32
+ }
+]

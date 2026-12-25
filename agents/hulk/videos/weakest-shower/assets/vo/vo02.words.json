@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Why?",
+  "start": 0.04,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "Water",
+  "start": 0.3,
+  "end": 0.69
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.69,
+  "end": 0.885
+ },
+ {
+  "id": "w3",
+  "text": "heavy.",
+  "start": 0.885,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.45,
+  "end": 1.621
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 1.621,
+  "end": 1.75
+ },
+ {
+  "id": "w6",
+  "text": "only",
+  "start": 1.75,
+  "end": 2.007
+ },
+ {
+  "id": "w7",
+  "text": "wants",
+  "start": 2.007,
+  "end": 2.264
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.264,
+  "end": 2.436
+ },
+ {
+  "id": "w9",
+  "text": "fall.",
+  "start": 2.436,
+  "end": 2.65
+ }
+]

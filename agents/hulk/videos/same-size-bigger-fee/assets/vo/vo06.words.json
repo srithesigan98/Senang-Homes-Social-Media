@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "parking",
+  "start": 0.243,
+  "end": 0.67
+ },
+ {
+  "id": "w2",
+  "text": "bay",
+  "start": 0.67,
+  "end": 0.883
+ },
+ {
+  "id": "w3",
+  "text": "counts",
+  "start": 0.883,
+  "end": 1.257
+ },
+ {
+  "id": "w4",
+  "text": "too,",
+  "start": 1.257,
+  "end": 1.47
+ },
+ {
+  "id": "w5",
+  "text": "at",
+  "start": 1.61,
+  "end": 1.779
+ },
+ {
+  "id": "w6",
+  "text": "half",
+  "start": 1.779,
+  "end": 2.005
+ },
+ {
+  "id": "w7",
+  "text": "points.",
+  "start": 2.005,
+  "end": 2.4
+ }
+]

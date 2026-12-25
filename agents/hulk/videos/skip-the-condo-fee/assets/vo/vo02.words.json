@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "First,",
+  "start": 0.04,
+  "end": 0.417
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.417,
+  "end": 0.606
+ },
+ {
+  "id": "w2",
+  "text": "letter.",
+  "start": 0.606,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "You",
+  "start": 1.16,
+  "end": 1.368
+ },
+ {
+  "id": "w4",
+  "text": "get",
+  "start": 1.368,
+  "end": 1.576
+ },
+ {
+  "id": "w5",
+  "text": "14",
+  "start": 1.576,
+  "end": 2.044
+ },
+ {
+  "id": "w6",
+  "text": "days",
+  "start": 2.044,
+  "end": 2.304
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.304,
+  "end": 2.512
+ },
+ {
+  "id": "w8",
+  "text": "pay.",
+  "start": 2.512,
+  "end": 2.72
+ }
+]

@@ -1,6 +1,6 @@
 # The day KL has no shadows
 
-**Status: built 24 Dec 2026, waiting for a date.** Not on the calendar, not on `main`. **Post it before 29 March 2027**: it names that day as the next one.
+**Status: built 24 Dec 2026, on the calendar for 22 March 2027** (owner approved the date on 25 Dec 2026). **Post it before 29 March 2027**: it names that day as the next one.
 
 **Style:** the flat, colourful science-cartoon look the owner asked for on 24 Dec 2026, same voice and birds as `ss2-secret-code`. World, characters and copy are our own. Logo top right for the whole video.
 

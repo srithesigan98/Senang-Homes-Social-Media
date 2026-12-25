@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Hanging",
+  "start": 0.03,
+  "end": 0.323
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.323,
+  "end": 0.469
+ },
+ {
+  "id": "w2",
+  "text": "picture?",
+  "start": 0.469,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "Stay",
+  "start": 1.12,
+  "end": 1.396
+ },
+ {
+  "id": "w4",
+  "text": "30",
+  "start": 1.396,
+  "end": 1.728
+ },
+ {
+  "id": "w5",
+  "text": "centimetres",
+  "start": 1.728,
+  "end": 2.391
+ },
+ {
+  "id": "w6",
+  "text": "away",
+  "start": 2.391,
+  "end": 2.668
+ },
+ {
+  "id": "w7",
+  "text": "from",
+  "start": 2.668,
+  "end": 2.944
+ },
+ {
+  "id": "w8",
+  "text": "hidden",
+  "start": 2.944,
+  "end": 3.276
+ },
+ {
+  "id": "w9",
+  "text": "pipes",
+  "start": 3.276,
+  "end": 3.607
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 3.607,
+  "end": 3.828
+ },
+ {
+  "id": "w11",
+  "text": "wires.",
+  "start": 3.828,
+  "end": 4.16
+ }
+]

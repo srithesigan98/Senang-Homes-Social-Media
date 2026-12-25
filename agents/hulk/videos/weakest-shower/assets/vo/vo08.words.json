@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "fix",
+  "start": 0.2,
+  "end": 0.468
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.468,
+  "end": 0.628
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.628,
+  "end": 0.788
+ },
+ {
+  "id": "w4",
+  "text": "booster",
+  "start": 0.788,
+  "end": 1.163
+ },
+ {
+  "id": "w5",
+  "text": "pump,",
+  "start": 1.163,
+  "end": 1.43
+ },
+ {
+  "id": "w6",
+  "text": "just",
+  "start": 1.68,
+  "end": 1.948
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 1.948,
+  "end": 2.171
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.171,
+  "end": 2.305
+ },
+ {
+  "id": "w9",
+  "text": "top",
+  "start": 2.305,
+  "end": 2.528
+ },
+ {
+  "id": "w10",
+  "text": "floors.",
+  "start": 2.528,
+  "end": 2.84
+ }
+]

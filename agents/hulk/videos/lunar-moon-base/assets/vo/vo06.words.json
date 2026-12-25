@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.259,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "goes",
+  "start": 0.423,
+  "end": 0.696
+ },
+ {
+  "id": "w3",
+  "text": "past",
+  "start": 0.696,
+  "end": 0.969
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.969,
+  "end": 1.133
+ },
+ {
+  "id": "w5",
+  "text": "NASA",
+  "start": 1.133,
+  "end": 1.407
+ },
+ {
+  "id": "w6",
+  "text": "list.",
+  "start": 1.407,
+  "end": 1.68
+ },
+ {
+  "id": "w7",
+  "text": "12",
+  "start": 1.98,
+  "end": 2.325
+ },
+ {
+  "id": "w8",
+  "text": "chargers,",
+  "start": 2.325,
+  "end": 2.9
+ },
+ {
+  "id": "w9",
+  "text": "for",
+  "start": 3.04,
+  "end": 3.269
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.269,
+  "end": 3.406
+ },
+ {
+  "id": "w11",
+  "text": "rover.",
+  "start": 3.406,
+  "end": 3.68
+ }
+]

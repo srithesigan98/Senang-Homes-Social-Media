@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "That",
+  "start": 0.04,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "line",
+  "start": 0.272,
+  "end": 0.562
+ },
+ {
+  "id": "w2",
+  "text": "still",
+  "start": 0.562,
+  "end": 0.852
+ },
+ {
+  "id": "w3",
+  "text": "matters.",
+  "start": 0.852,
+  "end": 1.2
+ },
+ {
+  "id": "w4",
+  "text": "Every",
+  "start": 1.51,
+  "end": 1.788
+ },
+ {
+  "id": "w5",
+  "text": "1st",
+  "start": 1.788,
+  "end": 2.121
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 2.121,
+  "end": 2.288
+ },
+ {
+  "id": "w7",
+  "text": "February,",
+  "start": 2.288,
+  "end": 2.844
+ },
+ {
+  "id": "w8",
+  "text": "this",
+  "start": 2.844,
+  "end": 3.066
+ },
+ {
+  "id": "w9",
+  "text": "side",
+  "start": 3.066,
+  "end": 3.344
+ },
+ {
+  "id": "w10",
+  "text": "sleeps",
+  "start": 3.344,
+  "end": 3.733
+ },
+ {
+  "id": "w11",
+  "text": "in.",
+  "start": 3.733,
+  "end": 3.9
+ },
+ {
+  "id": "w12",
+  "text": "That",
+  "start": 4.22,
+  "end": 4.42
+ },
+ {
+  "id": "w13",
+  "text": "side",
+  "start": 4.42,
+  "end": 4.67
+ },
+ {
+  "id": "w14",
+  "text": "goes",
+  "start": 4.67,
+  "end": 4.92
+ },
+ {
+  "id": "w15",
+  "text": "to",
+  "start": 4.92,
+  "end": 5.12
+ },
+ {
+  "id": "w16",
+  "text": "work.",
+  "start": 5.12,
+  "end": 5.37
+ }
+]

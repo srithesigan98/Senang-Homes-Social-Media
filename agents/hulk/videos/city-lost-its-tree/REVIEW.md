@@ -1,5 +1,5 @@
 # Review: This city lost its own tree
-- **Status:** built 24 Dec 2026, waiting for a date.
+- **Status:** built 24 Dec 2026, on the calendar for 2 February 2027.
 - **Measured (the posted file):** 1080x1920, 30 fps, 36.0 s, 7.0 MB, -14.5 LUFS, peak -2.5 dBFS, no black or frozen stretches, last frame leads into the first (SSIM 0.99).
 - **Listened to by speech-to-text only:** the mixed audio gives every English word back right. "Petaling" comes back as "Pataling"; it is spelled on screen.
 - **`hyperframes check`:** 0 errors. Warnings kept: sound tails overlap in the editor's lanes, dense captions track, one caption a little wide for TikTok's right edge.
