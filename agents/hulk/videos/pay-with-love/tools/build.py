@@ -24,10 +24,10 @@ SFX = [  # file, time, volume: each one lands on something visible
     ("whoosh-a", A(8, 0, -.45), .35), ("door", A(8, 0, .6), .45), ("pop-b", A(8, 1), .35), ("ding", A(8, 1, .1), .25), ("whoosh-b", FILM - 1.35, .3), ("pop-a", FILM - .92, .4)]
 
 TITLES = [  # text, in, out (size); the first one is already there on the first frame and comes back on the last
-    ("Pay with love?", 0, A(2, 0, -.25)), ("It’s in the law", A(2, 2, .35), A(3, 0, -.4)), ("Skip the roses", A(3, 3, -.1), A(3, 6, -.35)), ("Half the condo", A(3, 9, .05), A(4, 0, -.45)),
+    ("Pay with love?", 0, A(2, 0, -.25)), ("It’s in the law", A(2, 2, .35), A(3, 0, -.4)), ("Skip the roses", A(3, 1), A(3, 6, -.35)), ("Half the condo", A(3, 6, .1), A(4, 0, -.45)),
     ("Stamp duty: 0", A(4, 7), A(5, 0, -.5)), ("Just dating?", A(5, 0, .15), A(6, 0, -.55)), ("Still got a loan?", A(6, 0, .2), A(7, 0, -.5)), ("Roses die.", A(7, 1, -.1), A(7, 5, -.1)), ("Names stay.", A(7, 6, .05), A(8, 0, -.5)),
     ("Follow us", A(8, 0, .35), FILM - .75), ("Pay with love?", FILM - .6, FILM)]
-NOTES = [("or your husband. It works both ways.", A(3, 8), A(4, 0, -.45)), ("Lawyer and land office fees still apply. Rules as of Dec 2026.", A(4, 7), A(5, 0, -.5)), ("Each bank has its own steps. Ask yours first.", A(6, 14), A(7, 0, -.5))]
+NOTES = [("or your husband", A(3, 7), A(4, 0, -.45)), ("Lawyer and land office fees still apply. Dec 2026 rules.", A(4, 2), A(5, 0, -.5)), ("Each bank has its own steps. Ask yours first.", A(6, 8, .3), A(7, 0, -.5))]
 B, J = [], []
 for i, (x, a, b) in enumerate(TITLES):
     B.append(f'    <div id="t{i}" class="t clip" data-start="{a:.2f}" data-duration="{b - a:.2f}" data-track-index="0"><span id="ts{i}">{html.escape(x)}</span></div>')
@@ -41,10 +41,10 @@ for i, (x, a, b) in enumerate(NOTES):
     @font-face {{ font-family: "Shrik"; src: url("assets/fonts/shrikhand-latin-400-normal.woff2"); }}
     @font-face {{ font-family: "Baloo"; src: url("assets/fonts/baloo-2-latin-800-normal.woff2"); font-weight: 800; }}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .t {{ position: absolute; left: 60px; width: 960px; top: 290px; height: 150px; text-align: center; }}
-    .t > span {{ display: inline-block; padding: 10px 20px; font: 400 104px/1.15 Shrik; color: #FF2F92; white-space: nowrap; -webkit-text-stroke: 24px #FFFFFF; paint-order: stroke fill; stroke-linejoin: round; filter: drop-shadow(0 8px 0 #C7146A); }}
-    .n {{ position: absolute; left: 90px; width: 900px; top: 1420px; height: 48px; text-align: center; }}
-    .n > span {{ display: inline-block; font: 800 28px/1 Baloo; color: #7A1452; background: #FFE3F0; border-radius: 24px; padding: 12px 22px 7px; white-space: nowrap; }}
+    .t {{ position: absolute; left: 84px; width: 840px; top: 296px; height: 150px; text-align: center; }}
+    .t > span {{ display: inline-block; padding: 10px 20px; font: 400 90px/1.15 Shrik; color: #F0127E; white-space: nowrap; -webkit-text-stroke: 21px #FFFFFF; paint-order: stroke fill; stroke-linejoin: round; filter: drop-shadow(0 8px 0 #C7146A); }}
+    .n {{ position: absolute; left: 84px; width: 840px; top: 450px; height: 48px; text-align: center; }}
+    .n > span {{ display: inline-block; font: 800 28px/1 Baloo; color: #7A1452; background: #FFF3F9; border-radius: 24px; padding: 12px 18px 7px; white-space: nowrap; }}
   </style>
   <div id="root" data-composition-id="titles" data-width="1080" data-height="1920">
 {chr(10).join(B)}
@@ -79,13 +79,13 @@ for i, g in enumerate(groups):
     if i + 1 < len(groups): b = min(b, groups[i + 1][0][1] - .04)
     B.append(f'    <div class="g clip" id="cg{i}" data-start="{a:.2f}" data-duration="{b-a:.2f}" data-track-index="0"><span class="b">' + " ".join(f'<span id="cw{i}-{k}">{html.escape(w[0])}</span>' for k, w in enumerate(g)) + "</span></div>")
     for k, w in enumerate(g):
-        J.append(f'    tl.set("#cw{i}-{k}", {{ color: "#FF2F92" }}, {w[1]:.2f}); tl.set("#cw{i}-{k}", {{ color: "#7A1452" }}, {w[2]:.2f});')
+        J.append(f'    tl.set("#cw{i}-{k}", {{ color: "#F0127E" }}, {w[1]:.2f}); tl.set("#cw{i}-{k}", {{ color: "#7A1452" }}, {w[2]:.2f});')
 (R / "compositions/captions.html").write_text(f'''<template>
   <style>
     @font-face {{ font-family: "Baloo"; src: url("assets/fonts/baloo-2-latin-800-normal.woff2"); font-weight: 800; }}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .g {{ position: absolute; left: 140px; width: 800px; top: 1306px; height: 92px; text-align: center; }}
-    .b {{ display: inline-block; background: #FFFFFF; color: #7A1452; font: 800 54px/1 Baloo; padding: 18px 32px 10px; border-radius: 46px; border: 6px solid #FF2F92; box-shadow: 0 8px 0 #C7146A; white-space: nowrap; }}
+    .g {{ position: absolute; left: 104px; width: 800px; top: 1150px; height: 92px; text-align: center; }}
+    .b {{ display: inline-block; background: #FFFFFF; color: #7A1452; font: 800 50px/1 Baloo; padding: 16px 28px 8px; border-radius: 46px; border: 6px solid #FF2F92; box-shadow: 0 8px 0 #C7146A; white-space: nowrap; }}
   </style>
   <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
 {chr(10).join(B)}

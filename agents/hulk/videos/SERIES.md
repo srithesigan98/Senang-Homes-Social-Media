@@ -24,4 +24,6 @@ Facts for the first two are in the by-laws, P.U.(A) 107/2015, Third Schedule, re
 - **They can clamp your car without telling you.** By-law 25(1) and (2): towed or clamped "without prior notice", with a cap on the clamp fee (no money amount on screen).
 - **Your building is insured. Your sofa is not.** Act 757, section 93: the management insures "the building". What a policy leaves out is not in the Act, so it needs an insurer's page.
 
+Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), waiting for the owner's date.
+
 Done by others, not to repeat: missing lift floors and 3A (`Floor 88 is really floor 46`, 23 Feb 2027).
