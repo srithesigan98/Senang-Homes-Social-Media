@@ -67,8 +67,8 @@
       haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); out("#homes", 17.4); out("#count", 17.95);
       const n = { v: 0 }; tl.to(n, { v: 1, duration: 3.70, ease: "none", onUpdate: () => { const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 55.5)); } }, 13.75);
       haze(18.0, .8); haze(20.8, 1); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
-      inn("#name", 23.55, .75); fade("#where", 23.85); out("#name", 25.32); out("#where", 25.32);
-      inn("#early", 26.6); fade("#oneq", 25.75); out("#early", 28.35); out("#oneq", 28.35);
+      inn("#name", 23.95, .5); fade("#where", 24.2); out("#name", 25.5); out("#where", 25.5);
+      inn("#early", 26.6); fade("#oneq", 25.8); out("#early", 28.35); out("#oneq", 28.35);
       inn("#cta", 28.75); out("#cta", 30.75); inn("#serve", 31.12); out("#serve", 32.42);
       tl.set("#hook", { autoAlpha: 1, y: 0 }, 32.7); tl.fromTo("#hook .ln > span", { yPercent: 108 }, { yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }, 32.7);
       tl.fromTo("#n2", { opacity: 0 }, { opacity: 1, duration: .3, immediateRender: false }, 24.2); tl.to("#n2", { opacity: 0, duration: .25 }, 30.4);

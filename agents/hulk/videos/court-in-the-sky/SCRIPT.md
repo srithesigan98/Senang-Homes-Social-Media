@@ -16,7 +16,7 @@
 | 0:14 | Now, add a building. Fifty-three storeys. Three hundred and fifteen homes. | Floors stack up out of the plot | 0 → 53 storeys · 315 homes |
 | 0:18 | And there's your court. There's a pool on the same floor. And an ice bath, for whoever loses. | The top clicks in under the court; the pool; a tray slides out with the ice bath, hot bath, sauna and salt room | There's your court. · Level 52 · Sky pool · And an ice bath for whoever loses. |
 | 0:23 | This is Beverly Residence. | The whole tower over the white city | Beverly Residence · TRX, Kuala Lumpur. Freehold. |
-| 0:25 | The same group's One Equine was finished fifteen months early. | The camera keeps turning | 15 months early · One Equine, Seri Kembangan. Beverly Group with Surbana Jurong. |
+| 0:25 | The same group's One Equine was finished fifteen months early. | The camera keeps turning | One Equine, Seri Kembangan. Beverly Group with Surbana Jurong. · 15 months early |
 | 0:29 | Comment Beverly for the floor plans. | Closer | Comment BEVERLY for the floor plans |
 | 0:31 | So. Whose serve is it? | The tower drops away. The court stays up, and they play on | So. Whose serve is it? · the hook again |
 
@@ -36,5 +36,5 @@ Not found in the press, only in the listing: the 53 storeys and what is on level
 **The model.** City: 12,397 real footprints from Overture Maps and OpenStreetMap; where the map has no height, it is estimated. The plot is read off the developer's own aerial picture and scaled to 1.08 acres. The tower, its top floor and the tray are our own sketch after the published facts, not the developer's drawings. The walking lines follow the streets on the map; they are not a measured route.
 
 ## Rebuild
-`tools/tts.py` (af_heart, 1.1) → `tools/get_map_data.py` → `tools/build_geo.py assets/lib/geo.json` → `tools/render_model.js <frames> 14 3` (about 20 minutes) → `tools/encode_model.py <frames>` → `tools/sfx.py` → `tools/build.py` → `tools/music.py` (reads the voice times) → `hyperframes render`.
+`tools/tts.py` (af_heart, 1.1) → `tools/get_map_data.py` → `tools/build_geo.py assets/lib/geo.json` → `tools/render_model.js <frames> 14 3` (about 25 minutes) → `tools/encode_model.py <frames>` → `tools/sfx.py` → `tools/build.py` → `tools/music.py` (reads the voice times) → `hyperframes render`.
 Credits: `assets/CREDITS.md`.
