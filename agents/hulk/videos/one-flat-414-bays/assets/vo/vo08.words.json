@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.02,
+  "end": 0.163
+ },
+ {
+  "id": "w1",
+  "text": "2024,",
+  "start": 0.163,
+  "end": 1.02
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 1.27,
+  "end": 1.45
+ },
+ {
+  "id": "w3",
+  "text": "higher",
+  "start": 1.45,
+  "end": 1.75
+ },
+ {
+  "id": "w4",
+  "text": "court",
+  "start": 1.75,
+  "end": 2.11
+ },
+ {
+  "id": "w5",
+  "text": "said",
+  "start": 2.11,
+  "end": 2.35
+ },
+ {
+  "id": "w6",
+  "text": "yes.",
+  "start": 2.35,
+  "end": 2.59
+ },
+ {
+  "id": "w7",
+  "text": "Letting",
+  "start": 2.93,
+  "end": 3.223
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 3.223,
+  "end": 3.37
+ },
+ {
+  "id": "w9",
+  "text": "stranger",
+  "start": 3.37,
+  "end": 3.858
+ },
+ {
+  "id": "w10",
+  "text": "park",
+  "start": 3.858,
+  "end": 4.152
+ },
+ {
+  "id": "w11",
+  "text": "isn't",
+  "start": 4.152,
+  "end": 4.445
+ },
+ {
+  "id": "w12",
+  "text": "selling",
+  "start": 4.445,
+  "end": 4.738
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 4.738,
+  "end": 4.885
+ },
+ {
+  "id": "w14",
+  "text": "bay.",
+  "start": 4.885,
+  "end": 5.08
+ }
+]
