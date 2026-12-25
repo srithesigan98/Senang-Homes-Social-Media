@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "What",
+  "start": 0.04,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.223,
+  "end": 0.359
+ },
+ {
+  "id": "w2",
+  "text": "nobody",
+  "start": 0.359,
+  "end": 0.77
+ },
+ {
+  "id": "w3",
+  "text": "lived",
+  "start": 0.77,
+  "end": 0.998
+ },
+ {
+  "id": "w4",
+  "text": "next",
+  "start": 0.998,
+  "end": 1.272
+ },
+ {
+  "id": "w5",
+  "text": "door?",
+  "start": 1.272,
+  "end": 1.5
+ }
+]
