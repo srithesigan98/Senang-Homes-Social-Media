@@ -368,6 +368,10 @@ calendar:
     - {date: 2027-02-05, slug: sentul-you-can-eat-trial, type: property, angle: curiosity-loop,
        title: "You can eat Sentul (trial reel)", project: videos/sentul-you-can-eat, trial: true, after: sentul-you-can-eat,
        note: "the video of 2027-01-13 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-06, slug: put-the-broom-down, type: education, angle: curiosity-loop,
+       title: "Put the broom down", object: "a straw broom with eyes sweeps gold coins and Luck itself out of the front door",
+       project: videos/put-the-broom-down,
+       note: "for Chinese New Year, day one is this day, so do not move it; if it has not posted by 10 February 2027 (day five) set status back to approved; paper collage, Vox style, English Kokoro voice, 33.4 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the customs were read through search only, and families differ", status: ready}
     - {date: 2027-02-06, slug: kl-skyline-planet-trial, type: education, angle: by-the-numbers,
        title: "Offices or homes? (trial reel)", project: videos/kl-skyline-planet, trial: true, after: kl-skyline-planet,
        note: "the video of 2027-01-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
@@ -452,6 +456,10 @@ calendar:
        title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
        project: videos/is-floor-20-quieter,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the two-tower study is from Varanasi, India, read through search only, and other studies differ, both said on screen", status: ready}
+    - {date: 2027-02-20, slug: your-shoes-break-the-rules, type: education, angle: curiosity-loop,
+       title: "Your shoes are breaking the rules", object: "a guilty pair of slippers in a police line-up that turns out to be your own front door",
+       project: videos/your-shoes-break-the-rules,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; every rule is quoted from the Strata Management Regulations 2015, by-laws 20 and 22", status: ready}
     - {date: 2027-02-21, slug: jail-wall-rainforest, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,

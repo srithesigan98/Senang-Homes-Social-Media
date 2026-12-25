@@ -1,5 +1,5 @@
 # Review: Put the broom down (Chinese New Year)
-- **Not on the calendar yet.** The owner asked on 2026-12-25 for it to post during Chinese New Year. Day 1 is Saturday 6 February 2027, and that day has no normal video. After 10 February (day 5) it makes no sense any more.
+- **On the calendar for 6 February 2027, 8:30pm** (owner, 2026-12-25), day 1 of Chinese New Year. After 10 February (day 5) it makes no sense any more.
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no people except a paper hand.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 33.4 s, 33 MB, -15.3 LUFS, peak -2.1 dB, no black or frozen stretches. `hyperframes check`: passed, no errors.
 - **Warnings kept:** things that slide in from outside the frame, and the hook coming back for half a second at the end. That is the loop.

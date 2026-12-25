@@ -1,5 +1,5 @@
 # Review: Your shoes are breaking the rules
-- **Status:** built 25 Dec 2026. Not scheduled: the owner has not seen it yet.
+- **Status:** built 25 Dec 2026. On the calendar for 20 February 2027, 8:30pm (owner, 2026-12-25).
 - **Built:** a pair of slippers as suspects in a police line-up that turns out to be your own front door. Then paint that stops at the doorstep, three crossed-out suspects, a signed letter, a guard with a trolley, a cell with a 14-day calendar, a bin, a run down a smoky corridor to the KELUAR sign, and a viewing where a messy corridor is wiped clean. The floors below show the same shoes outside every door. At the end the slippers sneak back out and get caught again. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, developer or company names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 40.0 s, 15 MB, -15.0 LUFS, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.8 dB. A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (35 dB).
 - **`hyperframes check`:** 0 errors, 17 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
