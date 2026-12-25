@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.04,
+  "end": 0.193
+ },
+ {
+  "id": "w1",
+  "text": "did",
+  "start": 0.193,
+  "end": 0.345
+ },
+ {
+  "id": "w2",
+  "text": "it?",
+  "start": 0.345,
+  "end": 0.46
+ },
+ {
+  "id": "w3",
+  "text": "A",
+  "start": 0.55,
+  "end": 0.745
+ },
+ {
+  "id": "w4",
+  "text": "rule.",
+  "start": 0.745,
+  "end": 1.07
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.27,
+  "end": 1.45
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.45,
+  "end": 1.585
+ },
+ {
+  "id": "w7",
+  "text": "lot",
+  "start": 1.585,
+  "end": 1.81
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 1.81,
+  "end": 1.945
+ },
+ {
+  "id": "w9",
+  "text": "rain.",
+  "start": 1.945,
+  "end": 2.17
+ }
+]

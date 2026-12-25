@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.292
+ },
+ {
+  "id": "w1",
+  "text": "every",
+  "start": 0.292,
+  "end": 0.619
+ },
+ {
+  "id": "w2",
+  "text": "colour",
+  "start": 0.619,
+  "end": 0.946
+ },
+ {
+  "id": "w3",
+  "text": "landed",
+  "start": 0.946,
+  "end": 1.404
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.404,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.6,
+  "end": 1.796
+ },
+ {
+  "id": "w6",
+  "text": "wrong",
+  "start": 1.796,
+  "end": 2.058
+ },
+ {
+  "id": "w7",
+  "text": "place.",
+  "start": 2.058,
+  "end": 2.45
+ }
+]

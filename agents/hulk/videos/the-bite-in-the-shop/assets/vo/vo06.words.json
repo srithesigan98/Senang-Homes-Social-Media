@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "We",
+  "start": 0.03,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "call",
+  "start": 0.223,
+  "end": 0.464
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.464,
+  "end": 0.609
+ },
+ {
+  "id": "w3",
+  "text": "kaki",
+  "start": 0.609,
+  "end": 0.85
+ },
+ {
+  "id": "w4",
+  "text": "lima.",
+  "start": 0.85,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "Five",
+  "start": 1.34,
+  "end": 1.655
+ },
+ {
+  "id": "w6",
+  "text": "feet.",
+  "start": 1.655,
+  "end": 1.97
+ },
+ {
+  "id": "w7",
+  "text": "No,",
+  "start": 2.17,
+  "end": 2.393
+ },
+ {
+  "id": "w8",
+  "text": "not",
+  "start": 2.393,
+  "end": 2.672
+ },
+ {
+  "id": "w9",
+  "text": "that",
+  "start": 2.672,
+  "end": 2.895
+ },
+ {
+  "id": "w10",
+  "text": "kind.",
+  "start": 2.895,
+  "end": 3.23
+ }
+]

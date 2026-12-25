@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Paper",
+  "start": 0.03,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "drinks",
+  "start": 0.357,
+  "end": 0.738
+ },
+ {
+  "id": "w2",
+  "text": "damp",
+  "start": 0.738,
+  "end": 1.011
+ },
+ {
+  "id": "w3",
+  "text": "air.",
+  "start": 1.011,
+  "end": 1.174
+ },
+ {
+  "id": "w4",
+  "text": "So",
+  "start": 1.174,
+  "end": 1.392
+ },
+ {
+  "id": "w5",
+  "text": "he",
+  "start": 1.392,
+  "end": 1.61
+ },
+ {
+  "id": "w6",
+  "text": "swelled",
+  "start": 1.61,
+  "end": 1.937
+ },
+ {
+  "id": "w7",
+  "text": "up.",
+  "start": 1.937,
+  "end": 2.1
+ },
+ {
+  "id": "w8",
+  "text": "Then",
+  "start": 2.47,
+  "end": 2.664
+ },
+ {
+  "id": "w9",
+  "text": "he",
+  "start": 2.664,
+  "end": 2.859
+ },
+ {
+  "id": "w10",
+  "text": "shrank.",
+  "start": 2.859,
+  "end": 3.15
+ }
+]

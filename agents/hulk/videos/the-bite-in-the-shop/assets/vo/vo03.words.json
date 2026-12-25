@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "1822.",
+  "start": 0.04,
+  "end": 1.04
+ },
+ {
+  "id": "w1",
+  "text": "Raffles",
+  "start": 1.38,
+  "end": 1.83
+ },
+ {
+  "id": "w2",
+  "text": "plans",
+  "start": 1.83,
+  "end": 2.217
+ },
+ {
+  "id": "w3",
+  "text": "Singapore.",
+  "start": 2.217,
+  "end": 2.86
+ },
+ {
+  "id": "w4",
+  "text": "Every",
+  "start": 3.16,
+  "end": 3.408
+ },
+ {
+  "id": "w5",
+  "text": "house",
+  "start": 3.408,
+  "end": 3.655
+ },
+ {
+  "id": "w6",
+  "text": "must",
+  "start": 3.655,
+  "end": 3.903
+ },
+ {
+  "id": "w7",
+  "text": "have",
+  "start": 3.903,
+  "end": 4.101
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 4.101,
+  "end": 4.249
+ },
+ {
+  "id": "w9",
+  "text": "covered",
+  "start": 4.249,
+  "end": 4.546
+ },
+ {
+  "id": "w10",
+  "text": "path",
+  "start": 4.546,
+  "end": 4.744
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 4.744,
+  "end": 4.893
+ },
+ {
+  "id": "w12",
+  "text": "front,",
+  "start": 4.893,
+  "end": 5.19
+ },
+ {
+  "id": "w13",
+  "text": "open",
+  "start": 5.43,
+  "end": 5.757
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 5.757,
+  "end": 5.974
+ },
+ {
+  "id": "w15",
+  "text": "everyone.",
+  "start": 5.974,
+  "end": 6.41
+ }
+]

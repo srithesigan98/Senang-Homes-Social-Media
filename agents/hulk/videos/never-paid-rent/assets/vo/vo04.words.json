@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Hairs.",
+  "start": 0.05,
+  "end": 0.48
+ },
+ {
+  "id": "w1",
+  "text": "Thousands",
+  "start": 0.57,
+  "end": 1.071
+ },
+ {
+  "id": "w2",
+  "text": "on",
+  "start": 1.071,
+  "end": 1.239
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 1.239,
+  "end": 1.517
+ },
+ {
+  "id": "w4",
+  "text": "foot,",
+  "start": 1.517,
+  "end": 1.74
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 2.05,
+  "end": 2.234
+ },
+ {
+  "id": "w6",
+  "text": "each",
+  "start": 2.234,
+  "end": 2.463
+ },
+ {
+  "id": "w7",
+  "text": "one",
+  "start": 2.463,
+  "end": 2.647
+ },
+ {
+  "id": "w8",
+  "text": "splits",
+  "start": 2.647,
+  "end": 2.968
+ },
+ {
+  "id": "w9",
+  "text": "into",
+  "start": 2.968,
+  "end": 3.197
+ },
+ {
+  "id": "w10",
+  "text": "hundreds",
+  "start": 3.197,
+  "end": 3.611
+ },
+ {
+  "id": "w11",
+  "text": "more.",
+  "start": 3.611,
+  "end": 3.84
+ }
+]

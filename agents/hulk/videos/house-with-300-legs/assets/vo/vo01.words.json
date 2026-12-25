@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.219
+ },
+ {
+  "id": "w1",
+  "text": "house",
+  "start": 0.219,
+  "end": 0.444
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.444,
+  "end": 0.578
+ },
+ {
+  "id": "w3",
+  "text": "going",
+  "start": 0.578,
+  "end": 0.847
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 0.847,
+  "end": 1.071
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.071,
+  "end": 1.206
+ },
+ {
+  "id": "w6",
+  "text": "walk.",
+  "start": 1.206,
+  "end": 1.43
+ },
+ {
+  "id": "w7",
+  "text": "It",
+  "start": 1.82,
+  "end": 1.99
+ },
+ {
+  "id": "w8",
+  "text": "has",
+  "start": 1.99,
+  "end": 2.218
+ },
+ {
+  "id": "w9",
+  "text": "300",
+  "start": 2.218,
+  "end": 2.956
+ },
+ {
+  "id": "w10",
+  "text": "legs.",
+  "start": 2.956,
+  "end": 3.24
+ }
+]

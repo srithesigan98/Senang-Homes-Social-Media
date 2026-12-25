@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Why?",
+  "start": 0.04,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "In",
+  "start": 0.263,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "ancient",
+  "start": 0.43,
+  "end": 0.931
+ },
+ {
+  "id": "w3",
+  "text": "Rome,",
+  "start": 0.931,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.44,
+  "end": 1.571
+ },
+ {
+  "id": "w5",
+  "text": "top",
+  "start": 1.571,
+  "end": 1.788
+ },
+ {
+  "id": "w6",
+  "text": "floor",
+  "start": 1.788,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "was",
+  "start": 2.05,
+  "end": 2.224
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.224,
+  "end": 2.355
+ },
+ {
+  "id": "w9",
+  "text": "cheap",
+  "start": 2.355,
+  "end": 2.616
+ },
+ {
+  "id": "w10",
+  "text": "one.",
+  "start": 2.616,
+  "end": 2.79
+ }
+]

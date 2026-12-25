@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Brooklyn,",
+  "start": 0.04,
+  "end": 0.44
+ },
+ {
+  "id": "w1",
+  "text": "1902.",
+  "start": 0.44,
+  "end": 1.24
+ },
+ {
+  "id": "w2",
+  "text": "A",
+  "start": 1.52,
+  "end": 1.679
+ },
+ {
+  "id": "w3",
+  "text": "printing",
+  "start": 1.679,
+  "end": 2.105
+ },
+ {
+  "id": "w4",
+  "text": "factory,",
+  "start": 2.105,
+  "end": 2.53
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 2.66,
+  "end": 2.821
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 2.821,
+  "end": 2.981
+ },
+ {
+  "id": "w7",
+  "text": "sticky",
+  "start": 2.981,
+  "end": 3.302
+ },
+ {
+  "id": "w8",
+  "text": "summer.",
+  "start": 3.302,
+  "end": 3.57
+ }
+]

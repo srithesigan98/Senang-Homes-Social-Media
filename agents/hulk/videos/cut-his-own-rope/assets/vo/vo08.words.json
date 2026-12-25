@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.19
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.19,
+  "end": 0.47
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.47,
+  "end": 0.63
+ },
+ {
+  "id": "w3",
+  "text": "fall",
+  "start": 0.63,
+  "end": 0.83
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 0.83,
+  "end": 1.03
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.03,
+  "end": 1.15
+ },
+ {
+  "id": "w6",
+  "text": "view,",
+  "start": 1.15,
+  "end": 1.35
+ },
+ {
+  "id": "w7",
+  "text": "ask:",
+  "start": 1.48,
+  "end": 1.74
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.11,
+  "end": 2.254
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.254,
+  "end": 2.398
+ },
+ {
+  "id": "w10",
+  "text": "power",
+  "start": 2.398,
+  "end": 2.638
+ },
+ {
+  "id": "w11",
+  "text": "cut,",
+  "start": 2.638,
+  "end": 2.83
+ },
+ {
+  "id": "w12",
+  "text": "which",
+  "start": 2.99,
+  "end": 3.277
+ },
+ {
+  "id": "w13",
+  "text": "lift",
+  "start": 3.277,
+  "end": 3.565
+ },
+ {
+  "id": "w14",
+  "text": "still",
+  "start": 3.565,
+  "end": 3.852
+ },
+ {
+  "id": "w15",
+  "text": "runs?",
+  "start": 3.852,
+  "end": 4.14
+ }
+]

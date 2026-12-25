@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "Willis",
+  "start": 0.237,
+  "end": 0.564
+ },
+ {
+  "id": "w2",
+  "text": "Carrier,",
+  "start": 0.564,
+  "end": 0.89
+ },
+ {
+  "id": "w3",
+  "text": "aged",
+  "start": 1.12,
+  "end": 1.491
+ },
+ {
+  "id": "w4",
+  "text": "25,",
+  "start": 1.491,
+  "end": 2.17
+ },
+ {
+  "id": "w5",
+  "text": "drew",
+  "start": 2.42,
+  "end": 2.675
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 2.675,
+  "end": 2.828
+ },
+ {
+  "id": "w7",
+  "text": "machine",
+  "start": 2.828,
+  "end": 3.185
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 3.185,
+  "end": 3.389
+ },
+ {
+  "id": "w9",
+  "text": "dry",
+  "start": 3.389,
+  "end": 3.644
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.644,
+  "end": 3.797
+ },
+ {
+  "id": "w11",
+  "text": "air.",
+  "start": 3.797,
+  "end": 3.95
+ }
+]

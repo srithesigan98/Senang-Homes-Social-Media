@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.252
+ },
+ {
+  "id": "w1",
+  "text": "upstairs",
+  "start": 0.252,
+  "end": 0.695
+ },
+ {
+  "id": "w2",
+  "text": "stayed",
+  "start": 0.695,
+  "end": 1.028
+ },
+ {
+  "id": "w3",
+  "text": "out.",
+  "start": 1.028,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.49,
+  "end": 1.697
+ },
+ {
+  "id": "w5",
+  "text": "downstairs",
+  "start": 1.697,
+  "end": 2.213
+ },
+ {
+  "id": "w6",
+  "text": "stepped",
+  "start": 2.213,
+  "end": 2.523
+ },
+ {
+  "id": "w7",
+  "text": "back.",
+  "start": 2.523,
+  "end": 2.73
+ }
+]

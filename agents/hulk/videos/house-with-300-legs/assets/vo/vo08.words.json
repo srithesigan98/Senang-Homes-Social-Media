@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.21,
+  "end": 0.352
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.352,
+  "end": 0.542
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.542,
+  "end": 0.827
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 0.827,
+  "end": 1.16
+ },
+ {
+  "id": "w5",
+  "text": "ask:",
+  "start": 1.3,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "which",
+  "start": 2.02,
+  "end": 2.272
+ },
+ {
+  "id": "w7",
+  "text": "walls",
+  "start": 2.272,
+  "end": 2.575
+ },
+ {
+  "id": "w8",
+  "text": "can",
+  "start": 2.575,
+  "end": 2.777
+ },
+ {
+  "id": "w9",
+  "text": "I",
+  "start": 2.777,
+  "end": 2.928
+ },
+ {
+  "id": "w10",
+  "text": "move,",
+  "start": 2.928,
+  "end": 3.18
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.42,
+  "end": 3.597
+ },
+ {
+  "id": "w12",
+  "text": "which",
+  "start": 3.597,
+  "end": 3.818
+ },
+ {
+  "id": "w13",
+  "text": "ones",
+  "start": 3.818,
+  "end": 4.039
+ },
+ {
+  "id": "w14",
+  "text": "hold",
+  "start": 4.039,
+  "end": 4.305
+ },
+ {
+  "id": "w15",
+  "text": "up",
+  "start": 4.305,
+  "end": 4.438
+ },
+ {
+  "id": "w16",
+  "text": "the",
+  "start": 4.438,
+  "end": 4.57
+ },
+ {
+  "id": "w17",
+  "text": "neighbours?",
+  "start": 4.57,
+  "end": 4.88
+ }
+]

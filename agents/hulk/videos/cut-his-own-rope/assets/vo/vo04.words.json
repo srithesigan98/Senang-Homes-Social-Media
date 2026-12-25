@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Lifts?",
+  "start": 0.03,
+  "end": 0.342
+ },
+ {
+  "id": "w1",
+  "text": "People",
+  "start": 0.342,
+  "end": 0.707
+ },
+ {
+  "id": "w2",
+  "text": "had",
+  "start": 0.707,
+  "end": 0.915
+ },
+ {
+  "id": "w3",
+  "text": "them,",
+  "start": 0.915,
+  "end": 1.123
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.123,
+  "end": 1.384
+ },
+ {
+  "id": "w5",
+  "text": "boxes.",
+  "start": 1.384,
+  "end": 1.8
+ },
+ {
+  "id": "w6",
+  "text": "Because",
+  "start": 2.09,
+  "end": 2.404
+ },
+ {
+  "id": "w7",
+  "text": "ropes",
+  "start": 2.404,
+  "end": 2.718
+ },
+ {
+  "id": "w8",
+  "text": "snap.",
+  "start": 2.718,
+  "end": 2.98
+ }
+]

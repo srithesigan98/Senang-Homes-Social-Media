@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "paper",
+  "start": 0.232,
+  "end": 0.595
+ },
+ {
+  "id": "w2",
+  "text": "sat",
+  "start": 0.595,
+  "end": 0.837
+ },
+ {
+  "id": "w3",
+  "text": "still.",
+  "start": 0.837,
+  "end": 1.14
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.44,
+  "end": 1.603
+ },
+ {
+  "id": "w5",
+  "text": "colours",
+  "start": 1.603,
+  "end": 1.93
+ },
+ {
+  "id": "w6",
+  "text": "lined",
+  "start": 1.93,
+  "end": 2.257
+ },
+ {
+  "id": "w7",
+  "text": "up.",
+  "start": 2.257,
+  "end": 2.42
+ },
+ {
+  "id": "w8",
+  "text": "Cooling",
+  "start": 2.71,
+  "end": 3.09
+ },
+ {
+  "id": "w9",
+  "text": "people?",
+  "start": 3.09,
+  "end": 3.47
+ },
+ {
+  "id": "w10",
+  "text": "That",
+  "start": 3.64,
+  "end": 3.853
+ },
+ {
+  "id": "w11",
+  "text": "came",
+  "start": 3.853,
+  "end": 4.12
+ },
+ {
+  "id": "w12",
+  "text": "later.",
+  "start": 4.12,
+  "end": 4.44
+ }
+]

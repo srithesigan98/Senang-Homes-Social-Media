@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.298
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.298,
+  "end": 0.685
+ },
+ {
+  "id": "w2",
+  "text": "angkat",
+  "start": 0.685,
+  "end": 1.073
+ },
+ {
+  "id": "w3",
+  "text": "rumah.",
+  "start": 1.073,
+  "end": 1.46
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.71,
+  "end": 1.894
+ },
+ {
+  "id": "w5",
+  "text": "pay?",
+  "start": 1.894,
+  "end": 2.14
+ },
+ {
+  "id": "w6",
+  "text": "Sweet",
+  "start": 2.31,
+  "end": 2.439
+ },
+ {
+  "id": "w7",
+  "text": "porridge,",
+  "start": 2.439,
+  "end": 2.59
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.68,
+  "end": 3.107
+ },
+ {
+  "id": "w9",
+  "text": "coffee.",
+  "start": 3.107,
+  "end": 3.64
+ }
+]

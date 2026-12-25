@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "that",
+  "start": 0.237,
+  "end": 0.435
+ },
+ {
+  "id": "w2",
+  "text": "drip",
+  "start": 0.435,
+  "end": 0.681
+ },
+ {
+  "id": "w3",
+  "text": "outside",
+  "start": 0.681,
+  "end": 1.076
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.076,
+  "end": 1.224
+ },
+ {
+  "id": "w5",
+  "text": "not",
+  "start": 1.224,
+  "end": 1.471
+ },
+ {
+  "id": "w6",
+  "text": "always",
+  "start": 1.471,
+  "end": 1.865
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.865,
+  "end": 2.013
+ },
+ {
+  "id": "w8",
+  "text": "leak.",
+  "start": 2.013,
+  "end": 2.26
+ },
+ {
+  "id": "w9",
+  "text": "It's",
+  "start": 2.6,
+  "end": 2.836
+ },
+ {
+  "id": "w10",
+  "text": "water,",
+  "start": 2.836,
+  "end": 3.19
+ },
+ {
+  "id": "w11",
+  "text": "pulled",
+  "start": 3.37,
+  "end": 3.625
+ },
+ {
+  "id": "w12",
+  "text": "out",
+  "start": 3.625,
+  "end": 3.829
+ },
+ {
+  "id": "w13",
+  "text": "of",
+  "start": 3.829,
+  "end": 3.983
+ },
+ {
+  "id": "w14",
+  "text": "your",
+  "start": 3.983,
+  "end": 4.187
+ },
+ {
+  "id": "w15",
+  "text": "air.",
+  "start": 4.187,
+  "end": 4.34
+ }
+]

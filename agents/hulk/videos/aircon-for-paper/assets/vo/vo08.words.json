@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "At",
+  "start": 0.03,
+  "end": 0.173
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.173,
+  "end": 0.364
+ },
+ {
+  "id": "w2",
+  "text": "next",
+  "start": 0.364,
+  "end": 0.649
+ },
+ {
+  "id": "w3",
+  "text": "viewing,",
+  "start": 0.649,
+  "end": 0.983
+ },
+ {
+  "id": "w4",
+  "text": "find",
+  "start": 0.983,
+  "end": 1.269
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.269,
+  "end": 1.412
+ },
+ {
+  "id": "w6",
+  "text": "pipe.",
+  "start": 1.412,
+  "end": 1.65
+ },
+ {
+  "id": "w7",
+  "text": "Ask:",
+  "start": 2.06,
+  "end": 2.4
+ },
+ {
+  "id": "w8",
+  "text": "where",
+  "start": 2.52,
+  "end": 2.72
+ },
+ {
+  "id": "w9",
+  "text": "does",
+  "start": 2.72,
+  "end": 2.92
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.92,
+  "end": 3.07
+ },
+ {
+  "id": "w11",
+  "text": "water",
+  "start": 3.07,
+  "end": 3.37
+ },
+ {
+  "id": "w12",
+  "text": "go?",
+  "start": 3.37,
+  "end": 3.57
+ }
+]

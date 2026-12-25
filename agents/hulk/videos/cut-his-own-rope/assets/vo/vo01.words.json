@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.247
+ },
+ {
+  "id": "w1",
+  "text": "man",
+  "start": 0.247,
+  "end": 0.463
+ },
+ {
+  "id": "w2",
+  "text": "wants",
+  "start": 0.463,
+  "end": 0.788
+ },
+ {
+  "id": "w3",
+  "text": "his",
+  "start": 0.788,
+  "end": 1.005
+ },
+ {
+  "id": "w4",
+  "text": "own",
+  "start": 1.005,
+  "end": 1.222
+ },
+ {
+  "id": "w5",
+  "text": "lift",
+  "start": 1.222,
+  "end": 1.492
+ },
+ {
+  "id": "w6",
+  "text": "rope",
+  "start": 1.492,
+  "end": 1.763
+ },
+ {
+  "id": "w7",
+  "text": "cut.",
+  "start": 1.763,
+  "end": 1.98
+ },
+ {
+  "id": "w8",
+  "text": "While",
+  "start": 2.27,
+  "end": 2.479
+ },
+ {
+  "id": "w9",
+  "text": "he's",
+  "start": 2.479,
+  "end": 2.689
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 2.689,
+  "end": 2.814
+ },
+ {
+  "id": "w11",
+  "text": "it.",
+  "start": 2.814,
+  "end": 2.94
+ }
+]
