@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "On",
+  "start": 0.04,
+  "end": 0.16
+ },
+ {
+  "id": "w1",
+  "text": "day",
+  "start": 0.18,
+  "end": 0.32
+ },
+ {
+  "id": "w2",
+  "text": "one,",
+  "start": 0.34,
+  "end": 0.6
+ },
+ {
+  "id": "w3",
+  "text": "many",
+  "start": 0.86,
+  "end": 0.98
+ },
+ {
+  "id": "w4",
+  "text": "families",
+  "start": 1.0,
+  "end": 1.44
+ },
+ {
+  "id": "w5",
+  "text": "don\u2019t",
+  "start": 1.46,
+  "end": 1.74
+ },
+ {
+  "id": "w6",
+  "text": "sweep",
+  "start": 1.76,
+  "end": 1.96
+ },
+ {
+  "id": "w7",
+  "text": "at",
+  "start": 1.98,
+  "end": 2.12
+ },
+ {
+  "id": "w8",
+  "text": "all.",
+  "start": 2.14,
+  "end": 2.42
+ },
+ {
+  "id": "w9",
+  "text": "Some",
+  "start": 2.6,
+  "end": 2.94
+ },
+ {
+  "id": "w10",
+  "text": "wait",
+  "start": 2.96,
+  "end": 3.24
+ },
+ {
+  "id": "w11",
+  "text": "until",
+  "start": 3.26,
+  "end": 3.64
+ },
+ {
+  "id": "w12",
+  "text": "day",
+  "start": 3.66,
+  "end": 3.92
+ },
+ {
+  "id": "w13",
+  "text": "five.",
+  "start": 3.94,
+  "end": 4.42
+ }
+]

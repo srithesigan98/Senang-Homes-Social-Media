@@ -7,6 +7,6 @@
 - **Logo:** Senang Homes logo top right on every frame, measured on all 990 (owner rule, 2026-12-23).
 - **Checked against the source:** see SCRIPT.md. The 53 storeys and level 52 come from our own listing only.
 - **Confirm with the developer:** 53 storeys, level 52 for the court and the pool, the plot position (read off their aerial picture), the completion quarter, that agents may advertise the project, which homes are still for sale.
-- **Before posting:** the BEVERLY keyword has no reply of its own in Zernio, only the general one (seen 2026-12-25); recheck the price in the Instagram caption, or take that line out.
+- **Before posting:** check that the BEVERLY reply in Zernio is still switched on (set up 2026-12-25, with "Chat with us" and "See price" buttons); recheck the price in the Instagram caption, or take that line out.
 - **Never:** promise the view or the completion date, say the court can be used now, or give the ice bath a floor number.
 - **Render:** model frames about 25 minutes on four cores, then three parts of 330 frames, about half a minute each. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

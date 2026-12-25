@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.191
+ },
+ {
+  "id": "w1",
+  "text": "ended",
+  "start": 0.191,
+  "end": 0.514
+ },
+ {
+  "id": "w2",
+  "text": "up",
+  "start": 0.514,
+  "end": 0.676
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.676,
+  "end": 0.837
+ },
+ {
+  "id": "w4",
+  "text": "court.",
+  "start": 0.837,
+  "end": 1.16
+ },
+ {
+  "id": "w5",
+  "text": "In",
+  "start": 1.47,
+  "end": 1.626
+ },
+ {
+  "id": "w6",
+  "text": "2022,",
+  "start": 1.626,
+  "end": 2.51
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.66,
+  "end": 2.856
+ },
+ {
+  "id": "w8",
+  "text": "judge",
+  "start": 2.856,
+  "end": 3.248
+ },
+ {
+  "id": "w9",
+  "text": "said",
+  "start": 3.248,
+  "end": 3.509
+ },
+ {
+  "id": "w10",
+  "text": "no.",
+  "start": 3.509,
+  "end": 3.77
+ }
+]

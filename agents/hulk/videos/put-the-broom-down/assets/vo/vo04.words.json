@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Neither",
+  "start": 0.04,
+  "end": 0.383
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.383,
+  "end": 0.612
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.612,
+  "end": 0.841
+ },
+ {
+  "id": "w3",
+  "text": "robot",
+  "start": 0.841,
+  "end": 1.242
+ },
+ {
+  "id": "w4",
+  "text": "vacuum.",
+  "start": 1.242,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.99,
+  "end": 2.207
+ },
+ {
+  "id": "w6",
+  "text": "nobody",
+  "start": 2.207,
+  "end": 2.641
+ },
+ {
+  "id": "w7",
+  "text": "told",
+  "start": 2.641,
+  "end": 2.967
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 2.967,
+  "end": 3.13
+ }
+]

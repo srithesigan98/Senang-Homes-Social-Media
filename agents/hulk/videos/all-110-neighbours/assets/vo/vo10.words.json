@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.206
+ },
+ {
+  "id": "w1",
+  "text": "door",
+  "start": 0.206,
+  "end": 0.414
+ },
+ {
+  "id": "w2",
+  "text": "number",
+  "start": 0.414,
+  "end": 0.664
+ },
+ {
+  "id": "w3",
+  "text": "111?",
+  "start": 0.664,
+  "end": 1.62
+ },
+ {
+  "id": "w4",
+  "text": "That",
+  "start": 1.97,
+  "end": 2.183
+ },
+ {
+  "id": "w5",
+  "text": "one's",
+  "start": 2.183,
+  "end": 2.45
+ },
+ {
+  "id": "w6",
+  "text": "yours.",
+  "start": 2.45,
+  "end": 2.77
+ },
+ {
+  "id": "w7",
+  "text": "Go",
+  "start": 2.91,
+  "end": 3.167
+ },
+ {
+  "id": "w8",
+  "text": "on.",
+  "start": 3.167,
+  "end": 3.36
+ },
+ {
+  "id": "w9",
+  "text": "Open",
+  "start": 3.59,
+  "end": 3.91
+ },
+ {
+  "id": "w10",
+  "text": "it.",
+  "start": 3.91,
+  "end": 4.07
+ }
+]

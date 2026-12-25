@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Put",
+  "start": 0.05,
+  "end": 0.257
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.257,
+  "end": 0.412
+ },
+ {
+  "id": "w2",
+  "text": "broom",
+  "start": 0.412,
+  "end": 0.722
+ },
+ {
+  "id": "w3",
+  "text": "down.",
+  "start": 0.722,
+  "end": 0.98
+ },
+ {
+  "id": "w4",
+  "text": "You\u2019re",
+  "start": 1.23,
+  "end": 1.438
+ },
+ {
+  "id": "w5",
+  "text": "sweeping",
+  "start": 1.438,
+  "end": 1.853
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.853,
+  "end": 2.061
+ },
+ {
+  "id": "w7",
+  "text": "luck",
+  "start": 2.061,
+  "end": 2.269
+ },
+ {
+  "id": "w8",
+  "text": "out",
+  "start": 2.269,
+  "end": 2.476
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.476,
+  "end": 2.632
+ },
+ {
+  "id": "w10",
+  "text": "door.",
+  "start": 2.632,
+  "end": 2.84
+ }
+]

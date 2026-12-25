@@ -12,10 +12,16 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | on `main`, 5 Feb 2027 |
 | 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | on `main`, 7 Feb 2027 |
 | 7 | Skip your condo fee, lose your TV | `skip-the-condo-fee` | on `main`, 9 Feb 2027 |
+| 8 | One flat. 414 parking bays | `one-flat-414-bays` | on `main`, 28 Feb 2027 |
+| 9 | Your shoes are breaking the rules | `your-shoes-break-the-rules` | on `main`, 20 Feb 2027 |
 | 8 | Floor 88 is really floor 46 | `floor-88-is-46` | on `main`, 23 Feb 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **You can't sell the parking bay on its own.** Accessory parcels, Strata Titles Act 1985 (Act 318). To check in the Act.
-- **Your building is insured. Your sofa is not.** Act 757 makes the management insure the building; what that leaves out. Read the insurance sections first.
+Facts for the first two are in the by-laws, P.U.(A) 107/2015, Third Schedule, read on 25 Dec 2026. Quote them again before scripting.
+- **Your pet has three days.** By-law 14: an animal that annoys or endangers others must go within three days of a written notice. It does not ban pets as such; many buildings add their own rules.
+- **They can clamp your car without telling you.** By-law 25(1) and (2): towed or clamped "without prior notice", with a cap on the clamp fee (no money amount on screen).
+- **Your building is insured. Your sofa is not.** Act 757, section 93: the management insures "the building". What a policy leaves out is not in the Act, so it needs an insurer's page.
+
+Done by others, not to repeat: missing lift floors and 3A (`Floor 88 is really floor 46`, 23 Feb 2027).

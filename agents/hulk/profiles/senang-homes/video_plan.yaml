@@ -368,6 +368,10 @@ calendar:
     - {date: 2027-02-05, slug: sentul-you-can-eat-trial, type: property, angle: curiosity-loop,
        title: "You can eat Sentul (trial reel)", project: videos/sentul-you-can-eat, trial: true, after: sentul-you-can-eat,
        note: "the video of 2027-01-13 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
+    - {date: 2027-02-06, slug: put-the-broom-down, type: education, angle: curiosity-loop,
+       title: "Put the broom down", object: "a straw broom with eyes sweeps gold coins and Luck itself out of the front door",
+       project: videos/put-the-broom-down,
+       note: "for Chinese New Year, day one is this day, so do not move it; if it has not posted by 10 February 2027 (day five) set status back to approved; paper collage, Vox style, English Kokoro voice, 33.4 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the customs were read through search only, and families differ", status: ready}
     - {date: 2027-02-06, slug: kl-skyline-planet-trial, type: education, angle: by-the-numbers,
        title: "Offices or homes? (trial reel)", project: videos/kl-skyline-planet, trial: true, after: kl-skyline-planet,
        note: "the video of 2027-01-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
@@ -447,11 +451,15 @@ calendar:
     - {date: 2027-02-18, slug: court-in-the-sky, type: property, angle: curiosity-loop,
        title: "There's a pickleball court up here", object: "two model people play pickleball on a court that floats in the sky, until a tower rises under it", sheet_projects: [Beverly Residence],
        project: videos/court-in-the-sky,
-       note: "clean architect's 3D model (owner: 'architect 3d clean model'), English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: a BEVERLY reply in Zernio is switched on (only the general one on 2026-12-25), Beverly Group confirms 53 storeys, the court and pool on level 52, Q2 2032 and that agents may advertise it, and recheck RM1,712,270 in the IG caption on senanghomes.com; not built yet, never promise the view or the completion date", status: ready}
+       note: "clean architect's 3D model (owner: 'architect 3d clean model'), English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the BEVERLY reply in Zernio is still switched on (set up 2026-12-25), Beverly Group confirms 53 storeys, the court and pool on level 52, Q2 2032 and that agents may advertise it, and recheck RM1,712,270 in the IG caption on senanghomes.com; not built yet, never promise the view or the completion date", status: ready}
     - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
        title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
        project: videos/is-floor-20-quieter,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the two-tower study is from Varanasi, India, read through search only, and other studies differ, both said on screen", status: ready}
+    - {date: 2027-02-20, slug: your-shoes-break-the-rules, type: education, angle: curiosity-loop,
+       title: "Your shoes are breaking the rules", object: "a guilty pair of slippers in a police line-up that turns out to be your own front door",
+       project: videos/your-shoes-break-the-rules,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; every rule is quoted from the Strata Management Regulations 2015, by-laws 20 and 22", status: ready}
     - {date: 2027-02-21, slug: jail-wall-rainforest, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,
@@ -480,7 +488,15 @@ calendar:
        title: "The lift mirror isn't for your hair", object: "a goose combs a purple quiff in the lift mirror",
        project: videos/mirror-in-the-lift,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the Malaysian standard (MS 1184) was read through search only; the video does not say every lift must have a mirror", status: ready}
+    - {date: 2027-02-28, slug: one-flat-414-bays, type: education, angle: curiosity-loop,
+       title: "One flat. 414 parking bays", object: "one parking bay on a red rope that always leads back to a flat",
+       project: videos/one-flat-414-bays,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner chose the date 2026-12-25; no prices, project or developer names; the rule was read in the Strata Titles Act 1985, the court case (year, number of bays, both outcomes) through search only", status: ready}
   2027-03:
+    - {date: 2027-03-01, slug: all-110-neighbours, type: property, angle: curiosity-loop,
+       title: "Meet your neighbours. All 110 of them.", object: "a wall of 110 paper doors with a different neighbour waving in each one", sheet_projects: [One Eleven Menerung],
+       project: videos/all-110-neighbours,
+       note: "paper cut, Vox style, English Kokoro voice, 37 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the ELEVEN reply in Zernio is still switched on, check whether the building has been handed over (the film says 'Under construction (Dec 2026)', keys expected in the first quarter of 2027), recheck RM1,605,400 in the IG caption on senanghomes.com, and that agents may advertise it; never say how many homes are left", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,

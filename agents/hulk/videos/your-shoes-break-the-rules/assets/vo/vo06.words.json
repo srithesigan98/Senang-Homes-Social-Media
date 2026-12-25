@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "get",
+  "start": 0.228,
+  "end": 0.416
+ },
+ {
+  "id": "w2",
+  "text": "14",
+  "start": 0.416,
+  "end": 0.838
+ },
+ {
+  "id": "w3",
+  "text": "days",
+  "start": 0.838,
+  "end": 1.073
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.073,
+  "end": 1.261
+ },
+ {
+  "id": "w5",
+  "text": "claim",
+  "start": 1.261,
+  "end": 1.542
+ },
+ {
+  "id": "w6",
+  "text": "them.",
+  "start": 1.542,
+  "end": 1.73
+ },
+ {
+  "id": "w7",
+  "text": "You",
+  "start": 1.96,
+  "end": 2.154
+ },
+ {
+  "id": "w8",
+  "text": "may",
+  "start": 2.154,
+  "end": 2.348
+ },
+ {
+  "id": "w9",
+  "text": "have",
+  "start": 2.348,
+  "end": 2.542
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 2.542,
+  "end": 2.736
+ },
+ {
+  "id": "w11",
+  "text": "pay.",
+  "start": 2.736,
+  "end": 2.93
+ },
+ {
+  "id": "w12",
+  "text": "After",
+  "start": 3.25,
+  "end": 3.583
+ },
+ {
+  "id": "w13",
+  "text": "that,",
+  "start": 3.583,
+  "end": 3.85
+ },
+ {
+  "id": "w14",
+  "text": "they",
+  "start": 4.04,
+  "end": 4.251
+ },
+ {
+  "id": "w15",
+  "text": "can",
+  "start": 4.251,
+  "end": 4.462
+ },
+ {
+  "id": "w16",
+  "text": "throw",
+  "start": 4.462,
+  "end": 4.725
+ },
+ {
+  "id": "w17",
+  "text": "them",
+  "start": 4.725,
+  "end": 4.936
+ },
+ {
+  "id": "w18",
+  "text": "away.",
+  "start": 4.936,
+  "end": 5.2
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Why",
+  "start": 0.03,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "would",
+  "start": 0.22,
+  "end": 0.38
+ },
+ {
+  "id": "w2",
+  "text": "anyone",
+  "start": 0.38,
+  "end": 0.8
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 0.8,
+  "end": 1.22
+ },
+ {
+  "id": "w4",
+  "text": "that?",
+  "start": 1.22,
+  "end": 1.57
+ }
+]

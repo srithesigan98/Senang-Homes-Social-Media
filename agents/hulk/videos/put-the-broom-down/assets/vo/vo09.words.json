@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Gong",
+  "start": 0.04,
+  "end": 0.216
+ },
+ {
+  "id": "w1",
+  "text": "Xi",
+  "start": 0.216,
+  "end": 0.788
+ },
+ {
+  "id": "w2",
+  "text": "Fa",
+  "start": 0.788,
+  "end": 0.964
+ },
+ {
+  "id": "w3",
+  "text": "Cai!",
+  "start": 0.964,
+  "end": 1.14
+ },
+ {
+  "id": "w4",
+  "text": "Follow",
+  "start": 1.42,
+  "end": 1.771
+ },
+ {
+  "id": "w5",
+  "text": "Senang",
+  "start": 1.771,
+  "end": 2.121
+ },
+ {
+  "id": "w6",
+  "text": "Homes",
+  "start": 2.121,
+  "end": 2.472
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 2.472,
+  "end": 2.706
+ },
+ {
+  "id": "w8",
+  "text": "more",
+  "start": 2.706,
+  "end": 2.939
+ },
+ {
+  "id": "w9",
+  "text": "info.",
+  "start": 2.939,
+  "end": 3.29
+ }
+]
