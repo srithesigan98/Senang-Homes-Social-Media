@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Roses",
+  "start": 0.06,
+  "end": 0.435
+ },
+ {
+  "id": "w1",
+  "text": "die",
+  "start": 0.435,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.65,
+  "end": 0.811
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.811,
+  "end": 0.972
+ },
+ {
+  "id": "w4",
+  "text": "week.",
+  "start": 0.972,
+  "end": 1.24
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.57,
+  "end": 1.719
+ },
+ {
+  "id": "w6",
+  "text": "name",
+  "start": 1.719,
+  "end": 1.967
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 1.967,
+  "end": 2.116
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.116,
+  "end": 2.265
+ },
+ {
+  "id": "w9",
+  "text": "title",
+  "start": 2.265,
+  "end": 2.613
+ },
+ {
+  "id": "w10",
+  "text": "doesn\u2019t.",
+  "start": 2.613,
+  "end": 2.96
+ }
+]
