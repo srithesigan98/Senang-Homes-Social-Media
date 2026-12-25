@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Merry",
+  "start": 0.04,
+  "end": 0.359
+ },
+ {
+  "id": "w1",
+  "text": "Christmas,",
+  "start": 0.359,
+  "end": 0.87
+ },
+ {
+  "id": "w2",
+  "text": "from",
+  "start": 1.13,
+  "end": 1.433
+ },
+ {
+  "id": "w3",
+  "text": "all",
+  "start": 1.433,
+  "end": 1.676
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.676,
+  "end": 1.858
+ },
+ {
+  "id": "w5",
+  "text": "us",
+  "start": 1.858,
+  "end": 2.04
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 2.04,
+  "end": 2.222
+ },
+ {
+  "id": "w7",
+  "text": "senanghomes.",
+  "start": 2.222,
+  "end": 2.95
+ }
+]
