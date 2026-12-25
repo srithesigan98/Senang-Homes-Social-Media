@@ -232,6 +232,11 @@ calendar:
        title: "There's a moon base on Old Klang Road", object: "a hornbill in a space helmet hammers the Jalan Klang Lama sign into the moon, and the moon turns out to hang over a condo", sheet_projects: [Lunar Residence],
        project: videos/lunar-moon-base,
        note: "flat-vector science-explainer look, English Kokoro voice, 36 s seamless loop; owner approved the date 2026-12-24; no prices on screen; before it posts: the LUNAR reply in Zernio is switched on, the developer confirms the advertising permit covers it, recheck RM547,020 in the IG caption on senanghomes.com, and open the NASA link in SCRIPT.md once", status: ready}
+  2027-02:
+    - {date: 2027-02-01, slug: selangor-gave-up-capital, type: education, angle: curiosity-loop,
+       title: "Selangor gave up its own capital", object: "KL climbs out of the map of Selangor with the capital's gold star on its towers, and leaves a hole",
+       project: videos/selangor-gave-up-capital,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 40 s seamless loop, ends with 'Follow senanghomes for more info' (no comment keyword); owner approved the date 2026-12-25; made for Federal Territory Day, so do not move it past 1 February; no prices, project or developer names; dates of the capital, the arch and the holiday come from search summaries", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

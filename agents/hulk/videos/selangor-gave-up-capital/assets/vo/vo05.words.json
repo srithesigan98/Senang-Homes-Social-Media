@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.04,
+  "end": 0.174
+ },
+ {
+  "id": "w1",
+  "text": "needed",
+  "start": 0.174,
+  "end": 0.488
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.488,
+  "end": 0.622
+ },
+ {
+  "id": "w3",
+  "text": "new",
+  "start": 0.622,
+  "end": 0.802
+ },
+ {
+  "id": "w4",
+  "text": "capital.",
+  "start": 0.802,
+  "end": 1.16
+ },
+ {
+  "id": "w5",
+  "text": "So,",
+  "start": 1.38,
+  "end": 1.722
+ },
+ {
+  "id": "w6",
+  "text": "Shah",
+  "start": 1.722,
+  "end": 2.063
+ },
+ {
+  "id": "w7",
+  "text": "Alam.",
+  "start": 2.063,
+  "end": 2.49
+ }
+]

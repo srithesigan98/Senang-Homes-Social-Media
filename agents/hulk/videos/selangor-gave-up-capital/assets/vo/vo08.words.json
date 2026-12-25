@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.357,
+  "end": 0.516
+ },
+ {
+  "id": "w2",
+  "text": "home?",
+  "start": 0.516,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.07,
+  "end": 1.23
+ },
+ {
+  "id": "w4",
+  "text": "line",
+  "start": 1.23,
+  "end": 1.496
+ },
+ {
+  "id": "w5",
+  "text": "decides",
+  "start": 1.496,
+  "end": 1.922
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.922,
+  "end": 2.135
+ },
+ {
+  "id": "w7",
+  "text": "land",
+  "start": 2.135,
+  "end": 2.401
+ },
+ {
+  "id": "w8",
+  "text": "office,",
+  "start": 2.401,
+  "end": 2.72
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.97,
+  "end": 3.183
+ },
+ {
+  "id": "w10",
+  "text": "which",
+  "start": 3.183,
+  "end": 3.45
+ },
+ {
+  "id": "w11",
+  "text": "council",
+  "start": 3.45,
+  "end": 3.877
+ },
+ {
+  "id": "w12",
+  "text": "sends",
+  "start": 3.877,
+  "end": 4.197
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 4.197,
+  "end": 4.357
+ },
+ {
+  "id": "w14",
+  "text": "bill.",
+  "start": 4.357,
+  "end": 4.57
+ }
+]

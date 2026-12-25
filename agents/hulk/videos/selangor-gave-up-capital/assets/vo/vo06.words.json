@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "on",
+  "start": 0.2,
+  "end": 0.32
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.32,
+  "end": 0.44
+ },
+ {
+  "id": "w3",
+  "text": "border,",
+  "start": 0.44,
+  "end": 0.72
+ },
+ {
+  "id": "w4",
+  "text": "up",
+  "start": 0.9,
+  "end": 1.058
+ },
+ {
+  "id": "w5",
+  "text": "went",
+  "start": 1.058,
+  "end": 1.322
+ },
+ {
+  "id": "w6",
+  "text": "this",
+  "start": 1.322,
+  "end": 1.533
+ },
+ {
+  "id": "w7",
+  "text": "arch.",
+  "start": 1.533,
+  "end": 1.85
+ },
+ {
+  "id": "w8",
+  "text": "Selangor's",
+  "start": 2.14,
+  "end": 2.739
+ },
+ {
+  "id": "w9",
+  "text": "goodbye",
+  "start": 2.739,
+  "end": 3.205
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 3.205,
+  "end": 3.471
+ },
+ {
+  "id": "w11",
+  "text": "KL.",
+  "start": 3.471,
+  "end": 3.87
+ }
+]
