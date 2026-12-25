@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.31
+ },
+ {
+  "id": "w1",
+  "text": "shophouse",
+  "start": 0.31,
+  "end": 0.851
+ },
+ {
+  "id": "w2",
+  "text": "sings",
+  "start": 0.851,
+  "end": 1.189
+ },
+ {
+  "id": "w3",
+  "text": "all",
+  "start": 1.189,
+  "end": 1.46
+ },
+ {
+  "id": "w4",
+  "text": "day.",
+  "start": 1.46,
+  "end": 1.73
+ },
+ {
+  "id": "w5",
+  "text": "Nobody",
+  "start": 1.99,
+  "end": 2.397
+ },
+ {
+  "id": "w6",
+  "text": "lives",
+  "start": 2.397,
+  "end": 2.669
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.669,
+  "end": 2.804
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 2.804,
+  "end": 2.94
+ }
+]

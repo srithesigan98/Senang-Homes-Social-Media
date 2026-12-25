@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.22,
+  "end": 0.363
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.363,
+  "end": 0.553
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.553,
+  "end": 0.839
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 0.839,
+  "end": 1.172
+ },
+ {
+  "id": "w5",
+  "text": "look",
+  "start": 1.172,
+  "end": 1.362
+ },
+ {
+  "id": "w6",
+  "text": "down.",
+  "start": 1.362,
+  "end": 1.6
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 1.8,
+  "end": 1.949
+ },
+ {
+  "id": "w8",
+  "text": "straight",
+  "start": 1.949,
+  "end": 2.296
+ },
+ {
+  "id": "w9",
+  "text": "strip",
+  "start": 2.296,
+  "end": 2.594
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 2.594,
+  "end": 2.742
+ },
+ {
+  "id": "w11",
+  "text": "planned.",
+  "start": 2.742,
+  "end": 3.04
+ },
+ {
+  "id": "w12",
+  "text": "A",
+  "start": 3.27,
+  "end": 3.414
+ },
+ {
+  "id": "w13",
+  "text": "crooked",
+  "start": 3.414,
+  "end": 3.75
+ },
+ {
+  "id": "w14",
+  "text": "crack?",
+  "start": 3.75,
+  "end": 3.99
+ },
+ {
+  "id": "w15",
+  "text": "Ask.",
+  "start": 4.32,
+  "end": 4.61
+ }
+]

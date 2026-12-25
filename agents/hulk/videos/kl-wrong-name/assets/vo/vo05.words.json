@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.264
+ },
+ {
+  "id": "w1",
+  "text": "why",
+  "start": 0.264,
+  "end": 0.488
+ },
+ {
+  "id": "w2",
+  "text": "Lumpur?",
+  "start": 0.488,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "Nobody",
+  "start": 1.08,
+  "end": 1.534
+ },
+ {
+  "id": "w4",
+  "text": "knows",
+  "start": 1.534,
+  "end": 1.786
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.786,
+  "end": 2.038
+ },
+ {
+  "id": "w6",
+  "text": "sure.",
+  "start": 2.038,
+  "end": 2.24
+ },
+ {
+  "id": "w7",
+  "text": "Maybe",
+  "start": 2.58,
+  "end": 2.899
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.899,
+  "end": 3.035
+ },
+ {
+  "id": "w9",
+  "text": "lost",
+  "start": 3.035,
+  "end": 3.263
+ },
+ {
+  "id": "w10",
+  "text": "river,",
+  "start": 3.263,
+  "end": 3.49
+ },
+ {
+  "id": "w11",
+  "text": "called",
+  "start": 3.6,
+  "end": 3.936
+ },
+ {
+  "id": "w12",
+  "text": "Sungai",
+  "start": 3.936,
+  "end": 4.328
+ },
+ {
+  "id": "w13",
+  "text": "Lumpur.",
+  "start": 4.328,
+  "end": 4.72
+ }
+]
