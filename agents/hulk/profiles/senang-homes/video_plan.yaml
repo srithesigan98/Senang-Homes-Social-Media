@@ -488,6 +488,10 @@ calendar:
        title: "The lift mirror isn't for your hair", object: "a goose combs a purple quiff in the lift mirror",
        project: videos/mirror-in-the-lift,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the Malaysian standard (MS 1184) was read through search only; the video does not say every lift must have a mirror", status: ready}
+    - {date: 2027-02-28, slug: one-flat-414-bays, type: education, angle: curiosity-loop,
+       title: "One flat. 414 parking bays", object: "one parking bay on a red rope that always leads back to a flat",
+       project: videos/one-flat-414-bays,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner chose the date 2026-12-25; no prices, project or developer names; the rule was read in the Strata Titles Act 1985, the court case (year, number of bays, both outcomes) through search only", status: ready}
   2027-03:
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",

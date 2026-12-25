@@ -1,5 +1,5 @@
 # Review: One flat. 414 parking bays
-- **Status:** built 25 Dec 2026. Not scheduled: the owner has not seen it yet.
+- **Status:** built 25 Dec 2026. On the calendar for 28 February 2027, 8:30pm (owner, 2026-12-25).
 - **Built:** one parking bay on a red rope that always leads back to a flat. A flat over all 414 bays, a goose that tries to drag a bay away, a crane that lifts the sold flat with the bay swinging below it, scissors stopped by the Act, a heap of bays with a counter, a car park with a barrier, two courts, and a strata title under a magnifying glass. At the end the camera pulls back out of a picture on the flat's wall. Birds and helpers are reused; everything else is new. Not copied from Kurzgesagt's own videos. No building, company or developer names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 42.0 s, 21 MB, -15.0 LUFS, peak -2.7 dBFS, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.8 dB. A speech-to-text pass gives the script back word for word ("Senang" is heard as "Sanang"). First and last frames match (36 dB).
 - **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
