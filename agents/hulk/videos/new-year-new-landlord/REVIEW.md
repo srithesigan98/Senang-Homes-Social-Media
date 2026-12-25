@@ -1,5 +1,5 @@
 # Review: New year, new me: landlord
-- **Scheduled for New Year's Day, Friday 1 January 2027, 20:30 MYT** (owner, 2026-12-25). `pavilion-square-the-fold` moved to 2 March, the next free day; 14 February (Valentine's Day) was left free on purpose.
+- **Scheduled for New Year's Day, Friday 1 January 2027, 20:30 MYT** (owner, 2026-12-25). `pavilion-square-the-fold` moved to 14 February, the next free day (owner, 2026-12-25).
 - **Built:** paper collage, Vox style, fully animated, no real person.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 43.2 s, H.264 and AAC, 15.7 MB; -16.7 LUFS, peak -1.6 dB; no black or frozen part; last frame matches the first (similarity 0.955, the difference is paper grain).
 - **Looked at:** 48 stills while building, then two frames a second across the finished film, and the first frame against the last.

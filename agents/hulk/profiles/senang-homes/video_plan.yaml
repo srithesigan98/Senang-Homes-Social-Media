@@ -427,6 +427,10 @@ calendar:
     - {date: 2027-02-14, slug: damansara-was-a-harbour-trial, type: education, angle: curiosity-loop,
        title: "Damansara used to be a harbour (trial reel)", project: videos/damansara-was-a-harbour, trial: true, after: damansara-was-a-harbour,
        note: "the video of 2027-01-31 with its own caption (captions.trial in its post.yaml)", status: ready}
+    - {date: 2027-02-14, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
+       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
+       project: videos/pavilion-square-the-fold,
+       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25)", status: ready}
     - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
        title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
        project: videos/pool-with-no-edge,
@@ -497,10 +501,6 @@ calendar:
        title: "Meet your neighbours. All 110 of them.", object: "a wall of 110 paper doors with a different neighbour waving in each one", sheet_projects: [One Eleven Menerung],
        project: videos/all-110-neighbours,
        note: "paper cut, Vox style, English Kokoro voice, 37 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the ELEVEN reply in Zernio is still switched on, check whether the building has been handed over (the film says 'Under construction (Dec 2026)', keys expected in the first quarter of 2027), recheck RM1,605,400 in the IG caption on senanghomes.com, and that agents may advertise it; never say how many homes are left", status: ready}
-    - {date: 2027-03-02, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
-       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
-       project: videos/pavilion-square-the-fold,
-       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25)", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,
