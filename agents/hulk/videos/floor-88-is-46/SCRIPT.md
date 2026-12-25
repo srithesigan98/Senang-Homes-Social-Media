@@ -1,6 +1,6 @@
 # Floor 88 is really floor 46
 
-**Status: built 25 Dec 2026, not on the calendar.** Waiting for the owner's date. Keep it out of 6 to 20 February 2027 (Chinese New Year): the film says why four is unlucky.
+**Status: built 25 Dec 2026, on the calendar for 23 February 2027** (owner approved the date on 25 Dec 2026). Keep it out of 6 to 20 February 2027 (Chinese New Year): the film says why four is unlucky.
 
 **Style:** the flat, colourful science-cartoon look the owner asked for on 24 Dec 2026, same voice and birds as `crane-on-the-roof`. World, characters and copy are our own. Logo top right for the whole video.
 

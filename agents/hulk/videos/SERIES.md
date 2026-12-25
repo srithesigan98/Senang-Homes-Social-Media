@@ -12,7 +12,7 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 5 | Same size, same pool, 30% more | `same-size-bigger-fee` | on `main`, 5 Feb 2027 |
 | 6 | Your neighbours can vote out your Airbnb | `neighbours-vote-airbnb` | on `main`, 7 Feb 2027 |
 | 7 | Skip your condo fee, lose your TV | `skip-the-condo-fee` | on `main`, 9 Feb 2027 |
-| 8 | Floor 88 is really floor 46 | `floor-88-is-46` | built 25 Dec 2026, waiting for the owner's date (not 6 to 20 Feb 2027) |
+| 8 | Floor 88 is really floor 46 | `floor-88-is-46` | on `main`, 23 Feb 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
