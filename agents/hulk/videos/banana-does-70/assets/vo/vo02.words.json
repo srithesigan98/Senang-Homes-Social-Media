@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "First,",
+  "start": 0.04,
+  "end": 0.392
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.392,
+  "end": 0.568
+ },
+ {
+  "id": "w2",
+  "text": "waits.",
+  "start": 0.568,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "In",
+  "start": 1.19,
+  "end": 1.348
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.348,
+  "end": 1.506
+ },
+ {
+  "id": "w5",
+  "text": "chute,",
+  "start": 1.506,
+  "end": 1.77
+ },
+ {
+  "id": "w6",
+  "text": "on",
+  "start": 1.87,
+  "end": 2.03
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.03,
+  "end": 2.19
+ },
+ {
+  "id": "w8",
+  "text": "closed",
+  "start": 2.19,
+  "end": 2.563
+ },
+ {
+  "id": "w9",
+  "text": "valve.",
+  "start": 2.563,
+  "end": 2.83
+ }
+]

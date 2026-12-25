@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "banana",
+  "start": 0.278,
+  "end": 0.774
+ },
+ {
+  "id": "w2",
+  "text": "skin",
+  "start": 0.774,
+  "end": 1.084
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.084,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "about",
+  "start": 1.27,
+  "end": 1.642
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.642,
+  "end": 1.89
+ },
+ {
+  "id": "w6",
+  "text": "do",
+  "start": 1.89,
+  "end": 2.138
+ },
+ {
+  "id": "w7",
+  "text": "70",
+  "start": 2.138,
+  "end": 2.634
+ },
+ {
+  "id": "w8",
+  "text": "km/h.",
+  "start": 2.634,
+  "end": 3.75
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "M",
+  "start": 0.02,
+  "end": 0.26
+ },
+ {
+  "id": "w1",
+  "text": "Aspira,",
+  "start": 0.26,
+  "end": 0.82
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.96,
+  "end": 1.176
+ },
+ {
+  "id": "w3",
+  "text": "Taman",
+  "start": 1.176,
+  "end": 1.609
+ },
+ {
+  "id": "w4",
+  "text": "Desa,",
+  "start": 1.609,
+  "end": 1.97
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 2.25,
+  "end": 2.421
+ },
+ {
+  "id": "w6",
+  "text": "getting",
+  "start": 2.421,
+  "end": 2.764
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.764,
+  "end": 2.935
+ },
+ {
+  "id": "w8",
+  "text": "pipe",
+  "start": 2.935,
+  "end": 3.22
+ },
+ {
+  "id": "w9",
+  "text": "instead.",
+  "start": 3.22,
+  "end": 3.62
+ }
+]

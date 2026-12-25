@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.276
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.276,
+  "end": 0.461
+ },
+ {
+  "id": "w2",
+  "text": "valve",
+  "start": 0.461,
+  "end": 0.769
+ },
+ {
+  "id": "w3",
+  "text": "opens.",
+  "start": 0.769,
+  "end": 1.2
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.42,
+  "end": 1.67
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.67,
+  "end": 1.857
+ },
+ {
+  "id": "w6",
+  "text": "fans",
+  "start": 1.857,
+  "end": 2.17
+ },
+ {
+  "id": "w7",
+  "text": "pull.",
+  "start": 2.17,
+  "end": 2.42
+ }
+]

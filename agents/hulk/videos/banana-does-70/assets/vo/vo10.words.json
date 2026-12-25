@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.05,
+  "end": 0.43
+ },
+ {
+  "id": "w1",
+  "text": "\u201cASPIRA\u201d",
+  "start": 0.43,
+  "end": 0.811
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.811,
+  "end": 1.028
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.028,
+  "end": 1.191
+ },
+ {
+  "id": "w4",
+  "text": "details,",
+  "start": 1.191,
+  "end": 1.68
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.96,
+  "end": 2.224
+ },
+ {
+  "id": "w6",
+  "text": "follow",
+  "start": 2.224,
+  "end": 2.619
+ },
+ {
+  "id": "w7",
+  "text": "senanghomes.",
+  "start": 2.619,
+  "end": 3.41
+ }
+]

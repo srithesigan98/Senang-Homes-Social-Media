@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Right.",
+  "start": 0.03,
+  "end": 0.97
+ },
+ {
+  "id": "w1",
+  "text": "Who",
+  "start": 1.09,
+  "end": 1.203
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 1.203,
+  "end": 1.315
+ },
+ {
+  "id": "w3",
+  "text": "finished",
+  "start": 1.315,
+  "end": 1.512
+ },
+ {
+  "id": "w4",
+  "text": "their",
+  "start": 1.512,
+  "end": 1.625
+ },
+ {
+  "id": "w5",
+  "text": "banana?",
+  "start": 1.625,
+  "end": 1.85
+ }
+]
