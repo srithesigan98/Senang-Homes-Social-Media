@@ -1,0 +1,12 @@
+# Review: There's a pickleball court up here
+- **Built:** owner asked on 2026-12-25 for "next video for beverly trx in architect 3d clean model". One camera move, no cuts. The model is our own.
+- **Measured:** 1080x1920, 30 fps, 33.0 s, 990 frames; no black or frozen stretches; delivery copy 24.6 MB, -14.4 LUFS, -1.9 dBFS peak; it matches the render frame for frame and the last frame runs into the first.
+- **`hyperframes check`:** 0 errors. Warnings kept: small print and labels below the strictest app margins, some headlines close to the YouTube Shorts right or top edge, and the closing headline, which is short because the loop continues it.
+- **Looked at:** two frames per second of the finished file, about seventy more stills with and without the text, the joins between the three rendered parts, the loop join. Fixed on the way: the falling top floor vanished in one frame at 31.7 s; the name came in over the tower; "53 storeys" held too briefly; a label touched the small print; the joined file ran one frame late.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; two come back by sound ("at a building" for "add a building", "who serves it" for "whose serve is it"). Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 990 (owner rule, 2026-12-23).
+- **Checked against the source:** see SCRIPT.md. The 53 storeys and level 52 come from our own listing only.
+- **Confirm with the developer:** 53 storeys, level 52 for the court and the pool, the plot position (read off their aerial picture), the completion quarter, that agents may advertise the project, which homes are still for sale.
+- **Before posting:** the BEVERLY keyword has no reply of its own in Zernio, only the general one (seen 2026-12-25); recheck the price in the Instagram caption, or take that line out.
+- **Never:** promise the view or the completion date, say the court can be used now, or give the ice bath a floor number.
+- **Render:** model frames about 25 minutes on four cores, then three parts of 330 frames, about half a minute each. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

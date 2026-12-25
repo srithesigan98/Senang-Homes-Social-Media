@@ -1,0 +1,88 @@
+<template>
+  <style>
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-400-normal.woff2");font-weight:400}
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-500-normal.woff2");font-weight:500}
+    
+    #root { position: absolute; inset: 0; color: #23282D; font-variant-numeric: lining-nums; }
+    .t { position: absolute; left: 120px; white-space: nowrap; visibility: hidden; opacity: 0; }
+    .h { font: 500 96px/1.06 Jost; letter-spacing: -.022em; }
+    .h .ln { display: block; overflow: hidden; padding-bottom: 16px; margin-bottom: -16px; } .h .ln > span { display: inline-block; }
+    .b { font: 400 38px/1.35 Jost; letter-spacing: 0; }
+    .q { color: #8A5F33; }
+    #hook { visibility: visible; opacity: 1; }
+    #haze { position: absolute; left: 0; right: 0; top: 0; height: 820px; opacity: .72; background: linear-gradient(rgba(236,240,243,.94) 0%, rgba(236,240,243,.84) 54%, rgba(236,240,243,0) 100%); }
+    #note { letter-spacing: 0; position: absolute; left: 120px; top: 1452px; font: 400 28px/1.25 Jost; padding: 9px 15px 11px; border-radius: 4px; white-space: nowrap; background: rgba(255,255,255,.88); }
+    #n2 { letter-spacing: .008em; position: absolute; left: 120px; top: 1396px; font: 500 30px/1.25 Jost; padding: 7px 15px 9px; border-radius: 4px; white-space: nowrap; background: #23282D; color: #fff; opacity: 0; }
+    .pin { position: absolute; left: 0; top: 0; height: 116px; background: #fff; border-radius: 6px; padding: 12px 24px 14px; white-space: nowrap; box-shadow: 0 12px 30px rgba(35,45,55,.22); visibility: hidden; opacity: 0; }
+    .pin b { display: block; font: 500 42px/1.1 Jost; letter-spacing: -.01em; } .pin span { display: block; font: 400 32px/1.2 Jost; letter-spacing: .004em; color: #8A5F33; }
+    #lines { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; fill: none; } #lines g { opacity: 0; }
+    #brand { position: absolute; left: 714px; top: 198px; width: 316px; height: 66px; border-radius: 6px; background: #FBF7EE; box-shadow: 0 3px 14px rgba(20,36,31,.18); overflow: hidden; }   /* owner rule: logo top right on every video */
+    #brand img { position: absolute; left: 0; top: 1px; width: 320px; height: 64px; }
+    #num { font-style: normal; font-variant-numeric: tabular-nums lining-nums; }
+  </style>
+  <div id="root" data-composition-id="words" data-width="1080" data-height="1920">
+    <div id="haze"></div>
+    <svg id="lines" viewBox="0 0 1080 1920"><g id="l-court"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-mall"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-mrt"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-court2"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-pool"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g></svg>
+    <div class="pin" id="p-court" style="width:292px"><b>Level 52</b><span>Pickleball court</span></div>
+    <div class="pin" id="p-mall" style="width:424px"><b>The Exchange TRX</b><span>about 200 m</span></div>
+    <div class="pin" id="p-mrt" style="width:520px"><b>MRT Tun Razak Exchange</b><span>about 800 m</span></div>
+    <div class="pin" id="p-court2" style="width:292px"><b>Level 52</b><span>Pickleball court</span></div>
+    <div class="pin" id="p-pool" style="width:262px"><b>Sky pool</b><span>Level 52 too</span></div>
+    <div class="t h " id="hook" style="top:300px;font-size:98px"><span class="ln"><span>There’s a pickleball</span></span><span class="ln"><span>court up here.</span></span></div>
+    <div class="t h " id="small" style="top:300px;font-size:98px"><span class="ln"><span>Small problem.</span></span></div>
+    <div class="t h q" id="nothing" style="top:410px;font-size:98px"><span class="ln"><span>Nothing under it.</span></span></div>
+    <div class="t h " id="acre" style="top:300px;font-size:98px"><span class="ln"><span>1.08 acres</span></span></div>
+    <div class="t h " id="free" style="top:408px;font-size:98px"><span class="ln"><span>Freehold</span></span></div>
+    <div class="t h q" id="trx" style="top:516px;font-size:98px"><span class="ln"><span>In TRX</span></span></div>
+    <div class="t h " id="count" style="top:284px;font-size:108px"><span class="ln"><span><i id="num">0</i> storeys</span></span></div>
+    <div class="t h q" id="homes" style="top:388px;font-size:88px"><span class="ln"><span>315 homes</span></span></div>
+    <div class="t h " id="yours" style="top:300px;font-size:98px"><span class="ln"><span>There’s your court.</span></span></div>
+    <div class="t h " id="ice" style="top:300px;font-size:98px"><span class="ln"><span>And an ice bath</span></span></div>
+    <div class="t h " id="loses" style="top:410px;font-size:98px"><span class="ln"><span>for whoever loses.</span></span></div>
+    <div class="t h " id="name" style="top:300px;font-size:104px"><span class="ln"><span>Beverly Residence</span></span></div>
+    <div class="t b" id="where" style="top:432px;font-size:42px">TRX, Kuala Lumpur. Freehold.</div>
+    <div class="t h q" id="early" style="top:418px;font-size:112px"><span class="ln"><span>15 months early</span></span></div>
+    <div class="t b" id="oneq" style="top:296px;font-size:40px">One Equine, Seri Kembangan.<br>Beverly Group with Surbana Jurong.</div>
+    <div class="t h " id="cta" style="top:300px;font-size:94px"><span class="ln"><span>Comment BEVERLY</span></span><span class="ln"><span>for the floor plans</span></span></div>
+    <div class="t h " id="serve" style="top:300px;font-size:82px"><span class="ln"><span>So. Whose serve is it?</span></span></div>
+    <div id="n2">Not built yet. Expected completion: Q2 2032</div>
+    <div id="note">Indicative model. Map © OpenStreetMap, Overture</div>
+    <div id="brand"><img src="assets/horizontal-primary.svg" alt="Senang Homes" /></div>
+  </div>
+  <script src="assets/lib/path.js"></script>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true }), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
+      const inn = (id, a, d = .55) => { tl.set(id, { autoAlpha: 1, y: 0 }, a); tl.fromTo(id + " .ln > span", { yPercent: 108 }, { yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }, a); };
+      const fade = (id, a) => { tl.set(id, { autoAlpha: 1, y: 0 }, a); tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: .35, immediateRender: false }, a); };
+      const out = (id, b) => { tl.to(id, { opacity: 0, y: -24, duration: .26, ease: "power2.in" }, b); tl.set(id, { autoAlpha: 0 }, b + .27); };
+      const haze = (a, v, d = .4) => tl.to("#haze", { opacity: v, duration: d, ease: "none" }, a);
+      out("#hook", 1.9);
+      inn("#small", 2.2); inn("#nothing", 3.25); out("#small", 4.62); out("#nothing", 4.62);
+      inn("#acre", 5.9); inn("#free", 7.2); inn("#trx", 7.75); for (const i of ["#acre", "#free", "#trx"]) out(i, 8.95); haze(9.0, 0);
+      haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); out("#homes", 17.4); out("#count", 17.95);
+      const n = { v: 0 }; tl.to(n, { v: 1, duration: 3.70, ease: "none", onUpdate: () => { const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 55.5)); } }, 13.75);
+      haze(18.0, .8); haze(20.8, 1); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
+      inn("#name", 23.95, .5); fade("#where", 24.2); out("#name", 25.5); out("#where", 25.5);
+      inn("#early", 26.6); fade("#oneq", 25.8); out("#early", 28.35); out("#oneq", 28.35);
+      inn("#cta", 28.75); out("#cta", 30.75); inn("#serve", 31.12); out("#serve", 32.42);
+      tl.set("#hook", { autoAlpha: 1, y: 0 }, 32.7); tl.fromTo("#hook .ln > span", { yPercent: 108 }, { yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }, 32.7);
+      tl.fromTo("#n2", { opacity: 0 }, { opacity: 1, duration: .3, immediateRender: false }, 24.2); tl.to("#n2", { opacity: 0, duration: .25 }, 30.4);
+      // plates follow the camera
+      const PIN = [["court", "court", 0.0, 1.8, 150, 84, 292], ["mall", "mall", 9.7, 11.6, -150, -250, 424], ["mrt", "mrt", 11.95, 13.75, -330, -270, 520], ["court2", "court", 18.75, 20.35, 40, 210, 292], ["pool", "pool", 19.6, 20.95, 20, 170, 262]], W = {};
+      PIN.forEach(([i]) => { W[i] = { el: $("#p-" + i), g: $("#l-" + i) }; W[i].path = W[i].g.querySelector("path"); W[i].dot = W[i].g.querySelector("circle"); });
+      const cl = (t, a, b) => { const s = Math.max(0, Math.min(1, (t - a) / (b - a))); return s * s * (3 - 2 * s); };
+      const place = t => PIN.forEach(([i, k, a, b, ox, oy, pw]) => {
+        const e = W[i], u = i === "court" && t > 30 ? cl(t, 32.72, 32.95) : (a ? cl(t, a, a + .3) : 1) * (1 - cl(t, b - .25, b)); e.el.style.visibility = u > .003 ? "visible" : "hidden"; e.el.style.opacity = u; e.g.style.opacity = u; if (u <= .003) return;
+        const q = FILM.project(t, FILM.PLACE[k]); if (!q) return; const ph = 116, x = Math.max(60, Math.min(980 - pw, q.x + ox)), y = Math.max(292, q.y + oy), sx = Math.max(x + 26, Math.min(x + pw - 26, q.x)), sy = oy > 0 ? y : y + ph;
+        e.el.style.transform = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px)`; e.path.setAttribute("d", `M${sx.toFixed(2)} ${sy.toFixed(2)} L${q.x.toFixed(2)} ${q.y.toFixed(2)}`); e.dot.setAttribute("cx", q.x.toFixed(2)); e.dot.setAttribute("cy", q.y.toFixed(2));
+      });
+      const clock = { t: 0 }; place(0); tl.fromTo(clock, { t: 0 }, { t: 33.0, duration: 33.0, ease: "none", onUpdate: () => place(clock.t) }, 0);
+      window.__timelines = window.__timelines || {}; window.__timelines["words"] = tl;
+    })();
+  </script>
+</template>

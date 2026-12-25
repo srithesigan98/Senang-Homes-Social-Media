@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Now",
+  "start": 0.02,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "picture",
+  "start": 0.262,
+  "end": 0.685
+ },
+ {
+  "id": "w2",
+  "text": "1,618",
+  "start": 0.685,
+  "end": 2.832
+ },
+ {
+  "id": "w3",
+  "text": "homes.",
+  "start": 2.832,
+  "end": 3.15
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 3.5,
+  "end": 3.735
+ },
+ {
+  "id": "w5",
+  "text": "all",
+  "start": 3.735,
+  "end": 3.971
+ },
+ {
+  "id": "w6",
+  "text": "their",
+  "start": 3.971,
+  "end": 4.206
+ },
+ {
+  "id": "w7",
+  "text": "bins.",
+  "start": 4.206,
+  "end": 4.5
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "into",
+  "start": 0.253,
+  "end": 0.532
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.532,
+  "end": 0.756
+ },
+ {
+  "id": "w3",
+  "text": "sealed",
+  "start": 0.756,
+  "end": 1.091
+ },
+ {
+  "id": "w4",
+  "text": "box.",
+  "start": 1.091,
+  "end": 1.37
+ },
+ {
+  "id": "w5",
+  "text": "One",
+  "start": 1.59,
+  "end": 1.857
+ },
+ {
+  "id": "w6",
+  "text": "truck.",
+  "start": 1.857,
+  "end": 2.19
+ },
+ {
+  "id": "w7",
+  "text": "Gone.",
+  "start": 2.39,
+  "end": 2.78
+ }
+]

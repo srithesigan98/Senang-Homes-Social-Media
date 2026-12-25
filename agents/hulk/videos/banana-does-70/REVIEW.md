@@ -1,0 +1,12 @@
+# Review: This banana skin is about to do 70 km/h
+- **Built:** owner said "Next content" on 2026-12-25; M Aspira picked for its waste system, which no show gallery talks about first. All characters and drawings are our own.
+- **Measured:** 1080x1920, 30 fps, 38.4 s, 1,152 frames; no black or frozen stretches; delivery copy 27.7 MB, -14.7 LUFS, -2.0 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** 0 errors. Warnings kept: the small print is under 28 px and sits near the top edge, the counting digits, sound effects that overlap on purpose.
+- **Looked at:** two frames per second of the finished render, about ninety stills of the scene changes, the joins between the three rendered parts, the loop join, and the three busiest moments frame by frame. Fixed on the way: the lobby floor now opens on the pipe at the answer, a bare gap before the towers, "OPEN" sliding away with the valve.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; names and homophones come back by sound ("Emma Spera" for M Aspira, "shoot" for chute, "track" for truck). Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 1,152 (owner rule, 2026-12-23).
+- **Checked against the source:** automated waste collection system, 1,618 homes in two towers, Taman Desa, from the developer's public e-pamphlet; "up to 70 km/h" from two makers of such systems; Sollefteå hospital, 1961.
+- **Confirm with the developer:** that agents' posts are covered by the project's advertising permit, the use of the picture, and which homes are still for sale.
+- **Before posting:** the ASPIRA reply in Zernio is switched on (it was on 2026-12-25); recheck the price in the Instagram caption, or take that line out. The lease ends in 2124 on senanghomes.com and August 2123 in the pamphlet; the film and captions give no year.
+- **Never:** say the system ends all smell or all lorries, name its maker, or show the picture stamped "For internal circulation only".
+- **Render:** in three parts (`--start`, `--end`) of 384 frames, about four minutes each here, joined in the delivery copy. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

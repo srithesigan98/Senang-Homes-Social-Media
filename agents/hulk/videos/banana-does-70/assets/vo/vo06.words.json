@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.207
+ },
+ {
+  "id": "w1",
+  "text": "hospital",
+  "start": 0.207,
+  "end": 0.71
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.71,
+  "end": 0.877
+ },
+ {
+  "id": "w3",
+  "text": "Sweden",
+  "start": 0.877,
+  "end": 1.324
+ },
+ {
+  "id": "w4",
+  "text": "did",
+  "start": 1.324,
+  "end": 1.547
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 1.547,
+  "end": 1.715
+ },
+ {
+  "id": "w6",
+  "text": "first.",
+  "start": 1.715,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "In",
+  "start": 2.37,
+  "end": 2.545
+ },
+ {
+  "id": "w8",
+  "text": "1961.",
+  "start": 2.545,
+  "end": 3.65
+ }
+]

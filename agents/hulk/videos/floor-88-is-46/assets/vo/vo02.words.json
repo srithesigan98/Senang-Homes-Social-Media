@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.13,
+  "end": 0.16
+ },
+ {
+  "id": "w2",
+  "text": "real",
+  "start": 0.17,
+  "end": 0.48
+ },
+ {
+  "id": "w3",
+  "text": "tower,",
+  "start": 0.49,
+  "end": 0.95
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.09,
+  "end": 1.19
+ },
+ {
+  "id": "w5",
+  "text": "Hong",
+  "start": 1.2,
+  "end": 1.49
+ },
+ {
+  "id": "w6",
+  "text": "Kong.",
+  "start": 1.5,
+  "end": 1.91
+ },
+ {
+  "id": "w7",
+  "text": "In",
+  "start": 2.28,
+  "end": 2.38
+ },
+ {
+  "id": "w8",
+  "text": "2009,",
+  "start": 2.39,
+  "end": 3.56
+ },
+ {
+  "id": "w9",
+  "text": "its",
+  "start": 3.67,
+  "end": 3.83
+ },
+ {
+  "id": "w10",
+  "text": "floors",
+  "start": 3.84,
+  "end": 4.22
+ },
+ {
+  "id": "w11",
+  "text": "went",
+  "start": 4.23,
+  "end": 4.41
+ },
+ {
+  "id": "w12",
+  "text": "from",
+  "start": 4.42,
+  "end": 4.57
+ },
+ {
+  "id": "w13",
+  "text": "68,",
+  "start": 4.58,
+  "end": 5.27
+ },
+ {
+  "id": "w14",
+  "text": "straight",
+  "start": 5.45,
+  "end": 5.79
+ },
+ {
+  "id": "w15",
+  "text": "to",
+  "start": 5.8,
+  "end": 5.91
+ },
+ {
+  "id": "w16",
+  "text": "88.",
+  "start": 5.92,
+  "end": 6.58
+ }
+]

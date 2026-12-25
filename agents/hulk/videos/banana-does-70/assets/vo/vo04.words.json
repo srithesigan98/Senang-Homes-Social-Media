@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Under",
+  "start": 0.03,
+  "end": 0.326
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.326,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "road.",
+  "start": 0.504,
+  "end": 0.8
+ },
+ {
+  "id": "w3",
+  "text": "Past",
+  "start": 0.97,
+  "end": 1.273
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.273,
+  "end": 1.455
+ },
+ {
+  "id": "w5",
+  "text": "traffic.",
+  "start": 1.455,
+  "end": 1.88
+ }
+]
