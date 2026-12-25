@@ -452,6 +452,10 @@ calendar:
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; do not move it into Chinese New Year (6 to 20 February 2027), it shows a jail and an old cemetery; no prices, mall or developer names; Wikipedia read in full, 'one night' and 'more than 300 people' come from search summaries", status: ready}
+    - {date: 2027-02-23, slug: floor-88-is-46, type: education, angle: curiosity-loop,
+       title: "Floor 88 is really floor 46", object: "a goose on a balcony above fake clouds on sticks, and a lift panel whose buttons fall out",
+       project: videos/floor-88-is-46,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38.4 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; do not move it into Chinese New Year (6 to 20 February 2027), it says why four is unlucky; no prices, the Hong Kong tower and its developer are not named; how strata titles number floors was read through search only, see SCRIPT.md", status: ready}
   2027-03:
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",

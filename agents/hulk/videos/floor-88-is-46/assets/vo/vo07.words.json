@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "High",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "floors",
+  "start": 0.22,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "cost",
+  "start": 0.64,
+  "end": 0.93
+ },
+ {
+  "id": "w3",
+  "text": "more.",
+  "start": 0.94,
+  "end": 1.23
+ },
+ {
+  "id": "w4",
+  "text": "So",
+  "start": 1.45,
+  "end": 1.57
+ },
+ {
+  "id": "w5",
+  "text": "don't",
+  "start": 1.58,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "trust",
+  "start": 1.77,
+  "end": 2.06
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.07,
+  "end": 2.13
+ },
+ {
+  "id": "w8",
+  "text": "button.",
+  "start": 2.14,
+  "end": 2.56
+ },
+ {
+  "id": "w9",
+  "text": "Ask,",
+  "start": 2.89,
+  "end": 3.36
+ },
+ {
+  "id": "w10",
+  "text": "how",
+  "start": 3.37,
+  "end": 3.46
+ },
+ {
+  "id": "w11",
+  "text": "many",
+  "start": 3.47,
+  "end": 3.67
+ },
+ {
+  "id": "w12",
+  "text": "floors",
+  "start": 3.68,
+  "end": 4.08
+ },
+ {
+  "id": "w13",
+  "text": "are",
+  "start": 4.09,
+  "end": 4.11
+ },
+ {
+  "id": "w14",
+  "text": "really",
+  "start": 4.12,
+  "end": 4.48
+ },
+ {
+  "id": "w15",
+  "text": "under",
+  "start": 4.49,
+  "end": 4.7
+ },
+ {
+  "id": "w16",
+  "text": "me?",
+  "start": 4.71,
+  "end": 5.02
+ }
+]
