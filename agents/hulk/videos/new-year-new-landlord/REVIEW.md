@@ -7,5 +7,6 @@
 - **Sums:** one made-up example, worked out in SCRIPT.md and checked twice. The film says "in our example" in the small print, not in the voice.
 - **Voice:** computer voice. No person has listened to it.
 - **Facts:** no market figure is claimed. The advice (check real rents, count an empty month, save for the gap) is ours. Worth a look by whoever answers the comments, because people will send real homes and ask for the sum.
-- **Before it posts:** a LANDLORD reply in Zernio, switched on. Without it the comment gets no answer. It was not made on 2026-12-25: the owner was asked.
-- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post; its money-amount check passed. The trial-reel caption is written but not on the calendar.
+- **Trial reel:** Instagram, 1 January 2027 as well, with its own caption (owner, 2026-12-26).
+- **Comment reply:** the LANDLORD reply in Zernio was made and switched on on 2026-12-25 (owner). It works on every post, for any comment with the word "landlord", unless the comment also has a word another reply answers. Not tested with a real comment.
+- **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post; its money-amount check passed.
