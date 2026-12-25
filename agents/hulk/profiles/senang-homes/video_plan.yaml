@@ -95,10 +95,10 @@ calendar:
        note: "Codex clip (Daily Social Content/2026-11-01), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
     - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney, type: education, angle: festive,
        title: "How does Santa get into a condo?", project: videos/santa-no-chimney,
-       note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: ready}
+       note: "Christmas greeting, flat-vector science-explainer look (owner: 'kurzgesagt style'), 34 s loop; owner 2026-12-25: post immediately, on all social media; Instagram went out by hand at 13:24", status: posted}
     - {date: 2026-12-25, time: "13:40", slug: santa-no-chimney-trial, type: education, angle: festive,
        title: "How does Santa get into a condo? (trial reel)", project: videos/santa-no-chimney-trial, trial: true,
-       note: "same film, different caption; trial: true = Instagram trial reel only (owner, 2026-12-25)", status: ready}
+       note: "same film, different caption; trial: true = Instagram trial reel only (owner, 2026-12-25)", status: posted}
     - {date: 2026-12-26, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
        campaign: campaigns/eskala.yaml,
