@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.205
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.205,
+  "end": 0.37
+ },
+ {
+  "id": "w2",
+  "text": "1870s,",
+  "start": 0.37,
+  "end": 1.25
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.49,
+  "end": 1.64
+ },
+ {
+  "id": "w4",
+  "text": "steamboats",
+  "start": 1.64,
+  "end": 2.19
+ },
+ {
+  "id": "w5",
+  "text": "from",
+  "start": 2.19,
+  "end": 2.44
+ },
+ {
+  "id": "w6",
+  "text": "Klang",
+  "start": 2.44,
+  "end": 2.69
+ },
+ {
+  "id": "w7",
+  "text": "stopped",
+  "start": 2.69,
+  "end": 3.04
+ },
+ {
+  "id": "w8",
+  "text": "here.",
+  "start": 3.04,
+  "end": 3.24
+ },
+ {
+  "id": "w9",
+  "text": "They",
+  "start": 3.57,
+  "end": 3.757
+ },
+ {
+  "id": "w10",
+  "text": "could",
+  "start": 3.757,
+  "end": 3.945
+ },
+ {
+  "id": "w11",
+  "text": "go",
+  "start": 3.945,
+  "end": 4.132
+ },
+ {
+  "id": "w12",
+  "text": "no",
+  "start": 4.132,
+  "end": 4.319
+ },
+ {
+  "id": "w13",
+  "text": "further.",
+  "start": 4.319,
+  "end": 4.6
+ }
+]

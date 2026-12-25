@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "On",
+  "start": 0.04,
+  "end": 0.356
+ },
+ {
+  "id": "w1",
+  "text": "this",
+  "start": 0.356,
+  "end": 0.778
+ },
+ {
+  "id": "w2",
+  "text": "day,",
+  "start": 0.778,
+  "end": 1.2
+ },
+ {
+  "id": "w3",
+  "text": "KL",
+  "start": 1.35,
+  "end": 1.604
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 1.604,
+  "end": 1.774
+ },
+ {
+  "id": "w5",
+  "text": "no",
+  "start": 1.774,
+  "end": 1.943
+ },
+ {
+  "id": "w6",
+  "text": "shadows.",
+  "start": 1.943,
+  "end": 2.24
+ }
+]

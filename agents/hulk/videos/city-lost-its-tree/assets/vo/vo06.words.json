@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Even",
+  "start": 0.03,
+  "end": 0.338
+ },
+ {
+  "id": "w1",
+  "text": "Petaling",
+  "start": 0.338,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "Street,",
+  "start": 0.8,
+  "end": 1.16
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 1.31,
+  "end": 1.505
+ },
+ {
+  "id": "w4",
+  "text": "KL,",
+  "start": 1.505,
+  "end": 1.96
+ },
+ {
+  "id": "w5",
+  "text": "goes",
+  "start": 2.25,
+  "end": 2.51
+ },
+ {
+  "id": "w6",
+  "text": "back",
+  "start": 2.51,
+  "end": 2.717
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.717,
+  "end": 2.925
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.925,
+  "end": 3.081
+ },
+ {
+  "id": "w9",
+  "text": "same",
+  "start": 3.081,
+  "end": 3.34
+ },
+ {
+  "id": "w10",
+  "text": "tree.",
+  "start": 3.34,
+  "end": 3.6
+ }
+]

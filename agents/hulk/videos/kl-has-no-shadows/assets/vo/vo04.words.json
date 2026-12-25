@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.229
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.229,
+  "end": 0.37
+ },
+ {
+  "id": "w2",
+  "text": "gets",
+  "start": 0.37,
+  "end": 0.606
+ },
+ {
+  "id": "w3",
+  "text": "strange.",
+  "start": 0.606,
+  "end": 1.03
+ },
+ {
+  "id": "w4",
+  "text": "For",
+  "start": 1.39,
+  "end": 1.618
+ },
+ {
+  "id": "w5",
+  "text": "almost",
+  "start": 1.618,
+  "end": 2.028
+ },
+ {
+  "id": "w6",
+  "text": "half",
+  "start": 2.028,
+  "end": 2.211
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.211,
+  "end": 2.348
+ },
+ {
+  "id": "w8",
+  "text": "year,",
+  "start": 2.348,
+  "end": 2.53
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.74,
+  "end": 2.904
+ },
+ {
+  "id": "w10",
+  "text": "midday",
+  "start": 2.904,
+  "end": 3.287
+ },
+ {
+  "id": "w11",
+  "text": "sun",
+  "start": 3.287,
+  "end": 3.506
+ },
+ {
+  "id": "w12",
+  "text": "shines",
+  "start": 3.506,
+  "end": 3.834
+ },
+ {
+  "id": "w13",
+  "text": "from",
+  "start": 3.834,
+  "end": 4.108
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 4.108,
+  "end": 4.272
+ },
+ {
+  "id": "w15",
+  "text": "north.",
+  "start": 4.272,
+  "end": 4.6
+ }
+]

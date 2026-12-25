@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.208
+ },
+ {
+  "id": "w1",
+  "text": "city",
+  "start": 0.208,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.504,
+  "end": 0.682
+ },
+ {
+  "id": "w3",
+  "text": "Petaling",
+  "start": 0.682,
+  "end": 1.215
+ },
+ {
+  "id": "w4",
+  "text": "Jaya.",
+  "start": 1.215,
+  "end": 1.57
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.84,
+  "end": 2.03
+ },
+ {
+  "id": "w6",
+  "text": "tree",
+  "start": 2.03,
+  "end": 2.348
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.348,
+  "end": 2.538
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.538,
+  "end": 2.729
+ },
+ {
+  "id": "w9",
+  "text": "petaling.",
+  "start": 2.729,
+  "end": 3.3
+ }
+]
