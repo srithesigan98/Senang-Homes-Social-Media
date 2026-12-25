@@ -1,7 +1,7 @@
 # Review: What if nobody lived next door?
 - **Built:** owner said "Next content" on 2026-12-25 and asked for paper cut, Vox style; 6 Kapas picked for it. All characters and drawings are our own.
-- **Measured:** @MEASURED@
-- **`hyperframes check`:** @CHECK@
+- **Measured:** 1080x1920, 30 fps, 38.1 s, 1,143 frames; no black or frozen stretches; delivery copy 27.6 MB, -14.6 LUFS, -1.9 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** one error, looked at and kept: at 23.28 s it catches the caption "1 home on each floor." in the frame in which it leaves. Warnings kept: the small print is 25 px and sits near the top edge; short labels on fast jokes; the closing question stays on screen into the loop; sound effects overlap on purpose.
 - **Looked at:** two frames per second of the finished render, twelve frames larger, about eighty stills of the scene changes, the joins between the three rendered parts, the loop join. Fixed on the way: two paper layers at the same height that made the edge under the rooms flicker, the boy upstairs showing through his own floor, lift doors sliding out of the wall, the towers standing behind the headline, a wave that stopped too early on the comment screen.
 - **Speech:** a speech-to-text pass on the delivery copy read back every line; the names come back by sound ("Kophos" for Kapas, "Bongsar" for Bangsar, "Sinong" for Senang). Nobody has listened to it yet. Voice is local Kokoro.
 - **Logo:** Senang Homes logo top right on every frame, measured on all 1,143 (owner rule, 2026-12-23).
