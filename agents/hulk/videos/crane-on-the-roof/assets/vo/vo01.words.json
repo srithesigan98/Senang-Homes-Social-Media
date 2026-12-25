@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "There's",
+  "start": 0.04,
+  "end": 0.296
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.296,
+  "end": 0.449
+ },
+ {
+  "id": "w2",
+  "text": "crane",
+  "start": 0.449,
+  "end": 0.756
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 0.756,
+  "end": 0.91
+ },
+ {
+  "id": "w4",
+  "text": "this",
+  "start": 0.91,
+  "end": 1.114
+ },
+ {
+  "id": "w5",
+  "text": "roof.",
+  "start": 1.114,
+  "end": 1.37
+ },
+ {
+  "id": "w6",
+  "text": "How",
+  "start": 1.61,
+  "end": 1.806
+ },
+ {
+  "id": "w7",
+  "text": "does",
+  "start": 1.806,
+  "end": 2.002
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.002,
+  "end": 2.149
+ },
+ {
+  "id": "w9",
+  "text": "get",
+  "start": 2.149,
+  "end": 2.345
+ },
+ {
+  "id": "w10",
+  "text": "down?",
+  "start": 2.345,
+  "end": 2.59
+ }
+]

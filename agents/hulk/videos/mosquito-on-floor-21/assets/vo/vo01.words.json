@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.298
+ },
+ {
+  "id": "w1",
+  "text": "mosquito",
+  "start": 0.298,
+  "end": 0.943
+ },
+ {
+  "id": "w2",
+  "text": "lives",
+  "start": 0.943,
+  "end": 1.33
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 1.33,
+  "end": 1.524
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 1.524,
+  "end": 1.911
+ },
+ {
+  "id": "w5",
+  "text": "21.",
+  "start": 1.911,
+  "end": 2.62
+ }
+]

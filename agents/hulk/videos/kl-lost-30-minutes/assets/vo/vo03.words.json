@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Happy",
+  "start": 0.04,
+  "end": 0.378
+ },
+ {
+  "id": "w1",
+  "text": "New",
+  "start": 0.378,
+  "end": 0.649
+ },
+ {
+  "id": "w2",
+  "text": "Year!",
+  "start": 0.649,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "Nobody",
+  "start": 1.16,
+  "end": 1.619
+ },
+ {
+  "id": "w4",
+  "text": "got",
+  "start": 1.619,
+  "end": 1.874
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.874,
+  "end": 2.027
+ },
+ {
+  "id": "w6",
+  "text": "last",
+  "start": 2.027,
+  "end": 2.282
+ },
+ {
+  "id": "w7",
+  "text": "half",
+  "start": 2.282,
+  "end": 2.486
+ },
+ {
+  "id": "w8",
+  "text": "hour.",
+  "start": 2.486,
+  "end": 2.69
+ }
+]

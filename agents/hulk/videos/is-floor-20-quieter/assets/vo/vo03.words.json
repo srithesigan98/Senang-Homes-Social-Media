@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Down",
+  "start": 0.04,
+  "end": 0.311
+ },
+ {
+  "id": "w1",
+  "text": "low,",
+  "start": 0.311,
+  "end": 0.529
+ },
+ {
+  "id": "w2",
+  "text": "walls",
+  "start": 0.529,
+  "end": 0.854
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 0.854,
+  "end": 1.071
+ },
+ {
+  "id": "w4",
+  "text": "trees",
+  "start": 1.071,
+  "end": 1.397
+ },
+ {
+  "id": "w5",
+  "text": "stand",
+  "start": 1.397,
+  "end": 1.723
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.723,
+  "end": 1.886
+ },
+ {
+  "id": "w7",
+  "text": "its",
+  "start": 1.886,
+  "end": 2.103
+ },
+ {
+  "id": "w8",
+  "text": "way.",
+  "start": 2.103,
+  "end": 2.32
+ },
+ {
+  "id": "w9",
+  "text": "Go",
+  "start": 2.67,
+  "end": 2.901
+ },
+ {
+  "id": "w10",
+  "text": "higher,",
+  "start": 2.901,
+  "end": 3.19
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.39,
+  "end": 3.619
+ },
+ {
+  "id": "w12",
+  "text": "nothing",
+  "start": 3.619,
+  "end": 3.961
+ },
+ {
+  "id": "w13",
+  "text": "does.",
+  "start": 3.961,
+  "end": 4.19
+ }
+]

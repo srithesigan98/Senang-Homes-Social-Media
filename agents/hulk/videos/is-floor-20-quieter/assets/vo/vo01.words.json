@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "bought",
+  "start": 0.226,
+  "end": 0.458
+ },
+ {
+  "id": "w2",
+  "text": "floor",
+  "start": 0.458,
+  "end": 0.737
+ },
+ {
+  "id": "w3",
+  "text": "20",
+  "start": 0.737,
+  "end": 1.063
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.063,
+  "end": 1.295
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.295,
+  "end": 1.435
+ },
+ {
+  "id": "w6",
+  "text": "quiet.",
+  "start": 1.435,
+  "end": 1.76
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.04,
+  "end": 2.216
+ },
+ {
+  "id": "w8",
+  "text": "motorbike",
+  "start": 2.216,
+  "end": 2.802
+ },
+ {
+  "id": "w9",
+  "text": "came",
+  "start": 2.802,
+  "end": 3.095
+ },
+ {
+  "id": "w10",
+  "text": "too.",
+  "start": 3.095,
+  "end": 3.33
+ }
+]

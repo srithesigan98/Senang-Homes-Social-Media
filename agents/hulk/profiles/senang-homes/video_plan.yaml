@@ -283,6 +283,26 @@ calendar:
        title: "What if nobody lived next door?", object: "a giant paper hand lifts, flicks and crumples the noisy neighbours out of a condo floor", sheet_projects: [6 Kapas],
        project: videos/six-kapas-next-door,
        note: "paper collage, Vox style (owner: 'paper cut vox style'), English Kokoro voice, 38 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the KAPAS reply in Zernio is switched on, the developer confirms the advertising permit covers it and which homes are still for sale, and recheck RM8,160,500 in the IG caption on senanghomes.com; never promise silence", status: ready}
+    - {date: 2027-02-12, slug: mosquito-on-floor-21, type: education, angle: curiosity-loop,
+       title: "This mosquito lives on floor 21", object: "a mosquito in sunglasses on a sunbed at a floor 21 window",
+       project: videos/mosquito-on-floor-21,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 32 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the nine-site study and the 7 to 10 days were read through search only", status: ready}
+    - {date: 2027-02-13, slug: kl-lost-30-minutes, type: education, angle: curiosity-loop,
+       title: "KL lost 30 minutes", object: "half of a clock face runs away from the clock tower",
+       project: videos/kl-lost-30-minutes,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 35 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the clock changes were checked against Wikipedia and the time-zone database, the sunset times are our own calculation", status: ready}
+    - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
+       title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
+       project: videos/pool-with-no-edge,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36.5 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the edge and the pump come from Wikipedia, the balance tank from a pool builder read through search", status: ready}
+    - {date: 2027-02-17, slug: crane-on-the-roof, type: education, angle: curiosity-loop,
+       title: "How does the crane get down?", object: "three cranes with faces, each one taken apart by a smaller one",
+       project: videos/crane-on-the-roof,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 37 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; very tall towers only, said on screen; the last step comes from trade articles read through search", status: ready}
+    - {date: 2027-02-19, slug: is-floor-20-quieter, type: education, angle: curiosity-loop,
+       title: "You bought floor 20 for the quiet", object: "a revving motorbike on a sofa twenty floors up",
+       project: videos/is-floor-20-quieter,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; the two-tower study is from Varanasi, India, read through search only, and other studies differ, both said on screen", status: ready}
     - {date: 2027-02-21, slug: jail-wall-rainforest, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest", object: "a paintbrush that paints the wall of Pudu Jail, is set free, and comes back to finish it",
        project: videos/jail-wall-rainforest,

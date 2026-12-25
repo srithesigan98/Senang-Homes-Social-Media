@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Go",
+  "start": 0.04,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.245,
+  "end": 0.398
+ },
+ {
+  "id": "w2",
+  "text": "six",
+  "start": 0.398,
+  "end": 0.654
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.654,
+  "end": 0.808
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.808,
+  "end": 0.962
+ },
+ {
+  "id": "w5",
+  "text": "evening.",
+  "start": 0.962,
+  "end": 1.32
+ },
+ {
+  "id": "w6",
+  "text": "Open",
+  "start": 1.64,
+  "end": 1.929
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.929,
+  "end": 2.073
+ },
+ {
+  "id": "w8",
+  "text": "window,",
+  "start": 2.073,
+  "end": 2.41
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.56,
+  "end": 2.764
+ },
+ {
+  "id": "w10",
+  "text": "say",
+  "start": 2.764,
+  "end": 2.968
+ },
+ {
+  "id": "w11",
+  "text": "nothing",
+  "start": 2.968,
+  "end": 3.274
+ },
+ {
+  "id": "w12",
+  "text": "for",
+  "start": 3.274,
+  "end": 3.53
+ },
+ {
+  "id": "w13",
+  "text": "one",
+  "start": 3.53,
+  "end": 3.734
+ },
+ {
+  "id": "w14",
+  "text": "minute.",
+  "start": 3.734,
+  "end": 4.04
+ }
+]

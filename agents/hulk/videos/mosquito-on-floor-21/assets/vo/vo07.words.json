@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Egg",
+  "start": 0.03,
+  "end": 0.192
+ },
+ {
+  "id": "w1",
+  "text": "to",
+  "start": 0.192,
+  "end": 0.409
+ },
+ {
+  "id": "w2",
+  "text": "mosquito?",
+  "start": 0.409,
+  "end": 0.95
+ },
+ {
+  "id": "w3",
+  "text": "About",
+  "start": 1.09,
+  "end": 1.381
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.381,
+  "end": 1.527
+ },
+ {
+  "id": "w5",
+  "text": "week.",
+  "start": 1.527,
+  "end": 1.77
+ },
+ {
+  "id": "w6",
+  "text": "So",
+  "start": 2.03,
+  "end": 2.235
+ },
+ {
+  "id": "w7",
+  "text": "tip",
+  "start": 2.235,
+  "end": 2.44
+ },
+ {
+  "id": "w8",
+  "text": "out",
+  "start": 2.44,
+  "end": 2.645
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.645,
+  "end": 2.799
+ },
+ {
+  "id": "w10",
+  "text": "water,",
+  "start": 2.799,
+  "end": 3.107
+ },
+ {
+  "id": "w11",
+  "text": "every",
+  "start": 3.107,
+  "end": 3.364
+ },
+ {
+  "id": "w12",
+  "text": "week.",
+  "start": 3.364,
+  "end": 3.62
+ }
+]
