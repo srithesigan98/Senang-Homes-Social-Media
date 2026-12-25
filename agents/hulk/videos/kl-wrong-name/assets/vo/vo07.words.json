@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Those",
+  "start": 0.04,
+  "end": 0.317
+ },
+ {
+  "id": "w1",
+  "text": "names",
+  "start": 0.317,
+  "end": 0.649
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.649,
+  "end": 0.871
+ },
+ {
+  "id": "w3",
+  "text": "older",
+  "start": 0.871,
+  "end": 1.204
+ },
+ {
+  "id": "w4",
+  "text": "than",
+  "start": 1.204,
+  "end": 1.425
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.425,
+  "end": 1.591
+ },
+ {
+  "id": "w6",
+  "text": "condos.",
+  "start": 1.591,
+  "end": 2.09
+ },
+ {
+  "id": "w7",
+  "text": "They",
+  "start": 2.4,
+  "end": 2.624
+ },
+ {
+  "id": "w8",
+  "text": "remember",
+  "start": 2.624,
+  "end": 3.072
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.072,
+  "end": 3.24
+ },
+ {
+  "id": "w10",
+  "text": "land.",
+  "start": 3.24,
+  "end": 3.52
+ }
+]

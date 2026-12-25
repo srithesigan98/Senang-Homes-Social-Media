@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.25,
+  "end": 0.422
+ },
+ {
+  "id": "w2",
+  "text": "only",
+  "start": 0.422,
+  "end": 0.768
+ },
+ {
+  "id": "w3",
+  "text": "way",
+  "start": 0.768,
+  "end": 0.998
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 0.998,
+  "end": 1.228
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 1.228,
+  "end": 1.4
+ },
+ {
+  "id": "w6",
+  "text": "backwards.",
+  "start": 1.4,
+  "end": 1.86
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.16,
+  "end": 2.352
+ },
+ {
+  "id": "w8",
+  "text": "you",
+  "start": 2.352,
+  "end": 2.544
+ },
+ {
+  "id": "w9",
+  "text": "can't",
+  "start": 2.544,
+  "end": 2.783
+ },
+ {
+  "id": "w10",
+  "text": "see",
+  "start": 2.783,
+  "end": 2.975
+ },
+ {
+  "id": "w11",
+  "text": "who's",
+  "start": 2.975,
+  "end": 3.215
+ },
+ {
+  "id": "w12",
+  "text": "behind",
+  "start": 3.215,
+  "end": 3.598
+ },
+ {
+  "id": "w13",
+  "text": "you.",
+  "start": 3.598,
+  "end": 3.79
+ }
+]

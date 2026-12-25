@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "singing?",
+  "start": 0.21,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "It's",
+  "start": 0.69,
+  "end": 0.881
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.881,
+  "end": 1.024
+ },
+ {
+  "id": "w4",
+  "text": "recording.",
+  "start": 1.024,
+  "end": 1.5
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.78,
+  "end": 1.977
+ },
+ {
+  "id": "w6",
+  "text": "it's",
+  "start": 1.977,
+  "end": 2.174
+ },
+ {
+  "id": "w7",
+  "text": "calling",
+  "start": 2.174,
+  "end": 2.52
+ },
+ {
+  "id": "w8",
+  "text": "somebody",
+  "start": 2.52,
+  "end": 2.963
+ },
+ {
+  "id": "w9",
+  "text": "home.",
+  "start": 2.963,
+  "end": 3.21
+ }
+]

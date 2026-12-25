@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.04,
+  "end": 0.246
+ },
+ {
+  "id": "w1",
+  "text": "gave",
+  "start": 0.246,
+  "end": 0.503
+ },
+ {
+  "id": "w2",
+  "text": "us",
+  "start": 0.503,
+  "end": 0.657
+ },
+ {
+  "id": "w3",
+  "text": "this",
+  "start": 0.657,
+  "end": 0.863
+ },
+ {
+  "id": "w4",
+  "text": "bend?",
+  "start": 0.863,
+  "end": 1.12
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.34,
+  "end": 1.499
+ },
+ {
+  "id": "w6",
+  "text": "watchmaker.",
+  "start": 1.499,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "In",
+  "start": 2.34,
+  "end": 2.508
+ },
+ {
+  "id": "w8",
+  "text": "1775.",
+  "start": 2.508,
+  "end": 3.8
+ }
+]

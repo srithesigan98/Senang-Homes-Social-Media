@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.243,
+  "end": 0.599
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.599,
+  "end": 0.803
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.803,
+  "end": 1.108
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 1.108,
+  "end": 1.464
+ },
+ {
+  "id": "w5",
+  "text": "read",
+  "start": 1.464,
+  "end": 1.718
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.718,
+  "end": 1.871
+ },
+ {
+  "id": "w7",
+  "text": "name",
+  "start": 1.871,
+  "end": 2.125
+ },
+ {
+  "id": "w8",
+  "text": "first.",
+  "start": 2.125,
+  "end": 2.43
+ },
+ {
+  "id": "w9",
+  "text": "Then",
+  "start": 2.79,
+  "end": 3.035
+ },
+ {
+  "id": "w10",
+  "text": "ask,",
+  "start": 3.035,
+  "end": 3.28
+ },
+ {
+  "id": "w11",
+  "text": "where",
+  "start": 3.53,
+  "end": 3.728
+ },
+ {
+  "id": "w12",
+  "text": "does",
+  "start": 3.728,
+  "end": 3.926
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.926,
+  "end": 4.074
+ },
+ {
+  "id": "w14",
+  "text": "rain",
+  "start": 4.074,
+  "end": 4.322
+ },
+ {
+  "id": "w15",
+  "text": "go?",
+  "start": 4.322,
+  "end": 4.52
+ }
+]

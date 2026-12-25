@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.242,
+  "end": 0.394
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.394,
+  "end": 0.596
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.596,
+  "end": 0.899
+ },
+ {
+  "id": "w4",
+  "text": "viewing,",
+  "start": 0.899,
+  "end": 1.252
+ },
+ {
+  "id": "w5",
+  "text": "sniff",
+  "start": 1.252,
+  "end": 1.505
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.505,
+  "end": 1.656
+ },
+ {
+  "id": "w7",
+  "text": "bathroom.",
+  "start": 1.656,
+  "end": 2.06
+ },
+ {
+  "id": "w8",
+  "text": "Then",
+  "start": 2.42,
+  "end": 2.695
+ },
+ {
+  "id": "w9",
+  "text": "ask,",
+  "start": 2.695,
+  "end": 2.97
+ },
+ {
+  "id": "w10",
+  "text": "when",
+  "start": 3.18,
+  "end": 3.373
+ },
+ {
+  "id": "w11",
+  "text": "did",
+  "start": 3.373,
+  "end": 3.567
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.567,
+  "end": 3.712
+ },
+ {
+  "id": "w13",
+  "text": "tap",
+  "start": 3.712,
+  "end": 3.905
+ },
+ {
+  "id": "w14",
+  "text": "last",
+  "start": 3.905,
+  "end": 4.147
+ },
+ {
+  "id": "w15",
+  "text": "run?",
+  "start": 4.147,
+  "end": 4.34
+ }
+]
