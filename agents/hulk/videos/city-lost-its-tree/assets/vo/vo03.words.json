@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.04,
+  "end": 0.203
+ },
+ {
+  "id": "w1",
+  "text": "once",
+  "start": 0.203,
+  "end": 0.474
+ },
+ {
+  "id": "w2",
+  "text": "grew",
+  "start": 0.474,
+  "end": 0.745
+ },
+ {
+  "id": "w3",
+  "text": "all",
+  "start": 0.745,
+  "end": 0.961
+ },
+ {
+  "id": "w4",
+  "text": "over",
+  "start": 0.961,
+  "end": 1.232
+ },
+ {
+  "id": "w5",
+  "text": "this",
+  "start": 1.232,
+  "end": 1.449
+ },
+ {
+  "id": "w6",
+  "text": "area.",
+  "start": 1.449,
+  "end": 1.72
+ },
+ {
+  "id": "w7",
+  "text": "Now",
+  "start": 2.1,
+  "end": 2.317
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.317,
+  "end": 2.48
+ },
+ {
+  "id": "w9",
+  "text": "land",
+  "start": 2.48,
+  "end": 2.751
+ },
+ {
+  "id": "w10",
+  "text": "office",
+  "start": 2.751,
+  "end": 3.077
+ },
+ {
+  "id": "w11",
+  "text": "says",
+  "start": 3.077,
+  "end": 3.294
+ },
+ {
+  "id": "w12",
+  "text": "it's",
+  "start": 3.294,
+  "end": 3.511
+ },
+ {
+  "id": "w13",
+  "text": "hard",
+  "start": 3.511,
+  "end": 3.837
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 3.837,
+  "end": 4.054
+ },
+ {
+  "id": "w15",
+  "text": "find.",
+  "start": 4.054,
+  "end": 4.38
+ }
+]

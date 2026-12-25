@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.04,
+  "end": 0.315
+ },
+ {
+  "id": "w1",
+  "text": "neighbours",
+  "start": 0.315,
+  "end": 0.797
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.797,
+  "end": 1.072
+ },
+ {
+  "id": "w3",
+  "text": "vote",
+  "start": 1.072,
+  "end": 1.416
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 1.416,
+  "end": 1.692
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.692,
+  "end": 1.967
+ },
+ {
+  "id": "w6",
+  "text": "Airbnb.",
+  "start": 1.967,
+  "end": 2.38
+ }
+]

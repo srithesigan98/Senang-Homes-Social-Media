@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "which",
+  "start": 0.223,
+  "end": 0.464
+ },
+ {
+  "id": "w2",
+  "text": "side",
+  "start": 0.464,
+  "end": 0.705
+ },
+ {
+  "id": "w3",
+  "text": "of",
+  "start": 0.705,
+  "end": 0.849
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 0.849,
+  "end": 1.042
+ },
+ {
+  "id": "w5",
+  "text": "condo",
+  "start": 1.042,
+  "end": 1.428
+ },
+ {
+  "id": "w6",
+  "text": "gets",
+  "start": 1.428,
+  "end": 1.669
+ },
+ {
+  "id": "w7",
+  "text": "cooked?",
+  "start": 1.669,
+  "end": 1.91
+ },
+ {
+  "id": "w8",
+  "text": "Not",
+  "start": 2.19,
+  "end": 2.445
+ },
+ {
+  "id": "w9",
+  "text": "north.",
+  "start": 2.445,
+  "end": 2.75
+ },
+ {
+  "id": "w10",
+  "text": "Not",
+  "start": 2.91,
+  "end": 3.225
+ },
+ {
+  "id": "w11",
+  "text": "south.",
+  "start": 3.225,
+  "end": 3.54
+ }
+]

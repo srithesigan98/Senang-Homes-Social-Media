@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Clue",
+  "start": 0.05,
+  "end": 0.356
+ },
+ {
+  "id": "w1",
+  "text": "two.",
+  "start": 0.356,
+  "end": 0.601
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.601,
+  "end": 0.784
+ },
+ {
+  "id": "w3",
+  "text": "name.",
+  "start": 0.784,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "Jaya",
+  "start": 1.28,
+  "end": 1.63
+ },
+ {
+  "id": "w5",
+  "text": "means",
+  "start": 1.63,
+  "end": 1.979
+ },
+ {
+  "id": "w6",
+  "text": "success.",
+  "start": 1.979,
+  "end": 2.387
+ },
+ {
+  "id": "w7",
+  "text": "So",
+  "start": 2.387,
+  "end": 2.621
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.621,
+  "end": 2.795
+ },
+ {
+  "id": "w9",
+  "text": "city",
+  "start": 2.795,
+  "end": 3.087
+ },
+ {
+  "id": "w10",
+  "text": "won.",
+  "start": 3.087,
+  "end": 3.32
+ },
+ {
+  "id": "w11",
+  "text": "The",
+  "start": 3.64,
+  "end": 3.786
+ },
+ {
+  "id": "w12",
+  "text": "tree",
+  "start": 3.786,
+  "end": 4.029
+ },
+ {
+  "id": "w13",
+  "text": "didn't.",
+  "start": 4.029,
+  "end": 4.32
+ }
+]

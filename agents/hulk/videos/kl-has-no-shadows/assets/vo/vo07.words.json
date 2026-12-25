@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.232,
+  "end": 0.375
+ },
+ {
+  "id": "w2",
+  "text": "roof",
+  "start": 0.375,
+  "end": 0.615
+ },
+ {
+  "id": "w3",
+  "text": "gets",
+  "start": 0.615,
+  "end": 0.854
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.854,
+  "end": 0.998
+ },
+ {
+  "id": "w5",
+  "text": "most",
+  "start": 0.998,
+  "end": 1.285
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 1.285,
+  "end": 1.428
+ },
+ {
+  "id": "w7",
+  "text": "all.",
+  "start": 1.428,
+  "end": 1.62
+ },
+ {
+  "id": "w8",
+  "text": "Hello,",
+  "start": 1.9,
+  "end": 2.32
+ },
+ {
+  "id": "w9",
+  "text": "top",
+  "start": 2.32,
+  "end": 2.67
+ },
+ {
+  "id": "w10",
+  "text": "floor.",
+  "start": 2.67,
+  "end": 3.09
+ }
+]

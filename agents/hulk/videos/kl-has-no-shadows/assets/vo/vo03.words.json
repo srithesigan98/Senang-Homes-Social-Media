@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Next",
+  "start": 0.04,
+  "end": 0.352
+ },
+ {
+  "id": "w1",
+  "text": "one?",
+  "start": 0.352,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.74,
+  "end": 0.874
+ },
+ {
+  "id": "w3",
+  "text": "29th",
+  "start": 0.874,
+  "end": 1.454
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.454,
+  "end": 1.588
+ },
+ {
+  "id": "w5",
+  "text": "March.",
+  "start": 1.588,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "About",
+  "start": 2.18,
+  "end": 2.512
+ },
+ {
+  "id": "w7",
+  "text": "1.18",
+  "start": 2.512,
+  "end": 3.12
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 3.12,
+  "end": 3.286
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.286,
+  "end": 3.452
+ },
+ {
+  "id": "w10",
+  "text": "afternoon.",
+  "start": 3.452,
+  "end": 3.95
+ }
+]

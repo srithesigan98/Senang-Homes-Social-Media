@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.245,
+  "end": 0.621
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.621,
+  "end": 0.835
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.835,
+  "end": 1.05
+ },
+ {
+  "id": "w4",
+  "text": "check",
+  "start": 1.22,
+  "end": 1.532
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.532,
+  "end": 1.718
+ },
+ {
+  "id": "w6",
+  "text": "city,",
+  "start": 1.718,
+  "end": 2.03
+ },
+ {
+  "id": "w7",
+  "text": "not",
+  "start": 2.18,
+  "end": 2.423
+ },
+ {
+  "id": "w8",
+  "text": "just",
+  "start": 2.423,
+  "end": 2.714
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.714,
+  "end": 2.859
+ },
+ {
+  "id": "w10",
+  "text": "letters.",
+  "start": 2.859,
+  "end": 3.15
+ }
+]

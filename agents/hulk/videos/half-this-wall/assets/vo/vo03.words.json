@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.224
+ },
+ {
+  "id": "w1",
+  "text": "what",
+  "start": 0.224,
+  "end": 0.418
+ },
+ {
+  "id": "w2",
+  "text": "did",
+  "start": 0.418,
+  "end": 0.612
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.612,
+  "end": 0.805
+ },
+ {
+  "id": "w4",
+  "text": "really",
+  "start": 0.805,
+  "end": 1.096
+ },
+ {
+  "id": "w5",
+  "text": "buy?",
+  "start": 1.096,
+  "end": 1.29
+ },
+ {
+  "id": "w6",
+  "text": "A",
+  "start": 1.51,
+  "end": 1.686
+ },
+ {
+  "id": "w7",
+  "text": "box",
+  "start": 1.686,
+  "end": 2.038
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 2.038,
+  "end": 2.214
+ },
+ {
+  "id": "w9",
+  "text": "air.",
+  "start": 2.214,
+  "end": 2.39
+ }
+]

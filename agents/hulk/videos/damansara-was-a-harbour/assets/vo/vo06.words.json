@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.231
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.231,
+  "end": 0.374
+ },
+ {
+  "id": "w2",
+  "text": "multiplied.",
+  "start": 0.374,
+  "end": 0.9
+ },
+ {
+  "id": "w3",
+  "text": "Jaya.",
+  "start": 1.19,
+  "end": 1.574
+ },
+ {
+  "id": "w4",
+  "text": "Utama.",
+  "start": 1.574,
+  "end": 2.15
+ },
+ {
+  "id": "w5",
+  "text": "Kota.",
+  "start": 2.25,
+  "end": 2.581
+ },
+ {
+  "id": "w6",
+  "text": "Ara.",
+  "start": 2.581,
+  "end": 2.913
+ },
+ {
+  "id": "w7",
+  "text": "Mutiara.",
+  "start": 2.913,
+  "end": 3.52
+ },
+ {
+  "id": "w8",
+  "text": "More",
+  "start": 3.8,
+  "end": 4.025
+ },
+ {
+  "id": "w9",
+  "text": "than",
+  "start": 4.025,
+  "end": 4.205
+ },
+ {
+  "id": "w10",
+  "text": "twenty.",
+  "start": 4.205,
+  "end": 4.52
+ }
+]

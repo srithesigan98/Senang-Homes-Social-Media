@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "What",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "does",
+  "start": 0.278,
+  "end": 0.526
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.526,
+  "end": 0.711
+ },
+ {
+  "id": "w3",
+  "text": "SS",
+  "start": 0.711,
+  "end": 1.083
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.083,
+  "end": 1.269
+ },
+ {
+  "id": "w5",
+  "text": "SS2",
+  "start": 1.269,
+  "end": 1.889
+ },
+ {
+  "id": "w6",
+  "text": "stand",
+  "start": 1.889,
+  "end": 2.26
+ },
+ {
+  "id": "w7",
+  "text": "for?",
+  "start": 2.26,
+  "end": 2.57
+ }
+]

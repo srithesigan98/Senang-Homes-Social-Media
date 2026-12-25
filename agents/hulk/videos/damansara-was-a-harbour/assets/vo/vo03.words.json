@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.253,
+  "end": 0.413
+ },
+ {
+  "id": "w2",
+  "text": "road",
+  "start": 0.413,
+  "end": 0.68
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 0.68,
+  "end": 0.893
+ },
+ {
+  "id": "w4",
+  "text": "cut",
+  "start": 0.893,
+  "end": 1.107
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.107,
+  "end": 1.32
+ },
+ {
+  "id": "w6",
+  "text": "KL.",
+  "start": 1.32,
+  "end": 1.64
+ },
+ {
+  "id": "w7",
+  "text": "They",
+  "start": 1.91,
+  "end": 2.117
+ },
+ {
+  "id": "w8",
+  "text": "called",
+  "start": 2.117,
+  "end": 2.427
+ },
+ {
+  "id": "w9",
+  "text": "it",
+  "start": 2.427,
+  "end": 2.582
+ },
+ {
+  "id": "w10",
+  "text": "Damansara",
+  "start": 2.582,
+  "end": 3.202
+ },
+ {
+  "id": "w11",
+  "text": "Road.",
+  "start": 3.202,
+  "end": 3.46
+ }
+]

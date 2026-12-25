@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.194
+ },
+ {
+  "id": "w1",
+  "text": "best",
+  "start": 0.194,
+  "end": 0.468
+ },
+ {
+  "id": "w2",
+  "text": "view",
+  "start": 0.468,
+  "end": 0.742
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.742,
+  "end": 0.907
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.907,
+  "end": 1.071
+ },
+ {
+  "id": "w5",
+  "text": "building",
+  "start": 1.071,
+  "end": 1.455
+ },
+ {
+  "id": "w6",
+  "text": "can",
+  "start": 1.455,
+  "end": 1.674
+ },
+ {
+  "id": "w7",
+  "text": "have",
+  "start": 1.674,
+  "end": 1.893
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 1.893,
+  "end": 2.058
+ },
+ {
+  "id": "w9",
+  "text": "weakest",
+  "start": 2.058,
+  "end": 2.496
+ },
+ {
+  "id": "w10",
+  "text": "shower.",
+  "start": 2.496,
+  "end": 2.77
+ }
+]

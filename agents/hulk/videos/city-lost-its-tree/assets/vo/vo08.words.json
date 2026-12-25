@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.221,
+  "end": 0.357
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.357,
+  "end": 0.538
+ },
+ {
+  "id": "w3",
+  "text": "condo",
+  "start": 0.538,
+  "end": 0.901
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 0.901,
+  "end": 1.082
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.082,
+  "end": 1.218
+ },
+ {
+  "id": "w6",
+  "text": "garden,",
+  "start": 1.218,
+  "end": 1.58
+ },
+ {
+  "id": "w7",
+  "text": "now",
+  "start": 1.84,
+  "end": 2.063
+ },
+ {
+  "id": "w8",
+  "text": "you",
+  "start": 2.063,
+  "end": 2.285
+ },
+ {
+  "id": "w9",
+  "text": "know",
+  "start": 2.285,
+  "end": 2.508
+ },
+ {
+  "id": "w10",
+  "text": "what's",
+  "start": 2.508,
+  "end": 2.786
+ },
+ {
+  "id": "w11",
+  "text": "missing.",
+  "start": 2.786,
+  "end": 3.12
+ }
+]

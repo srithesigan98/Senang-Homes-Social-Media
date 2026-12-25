@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Skip",
+  "start": 0.03,
+  "end": 0.318
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.318,
+  "end": 0.549
+ },
+ {
+  "id": "w2",
+  "text": "condo",
+  "start": 0.549,
+  "end": 1.01
+ },
+ {
+  "id": "w3",
+  "text": "fee,",
+  "start": 1.01,
+  "end": 1.24
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.49,
+  "end": 1.697
+ },
+ {
+  "id": "w5",
+  "text": "they",
+  "start": 1.697,
+  "end": 1.904
+ },
+ {
+  "id": "w6",
+  "text": "can",
+  "start": 1.904,
+  "end": 2.111
+ },
+ {
+  "id": "w7",
+  "text": "take",
+  "start": 2.111,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.37,
+  "end": 2.578
+ },
+ {
+  "id": "w9",
+  "text": "TV.",
+  "start": 2.578,
+  "end": 2.94
+ }
+]

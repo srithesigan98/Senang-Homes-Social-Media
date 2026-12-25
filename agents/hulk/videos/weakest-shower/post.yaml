@@ -1,0 +1,49 @@
+# Post copy for "The best view can have the weakest shower" (flat science-cartoon look). Sources for every claim: SCRIPT.md. No money amounts, no project or developer names, no company logos.
+# Scheduled for 30 January 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-weakest-shower.mp4
+cover: senang-homes-video-weakest-shower-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    The best view in the building can have the weakest shower. 🚿
+    Many condos pump water up to a roof tank, then let it drop. Every 10 metres of drop adds about 1 bar of push.
+    30 floors down? Around 9 bar, 4 times a car tyre. Valves hold it back.
+    Right under the tank? About 0.3 bar. That's a drip.
+    The fix is a booster pump for the top floors. So at the viewing: shower first, then the view.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🚿 BEST VIEW, WEAKEST SHOWER?
+
+    It can happen, and gravity is the reason.
+
+    ⬆️ In many condos, a pump sends water up to a ROOF TANK.
+    ⬇️ From there it DROPS to every home below.
+    💪 The longer the drop, the harder it pushes: about 1 BAR for every 10 METRES.
+
+    🏢 30 floors down: around 9 BAR. That's 4 TIMES A CAR TYRE, so valves hold it back.
+    🌇 Right under the tank: about 0.3 BAR. Hardly any push at all.
+
+    🔧 The fix: a BOOSTER PUMP, just for the top floors.
+
+    ✅ So at the viewing:
+    1. TURN ON THE SHOWER before you look at the view.
+    2. Not built yet? Ask WHICH FLOORS get a booster pump.
+
+    Save this for your next viewing. Follow senanghomes for more information like this.
+
+    Example building: 30 floors of 3 m, one roof tank, before any valve or pump. Real tall towers split the drop into zones, and many already have booster pumps.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes
+  tiktok: |-
+    🚿 Why can the best view in the building have the weakest shower?
+
+    Water pushes harder the further it drops. Right under the roof tank, it hardly drops at all.
+
+    So at the viewing: shower first, then the view.
+
+    Follow senanghomes for more information like this.
+
+    Example building: 30 floors, one roof tank, before any valve or pump. Many towers already have booster pumps.
+
+    #klproperty #malaysiaproperty #homebuyers #condoliving #senanghomes

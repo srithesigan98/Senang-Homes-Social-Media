@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "pull",
+  "start": 0.255,
+  "end": 0.471
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.471,
+  "end": 0.632
+ },
+ {
+  "id": "w3",
+  "text": "plugs",
+  "start": 0.632,
+  "end": 0.955
+ },
+ {
+  "id": "w4",
+  "text": "before",
+  "start": 0.955,
+  "end": 1.332
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.332,
+  "end": 1.494
+ },
+ {
+  "id": "w6",
+  "text": "storm",
+  "start": 1.494,
+  "end": 1.871
+ },
+ {
+  "id": "w7",
+  "text": "comes.",
+  "start": 1.871,
+  "end": 2.14
+ },
+ {
+  "id": "w8",
+  "text": "Never",
+  "start": 2.43,
+  "end": 2.717
+ },
+ {
+  "id": "w9",
+  "text": "during",
+  "start": 2.717,
+  "end": 3.118
+ },
+ {
+  "id": "w10",
+  "text": "it.",
+  "start": 3.118,
+  "end": 3.29
+ }
+]

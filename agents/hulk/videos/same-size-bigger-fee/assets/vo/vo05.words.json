@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "No",
+  "start": 0.04,
+  "end": 0.271
+ },
+ {
+  "id": "w1",
+  "text": "lift?",
+  "start": 0.271,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "Times",
+  "start": 0.73,
+  "end": 1.064
+ },
+ {
+  "id": "w3",
+  "text": "0.85.",
+  "start": 1.064,
+  "end": 1.9
+ },
+ {
+  "id": "w4",
+  "text": "Cheaper,",
+  "start": 2.18,
+  "end": 2.566
+ },
+ {
+  "id": "w5",
+  "text": "if",
+  "start": 2.566,
+  "end": 2.732
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 2.732,
+  "end": 2.953
+ },
+ {
+  "id": "w7",
+  "text": "like",
+  "start": 2.953,
+  "end": 3.229
+ },
+ {
+  "id": "w8",
+  "text": "stairs.",
+  "start": 3.229,
+  "end": 3.56
+ }
+]

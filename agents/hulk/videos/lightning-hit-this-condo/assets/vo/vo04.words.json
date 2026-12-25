@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Metal",
+  "start": 0.04,
+  "end": 0.351
+ },
+ {
+  "id": "w1",
+  "text": "on",
+  "start": 0.351,
+  "end": 0.506
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.506,
+  "end": 0.661
+ },
+ {
+  "id": "w3",
+  "text": "roof.",
+  "start": 0.661,
+  "end": 0.92
+ },
+ {
+  "id": "w4",
+  "text": "Metal",
+  "start": 1.19,
+  "end": 1.509
+ },
+ {
+  "id": "w5",
+  "text": "down",
+  "start": 1.509,
+  "end": 1.775
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.775,
+  "end": 1.934
+ },
+ {
+  "id": "w7",
+  "text": "side.",
+  "start": 1.934,
+  "end": 2.2
+ },
+ {
+  "id": "w8",
+  "text": "Straight",
+  "start": 2.33,
+  "end": 2.67
+ },
+ {
+  "id": "w9",
+  "text": "into",
+  "start": 2.67,
+  "end": 2.914
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.914,
+  "end": 3.06
+ },
+ {
+  "id": "w11",
+  "text": "ground.",
+  "start": 3.06,
+  "end": 3.4
+ },
+ {
+  "id": "w12",
+  "text": "It's",
+  "start": 3.6,
+  "end": 3.822
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 3.822,
+  "end": 3.988
+ },
+ {
+  "id": "w14",
+  "text": "slide.",
+  "start": 3.988,
+  "end": 4.32
+ }
+]

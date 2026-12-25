@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Size",
+  "start": 0.04,
+  "end": 0.387
+ },
+ {
+  "id": "w1",
+  "text": "comes",
+  "start": 0.387,
+  "end": 0.734
+ },
+ {
+  "id": "w2",
+  "text": "first.",
+  "start": 0.734,
+  "end": 1.15
+ },
+ {
+  "id": "w3",
+  "text": "One",
+  "start": 1.42,
+  "end": 1.654
+ },
+ {
+  "id": "w4",
+  "text": "square",
+  "start": 1.654,
+  "end": 2.005
+ },
+ {
+  "id": "w5",
+  "text": "metre,",
+  "start": 2.005,
+  "end": 2.355
+ },
+ {
+  "id": "w6",
+  "text": "one",
+  "start": 2.355,
+  "end": 2.589
+ },
+ {
+  "id": "w7",
+  "text": "point.",
+  "start": 2.589,
+  "end": 2.94
+ }
+]

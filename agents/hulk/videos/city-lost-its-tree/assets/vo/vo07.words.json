@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "where",
+  "start": 0.233,
+  "end": 0.447
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.447,
+  "end": 0.607
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 0.607,
+  "end": 0.767
+ },
+ {
+  "id": "w4",
+  "text": "now?",
+  "start": 0.767,
+  "end": 0.98
+ },
+ {
+  "id": "w5",
+  "text": "Still",
+  "start": 1.13,
+  "end": 1.377
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.377,
+  "end": 1.526
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.526,
+  "end": 1.674
+ },
+ {
+  "id": "w8",
+  "text": "forest.",
+  "start": 1.674,
+  "end": 2.07
+ },
+ {
+  "id": "w9",
+  "text": "Still",
+  "start": 2.29,
+  "end": 2.565
+ },
+ {
+  "id": "w10",
+  "text": "growing",
+  "start": 2.565,
+  "end": 2.95
+ },
+ {
+  "id": "w11",
+  "text": "fruit.",
+  "start": 2.95,
+  "end": 3.28
+ }
+]

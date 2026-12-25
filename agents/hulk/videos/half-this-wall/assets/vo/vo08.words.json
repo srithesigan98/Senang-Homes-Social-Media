@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.254
+ },
+ {
+  "id": "w1",
+  "text": "box.",
+  "start": 0.254,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "Everybody's",
+  "start": 0.72,
+  "end": 1.362
+ },
+ {
+  "id": "w3",
+  "text": "building.",
+  "start": 1.362,
+  "end": 1.77
+ }
+]

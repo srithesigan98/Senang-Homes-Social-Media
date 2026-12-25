@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.217,
+  "end": 0.349
+ },
+ {
+  "id": "w2",
+  "text": "pump",
+  "start": 0.349,
+  "end": 0.57
+ },
+ {
+  "id": "w3",
+  "text": "pushes",
+  "start": 0.57,
+  "end": 0.835
+ },
+ {
+  "id": "w4",
+  "text": "it",
+  "start": 0.835,
+  "end": 0.968
+ },
+ {
+  "id": "w5",
+  "text": "up,",
+  "start": 0.968,
+  "end": 1.1
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.37,
+  "end": 1.57
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.57,
+  "end": 1.72
+ },
+ {
+  "id": "w8",
+  "text": "tank",
+  "start": 1.72,
+  "end": 1.97
+ },
+ {
+  "id": "w9",
+  "text": "on",
+  "start": 1.97,
+  "end": 2.12
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.12,
+  "end": 2.27
+ },
+ {
+  "id": "w11",
+  "text": "roof.",
+  "start": 2.27,
+  "end": 2.52
+ }
+]

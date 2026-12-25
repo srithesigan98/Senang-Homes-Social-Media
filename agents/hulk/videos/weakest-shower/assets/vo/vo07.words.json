@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "At",
+  "start": 0.04,
+  "end": 0.152
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.152,
+  "end": 0.264
+ },
+ {
+  "id": "w2",
+  "text": "top?",
+  "start": 0.264,
+  "end": 0.45
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 0.68,
+  "end": 0.824
+ },
+ {
+  "id": "w4",
+  "text": "tank",
+  "start": 0.824,
+  "end": 1.064
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 1.064,
+  "end": 1.208
+ },
+ {
+  "id": "w6",
+  "text": "right",
+  "start": 1.208,
+  "end": 1.448
+ },
+ {
+  "id": "w7",
+  "text": "above",
+  "start": 1.448,
+  "end": 1.688
+ },
+ {
+  "id": "w8",
+  "text": "you.",
+  "start": 1.688,
+  "end": 1.88
+ },
+ {
+  "id": "w9",
+  "text": "Hardly",
+  "start": 2.13,
+  "end": 2.463
+ },
+ {
+  "id": "w10",
+  "text": "any",
+  "start": 2.463,
+  "end": 2.63
+ },
+ {
+  "id": "w11",
+  "text": "drop.",
+  "start": 2.63,
+  "end": 2.88
+ },
+ {
+  "id": "w12",
+  "text": "Hardly",
+  "start": 3.16,
+  "end": 3.58
+ },
+ {
+  "id": "w13",
+  "text": "any",
+  "start": 3.58,
+  "end": 3.79
+ },
+ {
+  "id": "w14",
+  "text": "push.",
+  "start": 3.79,
+  "end": 4.0
+ }
+]

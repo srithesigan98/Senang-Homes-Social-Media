@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Most",
+  "start": 0.04,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "are",
+  "start": 0.357,
+  "end": 0.569
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.569,
+  "end": 0.727
+ },
+ {
+  "id": "w3",
+  "text": "PJ.",
+  "start": 0.727,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "But",
+  "start": 1.35,
+  "end": 1.559
+ },
+ {
+  "id": "w5",
+  "text": "Damansara",
+  "start": 1.559,
+  "end": 2.186
+ },
+ {
+  "id": "w6",
+  "text": "Heights?",
+  "start": 2.186,
+  "end": 2.5
+ },
+ {
+  "id": "w7",
+  "text": "That's",
+  "start": 2.69,
+  "end": 3.031
+ },
+ {
+  "id": "w8",
+  "text": "KL.",
+  "start": 3.031,
+  "end": 3.44
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.04,
+  "end": 0.258
+ },
+ {
+  "id": "w1",
+  "text": "access",
+  "start": 0.258,
+  "end": 0.585
+ },
+ {
+  "id": "w2",
+  "text": "card",
+  "start": 0.585,
+  "end": 0.913
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 0.913,
+  "end": 1.131
+ },
+ {
+  "id": "w4",
+  "text": "stop",
+  "start": 1.131,
+  "end": 1.458
+ },
+ {
+  "id": "w5",
+  "text": "working.",
+  "start": 1.458,
+  "end": 1.84
+ },
+ {
+  "id": "w6",
+  "text": "No",
+  "start": 2.12,
+  "end": 2.383
+ },
+ {
+  "id": "w7",
+  "text": "more",
+  "start": 2.383,
+  "end": 2.712
+ },
+ {
+  "id": "w8",
+  "text": "pool,",
+  "start": 2.712,
+  "end": 3.041
+ },
+ {
+  "id": "w9",
+  "text": "either.",
+  "start": 3.041,
+  "end": 3.37
+ }
+]

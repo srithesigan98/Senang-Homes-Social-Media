@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "To",
+  "start": 0.05,
+  "end": 0.239
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.239,
+  "end": 0.381
+ },
+ {
+  "id": "w2",
+  "text": "law,",
+  "start": 0.381,
+  "end": 0.57
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.68,
+  "end": 0.819
+ },
+ {
+  "id": "w4",
+  "text": "few",
+  "start": 0.819,
+  "end": 1.051
+ },
+ {
+  "id": "w5",
+  "text": "nights",
+  "start": 1.051,
+  "end": 1.329
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 1.329,
+  "end": 1.468
+ },
+ {
+  "id": "w7",
+  "text": "not",
+  "start": 1.468,
+  "end": 1.699
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 1.699,
+  "end": 1.838
+ },
+ {
+  "id": "w9",
+  "text": "lease.",
+  "start": 1.838,
+  "end": 2.07
+ },
+ {
+  "id": "w10",
+  "text": "It's",
+  "start": 2.37,
+  "end": 2.58
+ },
+ {
+  "id": "w11",
+  "text": "only",
+  "start": 2.58,
+  "end": 2.896
+ },
+ {
+  "id": "w12",
+  "text": "permission",
+  "start": 2.896,
+  "end": 3.317
+ },
+ {
+  "id": "w13",
+  "text": "to",
+  "start": 3.317,
+  "end": 3.527
+ },
+ {
+  "id": "w14",
+  "text": "stay.",
+  "start": 3.527,
+  "end": 3.79
+ }
+]

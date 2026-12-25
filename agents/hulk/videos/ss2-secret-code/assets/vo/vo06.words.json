@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Sections",
+  "start": 0.04,
+  "end": 0.538
+ },
+ {
+  "id": "w1",
+  "text": "12",
+  "start": 0.538,
+  "end": 0.911
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.911,
+  "end": 1.16
+ },
+ {
+  "id": "w3",
+  "text": "19",
+  "start": 1.16,
+  "end": 1.721
+ },
+ {
+  "id": "w4",
+  "text": "belong",
+  "start": 1.721,
+  "end": 2.094
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 2.094,
+  "end": 2.343
+ },
+ {
+  "id": "w6",
+  "text": "Subang",
+  "start": 2.343,
+  "end": 2.717
+ },
+ {
+  "id": "w7",
+  "text": "Jaya.",
+  "start": 2.717,
+  "end": 3.09
+ }
+]

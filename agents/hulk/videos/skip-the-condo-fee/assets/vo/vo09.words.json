@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.02,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "they",
+  "start": 0.212,
+  "end": 0.405
+ },
+ {
+  "id": "w2",
+  "text": "can't",
+  "start": 0.405,
+  "end": 0.645
+ },
+ {
+  "id": "w3",
+  "text": "lock",
+  "start": 0.645,
+  "end": 0.886
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 0.886,
+  "end": 1.078
+ },
+ {
+  "id": "w5",
+  "text": "out",
+  "start": 1.078,
+  "end": 1.27
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 1.27,
+  "end": 1.415
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.415,
+  "end": 1.607
+ },
+ {
+  "id": "w8",
+  "text": "own",
+  "start": 1.607,
+  "end": 1.8
+ },
+ {
+  "id": "w9",
+  "text": "home.",
+  "start": 1.8,
+  "end": 2.04
+ },
+ {
+  "id": "w10",
+  "text": "A",
+  "start": 2.37,
+  "end": 2.53
+ },
+ {
+  "id": "w11",
+  "text": "court",
+  "start": 2.53,
+  "end": 2.851
+ },
+ {
+  "id": "w12",
+  "text": "said",
+  "start": 2.851,
+  "end": 3.064
+ },
+ {
+  "id": "w13",
+  "text": "so",
+  "start": 3.064,
+  "end": 3.278
+ },
+ {
+  "id": "w14",
+  "text": "in",
+  "start": 3.278,
+  "end": 3.438
+ },
+ {
+  "id": "w15",
+  "text": "2026.",
+  "start": 3.438,
+  "end": 4.4
+ }
+]
