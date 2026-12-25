@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Selangor",
+  "start": 0.03,
+  "end": 0.527
+ },
+ {
+  "id": "w1",
+  "text": "gave",
+  "start": 0.527,
+  "end": 0.838
+ },
+ {
+  "id": "w2",
+  "text": "up",
+  "start": 0.838,
+  "end": 1.025
+ },
+ {
+  "id": "w3",
+  "text": "its",
+  "start": 1.025,
+  "end": 1.274
+ },
+ {
+  "id": "w4",
+  "text": "own",
+  "start": 1.274,
+  "end": 1.522
+ },
+ {
+  "id": "w5",
+  "text": "capital.",
+  "start": 1.522,
+  "end": 2.02
+ }
+]

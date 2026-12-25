@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "Selangor",
+  "start": 0.259,
+  "end": 0.717
+ },
+ {
+  "id": "w2",
+  "text": "had",
+  "start": 0.717,
+  "end": 0.946
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.946,
+  "end": 1.117
+ },
+ {
+  "id": "w4",
+  "text": "hole",
+  "start": 1.117,
+  "end": 1.403
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.403,
+  "end": 1.575
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.575,
+  "end": 1.747
+ },
+ {
+  "id": "w7",
+  "text": "middle.",
+  "start": 1.747,
+  "end": 2.09
+ }
+]
