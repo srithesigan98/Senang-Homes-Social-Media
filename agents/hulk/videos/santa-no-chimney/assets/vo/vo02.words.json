@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "First,",
+  "start": 0.05,
+  "end": 0.398
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.398,
+  "end": 0.572
+ },
+ {
+  "id": "w2",
+  "text": "guard",
+  "start": 0.572,
+  "end": 0.92
+ },
+ {
+  "id": "w3",
+  "text": "house.",
+  "start": 0.92,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "Name.",
+  "start": 1.47,
+  "end": 1.812
+ },
+ {
+  "id": "w5",
+  "text": "Unit",
+  "start": 1.812,
+  "end": 2.29
+ },
+ {
+  "id": "w6",
+  "text": "number.",
+  "start": 2.29,
+  "end": 2.7
+ },
+ {
+  "id": "w7",
+  "text": "Purpose",
+  "start": 2.92,
+  "end": 3.305
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 3.305,
+  "end": 3.47
+ },
+ {
+  "id": "w9",
+  "text": "visit.",
+  "start": 3.47,
+  "end": 3.8
+ }
+]

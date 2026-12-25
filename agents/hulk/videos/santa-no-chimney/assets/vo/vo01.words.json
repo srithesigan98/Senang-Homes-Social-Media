@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "How",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "does",
+  "start": 0.251,
+  "end": 0.461
+ },
+ {
+  "id": "w2",
+  "text": "Santa",
+  "start": 0.461,
+  "end": 0.777
+ },
+ {
+  "id": "w3",
+  "text": "get",
+  "start": 0.777,
+  "end": 0.988
+ },
+ {
+  "id": "w4",
+  "text": "into",
+  "start": 0.988,
+  "end": 1.251
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.251,
+  "end": 1.409
+ },
+ {
+  "id": "w6",
+  "text": "condo?",
+  "start": 1.409,
+  "end": 1.83
+ },
+ {
+  "id": "w7",
+  "text": "There's",
+  "start": 2.15,
+  "end": 2.459
+ },
+ {
+  "id": "w8",
+  "text": "no",
+  "start": 2.459,
+  "end": 2.707
+ },
+ {
+  "id": "w9",
+  "text": "chimney.",
+  "start": 2.707,
+  "end": 3.14
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.03,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "he",
+  "start": 0.265,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "takes",
+  "start": 0.5,
+  "end": 0.852
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.852,
+  "end": 1.028
+ },
+ {
+  "id": "w4",
+  "text": "stairs.",
+  "start": 1.028,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "To",
+  "start": 1.67,
+  "end": 1.916
+ },
+ {
+  "id": "w6",
+  "text": "level",
+  "start": 1.916,
+  "end": 2.286
+ },
+ {
+  "id": "w7",
+  "text": "38.",
+  "start": 2.286,
+  "end": 2.84
+ }
+]

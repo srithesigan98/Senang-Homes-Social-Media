@@ -385,6 +385,21 @@
         }
       ]
     },
+    "carousel-deal-the-lantern-bangsar": {
+      "last_posted": "2026-12-25T04:33:33.359898+00:00",
+      "posts": [
+        {
+          "at": "2026-12-25T04:32:58.465101+00:00",
+          "platform": "threads",
+          "post_id": "18126043217064567"
+        },
+        {
+          "at": "2026-12-25T04:33:33.359914+00:00",
+          "platform": "instagram",
+          "post_id": "17960289855038774"
+        }
+      ]
+    },
     "carousel-kl-gta-2013-vs-2026": {
       "posts": [
         {
@@ -2071,6 +2086,16 @@
           "at": "2026-12-21T12:35:05.547036+00:00",
           "platform": "tiktok",
           "post_id": "https://tiktok.com/@senanghomes/video/7721734375326387477"
+        }
+      ]
+    },
+    "video-santa-no-chimney": {
+      "last_posted": "2026-12-25T05:24:49.890000+00:00",
+      "posts": [
+        {
+          "at": "2026-12-25T05:24:49.890000+00:00",
+          "platform": "instagram",
+          "post_id": "18126943781076675"
         }
       ]
     }

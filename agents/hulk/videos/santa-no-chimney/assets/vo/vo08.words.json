@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.04,
+  "end": 0.296
+ },
+ {
+  "id": "w1",
+  "text": "whether",
+  "start": 0.296,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.617,
+  "end": 0.874
+ },
+ {
+  "id": "w3",
+  "text": "own,",
+  "start": 0.874,
+  "end": 1.13
+ },
+ {
+  "id": "w4",
+  "text": "rent,",
+  "start": 1.24,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "or",
+  "start": 1.81,
+  "end": 2.023
+ },
+ {
+  "id": "w6",
+  "text": "you're",
+  "start": 2.023,
+  "end": 2.235
+ },
+ {
+  "id": "w7",
+  "text": "still",
+  "start": 2.235,
+  "end": 2.501
+ },
+ {
+  "id": "w8",
+  "text": "looking,",
+  "start": 2.501,
+  "end": 2.82
+ }
+]
