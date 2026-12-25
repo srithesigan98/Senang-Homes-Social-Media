@@ -1,6 +1,6 @@
 # KL is lying to you today
 
-**Status: built 25 Dec 2026, not queued.** Best on **Saturday 6 February 2027**, the first day of Chinese New Year: the film says "today".
+**Status: built 25 Dec 2026, not queued.** Only for Chinese New Year 2027 (6 to 8 February), because the film says "today". The calendar in the film shows 6, then Tuesday 9.
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and `jail-wall-rainforest`. World and characters are our own. Logo top right for the whole video.
 

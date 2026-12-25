@@ -1,5 +1,5 @@
 # Review: Don't trust your property agent. Scan them
-- **Status:** built 25 Dec 2026, not queued. Suggested: any free day in February 2027.
+- **Status:** built 25 Dec 2026, not queued. Any free day works.
 - **Measured:** 1080x1920, 30 fps, 38.0 s, 26.3 MB, -15.0 LUFS, peak -3.1 dBTP, no black or frozen stretches. Voice about 16 dB above the music and 10 dB above the effects. A speech-to-text pass on the mix gives the script back.
 - **`hyperframes check`:** 0 errors, 11 warnings. The warnings are kept (sound tails overlap in the editor's lanes; dense captions track).
 - **Looked at:** stills of every scene and every page or scene change, and a contact sheet of the render.

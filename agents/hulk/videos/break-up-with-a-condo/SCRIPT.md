@@ -1,6 +1,6 @@
 # You can break up by text. Not with a condo
 
-**Status: built 25 Dec 2026, not queued.** Suggested: Sunday 14 February 2027. The film never mentions Valentine's Day, so any day works.
+**Status: built 25 Dec 2026, not queued.** The film never mentions Valentine's Day, so any day works.
 
 **Style:** paper cut-outs in the Vox manner (owner: "paper cut vox style"): pinned paper puppets, torn sheets, halftone dots, brass pins, 12 poses a second. Textures and fonts from `cheras-trousers`; puppets, props and copy are our own. Logo top right for the whole video.
 

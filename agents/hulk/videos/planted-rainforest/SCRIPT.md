@@ -1,6 +1,6 @@
 # This rainforest is man-made
 
-**Status: built 25 Dec 2026, not queued.** Suggested: any free day in February 2027.
+**Status: built 25 Dec 2026, not queued.** Any free day works.
 
 **Style:** thick ink lines, flat colours, hard cuts and slab labels in the manner of The Infographics Show (owner: "The infographic show style"). Characters and copy are our own. Logo top right for the whole video.
 
