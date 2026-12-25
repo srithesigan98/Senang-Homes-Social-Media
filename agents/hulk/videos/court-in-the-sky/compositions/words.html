@@ -42,11 +42,11 @@
     <div class="t h q" id="homes" style="top:388px;font-size:88px"><span class="ln"><span>315 homes</span></span></div>
     <div class="t h " id="yours" style="top:300px;font-size:98px"><span class="ln"><span>There’s your court.</span></span></div>
     <div class="t h " id="ice" style="top:300px;font-size:98px"><span class="ln"><span>And an ice bath</span></span></div>
-    <div class="t h q" id="loses" style="top:410px;font-size:98px"><span class="ln"><span>for whoever loses.</span></span></div>
+    <div class="t h " id="loses" style="top:410px;font-size:98px"><span class="ln"><span>for whoever loses.</span></span></div>
     <div class="t h " id="name" style="top:300px;font-size:104px"><span class="ln"><span>Beverly Residence</span></span></div>
     <div class="t b" id="where" style="top:432px;font-size:42px">TRX, Kuala Lumpur. Freehold.</div>
-    <div class="t h " id="early" style="top:300px;font-size:112px"><span class="ln"><span>15 months early</span></span></div>
-    <div class="t b" id="oneq" style="top:436px;font-size:40px">One Equine, Seri Kembangan.<br>Beverly Group with Surbana Jurong.</div>
+    <div class="t h q" id="early" style="top:418px;font-size:112px"><span class="ln"><span>15 months early</span></span></div>
+    <div class="t b" id="oneq" style="top:296px;font-size:40px">One Equine, Seri Kembangan.<br>Beverly Group with Surbana Jurong.</div>
     <div class="t h " id="cta" style="top:300px;font-size:94px"><span class="ln"><span>Comment BEVERLY</span></span><span class="ln"><span>for the floor plans</span></span></div>
     <div class="t h " id="serve" style="top:300px;font-size:82px"><span class="ln"><span>So. Whose serve is it?</span></span></div>
     <div id="n2">Not built yet. Expected completion: Q2 2032</div>
@@ -66,7 +66,7 @@
       inn("#acre", 5.9); inn("#free", 7.2); inn("#trx", 7.75); for (const i of ["#acre", "#free", "#trx"]) out(i, 8.95); haze(9.0, 0);
       haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); out("#homes", 17.4); out("#count", 17.95);
       const n = { v: 0 }; tl.to(n, { v: 1, duration: 3.70, ease: "none", onUpdate: () => { const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 55.5)); } }, 13.75);
-      haze(18.0, .8); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
+      haze(18.0, .8); haze(20.8, 1); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
       inn("#name", 23.55, .75); fade("#where", 23.85); out("#name", 25.32); out("#where", 25.32);
       inn("#early", 26.6); fade("#oneq", 25.75); out("#early", 28.35); out("#oneq", 28.35);
       inn("#cta", 28.75); out("#cta", 30.75); inn("#serve", 31.12); out("#serve", 32.42);

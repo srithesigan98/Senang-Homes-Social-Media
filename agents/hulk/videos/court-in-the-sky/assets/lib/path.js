@@ -31,10 +31,11 @@
   F.cam = t => { const [x, y, z, b, e, l, fov] = S(t), L = Math.exp(l); return { p: [x - Math.sin(b) * Math.cos(e) * L, y + Math.sin(e) * L, z + Math.cos(b) * Math.cos(e) * L], t: [x, y, z], fov, b, e, L }; };
   const cl = (t, a, b) => { const s = Math.max(0, Math.min(1, (t - a) / (b - a))); return s * s * (3 - 2 * s); }; F.ease = cl;
   // --- what happens when
+  F.G = 2.1;                                                                        // how fast the top floor falls away at the end
   F.HIT = 17.35;                                                                    // the deck clicks in under the court
   F.build = t => t < 24 ? cl(t, 13.75, F.HIT + .1) : 1 - cl(t, 30.75, 32.35);
   F.crown = t => t < 24 ? cl(t, F.HIT, F.HIT + .95) : 1 - cl(t, 30.6, 31.0);
-  F.deck = t => t < 24 ? 1 - cl(t, F.HIT - .75, F.HIT) ** .6 : cl(t, 30.85, 31.7) ** 2;   // 0 in place, 1 dropped away
+  F.deck = t => t < 24 ? 1 - cl(t, F.HIT - .75, F.HIT) ** .6 : Math.max(0, t - 30.85) ** 2 * F.G;   // 0 in place, 1 dropped away
   F.jolt = t => t < F.HIT ? 0 : .34 * Math.exp(-(t - F.HIT) * 5) * Math.sin((t - F.HIT) * 21);
   F.LOST = 2.15; F.LAND = 4.7; F.fallOn = t => t >= F.LOST && t < 14.4; F.rally = t => t < F.LOST || (t > 17.6 && t < 21.0) || t > 30.7;     // the ball that goes over the edge
   F.plot = t => t < 31 ? cl(t, F.LAND, F.LAND + .8) : 1 - cl(t, 31.0, 31.9);

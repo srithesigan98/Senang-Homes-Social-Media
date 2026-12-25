@@ -60,11 +60,11 @@ def head(i, rows, size, top=300, cls=''):
     {head('homes', ['315 homes'], 88, 388, 'q')}
     {head('yours', ['There’s your court.'], 98)}
     {head('ice', ['And an ice bath'], 98)}
-    {head('loses', ['for whoever loses.'], 98, 410, 'q')}
+    {head('loses', ['for whoever loses.'], 98, 410)}
     {head('name', ['Beverly Residence'], 104)}
     <div class="t b" id="where" style="top:432px;font-size:42px">TRX, Kuala Lumpur. Freehold.</div>
-    {head('early', ['15 months early'], 112)}
-    <div class="t b" id="oneq" style="top:436px;font-size:40px">One Equine, Seri Kembangan.<br>Beverly Group with Surbana Jurong.</div>
+    {head('early', ['15 months early'], 112, 418, 'q')}
+    <div class="t b" id="oneq" style="top:296px;font-size:40px">One Equine, Seri Kembangan.<br>Beverly Group with Surbana Jurong.</div>
     {head('cta', ['Comment BEVERLY', 'for the floor plans'], 94)}
     {head('serve', ['So. Whose serve is it?'], 82)}
     <div id="n2">Not built yet. Expected completion: Q2 2032</div>
@@ -84,7 +84,7 @@ def head(i, rows, size, top=300, cls=''):
       inn("#acre", 5.9); inn("#free", 7.2); inn("#trx", 7.75); for (const i of ["#acre", "#free", "#trx"]) out(i, 8.95); haze(9.0, 0);
       haze(8.0 - 3.2, .85); haze(13.4, .72); inn("#count", 14.05); inn("#homes", 16.15); out("#homes", 17.4); out("#count", 17.95);
       const n = {{ v: 0 }}; tl.to(n, {{ v: 1, duration: {HIT + .1 - 13.75:.2f}, ease: "none", onUpdate: () => {{ const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(53, Math.round(p * 55.5)); }} }}, 13.75);
-      haze(18.0, .8); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
+      haze(18.0, .8); haze(20.8, 1); haze(23.1, .35); haze(31.2, .72); inn("#yours", 18.25); out("#yours", 20.75); inn("#ice", 21.05); inn("#loses", 21.75); out("#ice", 23.0); out("#loses", 23.0);
       inn("#name", 23.55, .75); fade("#where", 23.85); out("#name", 25.32); out("#where", 25.32);
       inn("#early", 26.6); fade("#oneq", 25.75); out("#early", 28.35); out("#oneq", 28.35);
       inn("#cta", 28.75); out("#cta", 30.75); inn("#serve", 31.12); out("#serve", 32.42);
