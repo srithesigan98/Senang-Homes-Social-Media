@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Home",
+  "start": 0.03,
+  "end": 0.335
+ },
+ {
+  "id": "w1",
+  "text": "D",
+  "start": 0.335,
+  "end": 0.579
+ },
+ {
+  "id": "w2",
+  "text": "faces",
+  "start": 0.579,
+  "end": 1.005
+ },
+ {
+  "id": "w3",
+  "text": "west.",
+  "start": 1.005,
+  "end": 1.31
+ },
+ {
+  "id": "w4",
+  "text": "Beautiful",
+  "start": 1.58,
+  "end": 2.147
+ },
+ {
+  "id": "w5",
+  "text": "sunsets.",
+  "start": 2.147,
+  "end": 2.6
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.87,
+  "end": 3.062
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 3.062,
+  "end": 3.206
+ },
+ {
+  "id": "w8",
+  "text": "very",
+  "start": 3.206,
+  "end": 3.446
+ },
+ {
+  "id": "w9",
+  "text": "hot",
+  "start": 3.446,
+  "end": 3.686
+ },
+ {
+  "id": "w10",
+  "text": "teatime.",
+  "start": 3.686,
+  "end": 4.07
+ }
+]

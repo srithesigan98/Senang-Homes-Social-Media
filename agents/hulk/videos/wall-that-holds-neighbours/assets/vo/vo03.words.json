@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Two",
+  "start": 0.03,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "walls",
+  "start": 0.253,
+  "end": 0.588
+ },
+ {
+  "id": "w2",
+  "text": "are",
+  "start": 0.588,
+  "end": 0.812
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.812,
+  "end": 0.979
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.979,
+  "end": 1.147
+ },
+ {
+  "id": "w5",
+  "text": "way.",
+  "start": 1.147,
+  "end": 1.37
+ },
+ {
+  "id": "w6",
+  "text": "They",
+  "start": 1.64,
+  "end": 1.856
+ },
+ {
+  "id": "w7",
+  "text": "look",
+  "start": 1.856,
+  "end": 2.072
+ },
+ {
+  "id": "w8",
+  "text": "exactly",
+  "start": 2.072,
+  "end": 2.558
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.558,
+  "end": 2.72
+ },
+ {
+  "id": "w10",
+  "text": "same.",
+  "start": 2.72,
+  "end": 2.99
+ }
+]
