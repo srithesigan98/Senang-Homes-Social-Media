@@ -10,13 +10,13 @@ from kokoro_onnx.tokenizer import Tokenizer
 ROOT = Path(__file__).resolve().parent.parent
 DISPLAY = {
     "vo01": "Something took a bite out of this shop. And the next one. And the next.",
-    "vo02": "Who did it? A rule. And a lot of rain.",
-    "vo03": "1822.{2} Raffles plans Singapore. Every house must have a covered path in front, open to everyone.",
-    "vo04": "1884.{2} Kuala Lumpur is being rebuilt. It gets the same idea.",
-    "vo05": "So upstairs stayed out. And downstairs stepped back.",
-    "vo06": "We call it kaki lima. Five feet. No, not that kind.",
-    "vo07": "And measure one. Plenty of them are not five feet at all.",
-    "vo08": "So at your next viewing, walk from the lobby to the train. How much of it stays dry?",
+    "vo02": "Buying a shoplot in Malaysia? You may be buying this hole, too.",
+    "vo03": "It's the kaki lima. The covered path, in front of the shops.",
+    "vo04": "It's often inside your lot. But you can't wall it up.",
+    "vo05": "No boxes. No racks. No stock. By law, people must get through.",
+    "vo06": "Want tables outside? Ask the council for a permit first.",
+    "vo07": "So measure a shop twice. Once to the pillars. Once to the door.",
+    "vo08": "The bit in between? That belongs to everybody's feet.",
     "vo09": "Follow senanghomes,{2} for more information like this.",
 }
 JOIN = {}  # phrases the voice runs together

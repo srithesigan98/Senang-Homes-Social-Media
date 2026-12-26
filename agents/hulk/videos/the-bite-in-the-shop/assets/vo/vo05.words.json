@@ -1,50 +1,74 @@
 [
  {
   "id": "w0",
-  "text": "So",
-  "start": 0.03,
-  "end": 0.252
+  "text": "No",
+  "start": 0.04,
+  "end": 0.283
  },
  {
   "id": "w1",
-  "text": "upstairs",
-  "start": 0.252,
-  "end": 0.695
+  "text": "boxes.",
+  "start": 0.283,
+  "end": 0.77
  },
  {
   "id": "w2",
-  "text": "stayed",
-  "start": 0.695,
-  "end": 1.028
+  "text": "No",
+  "start": 0.86,
+  "end": 1.158
  },
  {
   "id": "w3",
-  "text": "out.",
-  "start": 1.028,
-  "end": 1.25
+  "text": "racks.",
+  "start": 1.158,
+  "end": 1.53
  },
  {
   "id": "w4",
-  "text": "And",
-  "start": 1.49,
-  "end": 1.697
+  "text": "No",
+  "start": 1.66,
+  "end": 1.884
  },
  {
   "id": "w5",
-  "text": "downstairs",
-  "start": 1.697,
-  "end": 2.213
+  "text": "stock.",
+  "start": 1.884,
+  "end": 2.22
  },
  {
   "id": "w6",
-  "text": "stepped",
-  "start": 2.213,
-  "end": 2.523
+  "text": "By",
+  "start": 2.53,
+  "end": 2.74
  },
  {
   "id": "w7",
-  "text": "back.",
-  "start": 2.523,
-  "end": 2.73
+  "text": "law,",
+  "start": 2.74,
+  "end": 2.949
+ },
+ {
+  "id": "w8",
+  "text": "people",
+  "start": 2.949,
+  "end": 3.316
+ },
+ {
+  "id": "w9",
+  "text": "must",
+  "start": 3.316,
+  "end": 3.578
+ },
+ {
+  "id": "w10",
+  "text": "get",
+  "start": 3.578,
+  "end": 3.788
+ },
+ {
+  "id": "w11",
+  "text": "through.",
+  "start": 3.788,
+  "end": 4.05
  }
 ]

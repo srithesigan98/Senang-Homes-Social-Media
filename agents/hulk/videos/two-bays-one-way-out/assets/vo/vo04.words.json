@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.03,
+  "end": 0.308
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.308,
+  "end": 0.641
+ },
+ {
+  "id": "w2",
+  "text": "tandem.",
+  "start": 0.641,
+  "end": 1.03
+ },
+ {
+  "id": "w3",
+  "text": "To",
+  "start": 1.33,
+  "end": 1.512
+ },
+ {
+  "id": "w4",
+  "text": "get",
+  "start": 1.512,
+  "end": 1.693
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.693,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "back",
+  "start": 1.83,
+  "end": 2.011
+ },
+ {
+  "id": "w7",
+  "text": "car",
+  "start": 2.011,
+  "end": 2.238
+ },
+ {
+  "id": "w8",
+  "text": "out,",
+  "start": 2.238,
+  "end": 2.42
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.64,
+  "end": 2.796
+ },
+ {
+  "id": "w10",
+  "text": "front",
+  "start": 2.796,
+  "end": 3.108
+ },
+ {
+  "id": "w11",
+  "text": "car",
+  "start": 3.108,
+  "end": 3.368
+ },
+ {
+  "id": "w12",
+  "text": "must",
+  "start": 3.368,
+  "end": 3.628
+ },
+ {
+  "id": "w13",
+  "text": "move",
+  "start": 3.628,
+  "end": 3.888
+ },
+ {
+  "id": "w14",
+  "text": "first.",
+  "start": 3.888,
+  "end": 4.2
+ }
+]

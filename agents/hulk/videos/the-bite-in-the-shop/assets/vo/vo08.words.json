@@ -1,110 +1,56 @@
 [
  {
   "id": "w0",
-  "text": "So",
-  "start": 0.02,
-  "end": 0.213
+  "text": "The",
+  "start": 0.03,
+  "end": 0.195
  },
  {
   "id": "w1",
-  "text": "at",
-  "start": 0.213,
-  "end": 0.358
+  "text": "bit",
+  "start": 0.195,
+  "end": 0.415
  },
  {
   "id": "w2",
-  "text": "your",
-  "start": 0.358,
-  "end": 0.552
+  "text": "in",
+  "start": 0.415,
+  "end": 0.58
  },
  {
   "id": "w3",
-  "text": "next",
-  "start": 0.552,
-  "end": 0.842
+  "text": "between?",
+  "start": 0.58,
+  "end": 1.02
  },
  {
   "id": "w4",
-  "text": "viewing,",
-  "start": 0.842,
-  "end": 1.18
+  "text": "That",
+  "start": 1.29,
+  "end": 1.513
  },
  {
   "id": "w5",
-  "text": "walk",
-  "start": 1.36,
-  "end": 1.585
+  "text": "belongs",
+  "start": 1.513,
+  "end": 1.904
  },
  {
   "id": "w6",
-  "text": "from",
-  "start": 1.585,
-  "end": 1.81
+  "text": "to",
+  "start": 1.904,
+  "end": 2.127
  },
  {
   "id": "w7",
-  "text": "the",
-  "start": 1.81,
-  "end": 1.945
+  "text": "everybody's",
+  "start": 2.127,
+  "end": 2.741
  },
  {
   "id": "w8",
-  "text": "lobby",
-  "start": 1.945,
-  "end": 2.215
- },
- {
-  "id": "w9",
-  "text": "to",
-  "start": 2.215,
-  "end": 2.395
- },
- {
-  "id": "w10",
-  "text": "the",
-  "start": 2.395,
-  "end": 2.53
- },
- {
-  "id": "w11",
-  "text": "train.",
-  "start": 2.53,
-  "end": 2.8
- },
- {
-  "id": "w12",
-  "text": "How",
-  "start": 3.13,
-  "end": 3.339
- },
- {
-  "id": "w13",
-  "text": "much",
-  "start": 3.339,
-  "end": 3.601
- },
- {
-  "id": "w14",
-  "text": "of",
-  "start": 3.601,
-  "end": 3.758
- },
- {
-  "id": "w15",
-  "text": "it",
-  "start": 3.758,
-  "end": 3.915
- },
- {
-  "id": "w16",
-  "text": "stays",
-  "start": 3.915,
-  "end": 4.228
- },
- {
-  "id": "w17",
-  "text": "dry?",
-  "start": 4.228,
-  "end": 4.49
+  "text": "feet.",
+  "start": 2.741,
+  "end": 3.02
  }
 ]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.204
+ },
+ {
+  "id": "w1",
+  "text": "paid",
+  "start": 0.204,
+  "end": 0.422
+ },
+ {
+  "id": "w2",
+  "text": "extra",
+  "start": 0.422,
+  "end": 0.728
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.728,
+  "end": 0.946
+ },
+ {
+  "id": "w4",
+  "text": "this.",
+  "start": 0.946,
+  "end": 1.12
+ },
+ {
+  "id": "w5",
+  "text": "Trees,",
+  "start": 1.44,
+  "end": 1.85
+ },
+ {
+  "id": "w6",
+  "text": "sky,",
+  "start": 1.94,
+  "end": 2.249
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 2.249,
+  "end": 2.496
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.496,
+  "end": 2.681
+ },
+ {
+  "id": "w9",
+  "text": "nice",
+  "start": 2.681,
+  "end": 2.989
+ },
+ {
+  "id": "w10",
+  "text": "empty",
+  "start": 2.989,
+  "end": 3.36
+ },
+ {
+  "id": "w11",
+  "text": "field.",
+  "start": 3.36,
+  "end": 3.73
+ }
+]

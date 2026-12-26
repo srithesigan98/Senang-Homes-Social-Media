@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "take",
+  "start": 0.265,
+  "end": 0.547
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.547,
+  "end": 0.716
+ },
+ {
+  "id": "w3",
+  "text": "lift",
+  "start": 0.716,
+  "end": 0.998
+ },
+ {
+  "id": "w4",
+  "text": "down,",
+  "start": 0.998,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.54,
+  "end": 1.734
+ },
+ {
+  "id": "w6",
+  "text": "look",
+  "start": 1.734,
+  "end": 1.929
+ },
+ {
+  "id": "w7",
+  "text": "at",
+  "start": 1.929,
+  "end": 2.074
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.074,
+  "end": 2.22
+ },
+ {
+  "id": "w9",
+  "text": "bays",
+  "start": 2.22,
+  "end": 2.463
+ },
+ {
+  "id": "w10",
+  "text": "yourself.",
+  "start": 2.463,
+  "end": 2.9
+ }
+]

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Original 38.25 s bed, synthesised here with the synths of the-other-14, new tune: three big bites in C minor, a detective tiptoe for the line-up, a garden-party tune in E flat for the covered path, five feet dancing, a walk home between the drops. 19 bars; the last bar leads back into the first.
+"""Original 34.67 s bed, synthesised here with the synths of the-other-14: three big bites in C minor, a street tune in E flat for the covered path, eight bricks up and down, a tidy-up march, two pulls of the tape, everybody's feet. 17 bars; the last bar leads back into the first.
 Usage: music.py <bed.wav>, then encode it to assets/bgm/track.mp3"""
 import json, re, sys
 import numpy as np, soundfile as sf
 from pathlib import Path
 from scipy.signal import butter, sosfilt, fftconvolve
-R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 38.25; BAR = DUR / 19; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(149)
+R = Path(__file__).resolve().parent.parent; SR = 48000; DUR = 34.6667; BAR = DUR / 17; B = BAR / 4; N = int(round(SR * DUR)); T = N + 6 * SR; rng = np.random.default_rng(149)
 NM = dict(C=0, Db=1, D=2, Eb=3, E=4, F=5, Gb=6, G=7, Ab=8, A=9, Bb=10, B=11); hz = lambda s: 440 * 2 ** ((3 + NM[s[:-1]] + 12 * (int(s[-1]) + 1) - 69) / 12)
 filt = lambda x, fc, kind='low', o=2: sosfilt(butter(o, fc, kind, fs=SR, output='sos'), x, axis=0)
 bus = {k: np.zeros((T, 2)) for k in ('mar', 'bass', 'perc', 'brass', 'glock', 'pad')}
@@ -55,8 +55,8 @@ def bounce(i, c, w=1., lead=()):
     for q, n in lead: glock(t + q * B, n, .24 * w)
 CH.update({'Am': ('A2', 'E2', ['A3', 'C4', 'E4', 'A4']), 'Em': ('E2', 'B2', ['G3', 'B3', 'E4', 'G4']), 'E': ('E2', 'B2', ['Ab3', 'B3', 'E4', 'Ab4']), 'G': ('G2', 'D2', ['G3', 'B3', 'D4', 'G4']), 'D7': ('D2', 'A2', ['A3', 'C4', 'Gb4', 'A4'])})
 CH.update({'D': ('D2', 'A2', ['A3', 'D4', 'Gb4', 'A4']), 'Bm': ('B2', 'Gb2', ['B3', 'D4', 'Gb4', 'B4']), 'Cm': ('C2', 'G2', ['G3', 'C4', 'Eb4', 'G4']), 'Fm': ('F2', 'C2', ['Ab3', 'C4', 'F4', 'Ab4']), 'Eb': ('Eb2', 'Bb2', ['Bb3', 'Eb4', 'G4', 'Bb4']), 'Ab': ('Ab2', 'Eb2', ['Ab3', 'C4', 'Eb4', 'Ab4'])})
-BARS = ['Cm', 'Cm', 'Fm', 'Gm', 'Eb', 'Bb', 'Eb', 'Bb', 'Gm', 'Cm', 'Ab', 'Bb', 'Eb', 'Bb', 'Fm', 'Bb', 'Ab', 'Cm', 'G']
-for i, c in enumerate(BARS): pad(i * BAR, BAR, CH[c][2][:3], [1.0, 1.0, 0.85, 0.9, 1.0, 1.05, 1.0, 1.0, 0.85, 1.0, 1.05, 1.0, 0.9, 0.95, 0.85, 1.0, 1.0, 1.0, 1.0][i])
+BARS = ['Cm', 'Cm', 'Fm', 'Gm', 'Eb', 'Bb', 'Cm', 'G', 'Fm', 'Bb', 'Eb', 'Bb', 'Ab', 'Bb', 'Eb', 'Bb', 'G']
+for i, c in enumerate(BARS): pad(i * BAR, BAR, CH[c][2][:3], [1.0, 1.0, 0.9, 0.95, 1.0, 1.05, 0.85, 1.0, 0.95, 1.05, 0.9, 1.0, 0.95, 1.0, 1.05, 1.05, 1.0][i])
 def sneak(i, c, w=1., lead=()):   # tiptoe: a walking bass, off-beat plucks, brushes
     t = i * BAR; a, b, ch = CH[c]
     for q, n, v in ((0, a, .85), (1, b, .6), (2, a, .75), (2.75, b, .45), (3.25, a, .55)): tuba(t + q * B, n, v * w, .2)
@@ -65,15 +65,14 @@ def sneak(i, c, w=1., lead=()):   # tiptoe: a walking bass, off-beat plucks, bru
     for q in (1, 3): clap(t + q * B, .22 * w)
     for q, n in lead: glock(t + q * B, n, .24 * w)
 HOOK = [(0, 'C5'), (.5, 'Eb5'), (1, 'G5'), (2, 'C6'), (2.5, 'Bb5'), (3, 'G5')]
-bounce(0, 'Cm', 1.05, HOOK); chase(1, 'Cm', 1.05, [(0, 'C6'), (1, 'G5'), (2, 'Eb5'), (3, 'C5')]); sneak(2, 'Fm', .9, [(0, 'Ab5'), (1.5, 'F5')])   # bites; who
-sneak(3, 'Gm', .95, [(0, 'D6'), (1, 'Bb5'), (2, 'G5')]); bounce(4, 'Eb', 1., [(0, 'G5'), (.75, 'Bb5'), (1.5, 'Eb6')])   # the plan
-chase(5, 'Bb', 1.05, [(0, 'D6'), (.5, 'F6'), (1, 'D6'), (2, 'Bb5')]); bounce(6, 'Eb', 1.05, [(0, 'Eb6'), (1, 'Bb5'), (2, 'G5'), (3, 'Bb5')])   # open to everyone
-bounce(7, 'Bb', 1., [(0, 'F5'), (.5, 'Bb5'), (1, 'D6')]); chase(8, 'Gm', .95, [(0, 'Bb5'), (1, 'D6'), (2, 'G6')])   # huts to bricks
-sneak(9, 'Cm', .9, [(0, 'G5'), (1.5, 'Eb5')]); bounce(10, 'Ab', 1.05, [(0, 'C6'), (.5, 'Ab5'), (1, 'Eb5'), (2, 'Ab5')])   # stays; steps back
-bounce(11, 'Bb', 1.05, [(0, 'D6'), (.5, 'D6'), (1, 'F6'), (1.5, 'D6'), (2, 'Bb5')]); sneak(12, 'Eb', .8, [(0, 'G5')])   # five feet; not that kind
-sneak(13, 'Bb', .95, [(0, 'F5'), (1, 'D5'), (2, 'Bb5')]); sneak(14, 'Fm', .85, [(0, 'Ab5'), (2, 'C6')])   # the tape
-chase(15, 'Bb', 1., [(0, 'Bb5'), (1, 'D6'), (2, 'F6')]); chase(16, 'Ab', 1., [(0, 'Eb6'), (1, 'C6'), (2, 'Ab5')])   # to the train
-bounce(17, 'Cm', 1., HOOK); chase(18, 'G', 1., [(0, 'D5'), (1, 'G5'), (2, 'B5'), (3, 'D6')])
+bounce(0, 'Cm', 1.05, HOOK); chase(1, 'Cm', 1.05, [(0, 'C6'), (1, 'G5'), (2, 'Eb5'), (3, 'C5')]); sneak(2, 'Fm', .95, [(0, 'Ab5'), (1.5, 'F5')])   # bites; for sale
+bounce(3, 'Gm', 1., [(0, 'D6'), (1, 'Bb5'), (2, 'G5')]); bounce(4, 'Eb', 1., [(0, 'G5'), (.75, 'Bb5'), (1.5, 'Eb6')])   # this hole, too; the covered path
+chase(5, 'Bb', 1.05, [(0, 'D6'), (.5, 'F6'), (1, 'D6'), (2, 'Bb5')]); sneak(6, 'Cm', .9, [(0, 'G5'), (1.5, 'Eb5')])   # people; your lot
+chase(7, 'G', 1., [(0, 'D5'), (.5, 'G5'), (1, 'B5'), (1.5, 'D6')]); bounce(8, 'Fm', 1., [(0, 'Ab5'), (1, 'C6'), (2, 'F6')])   # bricks; no, no, no
+chase(9, 'Bb', 1.05, [(0, 'Bb5'), (1, 'D6'), (2, 'F6')]); sneak(10, 'Eb', .9, [(0, 'G5'), (1.5, 'Bb5')])   # let people through; tables
+bounce(11, 'Bb', 1.05, [(0, 'D6'), (.5, 'D6'), (1, 'F6'), (2, 'Bb5')]); sneak(12, 'Ab', .95, [(0, 'C6'), (1, 'Ab5'), (2, 'Eb5')])   # stamp; measure
+chase(13, 'Bb', 1., [(0, 'Bb5'), (1, 'D6'), (2, 'F6')]); bounce(14, 'Eb', 1.05, [(0, 'Eb6'), (1, 'Bb5'), (2, 'G5'), (3, 'Bb5')])   # twice; in between
+chase(15, 'Bb', 1.05, [(0, 'F5'), (.5, 'Bb5'), (1, 'D6'), (2, 'F6')]); chase(16, 'G', 1., [(0, 'D5'), (1, 'G5'), (2, 'B5'), (3, 'D6')])   # feet; round again
 n = int(.9 * SR); ir = rng.standard_normal((n, 2)) * np.exp(-np.arange(n) / SR * 7)[:, None]; ir = filt(filt(ir, 6000), 300, 'high'); ir /= np.sqrt((ir ** 2).sum(0))
 send = bus['mar'] * .6 + bus['pad'] * .3 + bus['glock'] * .7 + bus['perc'] * .2 + bus['brass'] * .4; wet = np.stack([fftconvolve(send[:, c], ir[:, c])[:T] for c in (0, 1)], 1)
 mix = bus['mar'] * .8 + bus['bass'] * .42 + bus['perc'] * .5 + bus['glock'] * .5 + bus['brass'] * .4 + bus['pad'] * .26 + wet * .3
@@ -84,4 +83,4 @@ vo = re.findall(r'"(vo\d\d)": ([\d.]+)', (R / 'tools/build.py').read_text()); d 
 for k, s in vo: g[int(max(0, float(s) - .1) * SR):int((float(s) + d[k] + .05) * SR)] = .5   # dips under the voice
 k = int(.2 * SR); g = np.convolve(np.pad(g, k, mode='wrap'), np.hanning(k) / np.hanning(k).sum(), 'same')[k:-k]
 sf.write(sys.argv[1], out * g[:, None], SR, subtype='PCM_16')
-print('rms per bar', [round(float(np.sqrt((out[int(i * BAR * SR):int((i + 1) * BAR * SR)] ** 2).mean())), 3) for i in range(19)], 'seam', round(float(np.abs(out[-1] - out[0]).max()), 4))
+print('rms per bar', [round(float(np.sqrt((out[int(i * BAR * SR):int((i + 1) * BAR * SR)] ** 2).mean())), 3) for i in range(17)], 'seam', round(float(np.abs(out[-1] - out[0]).max()), 4))

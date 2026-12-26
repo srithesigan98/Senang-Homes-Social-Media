@@ -1,17 +1,16 @@
 TITLE = "Something took a bite out of this shop"
-GAP, TAIL, BGM = {"vo01": .42, "vo02": .5, "vo05": .5, "vo06": .5, "vo07": .5}, .62, .3
+GAP, TAIL, BGM = {"vo01": .4, "vo02": .4, "vo04": .4, "vo05": .45, "vo07": .45}, .62, .3
 def notes(W, E, F):
-    return [(W("vo03", 0), W("vo04", 0) - .32, "Raffles' town plan, Singapore, 1822.<br>His words, made shorter."), (W("vo04", 0), W("vo05", 0) - .3, "KL's building rules of 1884,<br>under Frank Swettenham."), (W("vo06", 0), W("vo08", 0) - .3, "Kaki = foot. Lima = five.<br>Real widths differ, street by street.")]
+    return [(W("vo02", 5), W("vo03", 0) - .3, "Shoplot = a shop in a row.<br>Not every row has a covered path."), (W("vo04", 0), W("vo05", 0) - .3, "Often, not always. Check the title<br>and the lot plan before you buy."), (W("vo05", 6), W("vo06", 0) - .3, "Street, Drainage and Building<br>Act 1974, section 46."), (W("vo06", 3), W("vo07", 0) - .3, "Lulus = approved.<br>Rules differ by council.")]
 def sfx(W, E, F):
-    cut = [("vo02", .34), ("vo03", .36), ("vo04", .32), ("vo05", .3), ("vo06", .36), ("vo07", .36), ("vo08", .36), ("vo09", .3)]
-    bite = lambda t: [("impact-soft", t, .5), ("tock", t + .02, .5), ("paper-riffle", t + .04, .5), ("tap", t + .28, .3), ("tick", t + .4, .3)]
+    cut = [("vo02", .34), ("vo03", .34), ("vo04", .32), ("vo05", .3), ("vo06", .34), ("vo07", .36), ("vo08", .36), ("vo09", .3)]
     return [*[("whoosh-b" if i % 2 else "whoosh-a", W(v, 0) - c - .02, .34) for i, (v, c) in enumerate(cut)], *[("paper-flip" if i % 2 else "paper-riffle", W(v, 0) - c, .3) for i, (v, c) in enumerate(cut)],
-        ("whoosh-a", W("vo01", 8), .24), *bite(W("vo01", 10)), ("whoosh-b", W("vo01", 12), .24), *bite(W("vo01", 14)),
-        ("tap", W("vo02", 0), .5), ("impact-soft", W("vo02", 4), .46), ("boing", W("vo02", 4) + .1, .2), ("splash", W("vo02", 7), .3), ("pop-b", W("vo02", 9), .36),
-        ("tap", W("vo03", 0), .5), ("paper-flip", W("vo03", 2), .5), ("tap", W("vo03", 3), .4), ("whoosh-b", W("vo03", 4) - .3, .34), ("splash", W("vo03", 9), .16), ("pop-a", W("vo03", 9), .4), ("pop-b", W("vo03", 13), .4),
-        ("tap", W("vo04", 0), .5), *[("impact-soft" if i % 2 else "tock", W("vo04", 5) + i * .16, .36) for i in range(4)], ("ding", W("vo04", 10), .3), ("tap", W("vo04", 9), .4),
-        ("tap", W("vo05", 1), .4), ("boing", W("vo05", 2), .2), *[("tock", W("vo05", 6) + i * .14, .36) for i in range(4)], ("impact-soft", W("vo05", 7) + .3, .36), ("ding", W("vo05", 7) + .3, .24),
-        ("pop-b", W("vo06", 3), .4), ("boing", W("vo06", 5), .26), *[("tap" if i % 2 else "tock", W("vo06", 5) + .1 + i * .12, .26) for i in range(5)], ("impact", W("vo06", 8), .36),
-        ("whoosh-a", W("vo07", 1), .3), *[("tick", W("vo07", 1) + i * .09, .3) for i in range(5)], ("pop-a", W("vo07", 7), .4), ("whoosh-b", W("vo07", 9), .24), ("tick", W("vo07", 11), .36),
-        ("splash", W("vo08", 7), .2), ("tap", W("vo08", 5), .4), ("pop-b", W("vo08", 9), .3), ("chirp", W("vo08", 11), .2), ("ding", W("vo08", 17), .36), ("tap", W("vo08", 12), .4),
+        ("impact-soft", .06, .3), ("impact", W("vo01", 10), .5), ("creak", W("vo01", 10) + .1, .2), ("impact", W("vo01", 14), .5), ("creak", W("vo01", 14) + .1, .2),
+        ("pop-a", W("vo02", 2) - .1, .4), ("whoosh-a", W("vo02", 5) - .1, .26), ("impact-soft", W("vo02", 7), .4), ("tick", W("vo02", 8), .3),
+        *[("tap" if i % 2 else "tock", W("vo03", 0) + i * .27, .18) for i in range(11)], ("tap", W("vo03", 2) - .1, .4), ("chirp", W("vo03", 5), .2),
+        ("tick", W("vo04", 1), .4), ("tap", W("vo04", 4), .4), *[("tock" if i % 2 else "tap", W("vo04", 5) - .12 + i * .1, .36) for i in range(8)], ("impact", W("vo04", 10), .5), ("whoosh-b", W("vo04", 10) + .14, .3),
+        ("impact-soft", W("vo05", 0), .46), ("tick", W("vo05", 1), .4), ("impact-soft", W("vo05", 2), .46), ("tick", W("vo05", 3), .4), ("impact-soft", W("vo05", 4), .46), ("tick", W("vo05", 5), .4), ("whoosh-a", W("vo05", 6), .4), ("ding", W("vo05", 8), .3),
+        ("tap", W("vo06", 0), .4), ("whoosh-b", W("vo06", 3) - .1, .3), ("impact", W("vo06", 7), .46), ("ding", W("vo06", 7) + .15, .3),
+        ("tap", W("vo07", 0), .4), ("whoosh-a", W("vo07", 5), .36), ("tock", W("vo07", 5) + .5, .4), ("whoosh-b", W("vo07", 9), .36), ("tock", W("vo07", 9) + .4, .4),
+        ("pop-b", W("vo08", 1), .34), *[("tap" if i % 2 else "tock", W("vo08", 4) + i * .17, .28) for i in range(9)],
         ("tap", W("vo09", 0), .5), ("tap", W("vo09", 1), .5), ("pop-b", E("vo09"), .4), ("paper-flip", F - .4, .3)]

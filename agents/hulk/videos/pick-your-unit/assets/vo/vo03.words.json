@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Home",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "B",
+  "start": 0.278,
+  "end": 0.477
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.477,
+  "end": 0.626
+ },
+ {
+  "id": "w3",
+  "text": "opposite",
+  "start": 0.626,
+  "end": 1.024
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.024,
+  "end": 1.173
+ },
+ {
+  "id": "w5",
+  "text": "bin",
+  "start": 1.173,
+  "end": 1.372
+ },
+ {
+  "id": "w6",
+  "text": "room.",
+  "start": 1.372,
+  "end": 1.62
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 1.88,
+  "end": 2.047
+ },
+ {
+  "id": "w8",
+  "text": "very",
+  "start": 2.047,
+  "end": 2.326
+ },
+ {
+  "id": "w9",
+  "text": "short",
+  "start": 2.326,
+  "end": 2.661
+ },
+ {
+  "id": "w10",
+  "text": "walk.",
+  "start": 2.661,
+  "end": 2.94
+ },
+ {
+  "id": "w11",
+  "text": "And",
+  "start": 3.2,
+  "end": 3.425
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 3.425,
+  "end": 3.593
+ },
+ {
+  "id": "w13",
+  "text": "very",
+  "start": 3.593,
+  "end": 3.874
+ },
+ {
+  "id": "w14",
+  "text": "long",
+  "start": 3.874,
+  "end": 4.099
+ },
+ {
+  "id": "w15",
+  "text": "smell.",
+  "start": 4.099,
+  "end": 4.38
+ }
+]

@@ -1,98 +1,74 @@
 [
  {
   "id": "w0",
-  "text": "1822.",
+  "text": "It's",
   "start": 0.04,
-  "end": 1.04
+  "end": 0.273
  },
  {
   "id": "w1",
-  "text": "Raffles",
-  "start": 1.38,
-  "end": 1.83
+  "text": "the",
+  "start": 0.273,
+  "end": 0.448
  },
  {
   "id": "w2",
-  "text": "plans",
-  "start": 1.83,
-  "end": 2.217
+  "text": "kaki",
+  "start": 0.448,
+  "end": 0.74
  },
  {
   "id": "w3",
-  "text": "Singapore.",
-  "start": 2.217,
-  "end": 2.86
+  "text": "lima.",
+  "start": 0.74,
+  "end": 1.09
  },
  {
   "id": "w4",
-  "text": "Every",
-  "start": 3.16,
-  "end": 3.408
+  "text": "The",
+  "start": 1.36,
+  "end": 1.535
  },
  {
   "id": "w5",
-  "text": "house",
-  "start": 3.408,
-  "end": 3.655
+  "text": "covered",
+  "start": 1.535,
+  "end": 1.886
  },
  {
   "id": "w6",
-  "text": "must",
-  "start": 3.655,
-  "end": 3.903
+  "text": "path,",
+  "start": 1.886,
+  "end": 2.12
  },
  {
   "id": "w7",
-  "text": "have",
-  "start": 3.903,
-  "end": 4.101
+  "text": "in",
+  "start": 2.25,
+  "end": 2.386
  },
  {
   "id": "w8",
-  "text": "a",
-  "start": 4.101,
-  "end": 4.249
+  "text": "front",
+  "start": 2.386,
+  "end": 2.657
  },
  {
   "id": "w9",
-  "text": "covered",
-  "start": 4.249,
-  "end": 4.546
+  "text": "of",
+  "start": 2.657,
+  "end": 2.793
  },
  {
   "id": "w10",
-  "text": "path",
-  "start": 4.546,
-  "end": 4.744
+  "text": "the",
+  "start": 2.793,
+  "end": 2.929
  },
  {
   "id": "w11",
-  "text": "in",
-  "start": 4.744,
-  "end": 4.893
- },
- {
-  "id": "w12",
-  "text": "front,",
-  "start": 4.893,
-  "end": 5.19
- },
- {
-  "id": "w13",
-  "text": "open",
-  "start": 5.43,
-  "end": 5.757
- },
- {
-  "id": "w14",
-  "text": "to",
-  "start": 5.757,
-  "end": 5.974
- },
- {
-  "id": "w15",
-  "text": "everyone.",
-  "start": 5.974,
-  "end": 6.41
+  "text": "shops.",
+  "start": 2.929,
+  "end": 3.2
  }
 ]

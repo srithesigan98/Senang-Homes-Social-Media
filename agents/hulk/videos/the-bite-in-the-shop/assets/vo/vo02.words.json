@@ -1,62 +1,74 @@
 [
  {
   "id": "w0",
-  "text": "Who",
+  "text": "Buying",
   "start": 0.04,
-  "end": 0.193
+  "end": 0.206
  },
  {
   "id": "w1",
-  "text": "did",
-  "start": 0.193,
-  "end": 0.345
+  "text": "a",
+  "start": 0.206,
+  "end": 0.288
  },
  {
   "id": "w2",
-  "text": "it?",
-  "start": 0.345,
-  "end": 0.46
+  "text": "shoplot",
+  "start": 0.288,
+  "end": 0.537
  },
  {
   "id": "w3",
-  "text": "A",
-  "start": 0.55,
-  "end": 0.745
+  "text": "in",
+  "start": 0.537,
+  "end": 0.619
  },
  {
   "id": "w4",
-  "text": "rule.",
-  "start": 0.745,
-  "end": 1.07
+  "text": "Malaysia?",
+  "start": 0.619,
+  "end": 0.84
  },
  {
   "id": "w5",
-  "text": "And",
-  "start": 1.27,
-  "end": 1.45
+  "text": "You",
+  "start": 0.94,
+  "end": 1.041
  },
  {
   "id": "w6",
-  "text": "a",
-  "start": 1.45,
-  "end": 1.585
+  "text": "may",
+  "start": 1.041,
+  "end": 1.141
  },
  {
   "id": "w7",
-  "text": "lot",
-  "start": 1.585,
-  "end": 1.81
+  "text": "be",
+  "start": 1.141,
+  "end": 1.242
  },
  {
   "id": "w8",
-  "text": "of",
-  "start": 1.81,
-  "end": 1.945
+  "text": "buying",
+  "start": 1.242,
+  "end": 1.393
  },
  {
   "id": "w9",
-  "text": "rain.",
-  "start": 1.945,
-  "end": 2.17
+  "text": "this",
+  "start": 1.393,
+  "end": 1.494
+ },
+ {
+  "id": "w10",
+  "text": "hole,",
+  "start": 1.494,
+  "end": 1.62
+ },
+ {
+  "id": "w11",
+  "text": "too.",
+  "start": 1.91,
+  "end": 3.47
  }
 ]
