@@ -540,22 +540,42 @@ calendar:
        title: "Someone can freeze your house sale", object: "a sold house, its seller and its buyer frozen in one block of ice, with a penguin's MINE! flag on top",
        project: videos/frozen-house-sale,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 322 to 329, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
+    - {date: 2027-03-12, slug: won-now-run, type: education, angle: curiosity-loop,
+       title: "You won this house at an auction. Now, run!", object: "an angry alarm clock that chases a goose with a house key",
+       project: videos/won-now-run,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 30 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 257, 263 and 267A, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
     - {date: 2027-03-13, slug: pick-your-unit, type: education, angle: curiosity-loop,
        title: "Which home would you pick?", object: "four doors that hop and call to a buyer",
        project: videos/pick-your-unit,
        note: "paper cut, Vox style (owner: 'paper cut vox style', and 'within the scope' of Malaysian real estate), English Kokoro voice, 38.8 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; keep a week away from kl-has-no-shadows (22 March); what each position is like (lift, bin room, sun) was read through search only", status: ready}
+    - {date: 2027-03-14, slug: bill-that-eats-houses, type: education, angle: curiosity-loop,
+       title: "This tiny bill can eat your house", object: "a tiny land rent bill with a knife and fork that swallows a house",
+       project: videos/bill-that-eats-houses,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 94 to 100, 131 and 133, and the Strata Titles Act, Act 318, sections 23C to 23H, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
     - {date: 2027-03-15, slug: the-bite-in-the-shop, type: education, angle: curiosity-loop,
        title: "Something took a bite out of this shop", object: "a row of shophouses with a bite out of the ground floor",
        project: videos/the-bite-in-the-shop,
        note: "paper cut, Vox style (owner: 'paper cut vox style', and 'within the scope' of Malaysian real estate), English Kokoro voice, 34.7 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the rules were read in the Street, Drainage and Building Act 1974, sections 46 and 70, but no lawyer has looked at it; 'often inside your lot' and the council permit were read through search only", status: ready}
+    - {date: 2027-03-16, slug: condo-court-no-lawyers, type: education, angle: curiosity-loop,
+       title: "Take your condo to court. No lawyers allowed.", object: "a hornbill that drags its walking condo to a tiny court",
+       project: videos/condo-court-no-lawyers,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 34 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the Strata Management Act 2013, Act 757, sections 102 to 123; the RM250,000 claim limit is in the small print only; a day before two-bays-one-way-out and eight before your-condo-can-clamp-your-car, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
     - {date: 2027-03-17, slug: two-bays-one-way-out, type: education, angle: curiosity-loop,
        title: "Two parking bays, one way out", object: "a red car stuck behind a sleeping blue one",
        project: videos/two-bays-one-way-out,
        note: "paper cut, Vox style (owner: 'paper cut vox style', and 'within the scope' of Malaysian real estate), English Kokoro voice, 37.7 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; one-flat-414-bays (28 February) gives the same last tip, keep them two weeks apart; read through search only", status: ready}
+    - {date: 2027-03-18, slug: gold-in-your-garden, type: education, angle: curiosity-loop,
+       title: "Found gold in your garden? It's not yours.", object: "a shy lump of gold that peeps out of the ground behind a house",
+       project: videos/gold-in-your-garden,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 40, 44, 45, 70 and 426, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
     - {date: 2027-03-19, slug: someone-bought-your-view, type: education, angle: curiosity-loop,
        title: "Someone just bought your view", object: "a view that is pulled away like a poster, with a tower behind it",
        project: videos/someone-bought-your-view,
        note: "paper cut, Vox style (owner: 'paper cut vox style', and 'within the scope' of Malaysian real estate), English Kokoro voice, 37.8 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the zones were read in the Kuala Lumpur Local Plan 2040, Volume 1, Part 1: check for amendments before it posts", status: ready}
+    - {date: 2027-03-20, slug: path-through-your-garden, type: education, angle: curiosity-loop,
+       title: "Your neighbour can get a path through your garden", object: "a garden path that rolls out like a carpet, with goats on it",
+       project: videos/path-through-your-garden,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 387 to 395, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
     - {date: 2027-03-21, slug: wall-that-holds-neighbours, type: education, angle: curiosity-loop,
        title: "Don't knock down this wall", object: "a wall with a face that holds up the family upstairs",
        project: videos/wall-that-holds-neighbours,

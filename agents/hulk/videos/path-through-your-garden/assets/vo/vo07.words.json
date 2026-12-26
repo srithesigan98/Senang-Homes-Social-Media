@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.2,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.5,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 0.66,
+  "end": 0.86
+ },
+ {
+  "id": "w4",
+  "text": "land,",
+  "start": 0.86,
+  "end": 1.34
+ },
+ {
+  "id": "w5",
+  "text": "check",
+  "start": 1.34,
+  "end": 1.6
+ },
+ {
+  "id": "w6",
+  "text": "two",
+  "start": 1.6,
+  "end": 1.86
+ },
+ {
+  "id": "w7",
+  "text": "things.",
+  "start": 1.86,
+  "end": 2.54
+ },
+ {
+  "id": "w8",
+  "text": "Is",
+  "start": 2.54,
+  "end": 2.685
+ },
+ {
+  "id": "w9",
+  "text": "there",
+  "start": 2.685,
+  "end": 2.878
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 2.878,
+  "end": 3.023
+ },
+ {
+  "id": "w11",
+  "text": "road",
+  "start": 3.023,
+  "end": 3.265
+ },
+ {
+  "id": "w12",
+  "text": "in?",
+  "start": 3.265,
+  "end": 3.72
+ },
+ {
+  "id": "w13",
+  "text": "And",
+  "start": 3.72,
+  "end": 3.911
+ },
+ {
+  "id": "w14",
+  "text": "is",
+  "start": 3.911,
+  "end": 4.055
+ },
+ {
+  "id": "w15",
+  "text": "there",
+  "start": 4.055,
+  "end": 4.246
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 4.246,
+  "end": 4.39
+ },
+ {
+  "id": "w17",
+  "text": "path",
+  "start": 4.39,
+  "end": 4.581
+ },
+ {
+  "id": "w18",
+  "text": "through?",
+  "start": 4.581,
+  "end": 4.86
+ }
+]

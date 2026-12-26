@@ -1,0 +1,152 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.255,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "owner",
+  "start": 0.423,
+  "end": 0.704
+ },
+ {
+  "id": "w3",
+  "text": "asks",
+  "start": 0.704,
+  "end": 0.984
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.984,
+  "end": 1.153
+ },
+ {
+  "id": "w5",
+  "text": "land",
+  "start": 1.153,
+  "end": 1.433
+ },
+ {
+  "id": "w6",
+  "text": "office.",
+  "start": 1.433,
+  "end": 1.77
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.11,
+  "end": 2.278
+ },
+ {
+  "id": "w8",
+  "text": "they",
+  "start": 2.278,
+  "end": 2.447
+ },
+ {
+  "id": "w9",
+  "text": "can",
+  "start": 2.447,
+  "end": 2.615
+ },
+ {
+  "id": "w10",
+  "text": "draw",
+  "start": 2.615,
+  "end": 2.825
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 2.825,
+  "end": 2.952
+ },
+ {
+  "id": "w12",
+  "text": "path,",
+  "start": 2.952,
+  "end": 3.12
+ },
+ {
+  "id": "w13",
+  "text": "to",
+  "start": 3.21,
+  "end": 3.412
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 3.412,
+  "end": 3.564
+ },
+ {
+  "id": "w15",
+  "text": "public",
+  "start": 3.564,
+  "end": 3.917
+ },
+ {
+  "id": "w16",
+  "text": "road.",
+  "start": 3.917,
+  "end": 4.17
+ },
+ {
+  "id": "w17",
+  "text": "Or",
+  "start": 4.43,
+  "end": 4.617
+ },
+ {
+  "id": "w18",
+  "text": "a",
+  "start": 4.617,
+  "end": 4.757
+ },
+ {
+  "id": "w19",
+  "text": "river.",
+  "start": 4.757,
+  "end": 4.99
+ },
+ {
+  "id": "w20",
+  "text": "Or",
+  "start": 5.23,
+  "end": 5.434
+ },
+ {
+  "id": "w21",
+  "text": "even,",
+  "start": 5.434,
+  "end": 5.74
+ },
+ {
+  "id": "w22",
+  "text": "a",
+  "start": 5.83,
+  "end": 5.991
+ },
+ {
+  "id": "w23",
+  "text": "railway",
+  "start": 5.991,
+  "end": 6.421
+ },
+ {
+  "id": "w24",
+  "text": "station.",
+  "start": 6.421,
+  "end": 6.85
+ }
+]
