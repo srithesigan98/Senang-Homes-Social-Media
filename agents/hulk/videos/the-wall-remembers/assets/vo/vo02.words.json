@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Fresh",
+  "start": 0.05,
+  "end": 0.355
+ },
+ {
+  "id": "w1",
+  "text": "paint.",
+  "start": 0.355,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "New",
+  "start": 0.85,
+  "end": 1.103
+ },
+ {
+  "id": "w3",
+  "text": "gate.",
+  "start": 1.103,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "Such",
+  "start": 1.64,
+  "end": 1.932
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.932,
+  "end": 2.107
+ },
+ {
+  "id": "w6",
+  "text": "pretty",
+  "start": 2.107,
+  "end": 2.458
+ },
+ {
+  "id": "w7",
+  "text": "house.",
+  "start": 2.458,
+  "end": 2.75
+ }
+]
