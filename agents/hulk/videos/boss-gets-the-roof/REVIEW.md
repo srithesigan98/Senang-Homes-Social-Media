@@ -1,0 +1,13 @@
+# Review: The best view in this condo belongs to the dog.
+- **Built:** owner said "next content" on 2026-12-26. Talisa at Bangsar Hill Park was picked because it had no film of its own, the BANGSAR reply was already set up, and because one thing about it is easy to love: a pet-friendly park on the roof. All characters and drawings are our own.
+- **Measured:** to be filled in from the finished file (still rendering).
+- **`hyperframes check`:** 0 errors. Warnings kept: the small print is under 28 px and sits near the top edge, the counting digits, sound effects that overlap on purpose. "BANGSAR HILL PARK, KL" now stays longer than in the first check.
+- **Looked at:** two frames per second of the finished file, stills of every scene, the joins between the three rendered parts, the loop join.
+- **Fixed on the way:** the sofa hid the skyline that the first line talks about; Boss walked out of the picture at the three doors; black patches on the bare roof; a beard as wide as the dog; sound effects that sat on the words "Boss", "roof" and "Grass".
+- **Speech:** to be filled in from the final sound. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, to be measured on the finished file (owner rule, 2026-12-23).
+- **Checked against the source:** see the table in SCRIPT.md.
+- **Confirm with the developer:** that the pet-friendly rooftop park is on Tower B's own roof, that a dog of any allowed breed may use it, that agents' posts are allowed and covered, and the use of the rooftop picture.
+- **Before posting:** the BANGSAR reply in Zernio is still switched on ("Chat with us" and "See price" go to the Talisa page, looked at on 2026-12-26). Recheck Q1 2028 and the price in the Instagram caption, or take that line out. Check the dog rules with the council: we read about them, not the by-law itself.
+- **Never:** say that every pet is allowed, that a home has the best view, or "the tallest". No short stays, no rental returns.
+- **Render:** in three parts (`--start`, `--end`) of 396 frames, joined in the delivery copy. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

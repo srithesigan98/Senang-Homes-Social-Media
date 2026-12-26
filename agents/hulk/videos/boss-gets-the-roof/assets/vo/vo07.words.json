@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "Boss",
+  "start": 0.262,
+  "end": 0.485
+ },
+ {
+  "id": "w2",
+  "text": "needs",
+  "start": 0.485,
+  "end": 0.818
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.818,
+  "end": 0.985
+ },
+ {
+  "id": "w4",
+  "text": "human.",
+  "start": 0.985,
+  "end": 1.43
+ },
+ {
+  "id": "w5",
+  "text": "That's",
+  "start": 1.66,
+  "end": 2.01
+ },
+ {
+  "id": "w6",
+  "text": "you.",
+  "start": 2.01,
+  "end": 2.29
+ }
+]
