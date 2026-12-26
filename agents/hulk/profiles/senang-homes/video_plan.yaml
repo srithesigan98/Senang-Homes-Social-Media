@@ -430,10 +430,10 @@ calendar:
     - {date: 2027-02-14, slug: damansara-was-a-harbour-trial, type: education, angle: curiosity-loop,
        title: "Damansara used to be a harbour (trial reel)", project: videos/damansara-was-a-harbour, trial: true, after: damansara-was-a-harbour,
        note: "the video of 2027-01-31 with its own caption (captions.trial in its post.yaml)", status: ready}
-    - {date: 2027-02-14, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
-       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
-       project: videos/pavilion-square-the-fold,
-       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25)", status: ready}
+    - {date: 2027-02-14, slug: pay-with-love, type: education, angle: curiosity-loop,
+       title: "In Malaysia, you can pay for a house with love", object: "a pink toy doll's house whose title gets a second name on Valentine's Day",
+       project: videos/pay-with-love,
+       note: "glossy pink 3D doll's house (owner: 'barbie style content'; no Barbie name, logo or likeness), English Kokoro voice, 36.5 s seamless loop, follow CTA (no comment keyword); for Valentine's Day, owner approved the date 2026-12-26; no prices, project or developer names; before it posts recheck on lom.agc.gov.my that no new stamp duty order changes the zero duty between husband and wife", status: ready}
     - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
        title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
        project: videos/pool-with-no-edge,
@@ -524,6 +524,14 @@ calendar:
        title: "Don't trust your property agent. Scan them.", object: "an agent's name tag with a photo, a number and a QR code",
        project: videos/scan-your-agent,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; it says 'not even ours', so before it posts every Senang Homes negotiator's own tag must scan and match; no project or developer names; the fine (up to RM300,000) was read through search only and stays out of the TikTok caption", status: ready}
+    - {date: 2027-03-07, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
+       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
+       project: videos/pavilion-square-the-fold,
+       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25), then from 2027-02-14 for pay-with-love (owner, 2026-12-26)", status: ready}
+    - {date: 2027-03-08, slug: your-pet-has-three-days, type: education, angle: curiosity-loop,
+       title: "Your pet has three days", object: "a ginger cat with a ticking clock on its collar that says 3 DAYS",
+       project: videos/your-pet-has-three-days,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; never says pets are allowed; every rule is quoted from the Strata Management Regulations 2015, by-law 14, and Act 757, sections 32 and 70", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,

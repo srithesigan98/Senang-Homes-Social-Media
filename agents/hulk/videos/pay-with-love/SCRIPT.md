@@ -1,6 +1,6 @@
 # In Malaysia, you can pay for a house with love
 
-**Status: built 25 Dec 2026, made for 14 February 2027 (Valentine's Day). Not on the calendar yet.**
+**Status: built 25 Dec 2026, on the calendar for 14 February 2027 (Valentine's Day).**
 
 **Style:** glossy pink toy doll's house, 3D, asked for by the owner ("use barbie style content"). The dolls, clothes, house, lettering and jingle are our own. No Barbie or Ken name, logo, lettering or likeness, on screen or in the captions. Logo top right for the whole video.
 

@@ -15,7 +15,7 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 8 | One flat. 414 parking bays | `one-flat-414-bays` | on `main`, 28 Feb 2027 |
 | 9 | Your shoes are breaking the rules | `your-shoes-break-the-rules` | on `main`, 20 Feb 2027 |
 | 8 | Floor 88 is really floor 46 | `floor-88-is-46` | on `main`, 23 Feb 2027 |
-| 10 | Your pet has three days | `your-pet-has-three-days` | on the branch, waiting for the owner's date |
+| 10 | Your pet has three days | `your-pet-has-three-days` | on `main`, 8 Mar 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
@@ -24,6 +24,6 @@ The facts for the car are in the by-laws, P.U.(A) 107/2015, Third Schedule, read
 - **They can clamp your car without telling you.** By-law 25(1) and (2): towed or clamped "without prior notice", with a cap on the clamp fee (no money amount on screen).
 - **Your building is insured. Your sofa is not.** Act 757, section 93: the management insures "the building". What a policy leaves out is not in the Act, so it needs an insurer's page.
 
-Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), waiting for the owner's date.
+Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 
 Done by others, not to repeat: missing lift floors and 3A (`Floor 88 is really floor 46`, 23 Feb 2027).

@@ -1,6 +1,6 @@
 # Your pet has three days
 
-**Status: built 26 Dec 2026. Not on the calendar yet.**
+**Status: built 26 Dec 2026, on the calendar for 8 March 2027.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and the reels after it, same voice and birds. World, characters and copy are our own. Logo top right for the whole video.
 
