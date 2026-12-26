@@ -1,6 +1,6 @@
 # Your towel is not allowed out.
 
-**Status: built 26 Dec 2026, waiting for the owner's date.**
+**Status: built 26 Dec 2026, on the calendar for 5 April 2027.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and the reels after it, same voice and birds. World, characters and copy are our own. Logo top right for the whole video.
 

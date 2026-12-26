@@ -18,8 +18,8 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 10 | Your pet has three days | `your-pet-has-three-days` | on `main`, 8 Mar 2027 |
 | 11 | Your condo can clamp your car | `your-condo-can-clamp-your-car` | on `main`, 24 Mar 2027 |
 | 12 | Your condo is insured. Your sofa is not | `your-sofa-is-not-insured` | on `main`, 27 Mar 2027 |
-| 13 | Your towel is not allowed out | `your-towel-is-not-allowed-out` | on the branch, waiting for the owner's date |
-| 14 | At 11pm your karaoke has to whisper | `your-karaoke-has-to-whisper` | on the branch, waiting for the owner's date |
+| 13 | Your towel is not allowed out | `your-towel-is-not-allowed-out` | on `main`, 5 Apr 2027 |
+| 14 | At 11pm your karaoke has to whisper | `your-karaoke-has-to-whisper` | on `main`, 12 Apr 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
