@@ -592,6 +592,10 @@ calendar:
        title: "Your condo can clamp your car", object: "a wheel clamp as a yellow car park creature with one eye that bites a small red car",
        project: videos/your-condo-can-clamp-your-car,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Threads and Instagram text; every rule is quoted from the Strata Management Regulations 2015, by-law 25; a week after two-bays-one-way-out (17 March), which also has a red car", status: ready}
+    - {date: 2027-03-27, slug: your-sofa-is-not-insured, type: education, angle: curiosity-loop,
+       title: "Your condo is insured. Your sofa is not.", object: "a condo in a yellow raincoat next to a mint sofa that stands in the rain",
+       project: videos/your-sofa-is-not-insured,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project, developer or insurer names; no money amounts in the video or on TikTok, the RM50 limit on the copy fee is in the Instagram text; law quoted from the Strata Management Act 2013, section 93, and by-laws 3(6) and 8(7)", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
