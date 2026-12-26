@@ -18,6 +18,9 @@ DISPLAY = {
     "vo07": "So scan first. Pay later.",
     "vo08": "Follow senanghomes,{2} for more info.",
 }
+HAND = {  # starts read off the waveform where a short stop inside a word fooled the aligner
+    "vo04": [.04, .14, .43, .52, .72, 1.47, 1.97, 2.13, 2.47, 2.87, 3.47, 3.6, 3.9, 4.1, 4.35, 4.63, 5.17],
+}
 tok = Tokenizer()
 
 
@@ -101,6 +104,8 @@ def main():
             out.append({"id": f"w{n}", "text": text, "start": times[k][0], "end": times[k + cnt - 1][1]})
             k += cnt
         assert k == len(sw), (vid, k, len(sw))
+        if vid in HAND:
+            for n, st in enumerate(HAND[vid]): out[n]["start"] = st; out[n]["end"] = (HAND[vid] + [5.69])[n + 1]
         (ROOT / f"assets/vo/{vid}.words.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
         summary[vid] = dur
         print(vid, f"dur={dur:.2f}s", f"{len(segs)}/{len(phrases)}", " ".join(f"{w['text']}@{w['start']:.2f}" for w in out))

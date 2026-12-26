@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.228,
+  "end": 0.369
+ },
+ {
+  "id": "w2",
+  "text": "they",
+  "start": 0.369,
+  "end": 0.557
+ },
+ {
+  "id": "w3",
+  "text": "had",
+  "start": 0.557,
+  "end": 0.745
+ },
+ {
+  "id": "w4",
+  "text": "no",
+  "start": 0.745,
+  "end": 0.933
+ },
+ {
+  "id": "w5",
+  "text": "good",
+  "start": 0.933,
+  "end": 1.121
+ },
+ {
+  "id": "w6",
+  "text": "reason?",
+  "start": 1.121,
+  "end": 1.45
+ },
+ {
+  "id": "w7",
+  "text": "They",
+  "start": 1.69,
+  "end": 1.892
+ },
+ {
+  "id": "w8",
+  "text": "must",
+  "start": 1.892,
+  "end": 2.143
+ },
+ {
+  "id": "w9",
+  "text": "pay",
+  "start": 2.143,
+  "end": 2.345
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 2.345,
+  "end": 2.597
+ },
+ {
+  "id": "w11",
+  "text": "your",
+  "start": 2.597,
+  "end": 2.798
+ },
+ {
+  "id": "w12",
+  "text": "loss.",
+  "start": 2.798,
+  "end": 3.0
+ }
+]
