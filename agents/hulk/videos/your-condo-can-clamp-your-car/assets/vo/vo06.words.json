@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Car",
+  "start": 0.05,
+  "end": 0.307
+ },
+ {
+  "id": "w1",
+  "text": "alarm",
+  "start": 0.307,
+  "end": 0.667
+ },
+ {
+  "id": "w2",
+  "text": "keeps",
+  "start": 0.667,
+  "end": 0.975
+ },
+ {
+  "id": "w3",
+  "text": "crying",
+  "start": 0.975,
+  "end": 1.335
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 1.335,
+  "end": 1.592
+ },
+ {
+  "id": "w5",
+  "text": "nothing?",
+  "start": 1.592,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "They",
+  "start": 2.22,
+  "end": 2.422
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 2.422,
+  "end": 2.624
+ },
+ {
+  "id": "w8",
+  "text": "ban",
+  "start": 2.624,
+  "end": 2.826
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 2.826,
+  "end": 3.029
+ },
+ {
+  "id": "w10",
+  "text": "car",
+  "start": 3.029,
+  "end": 3.281
+ },
+ {
+  "id": "w11",
+  "text": "from",
+  "start": 3.281,
+  "end": 3.534
+ },
+ {
+  "id": "w12",
+  "text": "coming",
+  "start": 3.534,
+  "end": 3.837
+ },
+ {
+  "id": "w13",
+  "text": "home.",
+  "start": 3.837,
+  "end": 4.09
+ }
+]

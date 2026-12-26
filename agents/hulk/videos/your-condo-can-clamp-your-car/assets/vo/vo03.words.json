@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Block",
+  "start": 0.02,
+  "end": 0.345
+ },
+ {
+  "id": "w1",
+  "text": "someone's",
+  "start": 0.345,
+  "end": 0.779
+ },
+ {
+  "id": "w2",
+  "text": "car.",
+  "start": 0.779,
+  "end": 1.05
+ },
+ {
+  "id": "w3",
+  "text": "Park",
+  "start": 1.33,
+  "end": 1.653
+ },
+ {
+  "id": "w4",
+  "text": "outside",
+  "start": 1.653,
+  "end": 2.085
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 2.085,
+  "end": 2.247
+ },
+ {
+  "id": "w6",
+  "text": "lines.",
+  "start": 2.247,
+  "end": 2.57
+ },
+ {
+  "id": "w7",
+  "text": "Or",
+  "start": 2.88,
+  "end": 3.084
+ },
+ {
+  "id": "w8",
+  "text": "borrow",
+  "start": 3.084,
+  "end": 3.441
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 3.441,
+  "end": 3.645
+ },
+ {
+  "id": "w10",
+  "text": "neighbour's",
+  "start": 3.645,
+  "end": 4.002
+ },
+ {
+  "id": "w11",
+  "text": "bay,",
+  "start": 4.002,
+  "end": 4.207
+ },
+ {
+  "id": "w12",
+  "text": "for",
+  "start": 4.207,
+  "end": 4.462
+ },
+ {
+  "id": "w13",
+  "text": "just",
+  "start": 4.462,
+  "end": 4.768
+ },
+ {
+  "id": "w14",
+  "text": "five",
+  "start": 4.768,
+  "end": 5.023
+ },
+ {
+  "id": "w15",
+  "text": "minutes.",
+  "start": 5.023,
+  "end": 5.38
+ }
+]
