@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "train,",
+  "start": 0.2,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "needs",
+  "start": 0.54,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.88,
+  "end": 1.107
+ },
+ {
+  "id": "w4",
+  "text": "living",
+  "start": 1.107,
+  "end": 1.447
+ },
+ {
+  "id": "w5",
+  "text": "room.",
+  "start": 1.447,
+  "end": 1.73
+ },
+ {
+  "id": "w6",
+  "text": "Can",
+  "start": 1.99,
+  "end": 2.172
+ },
+ {
+  "id": "w7",
+  "text": "they",
+  "start": 2.172,
+  "end": 2.354
+ },
+ {
+  "id": "w8",
+  "text": "just",
+  "start": 2.354,
+  "end": 2.626
+ },
+ {
+  "id": "w9",
+  "text": "take",
+  "start": 2.626,
+  "end": 2.854
+ },
+ {
+  "id": "w10",
+  "text": "it?",
+  "start": 2.854,
+  "end": 2.99
+ }
+]
