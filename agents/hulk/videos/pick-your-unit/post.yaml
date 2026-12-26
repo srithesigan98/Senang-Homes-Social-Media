@@ -1,0 +1,44 @@
+# Post copy for "Which home would you pick?" (paper cut, Vox style). Sources for every claim: SCRIPT.md. No money amounts, no home projects.
+# On the calendar for 13 March 2027, owner approved the date on 26 Dec 2026.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-pick-your-unit.mp4
+cover: senang-homes-video-pick-your-unit-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Same floor. Same size. Same price. Which home would you pick?
+    🅰️ By the lift: quick mornings. Ding, all night.
+    🅱️ Opposite the bin room: short walk, long smell.
+    ©️ On the corner: more windows, more walls in the sun.
+    🇩 Facing west: great sunsets, very hot teatime.
+    The floor plan shows all of it before you pay. Find the lift, the bin room and north.
+    A, B, C or D?
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🚪 SAME FLOOR. SAME SIZE. SAME PRICE. WHICH HOME WOULD YOU PICK?
+
+    🅰️ HOME A is next to the lift. Fast in the morning. DING, all night.
+    🅱️ HOME B is opposite the bin room. A very short walk, and a very long smell.
+    ☀️ HOME C is on the corner. More windows, more air, and more walls in the sun.
+    🌇 HOME D faces west. Beautiful sunsets, and a very hot teatime.
+
+    Here's the secret: the FLOOR PLAN showed all of this before anyone paid.
+
+    🔍 BEFORE YOU PICK A UNIT, ask for the full floor plan and find
+    ✅ The lift
+    ✅ The bin room
+    ✅ The arrow that points north
+
+    So, A, B, C or D? Tell us in the comments. 👇
+
+    Save this for your next booking day, and follow senanghomes for more information like this.
+
+    #condomalaysia #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
+  tiktok: |-
+    🚪 Same floor, same size, same price. Which home would you pick?
+
+    A: by the lift. B: opposite the bin room. C: on the corner. D: facing west. Tell us below.
+
+    Follow senanghomes for more information like this.
+
+    #condomalaysia #malaysiaproperty #klangvalley #homebuyingtips #senanghomes

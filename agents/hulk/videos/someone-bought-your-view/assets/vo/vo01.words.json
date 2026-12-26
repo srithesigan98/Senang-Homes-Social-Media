@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Someone",
+  "start": 0.02,
+  "end": 0.404
+ },
+ {
+  "id": "w1",
+  "text": "just",
+  "start": 0.404,
+  "end": 0.733
+ },
+ {
+  "id": "w2",
+  "text": "bought",
+  "start": 0.733,
+  "end": 1.007
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 1.007,
+  "end": 1.226
+ },
+ {
+  "id": "w4",
+  "text": "view.",
+  "start": 1.226,
+  "end": 1.5
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.8,
+  "end": 1.964
+ },
+ {
+  "id": "w6",
+  "text": "there",
+  "start": 1.964,
+  "end": 2.128
+ },
+ {
+  "id": "w7",
+  "text": "was",
+  "start": 2.128,
+  "end": 2.291
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.291,
+  "end": 2.414
+ },
+ {
+  "id": "w9",
+  "text": "map",
+  "start": 2.414,
+  "end": 2.578
+ },
+ {
+  "id": "w10",
+  "text": "that",
+  "start": 2.578,
+  "end": 2.742
+ },
+ {
+  "id": "w11",
+  "text": "could",
+  "start": 2.742,
+  "end": 2.906
+ },
+ {
+  "id": "w12",
+  "text": "have",
+  "start": 2.906,
+  "end": 3.07
+ },
+ {
+  "id": "w13",
+  "text": "warned",
+  "start": 3.07,
+  "end": 3.356
+ },
+ {
+  "id": "w14",
+  "text": "you.",
+  "start": 3.356,
+  "end": 3.52
+ }
+]

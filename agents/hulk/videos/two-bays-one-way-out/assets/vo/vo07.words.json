@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.243,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.617,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "sign,",
+  "start": 0.83,
+  "end": 1.097
+ },
+ {
+  "id": "w4",
+  "text": "ask.",
+  "start": 1.097,
+  "end": 1.31
+ },
+ {
+  "id": "w5",
+  "text": "Side",
+  "start": 1.61,
+  "end": 1.918
+ },
+ {
+  "id": "w6",
+  "text": "by",
+  "start": 1.918,
+  "end": 2.164
+ },
+ {
+  "id": "w7",
+  "text": "side,",
+  "start": 2.164,
+  "end": 2.472
+ },
+ {
+  "id": "w8",
+  "text": "or",
+  "start": 2.472,
+  "end": 2.719
+ },
+ {
+  "id": "w9",
+  "text": "tandem?",
+  "start": 2.719,
+  "end": 3.15
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 3.42,
+  "end": 3.597
+ },
+ {
+  "id": "w11",
+  "text": "is",
+  "start": 3.597,
+  "end": 3.73
+ },
+ {
+  "id": "w12",
+  "text": "it",
+  "start": 3.73,
+  "end": 3.863
+ },
+ {
+  "id": "w13",
+  "text": "on",
+  "start": 3.863,
+  "end": 3.997
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 3.997,
+  "end": 4.13
+ },
+ {
+  "id": "w15",
+  "text": "title?",
+  "start": 4.13,
+  "end": 4.44
+ }
+]

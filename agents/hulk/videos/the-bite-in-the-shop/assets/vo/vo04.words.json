@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "often",
+  "start": 0.283,
+  "end": 0.587
+ },
+ {
+  "id": "w2",
+  "text": "inside",
+  "start": 0.587,
+  "end": 1.013
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 1.013,
+  "end": 1.256
+ },
+ {
+  "id": "w4",
+  "text": "lot.",
+  "start": 1.256,
+  "end": 1.56
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.83,
+  "end": 1.983
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.983,
+  "end": 2.137
+ },
+ {
+  "id": "w7",
+  "text": "can't",
+  "start": 2.137,
+  "end": 2.328
+ },
+ {
+  "id": "w8",
+  "text": "wall",
+  "start": 2.328,
+  "end": 2.52
+ },
+ {
+  "id": "w9",
+  "text": "it",
+  "start": 2.52,
+  "end": 2.635
+ },
+ {
+  "id": "w10",
+  "text": "up.",
+  "start": 2.635,
+  "end": 2.75
+ }
+]

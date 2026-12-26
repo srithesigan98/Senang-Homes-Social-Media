@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Home",
+  "start": 0.05,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "A",
+  "start": 0.272,
+  "end": 0.406
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.406,
+  "end": 0.539
+ },
+ {
+  "id": "w3",
+  "text": "next",
+  "start": 0.539,
+  "end": 0.806
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 0.806,
+  "end": 0.984
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 0.984,
+  "end": 1.118
+ },
+ {
+  "id": "w6",
+  "text": "lift.",
+  "start": 1.118,
+  "end": 1.34
+ },
+ {
+  "id": "w7",
+  "text": "Fast",
+  "start": 1.57,
+  "end": 1.828
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 1.828,
+  "end": 1.983
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 1.983,
+  "end": 2.137
+ },
+ {
+  "id": "w10",
+  "text": "morning.",
+  "start": 2.137,
+  "end": 2.55
+ },
+ {
+  "id": "w11",
+  "text": "Ding,",
+  "start": 2.85,
+  "end": 3.173
+ },
+ {
+  "id": "w12",
+  "text": "all",
+  "start": 3.173,
+  "end": 3.496
+ },
+ {
+  "id": "w13",
+  "text": "night.",
+  "start": 3.496,
+  "end": 3.9
+ }
+]

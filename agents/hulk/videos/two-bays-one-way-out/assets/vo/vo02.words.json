@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.231
+ },
+ {
+  "id": "w1",
+  "text": "eight",
+  "start": 0.231,
+  "end": 0.422
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.422,
+  "end": 0.565
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.565,
+  "end": 0.708
+ },
+ {
+  "id": "w4",
+  "text": "morning.",
+  "start": 0.708,
+  "end": 1.09
+ },
+ {
+  "id": "w5",
+  "text": "She's",
+  "start": 1.23,
+  "end": 1.53
+ },
+ {
+  "id": "w6",
+  "text": "late.",
+  "start": 1.53,
+  "end": 1.83
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.1,
+  "end": 2.295
+ },
+ {
+  "id": "w8",
+  "text": "his",
+  "start": 2.295,
+  "end": 2.491
+ },
+ {
+  "id": "w9",
+  "text": "car",
+  "start": 2.491,
+  "end": 2.735
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 2.735,
+  "end": 2.882
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 2.882,
+  "end": 3.028
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.028,
+  "end": 3.175
+ },
+ {
+  "id": "w13",
+  "text": "way.",
+  "start": 3.175,
+  "end": 3.37
+ }
+]

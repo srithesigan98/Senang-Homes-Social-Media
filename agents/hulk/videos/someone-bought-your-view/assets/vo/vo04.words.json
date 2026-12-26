@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.204
+ },
+ {
+  "id": "w1",
+  "text": "Kuala",
+  "start": 0.204,
+  "end": 0.587
+ },
+ {
+  "id": "w2",
+  "text": "Lumpur,",
+  "start": 0.587,
+  "end": 0.97
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 1.2,
+  "end": 1.462
+ },
+ {
+  "id": "w4",
+  "text": "piece",
+  "start": 1.462,
+  "end": 1.723
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.723,
+  "end": 1.88
+ },
+ {
+  "id": "w6",
+  "text": "land",
+  "start": 1.88,
+  "end": 2.142
+ },
+ {
+  "id": "w7",
+  "text": "has",
+  "start": 2.142,
+  "end": 2.351
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.351,
+  "end": 2.508
+ },
+ {
+  "id": "w9",
+  "text": "colour,",
+  "start": 2.508,
+  "end": 2.77
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 3.01,
+  "end": 3.192
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.192,
+  "end": 3.374
+ },
+ {
+  "id": "w12",
+  "text": "city's",
+  "start": 3.374,
+  "end": 3.737
+ },
+ {
+  "id": "w13",
+  "text": "plan.",
+  "start": 3.737,
+  "end": 4.04
+ }
+]

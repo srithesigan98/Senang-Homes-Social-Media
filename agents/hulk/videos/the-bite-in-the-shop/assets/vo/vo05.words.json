@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "No",
+  "start": 0.04,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "boxes.",
+  "start": 0.283,
+  "end": 0.77
+ },
+ {
+  "id": "w2",
+  "text": "No",
+  "start": 0.86,
+  "end": 1.158
+ },
+ {
+  "id": "w3",
+  "text": "racks.",
+  "start": 1.158,
+  "end": 1.53
+ },
+ {
+  "id": "w4",
+  "text": "No",
+  "start": 1.66,
+  "end": 1.884
+ },
+ {
+  "id": "w5",
+  "text": "stock.",
+  "start": 1.884,
+  "end": 2.22
+ },
+ {
+  "id": "w6",
+  "text": "By",
+  "start": 2.53,
+  "end": 2.74
+ },
+ {
+  "id": "w7",
+  "text": "law,",
+  "start": 2.74,
+  "end": 2.949
+ },
+ {
+  "id": "w8",
+  "text": "people",
+  "start": 2.949,
+  "end": 3.316
+ },
+ {
+  "id": "w9",
+  "text": "must",
+  "start": 3.316,
+  "end": 3.578
+ },
+ {
+  "id": "w10",
+  "text": "get",
+  "start": 3.578,
+  "end": 3.788
+ },
+ {
+  "id": "w11",
+  "text": "through.",
+  "start": 3.788,
+  "end": 4.05
+ }
+]

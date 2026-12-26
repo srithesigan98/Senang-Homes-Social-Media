@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.214
+ },
+ {
+  "id": "w1",
+  "text": "advert",
+  "start": 0.214,
+  "end": 0.619
+ },
+ {
+  "id": "w2",
+  "text": "said,",
+  "start": 0.619,
+  "end": 0.85
+ },
+ {
+  "id": "w3",
+  "text": "two",
+  "start": 0.97,
+  "end": 1.212
+ },
+ {
+  "id": "w4",
+  "text": "parking",
+  "start": 1.212,
+  "end": 1.697
+ },
+ {
+  "id": "w5",
+  "text": "bays.",
+  "start": 1.697,
+  "end": 2.0
+ },
+ {
+  "id": "w6",
+  "text": "It",
+  "start": 2.3,
+  "end": 2.458
+ },
+ {
+  "id": "w7",
+  "text": "didn't",
+  "start": 2.458,
+  "end": 2.772
+ },
+ {
+  "id": "w8",
+  "text": "say,",
+  "start": 2.772,
+  "end": 2.982
+ },
+ {
+  "id": "w9",
+  "text": "one",
+  "start": 2.982,
+  "end": 3.192
+ },
+ {
+  "id": "w10",
+  "text": "behind",
+  "start": 3.192,
+  "end": 3.612
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.612,
+  "end": 3.77
+ },
+ {
+  "id": "w12",
+  "text": "other.",
+  "start": 3.77,
+  "end": 3.98
+ }
+]

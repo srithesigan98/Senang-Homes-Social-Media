@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Ask",
+  "start": 0.04,
+  "end": 0.241
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.241,
+  "end": 0.392
+ },
+ {
+  "id": "w2",
+  "text": "management",
+  "start": 0.392,
+  "end": 0.944
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.944,
+  "end": 1.196
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.196,
+  "end": 1.346
+ },
+ {
+  "id": "w5",
+  "text": "building's",
+  "start": 1.346,
+  "end": 1.748
+ },
+ {
+  "id": "w6",
+  "text": "plans.",
+  "start": 1.748,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.42,
+  "end": 2.641
+ },
+ {
+  "id": "w8",
+  "text": "get",
+  "start": 2.641,
+  "end": 2.863
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.863,
+  "end": 3.029
+ },
+ {
+  "id": "w10",
+  "text": "yes,",
+  "start": 3.029,
+  "end": 3.25
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 3.4,
+  "end": 3.598
+ },
+ {
+  "id": "w12",
+  "text": "writing,",
+  "start": 3.598,
+  "end": 4.06
+ },
+ {
+  "id": "w13",
+  "text": "before",
+  "start": 4.2,
+  "end": 4.485
+ },
+ {
+  "id": "w14",
+  "text": "you",
+  "start": 4.485,
+  "end": 4.647
+ },
+ {
+  "id": "w15",
+  "text": "hack.",
+  "start": 4.647,
+  "end": 4.81
+ }
+]

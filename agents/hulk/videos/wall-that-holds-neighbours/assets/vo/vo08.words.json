@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.316
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.316,
+  "end": 0.455
+ },
+ {
+  "id": "w2",
+  "text": "place",
+  "start": 0.455,
+  "end": 0.731
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.731,
+  "end": 0.915
+ },
+ {
+  "id": "w4",
+  "text": "renovate?",
+  "start": 0.915,
+  "end": 1.33
+ },
+ {
+  "id": "w5",
+  "text": "Ask",
+  "start": 1.63,
+  "end": 1.856
+ },
+ {
+  "id": "w6",
+  "text": "which",
+  "start": 1.856,
+  "end": 2.139
+ },
+ {
+  "id": "w7",
+  "text": "walls",
+  "start": 2.139,
+  "end": 2.478
+ },
+ {
+  "id": "w8",
+  "text": "can",
+  "start": 2.478,
+  "end": 2.704
+ },
+ {
+  "id": "w9",
+  "text": "go,",
+  "start": 2.704,
+  "end": 2.93
+ },
+ {
+  "id": "w10",
+  "text": "before",
+  "start": 3.02,
+  "end": 3.401
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 3.401,
+  "end": 3.618
+ },
+ {
+  "id": "w12",
+  "text": "sign.",
+  "start": 3.618,
+  "end": 3.89
+ }
+]

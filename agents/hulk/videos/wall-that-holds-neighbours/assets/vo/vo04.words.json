@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.251,
+  "end": 0.463
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.463,
+  "end": 0.621
+ },
+ {
+  "id": "w3",
+  "text": "only",
+  "start": 0.621,
+  "end": 0.939
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.939,
+  "end": 1.097
+ },
+ {
+  "id": "w5",
+  "text": "divider.",
+  "start": 1.097,
+  "end": 1.52
+ },
+ {
+  "id": "w6",
+  "text": "Take",
+  "start": 1.81,
+  "end": 2.06
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.06,
+  "end": 2.21
+ },
+ {
+  "id": "w8",
+  "text": "out,",
+  "start": 2.21,
+  "end": 2.41
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.64,
+  "end": 2.858
+ },
+ {
+  "id": "w10",
+  "text": "nothing",
+  "start": 2.858,
+  "end": 3.186
+ },
+ {
+  "id": "w11",
+  "text": "above",
+  "start": 3.186,
+  "end": 3.459
+ },
+ {
+  "id": "w12",
+  "text": "it",
+  "start": 3.459,
+  "end": 3.623
+ },
+ {
+  "id": "w13",
+  "text": "moves.",
+  "start": 3.623,
+  "end": 3.95
+ }
+]

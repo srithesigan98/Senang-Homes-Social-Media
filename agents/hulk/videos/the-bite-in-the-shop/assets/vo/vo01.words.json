@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Something",
+  "start": 0.04,
+  "end": 0.358
+ },
+ {
+  "id": "w1",
+  "text": "took",
+  "start": 0.358,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.54,
+  "end": 0.676
+ },
+ {
+  "id": "w3",
+  "text": "bite",
+  "start": 0.676,
+  "end": 0.903
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 0.903,
+  "end": 1.085
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.085,
+  "end": 1.221
+ },
+ {
+  "id": "w6",
+  "text": "this",
+  "start": 1.221,
+  "end": 1.403
+ },
+ {
+  "id": "w7",
+  "text": "shop.",
+  "start": 1.403,
+  "end": 1.63
+ },
+ {
+  "id": "w8",
+  "text": "And",
+  "start": 2.0,
+  "end": 2.2
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.2,
+  "end": 2.35
+ },
+ {
+  "id": "w10",
+  "text": "next",
+  "start": 2.35,
+  "end": 2.65
+ },
+ {
+  "id": "w11",
+  "text": "one.",
+  "start": 2.65,
+  "end": 2.85
+ },
+ {
+  "id": "w12",
+  "text": "And",
+  "start": 3.06,
+  "end": 3.254
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.254,
+  "end": 3.399
+ },
+ {
+  "id": "w14",
+  "text": "next.",
+  "start": 3.399,
+  "end": 3.69
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.234,
+  "end": 0.429
+ },
+ {
+  "id": "w2",
+  "text": "goes",
+  "start": 0.429,
+  "end": 0.672
+ },
+ {
+  "id": "w3",
+  "text": "all",
+  "start": 0.672,
+  "end": 0.866
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.866,
+  "end": 1.012
+ },
+ {
+  "id": "w5",
+  "text": "way",
+  "start": 1.012,
+  "end": 1.207
+ },
+ {
+  "id": "w6",
+  "text": "down",
+  "start": 1.207,
+  "end": 1.45
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 1.45,
+  "end": 1.644
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 1.644,
+  "end": 1.79
+ },
+ {
+  "id": "w9",
+  "text": "ground.",
+  "start": 1.79,
+  "end": 2.13
+ },
+ {
+  "id": "w10",
+  "text": "Every",
+  "start": 2.46,
+  "end": 2.737
+ },
+ {
+  "id": "w11",
+  "text": "floor",
+  "start": 2.737,
+  "end": 3.069
+ },
+ {
+  "id": "w12",
+  "text": "is",
+  "start": 3.069,
+  "end": 3.235
+ },
+ {
+  "id": "w13",
+  "text": "sitting",
+  "start": 3.235,
+  "end": 3.568
+ },
+ {
+  "id": "w14",
+  "text": "on",
+  "start": 3.568,
+  "end": 3.734
+ },
+ {
+  "id": "w15",
+  "text": "it.",
+  "start": 3.734,
+  "end": 3.9
+ }
+]

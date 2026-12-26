@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Find",
+  "start": 0.05,
+  "end": 0.35
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.35,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "lift.",
+  "start": 0.5,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "Find",
+  "start": 0.99,
+  "end": 1.297
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.297,
+  "end": 1.45
+ },
+ {
+  "id": "w5",
+  "text": "bin",
+  "start": 1.45,
+  "end": 1.654
+ },
+ {
+  "id": "w6",
+  "text": "room.",
+  "start": 1.654,
+  "end": 1.91
+ },
+ {
+  "id": "w7",
+  "text": "Find",
+  "start": 2.17,
+  "end": 2.472
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.472,
+  "end": 2.623
+ },
+ {
+  "id": "w9",
+  "text": "arrow",
+  "start": 2.623,
+  "end": 2.875
+ },
+ {
+  "id": "w10",
+  "text": "that",
+  "start": 2.875,
+  "end": 3.076
+ },
+ {
+  "id": "w11",
+  "text": "points",
+  "start": 3.076,
+  "end": 3.428
+ },
+ {
+  "id": "w12",
+  "text": "north.",
+  "start": 3.428,
+  "end": 3.73
+ }
+]
