@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "He'd",
+  "start": 0.03,
+  "end": 0.288
+ },
+ {
+  "id": "w1",
+  "text": "seen",
+  "start": 0.288,
+  "end": 0.546
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.546,
+  "end": 0.701
+ },
+ {
+  "id": "w3",
+  "text": "plans.",
+  "start": 0.701,
+  "end": 1.01
+ },
+ {
+  "id": "w4",
+  "text": "An",
+  "start": 1.27,
+  "end": 1.464
+ },
+ {
+  "id": "w5",
+  "text": "onsen,",
+  "start": 1.464,
+  "end": 1.918
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.918,
+  "end": 2.112
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.112,
+  "end": 2.306
+ },
+ {
+  "id": "w8",
+  "text": "tower.",
+  "start": 2.306,
+  "end": 2.63
+ }
+]

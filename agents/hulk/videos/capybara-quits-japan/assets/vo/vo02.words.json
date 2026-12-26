@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "His",
+  "start": 0.04,
+  "end": 0.26
+ },
+ {
+  "id": "w1",
+  "text": "job?",
+  "start": 0.26,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "Sitting",
+  "start": 0.68,
+  "end": 1.007
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 1.007,
+  "end": 1.171
+ },
+ {
+  "id": "w4",
+  "text": "hot",
+  "start": 1.171,
+  "end": 1.443
+ },
+ {
+  "id": "w5",
+  "text": "water.",
+  "start": 1.443,
+  "end": 1.77
+ },
+ {
+  "id": "w6",
+  "text": "With",
+  "start": 2.04,
+  "end": 2.28
+ },
+ {
+  "id": "w7",
+  "text": "11",
+  "start": 2.28,
+  "end": 2.7
+ },
+ {
+  "id": "w8",
+  "text": "colleagues.",
+  "start": 2.7,
+  "end": 3.24
+ }
+]

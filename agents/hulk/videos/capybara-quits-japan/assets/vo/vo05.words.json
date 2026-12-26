@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "38\u00b0C.",
+  "start": 0.04,
+  "end": 1.02
+ },
+ {
+  "id": "w1",
+  "text": "Yours",
+  "start": 1.3,
+  "end": 1.639
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 1.639,
+  "end": 1.864
+ },
+ {
+  "id": "w3",
+  "text": "book,",
+  "start": 1.864,
+  "end": 2.09
+ },
+ {
+  "id": "w4",
+  "text": "all",
+  "start": 2.21,
+  "end": 2.408
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 2.408,
+  "end": 2.605
+ },
+ {
+  "id": "w6",
+  "text": "yourself.",
+  "start": 2.605,
+  "end": 3.05
+ }
+]

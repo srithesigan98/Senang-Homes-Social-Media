@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.467
+ },
+ {
+  "id": "w1",
+  "text": "\u201cBEVERLY\u201d",
+  "start": 0.467,
+  "end": 0.841
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.841,
+  "end": 1.109
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.109,
+  "end": 1.269
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 1.269,
+  "end": 1.589
+ },
+ {
+  "id": "w5",
+  "text": "plans,",
+  "start": 1.589,
+  "end": 1.91
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 2.21,
+  "end": 2.459
+ },
+ {
+  "id": "w7",
+  "text": "follow",
+  "start": 2.459,
+  "end": 2.894
+ },
+ {
+  "id": "w8",
+  "text": "senanghomes.",
+  "start": 2.894,
+  "end": 3.64
+ }
+]

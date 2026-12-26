@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "sauna?",
+  "start": 0.251,
+  "end": 0.694
+ },
+ {
+  "id": "w2",
+  "text": "90\u00b0C.",
+  "start": 0.694,
+  "end": 1.21
+ },
+ {
+  "id": "w3",
+  "text": "Then",
+  "start": 1.44,
+  "end": 1.659
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.659,
+  "end": 1.823
+ },
+ {
+  "id": "w5",
+  "text": "salt",
+  "start": 1.823,
+  "end": 2.096
+ },
+ {
+  "id": "w6",
+  "text": "room.",
+  "start": 2.096,
+  "end": 2.37
+ },
+ {
+  "id": "w7",
+  "text": "Basically,",
+  "start": 2.61,
+  "end": 3.079
+ },
+ {
+  "id": "w8",
+  "text": "he's",
+  "start": 3.079,
+  "end": 3.339
+ },
+ {
+  "id": "w9",
+  "text": "soup.",
+  "start": 3.339,
+  "end": 3.6
+ }
+]

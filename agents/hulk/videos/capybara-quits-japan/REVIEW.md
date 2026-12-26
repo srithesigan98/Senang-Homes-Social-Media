@@ -1,0 +1,13 @@
+# Review: This capybara just quit Japan.
+- **Built:** owner said "do one beverly trx" on 2026-12-26. Beverly Residence already has a film about the pickleball court on level 52, so this one is about the planned onsen. All characters and drawings are our own.
+- **Measured:** 1080x1920, 30 fps, 43.2 s, 1,296 frames; no black or frozen stretches; delivery copy 34.0 MB, -14.1 LUFS, -2.2 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** 0 errors on the final version. Warnings kept: the small print is under 28 px and sits near the top edge, the headlines sit close to the left edge like the rest of the series, counting digits and a few three-word labels leave quickly, sound effects overlap on purpose.
+- **Looked at:** two frames per second of the finished file, stills of every scene, the joins between the rendered parts, the loop join.
+- **Fixed on the way:** steam that hid faces; a letter that covered his nose; the map's "THE EXCHANGE TRX" sign and the calendar's "2032" hidden behind headlines; a "RESERVED FOR 1" sign half behind the caption; sound effects that sat on "hot water", "Kuala Lumpur" and "salt room".
+- **Speech:** a speech-to-text pass on the final sound read back every line; "capybara", "onsen", "Kuala Lumpur", "colleagues" and "Senang" came back misspelt, and all five are also in the captions. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 1,296 (owner rule, 2026-12-23).
+- **Checked against the source:** see the table in SCRIPT.md.
+- **Confirm with the developer before posting:** the three temperatures (38, 3 and 90 degrees) and that the onsen can be booked for one person. Both come from an agent's listing we could only read through a search summary. Also that agents' posts are allowed, and the use of the building picture.
+- **Before posting:** the BEVERLY reply in Zernio is already set up ("Chat with us" and "See price"); check it is still switched on. Recheck Q2 2032 and the price in the Instagram caption, or take that line out.
+- **Never:** say the onsen can be used now, which floor it is on, a promised completion date, a view. No short stays, no rental returns.
+- **Render:** in three parts (`--start`, `--end`) of 432 frames, joined in the delivery copy; frames 396 to 467 (the sign) were rendered again and put in. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.
