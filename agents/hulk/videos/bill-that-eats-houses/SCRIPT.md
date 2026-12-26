@@ -1,6 +1,6 @@
 # This tiny bill can eat your house
 
-**Status: built 26 Dec 2026, not queued. Waiting for the owner's date.**
+**Status: built 26 Dec 2026, queued for 14 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the hungry little land rent bill is new. Logo top right for the whole video.
 

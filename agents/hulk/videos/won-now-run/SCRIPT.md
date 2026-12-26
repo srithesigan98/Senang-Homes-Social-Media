@@ -1,6 +1,6 @@
 # You won this house at an auction. Now, run!
 
-**Status: built 26 Dec 2026, not queued. Waiting for the owner's date.**
+**Status: built 26 Dec 2026, queued for 12 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the angry clock, the auction crowd and the piggy bank are new. Logo top right for the whole video.
 

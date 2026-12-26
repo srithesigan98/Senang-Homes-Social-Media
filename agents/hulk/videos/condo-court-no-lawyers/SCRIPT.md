@@ -1,6 +1,6 @@
 # Take your condo to court. No lawyers allowed.
 
-**Status: built 26 Dec 2026, not queued. Waiting for the owner's date.**
+**Status: built 26 Dec 2026, queued for 16 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the walking condo, the court and the kingfisher lawyers behind the rope are new. Logo top right for the whole video.
 

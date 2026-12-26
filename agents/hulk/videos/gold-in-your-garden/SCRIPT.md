@@ -1,6 +1,6 @@
 # Found gold in your garden? It's not yours.
 
-**Status: built 26 Dec 2026, not queued. Waiting for the owner's date.**
+**Status: built 26 Dec 2026, queued for 18 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the gold, tin and iron lumps under the grass are new. Logo top right for the whole video.
 

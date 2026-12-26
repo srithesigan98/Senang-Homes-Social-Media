@@ -1,5 +1,5 @@
 # Post copy for "This tiny bill can eat your house" Sources for every claim: SCRIPT.md. No project or developer names, no prices.
-# Not queued yet: it needs an entry in video_plan.yaml.
+# Queued for 14 March 2027, 20:30 MYT, in video_plan.yaml.
 # post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
 video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-bill-that-eats-houses.mp4
 cover: senang-homes-video-bill-that-eats-houses-cover.png
