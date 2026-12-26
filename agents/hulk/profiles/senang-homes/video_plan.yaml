@@ -632,6 +632,10 @@ calendar:
        title: "Live in an empty house for 40 years. It's still not yours.", object: "a snail that grows a beard on somebody else's porch",
        project: videos/forty-years-still-not-yours,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; National Land Code sections 48, 89, 340 and 341; England from gov.uk, read through search only; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-04, slug: dont-touch-the-locks, type: education, angle: curiosity-loop,
+       title: "Your tenant stopped paying. Don't touch the locks.", object: "a padlock that bites a goose at its own front door",
+       project: videos/dont-touch-the-locks,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Specific Relief Act 1950 sections 7(2) and 8, Distress Act 1951 sections 5 to 9; look again if the Residential Tenancy Act passes first; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
