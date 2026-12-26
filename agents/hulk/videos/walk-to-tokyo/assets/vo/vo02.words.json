@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Well.",
+  "start": 0.04,
+  "end": 0.33
+ },
+ {
+  "id": "w1",
+  "text": "You",
+  "start": 0.37,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "walk",
+  "start": 0.5,
+  "end": 0.68
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.77,
+  "end": 0.86
+ },
+ {
+  "id": "w4",
+  "text": "first",
+  "start": 0.86,
+  "end": 1.06
+ },
+ {
+  "id": "w5",
+  "text": "420",
+  "start": 1.06,
+  "end": 2.55
+ },
+ {
+  "id": "w6",
+  "text": "metres.",
+  "start": 2.55,
+  "end": 3.0
+ }
+]

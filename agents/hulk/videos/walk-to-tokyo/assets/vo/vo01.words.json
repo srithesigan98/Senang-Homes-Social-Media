@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.228,
+  "end": 0.426
+ },
+ {
+  "id": "w2",
+  "text": "walk",
+  "start": 0.426,
+  "end": 0.674
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.674,
+  "end": 0.872
+ },
+ {
+  "id": "w4",
+  "text": "Tokyo",
+  "start": 0.872,
+  "end": 1.268
+ },
+ {
+  "id": "w5",
+  "text": "from",
+  "start": 1.268,
+  "end": 1.516
+ },
+ {
+  "id": "w6",
+  "text": "this",
+  "start": 1.516,
+  "end": 1.714
+ },
+ {
+  "id": "w7",
+  "text": "condo.",
+  "start": 1.714,
+  "end": 2.11
+ },
+ {
+  "id": "w8",
+  "text": "In",
+  "start": 2.43,
+  "end": 2.649
+ },
+ {
+  "id": "w9",
+  "text": "slippers.",
+  "start": 2.649,
+  "end": 3.16
+ }
+]

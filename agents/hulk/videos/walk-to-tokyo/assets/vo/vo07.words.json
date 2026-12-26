@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "Hello,",
+  "start": 0.05,
+  "end": 0.461
+ },
+ {
+  "id": "w1",
+  "text": "Tokyo.",
+  "start": 0.461,
+  "end": 1.01
+ },
+ {
+  "id": "w2",
+  "text": "Nice",
+  "start": 1.15,
+  "end": 1.467
+ },
+ {
+  "id": "w3",
+  "text": "slippers.",
+  "start": 1.467,
+  "end": 1.91
+ }
+]
