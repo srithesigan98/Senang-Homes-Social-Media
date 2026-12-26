@@ -2,14 +2,14 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 23,
+   "queued": 37,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: Bangsar South: more than a condo (25 Dec), Eskala Residence by the numbers (26 Dec), Near the LRT on the map? Walk the last mile (27 Dec)."
+   "detail": "One video a day at 20:30 MYT. Next: Eskala Residence by the numbers (26 Dec), Near the LRT on the map? Walk the last mile (27 Dec), Golden Crown Residence by the numbers (28 Dec)."
   },
   {
    "platform": "YouTube",
-   "queued": 29,
-   "not_posted": "17 scheduled, 12 waiting",
+   "queued": 28,
+   "not_posted": "19 scheduled, 9 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-25T00:58:07+00:00"
+   "value": "2026-12-26T00:45:19+00:00"
   }
  ]
 }

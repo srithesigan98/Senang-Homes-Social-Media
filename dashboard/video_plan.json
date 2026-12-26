@@ -1,12 +1,6 @@
 {
  "rows": [
   {
-   "date": "2026-12-18",
-   "title": "Nett price vs SPA price: how rebates work",
-   "type": "education",
-   "status": "posted"
-  },
-  {
    "date": "2026-12-19",
    "title": "Parkside Residences: three amenity floors",
    "type": "property",
@@ -46,7 +40,19 @@
    "date": "2026-12-25",
    "title": "Bangsar South: more than a condo",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "How does Santa get into a condo?",
+   "type": "education",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "How does Santa get into a condo? (trial reel)",
+   "type": "education",
+   "status": "posted"
   },
   {
    "date": "2026-12-26",
@@ -86,13 +92,25 @@
   },
   {
    "date": "2027-01-01",
-   "title": "Pavilion Square: longer than a football pitch?",
-   "type": "property",
+   "title": "New year, new me: landlord",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New year, new me: landlord (trial reel)",
+   "type": "education",
    "status": "ready"
   },
   {
    "date": "2027-01-02",
    "title": "Your floor changes your interest",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "The best view can have the weakest shower (trial reel)",
    "type": "education",
    "status": "ready"
   },
@@ -115,14 +133,32 @@
    "status": "ready"
   },
   {
+   "date": "2027-01-04",
+   "title": "Selangor gave up its own capital (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-05",
    "title": "One Seputeh Residence: cut your condo in two?",
    "type": "property",
    "status": "ready"
   },
   {
+   "date": "2027-01-05",
+   "title": "Your neighbours can vote out your Airbnb (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-06",
    "title": "TRX or Merdeka 118?",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "This tree cost RM430,000 (trial reel)",
    "type": "education",
    "status": "ready"
   },
@@ -133,14 +169,32 @@
    "status": "ready"
   },
   {
+   "date": "2027-01-07",
+   "title": "How does the crane get down? (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-08",
    "title": "Bangsar is two men's names",
    "type": "property",
    "status": "ready"
   },
   {
+   "date": "2027-01-08",
+   "title": "You own half of this wall (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-09",
    "title": "Count the lifts before you buy",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "What does the SS in SS2 stand for? (trial reel)",
    "type": "education",
    "status": "ready"
   },
@@ -151,9 +205,21 @@
    "status": "ready"
   },
   {
+   "date": "2027-01-10",
+   "title": "This pool is falling off the building (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-11",
    "title": "Don't pull this brick (Brickfields)",
    "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Same size, same pool, 30% more (trial reel)",
+   "type": "education",
    "status": "ready"
   },
   {
@@ -163,9 +229,21 @@
    "status": "ready"
   },
   {
+   "date": "2027-01-12",
+   "title": "They moved the Twin Towers 60 metres (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
    "date": "2027-01-13",
    "title": "You can eat Sentul",
    "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "You bought floor 20 for the quiet (trial reel)",
+   "type": "education",
    "status": "ready"
   },
   {
@@ -179,6 +257,24 @@
    "title": "Who blew out 20 candles?",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Bangsar is two men's names (trial reel)",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-16",
+   "title": "This condo takes more than a year to finish",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-16",
+   "title": "This city lost its own tree (trial reel)",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -188,7 +284,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-25T00:58:07+00:00"
+   "value": "2026-12-26T00:45:19+00:00"
   }
  ]
 }
