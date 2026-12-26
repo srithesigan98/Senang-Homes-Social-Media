@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.216
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.216,
+  "end": 0.558
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.558,
+  "end": 0.754
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.754,
+  "end": 0.95
+ },
+ {
+  "id": "w4",
+  "text": "don't",
+  "start": 1.09,
+  "end": 1.334
+ },
+ {
+  "id": "w5",
+  "text": "just",
+  "start": 1.334,
+  "end": 1.577
+ },
+ {
+  "id": "w6",
+  "text": "ask,",
+  "start": 1.577,
+  "end": 1.74
+ },
+ {
+  "id": "w7",
+  "text": "are",
+  "start": 1.93,
+  "end": 2.149
+ },
+ {
+  "id": "w8",
+  "text": "pets",
+  "start": 2.149,
+  "end": 2.422
+ },
+ {
+  "id": "w9",
+  "text": "okay?",
+  "start": 2.422,
+  "end": 2.75
+ },
+ {
+  "id": "w10",
+  "text": "Ask",
+  "start": 3.07,
+  "end": 3.273
+ },
+ {
+  "id": "w11",
+  "text": "to",
+  "start": 3.273,
+  "end": 3.476
+ },
+ {
+  "id": "w12",
+  "text": "read",
+  "start": 3.476,
+  "end": 3.73
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.73,
+  "end": 3.882
+ },
+ {
+  "id": "w14",
+  "text": "house",
+  "start": 3.882,
+  "end": 4.136
+ },
+ {
+  "id": "w15",
+  "text": "rules.",
+  "start": 4.136,
+  "end": 4.44
+ }
+]
