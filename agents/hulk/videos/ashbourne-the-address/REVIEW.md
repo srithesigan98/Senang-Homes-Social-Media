@@ -7,3 +7,4 @@
 - **Logo:** Senang Homes logo top right on every frame (owner rule, 2026-12-23), built into `tools/build.py`.
 - **Before posting:** set up the ASHBOURNE keyword reply; recheck the price in the Instagram caption.
 - **Weakest shot:** the living room, on screen for about a second.
+- **Corrected 2026-12-26:** six headlines showed in full for one to three frames before they rose into place. Fixed in `tools/build.py`; the picture was compared with the approved file frame by frame (only 17 frames in the headline areas differ) and the sound is the same track.
