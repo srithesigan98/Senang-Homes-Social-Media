@@ -19,12 +19,14 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 11 | Your condo can clamp your car | `your-condo-can-clamp-your-car` | on `main`, 24 Mar 2027 |
 | 12 | Your condo is insured. Your sofa is not | `your-sofa-is-not-insured` | on `main`, 27 Mar 2027 |
 | 13 | Your towel is not allowed out | `your-towel-is-not-allowed-out` | on the branch, waiting for the owner's date |
+| 14 | At 11pm your karaoke has to whisper | `your-karaoke-has-to-whisper` | on the branch, waiting for the owner's date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **At 11pm your karaoke has to whisper.** By-law 10(3): electrical and musical sound "at a low volume after 11.00 p.m.", unless the management approves your event in writing first.
 - **You can't pick the colour of your own front door.** By-law 11: no change to the "appearance, colour code and façade" of the outside of your home without written approval. The inside is yours. Check what `half-this-wall` already says about it.
+- **Your stove is not allowed to be home alone.** By-law 18(3): nobody may "leave unattended any stove, fire or heating appliance that may cause a fire". Read 18(4) and (5) too: the building's fire equipment is not yours to touch.
+- **When may the management walk into your home?** By-law 8(3): "at all reasonable times and on reasonable notice", no notice in an emergency, and only for the listed reasons. Compare with `your-ceiling-is-dripping`.
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 

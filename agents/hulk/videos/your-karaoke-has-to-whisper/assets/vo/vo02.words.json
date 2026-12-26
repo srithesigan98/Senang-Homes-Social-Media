@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Cinderella",
+  "start": 0.04,
+  "end": 0.674
+ },
+ {
+  "id": "w1",
+  "text": "got",
+  "start": 0.674,
+  "end": 0.992
+ },
+ {
+  "id": "w2",
+  "text": "until",
+  "start": 0.992,
+  "end": 1.372
+ },
+ {
+  "id": "w3",
+  "text": "midnight.",
+  "start": 1.372,
+  "end": 1.88
+ },
+ {
+  "id": "w4",
+  "text": "Your",
+  "start": 2.23,
+  "end": 2.475
+ },
+ {
+  "id": "w5",
+  "text": "condo",
+  "start": 2.475,
+  "end": 2.966
+ },
+ {
+  "id": "w6",
+  "text": "gets",
+  "start": 2.966,
+  "end": 3.273
+ },
+ {
+  "id": "w7",
+  "text": "until",
+  "start": 3.273,
+  "end": 3.641
+ },
+ {
+  "id": "w8",
+  "text": "eleven.",
+  "start": 3.641,
+  "end": 4.07
+ }
+]

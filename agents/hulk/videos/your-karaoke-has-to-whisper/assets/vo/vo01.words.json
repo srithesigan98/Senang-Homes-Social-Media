@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "At",
+  "start": 0.04,
+  "end": 0.229
+ },
+ {
+  "id": "w1",
+  "text": "11pm,",
+  "start": 0.229,
+  "end": 1.05
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 1.3,
+  "end": 1.519
+ },
+ {
+  "id": "w3",
+  "text": "karaoke",
+  "start": 1.519,
+  "end": 2.013
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 2.013,
+  "end": 2.232
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 2.232,
+  "end": 2.451
+ },
+ {
+  "id": "w6",
+  "text": "whisper.",
+  "start": 2.451,
+  "end": 2.78
+ }
+]

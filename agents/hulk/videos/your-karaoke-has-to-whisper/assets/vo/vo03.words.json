@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.02,
+  "end": 0.229
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.229,
+  "end": 0.385
+ },
+ {
+  "id": "w2",
+  "text": "by-law.",
+  "start": 0.385,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "After",
+  "start": 0.98,
+  "end": 1.257
+ },
+ {
+  "id": "w4",
+  "text": "eleven,",
+  "start": 1.257,
+  "end": 1.645
+ },
+ {
+  "id": "w5",
+  "text": "keep",
+  "start": 1.645,
+  "end": 1.922
+ },
+ {
+  "id": "w6",
+  "text": "it",
+  "start": 1.922,
+  "end": 2.088
+ },
+ {
+  "id": "w7",
+  "text": "low.",
+  "start": 2.088,
+  "end": 2.31
+ },
+ {
+  "id": "w8",
+  "text": "So",
+  "start": 2.58,
+  "end": 2.777
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 2.777,
+  "end": 2.974
+ },
+ {
+  "id": "w10",
+  "text": "neighbours",
+  "start": 2.974,
+  "end": 3.318
+ },
+ {
+  "id": "w11",
+  "text": "can",
+  "start": 3.318,
+  "end": 3.515
+ },
+ {
+  "id": "w12",
+  "text": "sleep.",
+  "start": 3.515,
+  "end": 3.81
+ }
+]
