@@ -636,6 +636,14 @@ calendar:
        title: "Your tenant stopped paying. Don't touch the locks.", object: "a padlock that bites a goose at its own front door",
        project: videos/dont-touch-the-locks,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Specific Relief Act 1950 sections 7(2) and 8, Distress Act 1951 sections 5 to 9; look again if the Residential Tenancy Act passes first; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-05, slug: your-towel-is-not-allowed-out, type: education, angle: curiosity-loop,
+       title: "Your towel is not allowed out", object: "a towel with sunglasses and a swim ring that climbs over the balcony and gets stopped by a goose",
+       project: videos/your-towel-is-not-allowed-out,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 15 quoted from the Strata Management Regulations 2015; the line-up joke is also in your-shoes-break-the-rules (20 February)", status: ready}
+    - {date: 2027-04-12, slug: your-karaoke-has-to-whisper, type: education, angle: curiosity-loop,
+       title: "At 11pm your karaoke has to whisper", object: "a karaoke microphone as a stadium star that shrinks when a goose pops out of the cuckoo clock",
+       project: videos/your-karaoke-has-to-whisper,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 10 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

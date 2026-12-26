@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "big",
+  "start": 0.243,
+  "end": 0.446
+ },
+ {
+  "id": "w2",
+  "text": "night?",
+  "start": 0.446,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "Ask",
+  "start": 0.81,
+  "end": 1.062
+ },
+ {
+  "id": "w4",
+  "text": "first.",
+  "start": 1.062,
+  "end": 1.44
+ },
+ {
+  "id": "w5",
+  "text": "In",
+  "start": 1.64,
+  "end": 1.829
+ },
+ {
+  "id": "w6",
+  "text": "writing.",
+  "start": 1.829,
+  "end": 2.27
+ },
+ {
+  "id": "w7",
+  "text": "What",
+  "start": 2.49,
+  "end": 2.708
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.708,
+  "end": 2.872
+ },
+ {
+  "id": "w9",
+  "text": "is,",
+  "start": 2.872,
+  "end": 3.035
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 3.035,
+  "end": 3.254
+ },
+ {
+  "id": "w11",
+  "text": "how",
+  "start": 3.254,
+  "end": 3.472
+ },
+ {
+  "id": "w12",
+  "text": "long.",
+  "start": 3.472,
+  "end": 3.69
+ }
+]
