@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Extra,",
+  "start": 0.04,
+  "end": 0.399
+ },
+ {
+  "id": "w1",
+  "text": "because",
+  "start": 0.399,
+  "end": 0.707
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.707,
+  "end": 0.913
+ },
+ {
+  "id": "w3",
+  "text": "love",
+  "start": 0.913,
+  "end": 1.118
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.118,
+  "end": 1.272
+ },
+ {
+  "id": "w5",
+  "text": "place?",
+  "start": 1.272,
+  "end": 1.58
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 1.84,
+  "end": 2.04
+ },
+ {
+  "id": "w7",
+  "text": "law",
+  "start": 2.04,
+  "end": 2.307
+ },
+ {
+  "id": "w8",
+  "text": "says",
+  "start": 2.307,
+  "end": 2.573
+ },
+ {
+  "id": "w9",
+  "text": "no.",
+  "start": 2.573,
+  "end": 2.84
+ }
+]

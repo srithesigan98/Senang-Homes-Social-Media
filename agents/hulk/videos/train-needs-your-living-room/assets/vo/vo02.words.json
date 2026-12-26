@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "Yes.",
+  "start": 0.04,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "If",
+  "start": 0.236,
+  "end": 0.383
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.383,
+  "end": 0.53
+ },
+ {
+  "id": "w3",
+  "text": "land",
+  "start": 0.53,
+  "end": 0.775
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 0.775,
+  "end": 0.922
+ },
+ {
+  "id": "w5",
+  "text": "needed",
+  "start": 0.922,
+  "end": 1.265
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.265,
+  "end": 1.51
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.51,
+  "end": 1.657
+ },
+ {
+  "id": "w8",
+  "text": "public,",
+  "start": 1.657,
+  "end": 2.0
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.32,
+  "end": 2.463
+ },
+ {
+  "id": "w10",
+  "text": "state",
+  "start": 2.463,
+  "end": 2.749
+ },
+ {
+  "id": "w11",
+  "text": "can",
+  "start": 2.749,
+  "end": 2.939
+ },
+ {
+  "id": "w12",
+  "text": "take",
+  "start": 2.939,
+  "end": 3.177
+ },
+ {
+  "id": "w13",
+  "text": "it.",
+  "start": 3.177,
+  "end": 3.32
+ },
+ {
+  "id": "w14",
+  "text": "Even",
+  "start": 3.65,
+  "end": 3.993
+ },
+ {
+  "id": "w15",
+  "text": "if",
+  "start": 3.993,
+  "end": 4.164
+ },
+ {
+  "id": "w16",
+  "text": "you",
+  "start": 4.164,
+  "end": 4.393
+ },
+ {
+  "id": "w17",
+  "text": "say",
+  "start": 4.393,
+  "end": 4.621
+ },
+ {
+  "id": "w18",
+  "text": "no.",
+  "start": 4.621,
+  "end": 4.85
+ }
+]

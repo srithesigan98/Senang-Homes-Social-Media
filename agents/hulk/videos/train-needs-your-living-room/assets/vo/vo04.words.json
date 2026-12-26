@@ -1,0 +1,134 @@
+[
+ {
+  "id": "w0",
+  "text": "First,",
+  "start": 0.05,
+  "end": 0.365
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.365,
+  "end": 0.628
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.628,
+  "end": 0.785
+ },
+ {
+  "id": "w3",
+  "text": "hearing.",
+  "start": 0.785,
+  "end": 1.1
+ },
+ {
+  "id": "w4",
+  "text": "You",
+  "start": 1.36,
+  "end": 1.572
+ },
+ {
+  "id": "w5",
+  "text": "say",
+  "start": 1.572,
+  "end": 1.785
+ },
+ {
+  "id": "w6",
+  "text": "what",
+  "start": 1.785,
+  "end": 1.997
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.997,
+  "end": 2.21
+ },
+ {
+  "id": "w8",
+  "text": "home",
+  "start": 2.21,
+  "end": 2.475
+ },
+ {
+  "id": "w9",
+  "text": "is",
+  "start": 2.475,
+  "end": 2.634
+ },
+ {
+  "id": "w10",
+  "text": "worth.",
+  "start": 2.634,
+  "end": 2.9
+ },
+ {
+  "id": "w11",
+  "text": "But",
+  "start": 3.23,
+  "end": 3.407
+ },
+ {
+  "id": "w12",
+  "text": "ask",
+  "start": 3.407,
+  "end": 3.585
+ },
+ {
+  "id": "w13",
+  "text": "for",
+  "start": 3.585,
+  "end": 3.807
+ },
+ {
+  "id": "w14",
+  "text": "too",
+  "start": 3.807,
+  "end": 3.984
+ },
+ {
+  "id": "w15",
+  "text": "little,",
+  "start": 3.984,
+  "end": 4.25
+ },
+ {
+  "id": "w16",
+  "text": "and",
+  "start": 4.47,
+  "end": 4.651
+ },
+ {
+  "id": "w17",
+  "text": "that's",
+  "start": 4.651,
+  "end": 4.877
+ },
+ {
+  "id": "w18",
+  "text": "the",
+  "start": 4.877,
+  "end": 5.012
+ },
+ {
+  "id": "w19",
+  "text": "most",
+  "start": 5.012,
+  "end": 5.283
+ },
+ {
+  "id": "w20",
+  "text": "you'll",
+  "start": 5.283,
+  "end": 5.509
+ },
+ {
+  "id": "w21",
+  "text": "get.",
+  "start": 5.509,
+  "end": 5.69
+ }
+]

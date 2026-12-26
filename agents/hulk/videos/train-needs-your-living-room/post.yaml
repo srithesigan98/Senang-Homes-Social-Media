@@ -1,0 +1,41 @@
+# Post copy for "The train needs your living room" Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 30 March 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-train-needs-your-living-room.mp4
+cover: senang-homes-video-train-needs-your-living-room-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    The train needs your living room. Can they just take it? 🚆
+    Yes. If the land is needed for the public, the state can take it, even if you say no. But they have to pay: the market price, and the cost of moving house.
+    At the hearing you say what your home is worth. Ask for too little, and that's the most you'll get.
+    Extra because you love the place? The law says no.
+    You can object. But the clock is ticking: you may only have six weeks.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🚆 THE TRAIN NEEDS YOUR LIVING ROOM. CAN THEY JUST TAKE IT?
+
+    YES. If the land is needed for the public, the state can take it. Even if you say no.
+
+    💰 But they have to pay you the MARKET PRICE, and the cost of moving house.
+    🦉 First there's a hearing. You say what your home is worth. Ask for too little, and that's the most you'll get.
+    🍳 Don't build a new kitchen now. After the official notice, it usually won't count.
+    ❤️ Extra because you love the place? The law says no.
+    ⏰ Don't like the price? You can object. But you may only have SIX WEEKS.
+
+    Send this to someone who lives near a new line. 👇
+    Follow Senang Homes for more info.
+
+    Land Acquisition Act 1960. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🚆 The train needs your living room. Can they just take it?
+
+    Yes, if the land is needed for the public. But they have to pay the market price, and the cost of moving house.
+
+    At the hearing, ask for too little and that's the most you'll get. Don't like the price? You may only have six weeks to object.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
