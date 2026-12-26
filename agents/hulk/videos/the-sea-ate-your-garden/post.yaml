@@ -1,0 +1,42 @@
+# Post copy for "The sea just ate your garden. It's not yours any more." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-the-sea-ate-your-garden.mp4
+cover: senang-homes-video-the-sea-ate-your-garden-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    The sea just ate your garden. And now it's not yours any more. 🌊
+    That's really the law. When the sea moves in, that piece of land goes to the state. Nobody has to sign anything. Rivers can do it too.
+    So when the sea goes back out, you get a bigger garden? Nope. Your border stays where it is.
+    About 15% of Malaysia's coast is being washed away. Buying by the water? Measure first. The land on the paper may already be in the sea.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🌊 THE SEA JUST ATE YOUR GARDEN. IT'S NOT YOURS ANY MORE.
+
+    That's really the law. When the sea moves in, that piece of land goes to the STATE.
+
+    ✍️ Nobody has to sign anything. The water moves, and your land gets smaller.
+    🏞️ Rivers can do it too. A hungry river can take a whole back yard.
+    🏖️ And when the sea goes back out? You don't get a bigger garden. Your border stays where it is.
+
+    📉 It's happening right now. About 15% of Malaysia's coast is being washed away.
+
+    So before you buy by the water, MEASURE. The land on the paper may already be in the sea. 📏
+
+    Send this to someone who dreams of a beach house. 👇
+    Follow Senang Homes for more info.
+
+    National Land Code, Sections 49 and 353, Peninsular Malaysia. Coast figure: National Coastal Erosion Study 2015. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🌊 The sea just ate your garden. It's not yours any more.
+
+    When the sea moves in, that piece of land goes to the state. Nobody signs anything. And when the water goes back out, your border stays where it is.
+
+    Buying by the water? Measure first. The land on the paper may already be in the sea.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

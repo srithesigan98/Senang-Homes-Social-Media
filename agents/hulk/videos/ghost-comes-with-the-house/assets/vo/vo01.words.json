@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "house",
+  "start": 0.255,
+  "end": 0.537
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.537,
+  "end": 0.763
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.763,
+  "end": 0.932
+ },
+ {
+  "id": "w4",
+  "text": "ghost.",
+  "start": 0.932,
+  "end": 1.27
+ },
+ {
+  "id": "w5",
+  "text": "Does",
+  "start": 1.55,
+  "end": 1.753
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.753,
+  "end": 1.905
+ },
+ {
+  "id": "w7",
+  "text": "seller",
+  "start": 1.905,
+  "end": 2.159
+ },
+ {
+  "id": "w8",
+  "text": "have",
+  "start": 2.159,
+  "end": 2.361
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.361,
+  "end": 2.564
+ },
+ {
+  "id": "w10",
+  "text": "tell",
+  "start": 2.564,
+  "end": 2.767
+ },
+ {
+  "id": "w11",
+  "text": "you?",
+  "start": 2.767,
+  "end": 2.97
+ }
+]

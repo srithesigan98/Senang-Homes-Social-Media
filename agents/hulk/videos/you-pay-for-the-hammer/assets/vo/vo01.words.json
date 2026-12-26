@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.194
+ },
+ {
+  "id": "w1",
+  "text": "council",
+  "start": 0.194,
+  "end": 0.632
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.632,
+  "end": 0.851
+ },
+ {
+  "id": "w3",
+  "text": "knock",
+  "start": 0.851,
+  "end": 1.125
+ },
+ {
+  "id": "w4",
+  "text": "down",
+  "start": 1.125,
+  "end": 1.399
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.399,
+  "end": 1.618
+ },
+ {
+  "id": "w6",
+  "text": "new",
+  "start": 1.618,
+  "end": 1.837
+ },
+ {
+  "id": "w7",
+  "text": "kitchen.",
+  "start": 1.837,
+  "end": 2.22
+ },
+ {
+  "id": "w8",
+  "text": "And",
+  "start": 2.55,
+  "end": 2.754
+ },
+ {
+  "id": "w9",
+  "text": "send",
+  "start": 2.754,
+  "end": 3.009
+ },
+ {
+  "id": "w10",
+  "text": "you",
+  "start": 3.009,
+  "end": 3.213
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.213,
+  "end": 3.366
+ },
+ {
+  "id": "w12",
+  "text": "bill.",
+  "start": 3.366,
+  "end": 3.57
+ }
+]

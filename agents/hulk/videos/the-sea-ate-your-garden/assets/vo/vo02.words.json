@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "That's",
+  "start": 0.04,
+  "end": 0.307
+ },
+ {
+  "id": "w1",
+  "text": "really",
+  "start": 0.307,
+  "end": 0.627
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.627,
+  "end": 0.787
+ },
+ {
+  "id": "w3",
+  "text": "law.",
+  "start": 0.787,
+  "end": 1.0
+ },
+ {
+  "id": "w4",
+  "text": "When",
+  "start": 1.29,
+  "end": 1.496
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.496,
+  "end": 1.651
+ },
+ {
+  "id": "w6",
+  "text": "sea",
+  "start": 1.651,
+  "end": 1.857
+ },
+ {
+  "id": "w7",
+  "text": "moves",
+  "start": 1.857,
+  "end": 2.165
+ },
+ {
+  "id": "w8",
+  "text": "in,",
+  "start": 2.165,
+  "end": 2.32
+ },
+ {
+  "id": "w9",
+  "text": "that",
+  "start": 2.55,
+  "end": 2.745
+ },
+ {
+  "id": "w10",
+  "text": "piece",
+  "start": 2.745,
+  "end": 2.99
+ },
+ {
+  "id": "w11",
+  "text": "of",
+  "start": 2.99,
+  "end": 3.136
+ },
+ {
+  "id": "w12",
+  "text": "land",
+  "start": 3.136,
+  "end": 3.381
+ },
+ {
+  "id": "w13",
+  "text": "goes",
+  "start": 3.381,
+  "end": 3.625
+ },
+ {
+  "id": "w14",
+  "text": "to",
+  "start": 3.625,
+  "end": 3.82
+ },
+ {
+  "id": "w15",
+  "text": "the",
+  "start": 3.82,
+  "end": 3.967
+ },
+ {
+  "id": "w16",
+  "text": "state.",
+  "start": 3.967,
+  "end": 4.26
+ }
+]
