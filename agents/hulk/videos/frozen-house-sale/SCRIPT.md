@@ -1,6 +1,6 @@
 # Someone can freeze your house sale
 
-**Status: built 26 Dec 2026, not queued.**
+**Status: built 26 Dec 2026, queued for 10 March 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the penguin and the counter robot are new. Logo top right for the whole video.
 
