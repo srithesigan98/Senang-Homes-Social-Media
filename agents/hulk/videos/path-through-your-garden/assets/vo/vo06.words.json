@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "good",
+  "start": 0.228,
+  "end": 0.478
+ },
+ {
+  "id": "w2",
+  "text": "news?",
+  "start": 0.478,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "You",
+  "start": 0.97,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "get",
+  "start": 1.16,
+  "end": 1.351
+ },
+ {
+  "id": "w5",
+  "text": "paid",
+  "start": 1.351,
+  "end": 1.589
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.589,
+  "end": 1.827
+ },
+ {
+  "id": "w7",
+  "text": "it.",
+  "start": 1.827,
+  "end": 1.97
+ }
+]

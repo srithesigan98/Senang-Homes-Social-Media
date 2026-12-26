@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Found",
+  "start": 0.04,
+  "end": 0.302
+ },
+ {
+  "id": "w1",
+  "text": "gold",
+  "start": 0.302,
+  "end": 0.564
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.564,
+  "end": 0.696
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.696,
+  "end": 0.87
+ },
+ {
+  "id": "w4",
+  "text": "garden?",
+  "start": 0.87,
+  "end": 1.22
+ },
+ {
+  "id": "w5",
+  "text": "Sorry.",
+  "start": 1.4,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "It's",
+  "start": 1.94,
+  "end": 2.175
+ },
+ {
+  "id": "w7",
+  "text": "not",
+  "start": 2.175,
+  "end": 2.468
+ },
+ {
+  "id": "w8",
+  "text": "yours.",
+  "start": 2.468,
+  "end": 2.82
+ }
+]

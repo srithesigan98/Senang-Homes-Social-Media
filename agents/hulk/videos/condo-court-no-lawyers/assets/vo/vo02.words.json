@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.225
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.225,
+  "end": 0.501
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.501,
+  "end": 0.64
+ },
+ {
+  "id": "w3",
+  "text": "Strata",
+  "start": 0.64,
+  "end": 1.009
+ },
+ {
+  "id": "w4",
+  "text": "Management",
+  "start": 1.009,
+  "end": 1.516
+ },
+ {
+  "id": "w5",
+  "text": "Tribunal.",
+  "start": 1.516,
+  "end": 2.07
+ },
+ {
+  "id": "w6",
+  "text": "A",
+  "start": 2.42,
+  "end": 2.574
+ },
+ {
+  "id": "w7",
+  "text": "tiny",
+  "start": 2.574,
+  "end": 2.882
+ },
+ {
+  "id": "w8",
+  "text": "court,",
+  "start": 2.882,
+  "end": 3.19
+ },
+ {
+  "id": "w9",
+  "text": "just",
+  "start": 3.45,
+  "end": 3.743
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 3.743,
+  "end": 3.987
+ },
+ {
+  "id": "w11",
+  "text": "condo",
+  "start": 3.987,
+  "end": 4.377
+ },
+ {
+  "id": "w12",
+  "text": "fights.",
+  "start": 4.377,
+  "end": 4.67
+ }
+]

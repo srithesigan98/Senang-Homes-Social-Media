@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Live",
+  "start": 0.02,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "in",
+  "start": 0.22,
+  "end": 0.34
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.34,
+  "end": 0.46
+ },
+ {
+  "id": "w3",
+  "text": "condo?",
+  "start": 0.46,
+  "end": 0.78
+ },
+ {
+  "id": "w4",
+  "text": "In",
+  "start": 1.04,
+  "end": 1.207
+ },
+ {
+  "id": "w5",
+  "text": "some",
+  "start": 1.207,
+  "end": 1.429
+ },
+ {
+  "id": "w6",
+  "text": "states,",
+  "start": 1.429,
+  "end": 1.817
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 1.817,
+  "end": 2.039
+ },
+ {
+  "id": "w8",
+  "text": "home",
+  "start": 2.039,
+  "end": 2.317
+ },
+ {
+  "id": "w9",
+  "text": "gets",
+  "start": 2.317,
+  "end": 2.594
+ },
+ {
+  "id": "w10",
+  "text": "its",
+  "start": 2.594,
+  "end": 2.816
+ },
+ {
+  "id": "w11",
+  "text": "own",
+  "start": 2.816,
+  "end": 3.038
+ },
+ {
+  "id": "w12",
+  "text": "bill.",
+  "start": 3.038,
+  "end": 3.26
+ },
+ {
+  "id": "w13",
+  "text": "Same",
+  "start": 3.48,
+  "end": 3.84
+ },
+ {
+  "id": "w14",
+  "text": "rule.",
+  "start": 3.84,
+  "end": 4.2
+ }
+]

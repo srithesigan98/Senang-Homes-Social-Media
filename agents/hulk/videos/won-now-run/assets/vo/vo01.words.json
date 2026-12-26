@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "just",
+  "start": 0.218,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "won",
+  "start": 0.5,
+  "end": 0.687
+ },
+ {
+  "id": "w3",
+  "text": "this",
+  "start": 0.687,
+  "end": 0.875
+ },
+ {
+  "id": "w4",
+  "text": "house,",
+  "start": 0.875,
+  "end": 1.11
+ },
+ {
+  "id": "w5",
+  "text": "at",
+  "start": 1.2,
+  "end": 1.355
+ },
+ {
+  "id": "w6",
+  "text": "an",
+  "start": 1.355,
+  "end": 1.509
+ },
+ {
+  "id": "w7",
+  "text": "auction.",
+  "start": 1.509,
+  "end": 1.87
+ },
+ {
+  "id": "w8",
+  "text": "Now,",
+  "start": 2.16,
+  "end": 2.505
+ },
+ {
+  "id": "w9",
+  "text": "run!",
+  "start": 2.505,
+  "end": 2.85
+ }
+]
