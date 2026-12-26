@@ -535,7 +535,7 @@ calendar:
     - {date: 2027-03-09, slug: pool-on-76, type: property, angle: curiosity-loop,
        title: "This pool is 76 metres long", object: "a swimmer races along a pool that floats over a white model city, until two towers rise under it",
        project: videos/pool-on-76,
-       note: "clean architect's 3D model, English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-26; no project or developer name anywhere, on purpose (the developer's advertising rules), so never name it here or in a public comment; no prices; before it posts: set up a SWIM reply in Zernio and switch it on, get the developer's OK for a film without the name, and check it is still under construction (the film says Dec 2026)", status: ready}
+       note: "clean architect's 3D model, English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-26; no project or developer name anywhere, on purpose (the developer's advertising rules), so never name it here or in a public comment; no prices; before it posts: the SWIM reply in Zernio is still switched on (set up 2026-12-26, chat button only, no project name), get the developer's OK for a film without the name, and check it is still under construction (the film says Dec 2026)", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,

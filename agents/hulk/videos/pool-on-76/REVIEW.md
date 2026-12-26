@@ -7,6 +7,6 @@
 - **Logo:** Senang Homes logo top right on every frame, measured on all 999 (owner rule, 2026-12-23).
 - **No name on purpose:** the developer's advertising rules for agents. No project or developer name, no exact place, no brochure picture, no price or discount, on screen or in the captions.
 - **Confirm with the developer:** that a film without the name is fine under their current rules, including "Kuala Lumpur", the pool length and the floor numbers.
-- **Before posting:** a SWIM reply has to be set up in Zernio and switched on; it does not exist yet. The film says "Under construction (Dec 2026)": check that this is still true.
+- **Before posting:** check that the SWIM reply in Zernio is still switched on (set up 2026-12-26, with a "Chat with us" button only: a price button would open a page with the name). It stays silent when a comment also holds another keyword, such as POOL or price; the general reply answers those. The film says "Under construction (Dec 2026)": check that this is still true.
 - **Never:** answer "which one is it?" in a public comment; the name goes in the private chat only.
 - **Render:** model frames about 45 minutes on four shared cores (`tools/render_model.js`), then `tools/encode_model.py`, then three parts of 333 frames. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.
