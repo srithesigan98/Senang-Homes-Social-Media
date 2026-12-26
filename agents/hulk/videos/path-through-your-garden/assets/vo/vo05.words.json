@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.212,
+  "end": 0.348
+ },
+ {
+  "id": "w2",
+  "text": "goes",
+  "start": 0.348,
+  "end": 0.575
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 0.575,
+  "end": 0.711
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 0.711,
+  "end": 0.892
+ },
+ {
+  "id": "w5",
+  "text": "title.",
+  "start": 0.892,
+  "end": 1.21
+ },
+ {
+  "id": "w6",
+  "text": "Sell",
+  "start": 1.46,
+  "end": 1.74
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.74,
+  "end": 1.95
+ },
+ {
+  "id": "w8",
+  "text": "land,",
+  "start": 1.95,
+  "end": 2.3
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.44,
+  "end": 2.659
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.659,
+  "end": 2.823
+ },
+ {
+  "id": "w11",
+  "text": "path",
+  "start": 2.823,
+  "end": 3.042
+ },
+ {
+  "id": "w12",
+  "text": "stays.",
+  "start": 3.042,
+  "end": 3.37
+ }
+]

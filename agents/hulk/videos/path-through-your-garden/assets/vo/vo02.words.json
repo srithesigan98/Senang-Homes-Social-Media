@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Here's",
+  "start": 0.04,
+  "end": 0.39
+ },
+ {
+  "id": "w1",
+  "text": "why.",
+  "start": 0.39,
+  "end": 0.67
+ },
+ {
+  "id": "w2",
+  "text": "Some",
+  "start": 0.8,
+  "end": 1.055
+ },
+ {
+  "id": "w3",
+  "text": "land",
+  "start": 1.055,
+  "end": 1.373
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 1.373,
+  "end": 1.627
+ },
+ {
+  "id": "w5",
+  "text": "no",
+  "start": 1.627,
+  "end": 1.882
+ },
+ {
+  "id": "w6",
+  "text": "road.",
+  "start": 1.882,
+  "end": 2.2
+ },
+ {
+  "id": "w7",
+  "text": "It's",
+  "start": 2.52,
+  "end": 2.756
+ },
+ {
+  "id": "w8",
+  "text": "stuck,",
+  "start": 2.756,
+  "end": 3.05
+ },
+ {
+  "id": "w9",
+  "text": "behind",
+  "start": 3.25,
+  "end": 3.65
+ },
+ {
+  "id": "w10",
+  "text": "other",
+  "start": 3.65,
+  "end": 3.85
+ },
+ {
+  "id": "w11",
+  "text": "people's",
+  "start": 3.85,
+  "end": 4.25
+ },
+ {
+  "id": "w12",
+  "text": "land.",
+  "start": 4.25,
+  "end": 4.5
+ }
+]
