@@ -8,5 +8,5 @@
 - **Respect:** no monkey, joke or drums in the two Thaipusam scenes; the Murugan statue is left out on purpose. Worth a look by someone who celebrates Thaipusam before it posts.
 - **Voice:** computer voice. No person has listened to it. "Thaipusam" was given its own pronunciation (tie-POO-sum), worth a listen.
 - **Facts:** see the table in SCRIPT.md. The step rule (18 cm) and the fire-door rule were read through search only, not on the page. The 3 metre floor is our example, and the small print says so.
-- **Before it posts:** set up a BATU reply in Zernio and switch it on; recheck that Minest, Alaia and Tuju Residences are still listed with these sizes.
+- **Before it posts:** the BATU reply in Zernio is on (since 2026-12-26; it skips comments that say "Batu Caves", so greetings do not get a sales message); recheck that Minest, Alaia and Tuju Residences are still listed with these sizes.
 - **Not done:** the full TikTok guideline check (`tiktok_guard.py`), which runs by itself before any TikTok post. The caption has no money amounts and no project names. The trial-reel caption is written but not on the calendar.

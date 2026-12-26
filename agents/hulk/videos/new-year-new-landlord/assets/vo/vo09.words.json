@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "id": "w1",
+  "text": "not",
+  "start": 0.13,
+  "end": 0.32
+ },
+ {
+  "id": "w2",
+  "text": "all",
+  "start": 0.33,
+  "end": 0.5
+ },
+ {
+  "id": "w3",
+  "text": "lost.",
+  "start": 0.51,
+  "end": 0.96
+ },
+ {
+  "id": "w4",
+  "text": "In",
+  "start": 1.25,
+  "end": 1.36
+ },
+ {
+  "id": "w5",
+  "text": "year",
+  "start": 1.37,
+  "end": 1.57
+ },
+ {
+  "id": "w6",
+  "text": "one,",
+  "start": 1.58,
+  "end": 1.95
+ },
+ {
+  "id": "w7",
+  "text": "about",
+  "start": 2.11,
+  "end": 2.35
+ },
+ {
+  "id": "w8",
+  "text": "RM6,300",
+  "start": 2.36,
+  "end": 3.58
+ },
+ {
+  "id": "w9",
+  "text": "comes",
+  "start": 3.59,
+  "end": 3.9
+ },
+ {
+  "id": "w10",
+  "text": "off",
+  "start": 3.91,
+  "end": 4.03
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 4.04,
+  "end": 4.14
+ },
+ {
+  "id": "w12",
+  "text": "loan.",
+  "start": 4.15,
+  "end": 4.66
+ }
+]

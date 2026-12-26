@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Happy",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "New",
+  "start": 0.24,
+  "end": 0.47
+ },
+ {
+  "id": "w2",
+  "text": "Year!",
+  "start": 0.48,
+  "end": 0.85
+ },
+ {
+  "id": "w3",
+  "text": "Now,",
+  "start": 1.05,
+  "end": 1.29
+ },
+ {
+  "id": "w4",
+  "text": "say",
+  "start": 1.3,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 1.55,
+  "end": 1.63
+ },
+ {
+  "id": "w6",
+  "text": "again.",
+  "start": 1.64,
+  "end": 2.1
+ }
+]

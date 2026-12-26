@@ -124,10 +124,13 @@ calendar:
        project: videos/foreigner-stamp-duty,
        note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
   2027-01:   # free slots (01-08 E, 01-09 P ...): filled at the Sunday 2026-12-27 intake
-    - {date: 2027-01-01, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
-       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
-       project: videos/pavilion-square-the-fold,
-       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts", status: ready}
+    - {date: 2027-01-01, slug: new-year-new-landlord, type: education, angle: reality-check,
+       title: "New year, new me: landlord", object: "twelve calendar pages of rent, eight left, and a loan that wants almost twelve, drawn to scale",
+       project: videos/new-year-new-landlord,
+       note: "New Year's Day greeting about getting into property investment, paper collage, Vox style, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-25: 'new year new me, getting into property investment'; one made-up example (RM500,000, RM2,000 rent), no real project, no promise of returns; the LANDLORD reply in Zernio is on (made 2026-12-25)", status: ready}
+    - {date: 2027-01-01, slug: new-year-new-landlord-trial, type: education, angle: reality-check,
+       title: "New year, new me: landlord (trial reel)", project: videos/new-year-new-landlord, trial: true,
+       note: "same film as the day's normal video, own caption (captions.trial); trial: true = Instagram trial reel only (owner, 2026-12-26); no after:, or it would be held to 2 January and share that day with another trial", status: ready}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
        note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
@@ -153,7 +156,7 @@ calendar:
        note: "paper collage, Vox style (Three.js), 34.9 s seamless loop, Kokoro voice; no prices on screen, never imply short stays; recheck the two RM prices in the IG caption and the SEPUTEH keyword in LinkDM before it posts", status: ready}
     - {date: 2027-01-05, slug: neighbours-vote-airbnb-trial, type: education, angle: curiosity-loop,
        title: "Your neighbours can vote out your Airbnb (trial reel)", project: videos/neighbours-vote-airbnb, trial: true,
-       note: "the video of 2027-02-07 with its own caption (captions.trial in its post.yaml)", status: ready}
+       note: "the video of 2027-03-02 with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-06, slug: trx-vs-merdeka-118, type: education, angle: by-the-numbers,
        title: "TRX or Merdeka 118?", object: "two towers, two plots of land and two shopping bags, drawn to scale",
        project: videos/trx-vs-merdeka-118,
@@ -265,7 +268,7 @@ calendar:
     - {date: 2027-01-22, slug: batu-caves-in-your-condo, type: property, angle: curiosity-loop,
        title: "There's a Batu Caves inside your condo", object: "a giant hand pulls the front off a condo and the Batu Caves hill is inside, then its 272 steps become the fire staircase", sheet_projects: [Minest (Sentul), Alaia, Tuju Residences],
        project: videos/batu-caves-in-your-condo,
-       note: "for Thaipusam, which is this day, so do not move it; paper collage, Vox style (owner, 2026-12-25), English Kokoro voice, 43 s seamless loop; owner chose the date 2026-12-25; no prices, no project names on screen or on TikTok; no jokes about devotees, kavadi or deities, in replies too; before it posts: set up a BATU reply in Zernio and switch it on, and recheck on senanghomes.com that Minest, Alaia and Tuju Residences are still listed with these sizes", status: ready}
+       note: "for Thaipusam, which is this day, so do not move it; paper collage, Vox style (owner, 2026-12-25), English Kokoro voice, 43 s seamless loop; owner chose the date 2026-12-25; no prices, no project names on screen or on TikTok; no jokes about devotees, kavadi or deities, in replies too; the BATU reply in Zernio is on (since 2026-12-26); before it posts: recheck on senanghomes.com that Minest, Alaia and Tuju Residences are still listed with these sizes", status: ready}
     - {date: 2027-01-22, slug: jail-wall-rainforest-trial, type: education, angle: curiosity-loop,
        title: "This prison wall was a rainforest (trial reel)", project: videos/jail-wall-rainforest, trial: true,
        note: "the video of 2027-02-21 with its own caption (captions.trial in its post.yaml); not during Chinese New Year (6 to 20 February 2027)", status: ready}
@@ -375,10 +378,10 @@ calendar:
     - {date: 2027-02-06, slug: kl-skyline-planet-trial, type: education, angle: by-the-numbers,
        title: "Offices or homes? (trial reel)", project: videos/kl-skyline-planet, trial: true, after: kl-skyline-planet,
        note: "the video of 2027-01-10 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
-    - {date: 2027-02-07, slug: neighbours-vote-airbnb, type: education, angle: curiosity-loop,
-       title: "Your neighbours can vote out your Airbnb", object: "a red suitcase and the goose it belongs to get thrown out by a spring",
-       project: videos/neighbours-vote-airbnb,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; keep posts that say a project allows short stays off this day", status: ready}
+    - {date: 2027-02-07, slug: kl-is-lying-today, type: education, angle: curiosity-loop,
+       title: "KL is lying to you today", object: "the KL skyline grows a long wooden nose over an empty road",
+       project: videos/kl-is-lying-today,
+       note: "for Chinese New Year, the film says 'today' and its calendar shows the 7th, so do not move it; if it has not posted by 8 February 2027 set status back to approved; flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the 84 hours (TomTom Traffic Index 2025) was read through search only", status: ready}
     - {date: 2027-02-07, slug: the-lantern-cut-corners-trial, type: property, angle: curiosity-loop,
        title: "This condo cut off its 4 corners. Now it has 8 (trial reel)", project: videos/the-lantern-cut-corners, trial: true, after: the-lantern-cut-corners,
        note: "the video of 2027-01-23 with its own caption (captions.trial in its post.yaml); same checks on the day as the normal post, see its note", status: ready}
@@ -427,6 +430,10 @@ calendar:
     - {date: 2027-02-14, slug: damansara-was-a-harbour-trial, type: education, angle: curiosity-loop,
        title: "Damansara used to be a harbour (trial reel)", project: videos/damansara-was-a-harbour, trial: true, after: damansara-was-a-harbour,
        note: "the video of 2027-01-31 with its own caption (captions.trial in its post.yaml)", status: ready}
+    - {date: 2027-02-14, slug: pavilion-square-the-fold, type: property, angle: curiosity-loop,
+       title: "Pavilion Square: longer than a football pitch?", object: "a 118 m paper pool unrolled past a football pitch, then folded round a roof", sheet_projects: [Pavilion Square],
+       project: videos/pavilion-square-the-fold,
+       note: "paper collage, Vox style (Three.js), 33.2 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the POOL keyword in LinkDM before it posts; moved from 2027-01-01 for new-year-new-landlord (owner, 2026-12-25)", status: ready}
     - {date: 2027-02-15, slug: pool-with-no-edge, type: education, angle: curiosity-loop,
        title: "This pool is falling off the building", object: "water drops slide over the edge of a rooftop pool, into a gutter, a tank and a pump",
        project: videos/pool-with-no-edge,
@@ -497,6 +504,26 @@ calendar:
        title: "Meet your neighbours. All 110 of them.", object: "a wall of 110 paper doors with a different neighbour waving in each one", sheet_projects: [One Eleven Menerung],
        project: videos/all-110-neighbours,
        note: "paper cut, Vox style, English Kokoro voice, 37 s seamless loop; owner approved the date 2026-12-25; no prices on screen; before it posts: the ELEVEN reply in Zernio is still switched on, check whether the building has been handed over (the film says 'Under construction (Dec 2026)', keys expected in the first quarter of 2027), recheck RM1,605,400 in the IG caption on senanghomes.com, and that agents may advertise it; never say how many homes are left", status: ready}
+    - {date: 2027-03-02, slug: neighbours-vote-airbnb, type: education, angle: curiosity-loop,
+       title: "Your neighbours can vote out your Airbnb", object: "a red suitcase and the goose it belongs to get thrown out by a spring",
+       project: videos/neighbours-vote-airbnb,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 36 s seamless loop, follow CTA (no comment keyword); owner moved it from 7 February on 2026-12-26; no prices, project or developer names; keep posts that say a project allows short stays off this day", status: ready}
+    - {date: 2027-03-03, slug: break-up-with-a-condo, type: education, angle: curiosity-loop,
+       title: "You can break up by text. Not with a condo.", object: "a paper condo that hugs a phone and will not let go",
+       project: videos/break-up-with-a-condo,
+       note: "paper cut, Vox style (owner: 'paper cut vox style'), English Kokoro voice, 34.8 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the law was read in the Contracts Act 1950, section 44, but no lawyer has looked at it: ask one before it posts", status: ready}
+    - {date: 2027-03-04, slug: lake-was-a-tin-mine, type: education, angle: curiosity-loop,
+       title: "This lake was a tin mine", object: "a pop-up book whose page is a lake that turns back into a mine",
+       project: videos/lake-was-a-tin-mine,
+       note: "pop-up paper book in real 3D (owner: 'pop up paper style'), English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices or developer names, the small print names the Mines lake as a place; 'a third of KL' and '90 metres' were read through search only", status: ready}
+    - {date: 2027-03-05, slug: planted-rainforest, type: education, angle: curiosity-loop,
+       title: "This rainforest is man-made", object: "a seedling alone in a wasteland that turns into a rainforest",
+       project: videos/planted-rainforest,
+       note: "thick-outline cartoon look (owner: 'The infographic show style'), English Kokoro voice, 45.6 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the history was read on Wikipedia only", status: ready}
+    - {date: 2027-03-06, slug: scan-your-agent, type: education, angle: curiosity-loop,
+       title: "Don't trust your property agent. Scan them.", object: "an agent's name tag with a photo, a number and a QR code",
+       project: videos/scan-your-agent,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; it says 'not even ours', so before it posts every Senang Homes negotiator's own tag must scan and match; no project or developer names; the fine (up to RM300,000) was read through search only and stays out of the TikTok caption", status: ready}
     - {date: 2027-03-22, slug: kl-has-no-shadows, type: education, angle: curiosity-loop,
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,

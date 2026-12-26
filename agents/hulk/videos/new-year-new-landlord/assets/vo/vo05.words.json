@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "month,",
+  "start": 0.22,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.55,
+  "end": 0.63
+ },
+ {
+  "id": "w3",
+  "text": "sits",
+  "start": 0.64,
+  "end": 0.96
+ },
+ {
+  "id": "w4",
+  "text": "empty.",
+  "start": 0.97,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "Gone.",
+  "start": 1.72,
+  "end": 2.21
+ }
+]

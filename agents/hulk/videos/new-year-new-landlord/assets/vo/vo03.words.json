@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Let's",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "check.",
+  "start": 0.25,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "Take",
+  "start": 0.67,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.89,
+  "end": 0.94
+ },
+ {
+  "id": "w4",
+  "text": "RM500,000",
+  "start": 0.95,
+  "end": 1.99
+ },
+ {
+  "id": "w5",
+  "text": "condo,",
+  "start": 2.0,
+  "end": 2.48
+ },
+ {
+  "id": "w6",
+  "text": "rented",
+  "start": 2.76,
+  "end": 3.01
+ },
+ {
+  "id": "w7",
+  "text": "at",
+  "start": 3.02,
+  "end": 3.11
+ },
+ {
+  "id": "w8",
+  "text": "RM2,000",
+  "start": 3.12,
+  "end": 3.74
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.75,
+  "end": 3.77
+ },
+ {
+  "id": "w10",
+  "text": "month.",
+  "start": 3.78,
+  "end": 4.23
+ }
+]

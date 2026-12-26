@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.05,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "rainforest",
+  "start": 0.263,
+  "end": 0.901
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.901,
+  "end": 1.061
+ },
+ {
+  "id": "w3",
+  "text": "man-made.",
+  "start": 1.061,
+  "end": 1.54
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.93,
+  "end": 2.112
+ },
+ {
+  "id": "w5",
+  "text": "it's",
+  "start": 2.112,
+  "end": 2.294
+ },
+ {
+  "id": "w6",
+  "text": "12",
+  "start": 2.294,
+  "end": 2.567
+ },
+ {
+  "id": "w7",
+  "text": "km",
+  "start": 2.567,
+  "end": 3.067
+ },
+ {
+  "id": "w8",
+  "text": "from",
+  "start": 3.067,
+  "end": 3.294
+ },
+ {
+  "id": "w9",
+  "text": "KLCC.",
+  "start": 3.294,
+  "end": 3.84
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Don't",
+  "start": 0.03,
+  "end": 0.303
+ },
+ {
+  "id": "w1",
+  "text": "trust",
+  "start": 0.303,
+  "end": 0.575
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.575,
+  "end": 0.757
+ },
+ {
+  "id": "w3",
+  "text": "property",
+  "start": 0.757,
+  "end": 1.166
+ },
+ {
+  "id": "w4",
+  "text": "agent.",
+  "start": 1.166,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "Not",
+  "start": 1.72,
+  "end": 1.979
+ },
+ {
+  "id": "w6",
+  "text": "even",
+  "start": 1.979,
+  "end": 2.291
+ },
+ {
+  "id": "w7",
+  "text": "ours.",
+  "start": 2.291,
+  "end": 2.55
+ },
+ {
+  "id": "w8",
+  "text": "Scan",
+  "start": 2.8,
+  "end": 3.156
+ },
+ {
+  "id": "w9",
+  "text": "them.",
+  "start": 3.156,
+  "end": 3.44
+ }
+]

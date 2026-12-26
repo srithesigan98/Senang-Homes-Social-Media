@@ -1,0 +1,43 @@
+# Post copy for "This rainforest is man-made". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 5 March 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-planted-rainforest.mp4
+cover: senang-homes-video-planted-rainforest-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    This rainforest is man-made. And it's 12 km from KLCC. 🌳
+    In 1926 it was wasteland: old tin mine ponds, vegetable farms and almost no trees. Then a botanist called Foxworthy decided to grow a rainforest from scratch.
+    In 2025, UNESCO put it on the World Heritage list.
+    Trees can be planted. They can also be cut. Before you pay for a green view, check who owns the trees, and check the city plan.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🌳 THIS RAINFOREST IS MAN-MADE
+
+    And it's 12 km from KLCC, at FRIM in Kepong.
+
+    1926: wasteland. Old tin mine ponds, vegetable farms, almost no trees.
+    Then a botanist called Foxworthy had a wild idea: GROW A RAINFOREST FROM SCRATCH.
+    ☀️ One problem: baby rainforest trees need shade, and there was none.
+    👶 So he planted BABYSITTERS first: other trees, for shade and food.
+    1928: 42 hectares, or 59 football fields.
+    1957: 220 hectares.
+    🏆 2025: UNESCO World Heritage.
+
+    So, about your condo's green view. Trees can be planted. They can also be CUT.
+    🔍 Before you pay for a view, check WHO OWNS THE TREES and check the CITY PLAN. It's public. For KL: ppkl.dbkl.gov.my
+
+    Have you walked in this forest? 👇
+    Follow Senang Homes for more info.
+
+    #klproperty #kualalumpur #frim #homebuyertips #senanghomes
+  tiktok: |-
+    🌳 This rainforest is man-made, and it's 12 km from KLCC. In 1926 it was wasteland.
+
+    Trees can be planted. They can also be cut. Before you pay for a green view, check who owns the trees, and check the city plan.
+
+    Follow Senang Homes for more info.
+
+    FRIM forest park, Kepong.
+
+    #klproperty #kualalumpur #frim #homebuyertips #senanghomes
