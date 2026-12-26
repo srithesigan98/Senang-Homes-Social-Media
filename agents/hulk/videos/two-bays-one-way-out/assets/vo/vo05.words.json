@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Side",
+  "start": 0.03,
+  "end": 0.355
+ },
+ {
+  "id": "w1",
+  "text": "by",
+  "start": 0.355,
+  "end": 0.615
+ },
+ {
+  "id": "w2",
+  "text": "side?",
+  "start": 0.615,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "Both",
+  "start": 1.2,
+  "end": 1.472
+ },
+ {
+  "id": "w4",
+  "text": "cars",
+  "start": 1.472,
+  "end": 1.798
+ },
+ {
+  "id": "w5",
+  "text": "leave",
+  "start": 1.798,
+  "end": 2.07
+ },
+ {
+  "id": "w6",
+  "text": "any",
+  "start": 2.07,
+  "end": 2.288
+ },
+ {
+  "id": "w7",
+  "text": "time.",
+  "start": 2.288,
+  "end": 2.56
+ }
+]

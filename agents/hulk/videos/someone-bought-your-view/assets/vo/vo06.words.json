@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.257
+ },
+ {
+  "id": "w1",
+  "text": "one?",
+  "start": 0.257,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "Shops",
+  "start": 0.483,
+  "end": 0.823
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 0.823,
+  "end": 1.05
+ },
+ {
+  "id": "w4",
+  "text": "towers.",
+  "start": 1.05,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "Up",
+  "start": 1.67,
+  "end": 1.844
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.844,
+  "end": 2.076
+ },
+ {
+  "id": "w7",
+  "text": "eight",
+  "start": 2.076,
+  "end": 2.308
+ },
+ {
+  "id": "w8",
+  "text": "times",
+  "start": 2.308,
+  "end": 2.656
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.656,
+  "end": 2.83
+ },
+ {
+  "id": "w10",
+  "text": "land,",
+  "start": 2.83,
+  "end": 3.12
+ },
+ {
+  "id": "w11",
+  "text": "in",
+  "start": 3.12,
+  "end": 3.294
+ },
+ {
+  "id": "w12",
+  "text": "floors.",
+  "start": 3.294,
+  "end": 3.7
+ }
+]

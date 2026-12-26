@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.265,
+  "end": 0.716
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.716,
+  "end": 0.942
+ },
+ {
+  "id": "w3",
+  "text": "two",
+  "start": 0.942,
+  "end": 1.167
+ },
+ {
+  "id": "w4",
+  "text": "parking",
+  "start": 1.167,
+  "end": 1.618
+ },
+ {
+  "id": "w5",
+  "text": "bays.",
+  "start": 1.618,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "But",
+  "start": 2.21,
+  "end": 2.413
+ },
+ {
+  "id": "w7",
+  "text": "only",
+  "start": 2.413,
+  "end": 2.717
+ },
+ {
+  "id": "w8",
+  "text": "one",
+  "start": 2.717,
+  "end": 2.92
+ },
+ {
+  "id": "w9",
+  "text": "car",
+  "start": 2.92,
+  "end": 3.174
+ },
+ {
+  "id": "w10",
+  "text": "can",
+  "start": 3.174,
+  "end": 3.376
+ },
+ {
+  "id": "w11",
+  "text": "leave.",
+  "start": 3.376,
+  "end": 3.63
+ }
+]

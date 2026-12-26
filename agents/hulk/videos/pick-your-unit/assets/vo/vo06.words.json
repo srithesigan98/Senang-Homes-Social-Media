@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Here's",
+  "start": 0.04,
+  "end": 0.299
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.299,
+  "end": 0.455
+ },
+ {
+  "id": "w2",
+  "text": "secret.",
+  "start": 0.455,
+  "end": 0.87
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.19,
+  "end": 1.346
+ },
+ {
+  "id": "w4",
+  "text": "floor",
+  "start": 1.346,
+  "end": 1.658
+ },
+ {
+  "id": "w5",
+  "text": "plan",
+  "start": 1.658,
+  "end": 1.918
+ },
+ {
+  "id": "w6",
+  "text": "showed",
+  "start": 1.918,
+  "end": 2.178
+ },
+ {
+  "id": "w7",
+  "text": "all",
+  "start": 2.178,
+  "end": 2.386
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 2.386,
+  "end": 2.542
+ },
+ {
+  "id": "w9",
+  "text": "this,",
+  "start": 2.542,
+  "end": 2.75
+ },
+ {
+  "id": "w10",
+  "text": "before",
+  "start": 2.92,
+  "end": 3.322
+ },
+ {
+  "id": "w11",
+  "text": "anyone",
+  "start": 3.322,
+  "end": 3.723
+ },
+ {
+  "id": "w12",
+  "text": "paid.",
+  "start": 3.723,
+  "end": 4.01
+ }
+]

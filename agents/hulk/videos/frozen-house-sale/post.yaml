@@ -1,0 +1,45 @@
+# Post copy for "Someone can freeze your house sale". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 10 March 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-frozen-house-sale.mp4
+cover: senang-homes-video-frozen-house-sale-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Someone can freeze your house sale. Just by saying "that's mine!" 🧊
+    It's called a private caveat. One form at the land office, and the land office doesn't check if the claim is true.
+    While it's there, your sale can't be registered. For up to six years.
+    How to melt it: apply to remove it. They get two months to bring a court order. No order? The freeze is gone.
+    Buying? The ice is yours. Your lawyer can enter one so nobody else can take the home.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🧊 SOMEONE CAN FREEZE YOUR HOUSE SALE. JUST BY SAYING "THAT'S MINE!"
+
+    In Malaysia it's called a PRIVATE CAVEAT.
+
+    ❄️ One form at the land office, with a fee and a sworn statement of why they have a right to the home.
+    ❄️ The land office does NOT check if the claim is true.
+    ❄️ While it's there, your sale can't be registered. For up to SIX YEARS.
+
+    🔥 How to melt it: apply to remove it. They get TWO MONTHS to bring a court order. No order? Gone.
+    💸 No good reason for the freeze? They must pay for your loss.
+    🏠 Buying? The ice is yours: after you sign, your lawyer can enter a caveat so nobody else can take the home.
+
+    Selling or buying? A land search shows if there's a caveat on the title.
+
+    Send this to someone who is selling or buying a home. 👇
+    Follow Senang Homes for more info.
+
+    National Land Code, Peninsular Malaysia. General info, not legal advice. Ask your lawyer.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🧊 Someone can freeze your house sale. Just by saying "that's mine!"
+
+    It's called a private caveat. One form, and the land office doesn't check if the claim is true. Your sale can't be registered for up to six years.
+
+    Buying? The ice is yours.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

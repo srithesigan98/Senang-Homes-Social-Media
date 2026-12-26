@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.195
+ },
+ {
+  "id": "w1",
+  "text": "bit",
+  "start": 0.195,
+  "end": 0.415
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.415,
+  "end": 0.58
+ },
+ {
+  "id": "w3",
+  "text": "between?",
+  "start": 0.58,
+  "end": 1.02
+ },
+ {
+  "id": "w4",
+  "text": "That",
+  "start": 1.29,
+  "end": 1.513
+ },
+ {
+  "id": "w5",
+  "text": "belongs",
+  "start": 1.513,
+  "end": 1.904
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.904,
+  "end": 2.127
+ },
+ {
+  "id": "w7",
+  "text": "everybody's",
+  "start": 2.127,
+  "end": 2.741
+ },
+ {
+  "id": "w8",
+  "text": "feet.",
+  "start": 2.741,
+  "end": 3.02
+ }
+]

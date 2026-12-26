@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Same",
+  "start": 0.03,
+  "end": 0.39
+ },
+ {
+  "id": "w1",
+  "text": "floor.",
+  "start": 0.39,
+  "end": 0.821
+ },
+ {
+  "id": "w2",
+  "text": "Same",
+  "start": 0.821,
+  "end": 1.18
+ },
+ {
+  "id": "w3",
+  "text": "size.",
+  "start": 1.18,
+  "end": 1.54
+ },
+ {
+  "id": "w4",
+  "text": "Same",
+  "start": 1.77,
+  "end": 2.088
+ },
+ {
+  "id": "w5",
+  "text": "price.",
+  "start": 2.088,
+  "end": 2.47
+ },
+ {
+  "id": "w6",
+  "text": "Which",
+  "start": 2.69,
+  "end": 2.899
+ },
+ {
+  "id": "w7",
+  "text": "home",
+  "start": 2.899,
+  "end": 3.108
+ },
+ {
+  "id": "w8",
+  "text": "would",
+  "start": 3.108,
+  "end": 3.275
+ },
+ {
+  "id": "w9",
+  "text": "you",
+  "start": 3.275,
+  "end": 3.443
+ },
+ {
+  "id": "w10",
+  "text": "pick?",
+  "start": 3.443,
+  "end": 3.61
+ }
+]

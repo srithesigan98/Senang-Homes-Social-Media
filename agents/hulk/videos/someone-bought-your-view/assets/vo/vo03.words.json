@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "empty",
+  "start": 0.245,
+  "end": 0.553
+ },
+ {
+  "id": "w2",
+  "text": "land",
+  "start": 0.553,
+  "end": 0.81
+ },
+ {
+  "id": "w3",
+  "text": "isn't",
+  "start": 0.81,
+  "end": 1.118
+ },
+ {
+  "id": "w4",
+  "text": "always",
+  "start": 1.118,
+  "end": 1.528
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.528,
+  "end": 1.682
+ },
+ {
+  "id": "w6",
+  "text": "park.",
+  "start": 1.682,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "Sometimes,",
+  "start": 2.34,
+  "end": 2.98
+ },
+ {
+  "id": "w8",
+  "text": "it's",
+  "start": 3.08,
+  "end": 3.289
+ },
+ {
+  "id": "w9",
+  "text": "just",
+  "start": 3.289,
+  "end": 3.604
+ },
+ {
+  "id": "w10",
+  "text": "waiting.",
+  "start": 3.604,
+  "end": 3.97
+ }
+]

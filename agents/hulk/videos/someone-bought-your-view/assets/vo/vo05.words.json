@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.252
+ },
+ {
+  "id": "w1",
+  "text": "colour?",
+  "start": 0.252,
+  "end": 0.53
+ },
+ {
+  "id": "w2",
+  "text": "Houses,",
+  "start": 0.72,
+  "end": 1.22
+ },
+ {
+  "id": "w3",
+  "text": "up",
+  "start": 1.32,
+  "end": 1.473
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.473,
+  "end": 1.677
+ },
+ {
+  "id": "w5",
+  "text": "three",
+  "start": 1.677,
+  "end": 1.933
+ },
+ {
+  "id": "w6",
+  "text": "floors.",
+  "start": 1.933,
+  "end": 2.29
+ },
+ {
+  "id": "w7",
+  "text": "You",
+  "start": 2.42,
+  "end": 2.62
+ },
+ {
+  "id": "w8",
+  "text": "keep",
+  "start": 2.62,
+  "end": 2.87
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 2.87,
+  "end": 3.07
+ },
+ {
+  "id": "w10",
+  "text": "view.",
+  "start": 3.07,
+  "end": 3.32
+ }
+]

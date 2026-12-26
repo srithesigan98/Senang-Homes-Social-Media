@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Tandem",
+  "start": 0.03,
+  "end": 0.383
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.383,
+  "end": 0.585
+ },
+ {
+  "id": "w2",
+  "text": "still",
+  "start": 0.585,
+  "end": 0.838
+ },
+ {
+  "id": "w3",
+  "text": "work.",
+  "start": 0.838,
+  "end": 1.09
+ },
+ {
+  "id": "w4",
+  "text": "Same",
+  "start": 1.47,
+  "end": 1.809
+ },
+ {
+  "id": "w5",
+  "text": "family,",
+  "start": 1.809,
+  "end": 2.283
+ },
+ {
+  "id": "w6",
+  "text": "same",
+  "start": 2.283,
+  "end": 2.621
+ },
+ {
+  "id": "w7",
+  "text": "keys.",
+  "start": 2.621,
+  "end": 2.96
+ },
+ {
+  "id": "w8",
+  "text": "But",
+  "start": 3.25,
+  "end": 3.445
+ },
+ {
+  "id": "w9",
+  "text": "try",
+  "start": 3.445,
+  "end": 3.689
+ },
+ {
+  "id": "w10",
+  "text": "sharing",
+  "start": 3.689,
+  "end": 3.981
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 3.981,
+  "end": 4.127
+ },
+ {
+  "id": "w12",
+  "text": "with",
+  "start": 4.127,
+  "end": 4.322
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 4.322,
+  "end": 4.469
+ },
+ {
+  "id": "w14",
+  "text": "tenant.",
+  "start": 4.469,
+  "end": 4.81
+ }
+]

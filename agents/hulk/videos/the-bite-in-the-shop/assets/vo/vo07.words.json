@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "measure",
+  "start": 0.272,
+  "end": 0.574
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.574,
+  "end": 0.755
+ },
+ {
+  "id": "w3",
+  "text": "shop",
+  "start": 0.755,
+  "end": 1.057
+ },
+ {
+  "id": "w4",
+  "text": "twice.",
+  "start": 1.057,
+  "end": 1.42
+ },
+ {
+  "id": "w5",
+  "text": "Once",
+  "start": 1.62,
+  "end": 1.856
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.856,
+  "end": 2.045
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.045,
+  "end": 2.187
+ },
+ {
+  "id": "w8",
+  "text": "pillars.",
+  "start": 2.187,
+  "end": 2.47
+ },
+ {
+  "id": "w9",
+  "text": "Once",
+  "start": 2.72,
+  "end": 2.958
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 2.958,
+  "end": 3.149
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.149,
+  "end": 3.292
+ },
+ {
+  "id": "w12",
+  "text": "door.",
+  "start": 3.292,
+  "end": 3.53
+ }
+]

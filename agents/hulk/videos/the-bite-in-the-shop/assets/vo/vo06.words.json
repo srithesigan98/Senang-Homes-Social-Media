@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Want",
+  "start": 0.03,
+  "end": 0.301
+ },
+ {
+  "id": "w1",
+  "text": "tables",
+  "start": 0.301,
+  "end": 0.736
+ },
+ {
+  "id": "w2",
+  "text": "outside?",
+  "start": 0.736,
+  "end": 1.17
+ },
+ {
+  "id": "w3",
+  "text": "Ask",
+  "start": 1.42,
+  "end": 1.619
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.619,
+  "end": 1.768
+ },
+ {
+  "id": "w5",
+  "text": "council",
+  "start": 1.768,
+  "end": 2.166
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 2.166,
+  "end": 2.414
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.414,
+  "end": 2.564
+ },
+ {
+  "id": "w8",
+  "text": "permit",
+  "start": 2.564,
+  "end": 2.912
+ },
+ {
+  "id": "w9",
+  "text": "first.",
+  "start": 2.912,
+  "end": 3.21
+ }
+]

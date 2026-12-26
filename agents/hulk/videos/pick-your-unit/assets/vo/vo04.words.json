@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Home",
+  "start": 0.04,
+  "end": 0.294
+ },
+ {
+  "id": "w1",
+  "text": "C",
+  "start": 0.294,
+  "end": 0.497
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.497,
+  "end": 0.65
+ },
+ {
+  "id": "w3",
+  "text": "on",
+  "start": 0.65,
+  "end": 0.802
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.802,
+  "end": 0.954
+ },
+ {
+  "id": "w5",
+  "text": "corner.",
+  "start": 0.954,
+  "end": 1.31
+ },
+ {
+  "id": "w6",
+  "text": "More",
+  "start": 1.57,
+  "end": 1.858
+ },
+ {
+  "id": "w7",
+  "text": "windows,",
+  "start": 1.858,
+  "end": 2.319
+ },
+ {
+  "id": "w8",
+  "text": "more",
+  "start": 2.319,
+  "end": 2.607
+ },
+ {
+  "id": "w9",
+  "text": "air.",
+  "start": 2.607,
+  "end": 2.78
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 3.07,
+  "end": 3.275
+ },
+ {
+  "id": "w11",
+  "text": "more",
+  "start": 3.275,
+  "end": 3.531
+ },
+ {
+  "id": "w12",
+  "text": "walls",
+  "start": 3.531,
+  "end": 3.838
+ },
+ {
+  "id": "w13",
+  "text": "in",
+  "start": 3.838,
+  "end": 3.992
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 3.992,
+  "end": 4.145
+ },
+ {
+  "id": "w15",
+  "text": "sun.",
+  "start": 4.145,
+  "end": 4.35
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.202
+ },
+ {
+  "id": "w1",
+  "text": "just",
+  "start": 0.202,
+  "end": 0.444
+ },
+ {
+  "id": "w2",
+  "text": "bought",
+  "start": 0.444,
+  "end": 0.646
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.646,
+  "end": 0.767
+ },
+ {
+  "id": "w4",
+  "text": "condo.",
+  "start": 0.767,
+  "end": 1.09
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.41,
+  "end": 1.593
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.593,
+  "end": 1.776
+ },
+ {
+  "id": "w7",
+  "text": "want",
+  "start": 1.776,
+  "end": 2.004
+ },
+ {
+  "id": "w8",
+  "text": "one",
+  "start": 2.004,
+  "end": 2.187
+ },
+ {
+  "id": "w9",
+  "text": "big,",
+  "start": 2.187,
+  "end": 2.37
+ },
+ {
+  "id": "w10",
+  "text": "open",
+  "start": 2.52,
+  "end": 2.88
+ },
+ {
+  "id": "w11",
+  "text": "living",
+  "start": 2.88,
+  "end": 3.24
+ },
+ {
+  "id": "w12",
+  "text": "room.",
+  "start": 3.24,
+  "end": 3.54
+ }
+]
