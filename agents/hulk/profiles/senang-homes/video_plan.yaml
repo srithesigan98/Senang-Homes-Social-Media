@@ -588,6 +588,10 @@ calendar:
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; it names 29 March 2027 as the next day without shadows, so it must post BEFORE that day; date, time and sun per side are our own sums (tools/sun.py)", status: ready}
+    - {date: 2027-03-23, slug: dont-touch-the-locks, type: education, angle: curiosity-loop,
+       title: "Your tenant stopped paying. Don't touch the locks.", object: "a padlock that bites a goose at its own front door",
+       project: videos/dont-touch-the-locks,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Specific Relief Act 1950 sections 7(2) and 8, Distress Act 1951 sections 5 to 9; look again if the Residential Tenancy Act passes first; no lawyer has looked at it", status: ready}
     - {date: 2027-03-24, slug: your-condo-can-clamp-your-car, type: education, angle: curiosity-loop,
        title: "Your condo can clamp your car", object: "a wheel clamp as a yellow car park creature with one eye that bites a small red car",
        project: videos/your-condo-can-clamp-your-car,
@@ -596,14 +600,26 @@ calendar:
        title: "This house isn't his to sell", object: "a mouse-deer selling a house that belongs to a tiger",
        project: videos/mouse-deer-sells-a-house,
        note: "hand-painted animated film look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; private and official title searches were read in the National Land Code; the rest through search only", status: ready}
+    - {date: 2027-03-26, slug: one-free-pass-for-life, type: education, angle: curiosity-loop,
+       title: "You get one free pass on this tax. In your whole life.", object: "a golden ticket in a museum case marked one per life",
+       project: videos/one-free-pass-for-life,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Real Property Gains Tax Act 1976 section 8, Schedule 3 paragraph 9 and Schedule 5; check the rates again a few days before; no lawyer has looked at it", status: ready}
     - {date: 2027-03-27, slug: your-sofa-is-not-insured, type: education, angle: curiosity-loop,
        title: "Your condo is insured. Your sofa is not.", object: "a condo in a yellow raincoat next to a mint sofa that stands in the rain",
        project: videos/your-sofa-is-not-insured,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project, developer or insurer names; no money amounts in the video or on TikTok, the RM50 limit on the copy fee is in the Instagram text; law quoted from the Strata Management Act 2013, section 93, and by-laws 3(6) and 8(7)", status: ready}
+    - {date: 2027-03-28, slug: your-mother-in-laws-share, type: education, angle: curiosity-loop,
+       title: "Your mother-in-law could own part of your home", object: "a mother-in-law who paints her part of the living room purple",
+       project: videos/your-mother-in-laws-share,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Distribution Act 1958 section 6 (non-Muslims) and National Land Code section 343; no lawyer has looked at it", status: ready}
     - {date: 2027-03-29, slug: the-wall-remembers, type: education, angle: curiosity-loop,
        title: "The wall remembers", object: "a buyer in a yellow raincoat touching a brown water line on a wall",
        project: videos/the-wall-remembers,
        note: "hand-painted animated film look with our own characters, English Kokoro voice, 41 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the signs of a past flood were read through search only; the film claims no law", status: ready}
+    - {date: 2027-03-30, slug: train-needs-your-living-room, type: education, angle: curiosity-loop,
+       title: "The train needs your living room", object: "a train that looks in through the living room wall",
+       project: videos/train-needs-your-living-room,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Land Acquisition Act 1960 and its First Schedule; no real line or place is named; no lawyer has looked at it", status: ready}
     - {date: 2027-03-31, slug: whos-cooking-inside, type: education, angle: curiosity-loop,
        title: "Who's cooking in your house?", object: "a young bidder at the gate of the house he just won, somebody cooks in the lit window",
        project: videos/whos-cooking-inside,
@@ -612,6 +628,10 @@ calendar:
        title: "You can't get to this land", object: "a buyer at the fence of a lovely plot with no road in",
        project: videos/land-with-no-road,
        note: "hand-painted animated film look with our own characters, English Kokoro voice, 41 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; the right of way was read in the National Land Code, sections 388 to 391; path-through-your-garden (20 March) has the neighbour's side", status: ready}
+    - {date: 2027-04-03, slug: forty-years-still-not-yours, type: education, angle: curiosity-loop,
+       title: "Live in an empty house for 40 years. It's still not yours.", object: "a snail that grows a beard on somebody else's porch",
+       project: videos/forty-years-still-not-yours,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; National Land Code sections 48, 89, 340 and 341; England from gov.uk, read through search only; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

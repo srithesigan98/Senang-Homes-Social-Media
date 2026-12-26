@@ -1,6 +1,6 @@
 # Live in an empty house for 40 years. It's still not yours.
 
-**Status: built 26 Dec 2026, not queued. Waiting for the owner's date.**
+**Status: built 26 Dec 2026, queued for 3 April 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the snail who grows a beard, his tent and the land title are new. Logo top right for the whole video.
 
