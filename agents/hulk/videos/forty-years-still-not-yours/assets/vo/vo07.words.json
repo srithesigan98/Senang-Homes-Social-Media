@@ -1,0 +1,140 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "check",
+  "start": 0.2,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.5,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "name,",
+  "start": 0.66,
+  "end": 0.95
+ },
+ {
+  "id": "w4",
+  "text": "before",
+  "start": 0.95,
+  "end": 1.22
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.22,
+  "end": 1.4
+ },
+ {
+  "id": "w6",
+  "text": "pay.",
+  "start": 1.4,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.08,
+  "end": 2.26
+ },
+ {
+  "id": "w8",
+  "text": "if",
+  "start": 2.26,
+  "end": 2.38
+ },
+ {
+  "id": "w9",
+  "text": "you",
+  "start": 2.38,
+  "end": 2.5
+ },
+ {
+  "id": "w10",
+  "text": "own",
+  "start": 2.5,
+  "end": 2.66
+ },
+ {
+  "id": "w11",
+  "text": "an",
+  "start": 2.66,
+  "end": 2.76
+ },
+ {
+  "id": "w12",
+  "text": "empty",
+  "start": 2.76,
+  "end": 3.02
+ },
+ {
+  "id": "w13",
+  "text": "house,",
+  "start": 3.02,
+  "end": 3.54
+ },
+ {
+  "id": "w14",
+  "text": "go",
+  "start": 3.54,
+  "end": 3.68
+ },
+ {
+  "id": "w15",
+  "text": "and",
+  "start": 3.68,
+  "end": 3.82
+ },
+ {
+  "id": "w16",
+  "text": "look.",
+  "start": 3.82,
+  "end": 4.48
+ },
+ {
+  "id": "w17",
+  "text": "Someone",
+  "start": 4.48,
+  "end": 4.83
+ },
+ {
+  "id": "w18",
+  "text": "may",
+  "start": 4.83,
+  "end": 5.0
+ },
+ {
+  "id": "w19",
+  "text": "be",
+  "start": 5.0,
+  "end": 5.12
+ },
+ {
+  "id": "w20",
+  "text": "watering",
+  "start": 5.12,
+  "end": 5.52
+ },
+ {
+  "id": "w21",
+  "text": "the",
+  "start": 5.52,
+  "end": 5.68
+ },
+ {
+  "id": "w22",
+  "text": "plants.",
+  "start": 5.68,
+  "end": 6.18
+ }
+]

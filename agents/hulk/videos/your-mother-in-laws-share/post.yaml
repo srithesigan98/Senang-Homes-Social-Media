@@ -1,0 +1,47 @@
+# Post copy for "Your mother-in-law could own part of your home" Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-your-mother-in-laws-share.mp4
+cover: senang-homes-video-your-mother-in-laws-share-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Your mother-in-law could own part of your home. Here's how. 🏠
+    You and your husband buy it, half and half. Then one day he's gone, and he never wrote a will.
+    His half doesn't simply come to you. The law cuts it: half for the children, a quarter for you, a quarter for his parents.
+    And a co-owner can use the whole home. Yes. Even the kitchen.
+    The fix is one piece of paper. A will. Both of you. (For non-Muslims. Muslim families follow different rules.)
+    Follow Senang Homes for more info.
+  instagram: |-
+    🏠 YOUR MOTHER-IN-LAW COULD OWN PART OF YOUR HOME. HERE'S HOW.
+
+    You and your husband buy a home. Half, half. Then one day he's gone, and he never wrote a WILL.
+
+    You'd think his half comes to you. It doesn't. The law cuts it like a cake: 🍰
+
+    👧 Half for the children.
+    🙋 A quarter for you.
+    👵 A quarter for his parents.
+
+    No children? Then his parents get HALF of it.
+
+    🍲 And a co-owner can use the whole home. Yes. Even the kitchen.
+
+    The fix is one piece of paper. A will. So write it. Both of you.
+
+    Send this to your other half. 👇
+    Follow Senang Homes for more info.
+
+    Distribution Act 1958 and National Land Code, Peninsular Malaysia. For non-Muslims; Muslim families follow different rules. After debts are paid. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🏠 Your mother-in-law could own part of your home. Here's how.
+
+    You buy it half, half. One day he's gone, with no will. His half doesn't simply come to you: the law shares it with the children and his parents.
+
+    The fix is one piece of paper. A will. Both of you. (For non-Muslims. Muslim families follow different rules.)
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

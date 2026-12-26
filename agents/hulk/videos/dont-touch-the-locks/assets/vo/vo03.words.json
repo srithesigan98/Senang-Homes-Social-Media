@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Throw",
+  "start": 0.04,
+  "end": 0.288
+ },
+ {
+  "id": "w1",
+  "text": "them",
+  "start": 0.288,
+  "end": 0.486
+ },
+ {
+  "id": "w2",
+  "text": "out",
+  "start": 0.486,
+  "end": 0.684
+ },
+ {
+  "id": "w3",
+  "text": "yourself?",
+  "start": 0.684,
+  "end": 1.13
+ },
+ {
+  "id": "w4",
+  "text": "They",
+  "start": 1.39,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.6,
+  "end": 1.811
+ },
+ {
+  "id": "w6",
+  "text": "sue",
+  "start": 1.811,
+  "end": 2.021
+ },
+ {
+  "id": "w7",
+  "text": "you,",
+  "start": 2.021,
+  "end": 2.231
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.231,
+  "end": 2.442
+ },
+ {
+  "id": "w9",
+  "text": "get",
+  "start": 2.442,
+  "end": 2.652
+ },
+ {
+  "id": "w10",
+  "text": "back",
+  "start": 2.652,
+  "end": 2.862
+ },
+ {
+  "id": "w11",
+  "text": "in.",
+  "start": 2.862,
+  "end": 3.02
+ }
+]

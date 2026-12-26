@@ -1,0 +1,42 @@
+# Post copy for "Your tenant stopped paying. Don't touch the locks." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-dont-touch-the-locks.mp4
+cover: senang-homes-video-dont-touch-the-locks-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Your tenant stopped paying. So you change the locks. Big mistake. 🔒
+    Even after the tenancy ends, only a court can make them leave. Throw them out yourself, and they can sue to get back in.
+    What you can do: ask the court for a warrant. An officer lists the furniture. They get five days to pay, or it can be sold.
+    It only covers twelve months of rent. So don't wait, and don't call a locksmith. Call a lawyer.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🔒 YOUR TENANT STOPPED PAYING. DON'T TOUCH THE LOCKS.
+
+    Even after the tenancy ends, ONLY A COURT can make them leave.
+
+    🚪 Throw them out yourself? They can sue you to get back in.
+    📜 What you can do: ask the court for a warrant. A court officer visits and lists the furniture.
+    📅 They get FIVE DAYS to pay. If they don't, it can be sold, unless the court stops it.
+    🍳 Some things are safe. Their clothes. Their bed. Even the thing in their hand.
+    ⏳ It only covers TWELVE MONTHS of rent. So don't wait.
+
+    Don't call a locksmith. Call a lawyer.
+
+    Send this to a landlord you know. 👇
+    Follow Senang Homes for more info.
+
+    Specific Relief Act 1950 and Distress Act 1951, Peninsular Malaysia. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🔒 Your tenant stopped paying. Don't touch the locks.
+
+    Even after the tenancy ends, only a court can make them leave. Throw them out yourself, and they can sue to get back in.
+
+    Ask the court for a warrant instead. And don't wait: it only covers twelve months of rent.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

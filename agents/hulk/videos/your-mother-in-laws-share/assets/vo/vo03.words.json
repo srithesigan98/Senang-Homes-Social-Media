@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "You'd",
+  "start": 0.02,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "think",
+  "start": 0.259,
+  "end": 0.497
+ },
+ {
+  "id": "w2",
+  "text": "his",
+  "start": 0.497,
+  "end": 0.688
+ },
+ {
+  "id": "w3",
+  "text": "half",
+  "start": 0.688,
+  "end": 0.879
+ },
+ {
+  "id": "w4",
+  "text": "comes",
+  "start": 0.879,
+  "end": 1.118
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.118,
+  "end": 1.309
+ },
+ {
+  "id": "w6",
+  "text": "you.",
+  "start": 1.309,
+  "end": 1.5
+ },
+ {
+  "id": "w7",
+  "text": "It",
+  "start": 1.72,
+  "end": 1.879
+ },
+ {
+  "id": "w8",
+  "text": "doesn't.",
+  "start": 1.879,
+  "end": 2.25
+ }
+]

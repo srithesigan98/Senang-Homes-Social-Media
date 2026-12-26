@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Even",
+  "start": 0.03,
+  "end": 0.35
+ },
+ {
+  "id": "w1",
+  "text": "after",
+  "start": 0.35,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.617,
+  "end": 0.777
+ },
+ {
+  "id": "w3",
+  "text": "tenancy",
+  "start": 0.777,
+  "end": 1.203
+ },
+ {
+  "id": "w4",
+  "text": "ends,",
+  "start": 1.203,
+  "end": 1.47
+ },
+ {
+  "id": "w5",
+  "text": "only",
+  "start": 1.75,
+  "end": 2.065
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 2.065,
+  "end": 2.222
+ },
+ {
+  "id": "w7",
+  "text": "court",
+  "start": 2.222,
+  "end": 2.536
+ },
+ {
+  "id": "w8",
+  "text": "can",
+  "start": 2.536,
+  "end": 2.746
+ },
+ {
+  "id": "w9",
+  "text": "make",
+  "start": 2.746,
+  "end": 3.008
+ },
+ {
+  "id": "w10",
+  "text": "them",
+  "start": 3.008,
+  "end": 3.218
+ },
+ {
+  "id": "w11",
+  "text": "leave.",
+  "start": 3.218,
+  "end": 3.48
+ }
+]
