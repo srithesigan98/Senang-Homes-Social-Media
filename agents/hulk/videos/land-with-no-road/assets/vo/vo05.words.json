@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "gardens",
+  "start": 0.263,
+  "end": 0.787
+ },
+ {
+  "id": "w2",
+  "text": "get",
+  "start": 0.787,
+  "end": 1.02
+ },
+ {
+  "id": "w3",
+  "text": "sold.",
+  "start": 1.02,
+  "end": 1.37
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.64,
+  "end": 1.875
+ },
+ {
+  "id": "w5",
+  "text": "walls",
+  "start": 1.875,
+  "end": 2.228
+ },
+ {
+  "id": "w6",
+  "text": "go",
+  "start": 2.228,
+  "end": 2.464
+ },
+ {
+  "id": "w7",
+  "text": "up.",
+  "start": 2.464,
+  "end": 2.64
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.02,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.222,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "ask",
+  "start": 0.423,
+  "end": 0.625
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.625,
+  "end": 0.777
+ },
+ {
+  "id": "w4",
+  "text": "land",
+  "start": 0.777,
+  "end": 1.029
+ },
+ {
+  "id": "w5",
+  "text": "office",
+  "start": 1.029,
+  "end": 1.331
+ },
+ {
+  "id": "w6",
+  "text": "for",
+  "start": 1.331,
+  "end": 1.583
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.583,
+  "end": 1.735
+ },
+ {
+  "id": "w8",
+  "text": "right",
+  "start": 1.735,
+  "end": 1.987
+ },
+ {
+  "id": "w9",
+  "text": "of",
+  "start": 1.987,
+  "end": 2.138
+ },
+ {
+  "id": "w10",
+  "text": "way.",
+  "start": 2.138,
+  "end": 2.34
+ },
+ {
+  "id": "w11",
+  "text": "They'll",
+  "start": 2.65,
+  "end": 2.894
+ },
+ {
+  "id": "w12",
+  "text": "look",
+  "start": 2.894,
+  "end": 3.089
+ },
+ {
+  "id": "w13",
+  "text": "into",
+  "start": 3.089,
+  "end": 3.334
+ },
+ {
+  "id": "w14",
+  "text": "it.",
+  "start": 3.334,
+  "end": 3.48
+ },
+ {
+  "id": "w15",
+  "text": "And",
+  "start": 3.8,
+  "end": 4.026
+ },
+ {
+  "id": "w16",
+  "text": "they",
+  "start": 4.026,
+  "end": 4.252
+ },
+ {
+  "id": "w17",
+  "text": "can",
+  "start": 4.252,
+  "end": 4.478
+ },
+ {
+  "id": "w18",
+  "text": "say",
+  "start": 4.478,
+  "end": 4.704
+ },
+ {
+  "id": "w19",
+  "text": "no.",
+  "start": 4.704,
+  "end": 4.93
+ }
+]

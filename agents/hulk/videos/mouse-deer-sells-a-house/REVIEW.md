@@ -1,6 +1,6 @@
 # Review: This house isn't his to sell
 
-- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 24 March 2027.
+- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 25 March 2027.
 - **Measured (the finished file):** 1080x1920, 30 fps, 42.1 s, 32.4 MB, -14.35 LUFS, peak -2.45 dB, no black stretches. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** the mixed audio gives every line back. Local words and the brand name come back misspelt.
 - **`hyperframes check`:** 0 errors. Warnings kept: sound tails overlap in the editor's lanes, dense captions track, small print near the top edge.

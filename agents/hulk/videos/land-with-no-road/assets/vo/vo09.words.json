@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.04,
+  "end": 0.204
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.204,
+  "end": 0.368
+ },
+ {
+  "id": "w2",
+  "text": "doesn't,",
+  "start": 0.368,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "you're",
+  "start": 0.99,
+  "end": 1.244
+ },
+ {
+  "id": "w4",
+  "text": "buying",
+  "start": 1.244,
+  "end": 1.625
+ },
+ {
+  "id": "w5",
+  "text": "an",
+  "start": 1.625,
+  "end": 1.815
+ },
+ {
+  "id": "w6",
+  "text": "island.",
+  "start": 1.815,
+  "end": 2.26
+ }
+]

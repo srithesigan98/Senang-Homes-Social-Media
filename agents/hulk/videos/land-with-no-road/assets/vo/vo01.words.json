@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "land",
+  "start": 0.268,
+  "end": 0.566
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.566,
+  "end": 0.745
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.745,
+  "end": 1.042
+ },
+ {
+  "id": "w4",
+  "text": "sale.",
+  "start": 1.042,
+  "end": 1.34
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.6,
+  "end": 1.798
+ },
+ {
+  "id": "w6",
+  "text": "nobody",
+  "start": 1.798,
+  "end": 2.245
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 2.245,
+  "end": 2.443
+ },
+ {
+  "id": "w8",
+  "text": "reach",
+  "start": 2.443,
+  "end": 2.741
+ },
+ {
+  "id": "w9",
+  "text": "it.",
+  "start": 2.741,
+  "end": 2.89
+ }
+]
