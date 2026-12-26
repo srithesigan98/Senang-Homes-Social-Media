@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.268,
+  "end": 0.609
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 0.609,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "official",
+  "start": 0.78,
+  "end": 1.178
+ },
+ {
+  "id": "w4",
+  "text": "search.",
+  "start": 1.178,
+  "end": 1.52
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.85,
+  "end": 2.066
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.066,
+  "end": 2.228
+ },
+ {
+  "id": "w7",
+  "text": "answer",
+  "start": 2.228,
+  "end": 2.498
+ },
+ {
+  "id": "w8",
+  "text": "comes",
+  "start": 2.498,
+  "end": 2.768
+ },
+ {
+  "id": "w9",
+  "text": "with",
+  "start": 2.768,
+  "end": 2.984
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 2.984,
+  "end": 3.146
+ },
+ {
+  "id": "w11",
+  "text": "stamp.",
+  "start": 3.146,
+  "end": 3.47
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.334
+ },
+ {
+  "id": "w1",
+  "text": "can't",
+  "start": 0.334,
+  "end": 0.701
+ },
+ {
+  "id": "w2",
+  "text": "break",
+  "start": 0.701,
+  "end": 1.142
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.142,
+  "end": 1.363
+ },
+ {
+  "id": "w4",
+  "text": "door.",
+  "start": 1.363,
+  "end": 1.73
+ },
+ {
+  "id": "w5",
+  "text": "You",
+  "start": 1.94,
+  "end": 2.064
+ },
+ {
+  "id": "w6",
+  "text": "knock.",
+  "start": 2.064,
+  "end": 2.22
+ },
+ {
+  "id": "w7",
+  "text": "You",
+  "start": 2.22,
+  "end": 2.344
+ },
+ {
+  "id": "w8",
+  "text": "talk.",
+  "start": 2.344,
+  "end": 2.5
+ }
+]

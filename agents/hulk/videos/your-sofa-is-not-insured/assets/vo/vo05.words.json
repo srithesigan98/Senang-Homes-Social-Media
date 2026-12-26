@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Everything",
+  "start": 0.02,
+  "end": 0.5
+ },
+ {
+  "id": "w1",
+  "text": "that",
+  "start": 0.5,
+  "end": 0.74
+ },
+ {
+  "id": "w2",
+  "text": "falls",
+  "start": 0.74,
+  "end": 1.1
+ },
+ {
+  "id": "w3",
+  "text": "out,",
+  "start": 1.1,
+  "end": 1.34
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.53,
+  "end": 1.707
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.707,
+  "end": 1.884
+ },
+ {
+  "id": "w6",
+  "text": "you.",
+  "start": 1.884,
+  "end": 2.12
+ }
+]

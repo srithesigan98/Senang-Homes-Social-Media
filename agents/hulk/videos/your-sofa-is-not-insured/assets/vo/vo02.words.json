@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "law,",
+  "start": 0.25,
+  "end": 0.46
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.46,
+  "end": 0.67
+ },
+ {
+  "id": "w3",
+  "text": "management",
+  "start": 0.67,
+  "end": 1.248
+ },
+ {
+  "id": "w4",
+  "text": "must",
+  "start": 1.248,
+  "end": 1.51
+ },
+ {
+  "id": "w5",
+  "text": "insure",
+  "start": 1.51,
+  "end": 1.825
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.825,
+  "end": 1.982
+ },
+ {
+  "id": "w7",
+  "text": "building.",
+  "start": 1.982,
+  "end": 2.35
+ },
+ {
+  "id": "w8",
+  "text": "Fire,",
+  "start": 2.74,
+  "end": 3.11
+ },
+ {
+  "id": "w9",
+  "text": "lightning,",
+  "start": 3.27,
+  "end": 3.76
+ },
+ {
+  "id": "w10",
+  "text": "even",
+  "start": 3.92,
+  "end": 4.196
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 4.196,
+  "end": 4.334
+ },
+ {
+  "id": "w12",
+  "text": "burst",
+  "start": 4.334,
+  "end": 4.61
+ },
+ {
+  "id": "w13",
+  "text": "pipe.",
+  "start": 4.61,
+  "end": 4.84
+ }
+]

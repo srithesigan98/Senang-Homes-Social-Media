@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "For",
+  "start": 0.04,
+  "end": 0.276
+ },
+ {
+  "id": "w1",
+  "text": "everything",
+  "start": 0.276,
+  "end": 0.654
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.654,
+  "end": 0.842
+ },
+ {
+  "id": "w3",
+  "text": "fell",
+  "start": 0.842,
+  "end": 1.031
+ },
+ {
+  "id": "w4",
+  "text": "out,",
+  "start": 1.031,
+  "end": 1.22
+ },
+ {
+  "id": "w5",
+  "text": "there's",
+  "start": 1.5,
+  "end": 1.742
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.742,
+  "end": 1.887
+ },
+ {
+  "id": "w7",
+  "text": "cover",
+  "start": 1.887,
+  "end": 2.129
+ },
+ {
+  "id": "w8",
+  "text": "called,",
+  "start": 2.129,
+  "end": 2.42
+ },
+ {
+  "id": "w9",
+  "text": "householder",
+  "start": 2.62,
+  "end": 3.311
+ },
+ {
+  "id": "w10",
+  "text": "insurance.",
+  "start": 3.311,
+  "end": 3.94
+ }
+]

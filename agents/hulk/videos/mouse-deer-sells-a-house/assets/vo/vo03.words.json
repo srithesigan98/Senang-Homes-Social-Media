@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Five",
+  "start": 0.06,
+  "end": 0.35
+ },
+ {
+  "id": "w1",
+  "text": "more",
+  "start": 0.35,
+  "end": 0.639
+ },
+ {
+  "id": "w2",
+  "text": "buyers",
+  "start": 0.639,
+  "end": 0.987
+ },
+ {
+  "id": "w3",
+  "text": "are",
+  "start": 0.987,
+  "end": 1.219
+ },
+ {
+  "id": "w4",
+  "text": "coming,",
+  "start": 1.219,
+  "end": 1.566
+ },
+ {
+  "id": "w5",
+  "text": "he",
+  "start": 1.566,
+  "end": 1.798
+ },
+ {
+  "id": "w6",
+  "text": "says.",
+  "start": 1.798,
+  "end": 2.03
+ },
+ {
+  "id": "w7",
+  "text": "So",
+  "start": 2.31,
+  "end": 2.546
+ },
+ {
+  "id": "w8",
+  "text": "pay",
+  "start": 2.546,
+  "end": 2.781
+ },
+ {
+  "id": "w9",
+  "text": "him",
+  "start": 2.781,
+  "end": 3.017
+ },
+ {
+  "id": "w10",
+  "text": "today.",
+  "start": 3.017,
+  "end": 3.37
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "just",
+  "start": 0.253,
+  "end": 0.573
+ },
+ {
+  "id": "w2",
+  "text": "bought",
+  "start": 0.573,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "this",
+  "start": 0.84,
+  "end": 1.053
+ },
+ {
+  "id": "w4",
+  "text": "house.",
+  "start": 1.053,
+  "end": 1.32
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.57,
+  "end": 1.814
+ },
+ {
+  "id": "w6",
+  "text": "who's",
+  "start": 1.814,
+  "end": 2.12
+ },
+ {
+  "id": "w7",
+  "text": "cooking",
+  "start": 2.12,
+  "end": 2.487
+ },
+ {
+  "id": "w8",
+  "text": "dinner",
+  "start": 2.487,
+  "end": 2.792
+ },
+ {
+  "id": "w9",
+  "text": "inside?",
+  "start": 2.792,
+  "end": 3.22
+ }
+]
