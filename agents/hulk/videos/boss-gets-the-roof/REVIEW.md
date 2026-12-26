@@ -8,6 +8,6 @@
 - **Logo:** Senang Homes logo top right on every frame, measured on all 1,188 (owner rule, 2026-12-23).
 - **Checked against the source:** see the table in SCRIPT.md.
 - **Confirm with the developer:** that the pet-friendly rooftop park is on Tower B's own roof, that a dog of any allowed breed may use it, that agents' posts are allowed and covered, and the use of the rooftop picture.
-- **Before posting:** the BANGSAR reply in Zernio is still switched on ("Chat with us" and "See price" go to the Talisa page, looked at on 2026-12-26). Recheck Q1 2028 and the price in the Instagram caption, or take that line out. Check the dog rules with the council: we read about them, not the by-law itself.
+- **Before posting (23 March 2027, 20:30 Malaysia time):** the BANGSAR reply in Zernio is still switched on ("Chat with us" and "See price" go to the Talisa page, looked at on 2026-12-26). Recheck Q1 2028 and the price in the Instagram caption, or take that line out. Check the dog rules with the council: we read about them, not the by-law itself.
 - **Never:** say that every pet is allowed, that a home has the best view, or "the tallest". No short stays, no rental returns.
 - **Render:** in three parts (`--start`, `--end`) of 396 frames, joined in the delivery copy; frames 888 to 947 (the desk) were rendered again and put in. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.
