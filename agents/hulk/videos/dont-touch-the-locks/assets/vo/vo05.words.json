@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "get",
+  "start": 0.265,
+  "end": 0.489
+ },
+ {
+  "id": "w2",
+  "text": "five",
+  "start": 0.489,
+  "end": 0.77
+ },
+ {
+  "id": "w3",
+  "text": "days",
+  "start": 0.77,
+  "end": 1.051
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.051,
+  "end": 1.275
+ },
+ {
+  "id": "w5",
+  "text": "pay.",
+  "start": 1.275,
+  "end": 1.5
+ },
+ {
+  "id": "w6",
+  "text": "If",
+  "start": 1.75,
+  "end": 1.879
+ },
+ {
+  "id": "w7",
+  "text": "they",
+  "start": 1.879,
+  "end": 2.052
+ },
+ {
+  "id": "w8",
+  "text": "don't,",
+  "start": 2.052,
+  "end": 2.31
+ },
+ {
+  "id": "w9",
+  "text": "he",
+  "start": 2.49,
+  "end": 2.677
+ },
+ {
+  "id": "w10",
+  "text": "can",
+  "start": 2.677,
+  "end": 2.863
+ },
+ {
+  "id": "w11",
+  "text": "sell",
+  "start": 2.863,
+  "end": 3.05
+ },
+ {
+  "id": "w12",
+  "text": "it.",
+  "start": 3.05,
+  "end": 3.19
+ }
+]

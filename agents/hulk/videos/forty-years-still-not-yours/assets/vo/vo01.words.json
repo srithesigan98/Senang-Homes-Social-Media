@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Live",
+  "start": 0.04,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "in",
+  "start": 0.283,
+  "end": 0.429
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 0.429,
+  "end": 0.575
+ },
+ {
+  "id": "w3",
+  "text": "empty",
+  "start": 0.575,
+  "end": 0.867
+ },
+ {
+  "id": "w4",
+  "text": "house,",
+  "start": 0.867,
+  "end": 1.11
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.24,
+  "end": 1.499
+ },
+ {
+  "id": "w6",
+  "text": "forty",
+  "start": 1.499,
+  "end": 1.861
+ },
+ {
+  "id": "w7",
+  "text": "years.",
+  "start": 1.861,
+  "end": 2.12
+ },
+ {
+  "id": "w8",
+  "text": "It's",
+  "start": 2.42,
+  "end": 2.638
+ },
+ {
+  "id": "w9",
+  "text": "still",
+  "start": 2.638,
+  "end": 2.91
+ },
+ {
+  "id": "w10",
+  "text": "not",
+  "start": 2.91,
+  "end": 3.183
+ },
+ {
+  "id": "w11",
+  "text": "yours.",
+  "start": 3.183,
+  "end": 3.51
+ }
+]

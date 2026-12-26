@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.252
+ },
+ {
+  "id": "w1",
+  "text": "due",
+  "start": 0.252,
+  "end": 0.475
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.475,
+  "end": 0.641
+ },
+ {
+  "id": "w3",
+  "text": "early",
+  "start": 0.641,
+  "end": 0.919
+ },
+ {
+  "id": "w4",
+  "text": "2028.",
+  "start": 0.919,
+  "end": 1.92
+ },
+ {
+  "id": "w5",
+  "text": "In",
+  "start": 2.25,
+  "end": 2.444
+ },
+ {
+  "id": "w6",
+  "text": "dog",
+  "start": 2.444,
+  "end": 2.767
+ },
+ {
+  "id": "w7",
+  "text": "years,",
+  "start": 2.767,
+  "end": 3.09
+ },
+ {
+  "id": "w8",
+  "text": "that's",
+  "start": 3.27,
+  "end": 3.553
+ },
+ {
+  "id": "w9",
+  "text": "forever.",
+  "start": 3.553,
+  "end": 3.95
+ }
+]

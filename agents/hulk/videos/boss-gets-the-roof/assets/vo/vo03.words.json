@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "All",
+  "start": 0.04,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "his",
+  "start": 0.262,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "life,",
+  "start": 0.483,
+  "end": 0.76
+ },
+ {
+  "id": "w3",
+  "text": "he's",
+  "start": 0.88,
+  "end": 1.156
+ },
+ {
+  "id": "w4",
+  "text": "heard",
+  "start": 1.156,
+  "end": 1.433
+ },
+ {
+  "id": "w5",
+  "text": "one",
+  "start": 1.433,
+  "end": 1.654
+ },
+ {
+  "id": "w6",
+  "text": "word.",
+  "start": 1.654,
+  "end": 1.93
+ },
+ {
+  "id": "w7",
+  "text": "No.",
+  "start": 2.21,
+  "end": 2.6
+ }
+]

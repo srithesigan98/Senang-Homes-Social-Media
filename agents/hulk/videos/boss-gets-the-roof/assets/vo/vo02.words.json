@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "His",
+  "start": 0.05,
+  "end": 0.325
+ },
+ {
+  "id": "w1",
+  "text": "name",
+  "start": 0.325,
+  "end": 0.669
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.669,
+  "end": 0.875
+ },
+ {
+  "id": "w3",
+  "text": "Boss.",
+  "start": 0.875,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "He",
+  "start": 1.39,
+  "end": 1.617
+ },
+ {
+  "id": "w5",
+  "text": "weighs",
+  "start": 1.617,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "2",
+  "start": 1.9,
+  "end": 2.127
+ },
+ {
+  "id": "w7",
+  "text": "kilos.",
+  "start": 2.127,
+  "end": 2.58
+ }
+]

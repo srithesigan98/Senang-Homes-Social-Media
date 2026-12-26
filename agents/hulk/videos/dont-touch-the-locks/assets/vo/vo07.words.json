@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.183
+ },
+ {
+  "id": "w1",
+  "text": "only",
+  "start": 0.183,
+  "end": 0.49
+ },
+ {
+  "id": "w2",
+  "text": "covers",
+  "start": 0.49,
+  "end": 0.797
+ },
+ {
+  "id": "w3",
+  "text": "twelve",
+  "start": 0.797,
+  "end": 1.104
+ },
+ {
+  "id": "w4",
+  "text": "months",
+  "start": 1.104,
+  "end": 1.411
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.411,
+  "end": 1.564
+ },
+ {
+  "id": "w6",
+  "text": "rent.",
+  "start": 1.564,
+  "end": 1.82
+ },
+ {
+  "id": "w7",
+  "text": "So",
+  "start": 2.03,
+  "end": 2.211
+ },
+ {
+  "id": "w8",
+  "text": "don't",
+  "start": 2.211,
+  "end": 2.483
+ },
+ {
+  "id": "w9",
+  "text": "wait.",
+  "start": 2.483,
+  "end": 2.71
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 2.97,
+  "end": 3.137
+ },
+ {
+  "id": "w11",
+  "text": "don't",
+  "start": 3.137,
+  "end": 3.389
+ },
+ {
+  "id": "w12",
+  "text": "call",
+  "start": 3.389,
+  "end": 3.598
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 3.598,
+  "end": 3.723
+ },
+ {
+  "id": "w14",
+  "text": "locksmith.",
+  "start": 3.723,
+  "end": 4.1
+ },
+ {
+  "id": "w15",
+  "text": "Call",
+  "start": 4.36,
+  "end": 4.645
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 4.645,
+  "end": 4.815
+ },
+ {
+  "id": "w17",
+  "text": "lawyer.",
+  "start": 4.815,
+  "end": 5.1
+ }
+]

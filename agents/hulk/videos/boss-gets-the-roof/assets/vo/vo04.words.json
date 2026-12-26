@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.304
+ },
+ {
+  "id": "w1",
+  "text": "somebody",
+  "start": 0.304,
+  "end": 0.898
+ },
+ {
+  "id": "w2",
+  "text": "gave",
+  "start": 0.898,
+  "end": 1.228
+ },
+ {
+  "id": "w3",
+  "text": "him",
+  "start": 1.228,
+  "end": 1.492
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.492,
+  "end": 1.69
+ },
+ {
+  "id": "w5",
+  "text": "roof.",
+  "start": 1.69,
+  "end": 2.02
+ }
+]

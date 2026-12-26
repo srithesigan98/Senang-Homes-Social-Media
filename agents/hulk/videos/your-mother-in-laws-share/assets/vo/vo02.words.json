@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.212
+ },
+ {
+  "id": "w1",
+  "text": "and",
+  "start": 0.212,
+  "end": 0.395
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.395,
+  "end": 0.578
+ },
+ {
+  "id": "w3",
+  "text": "husband",
+  "start": 0.578,
+  "end": 0.943
+ },
+ {
+  "id": "w4",
+  "text": "buy",
+  "start": 0.943,
+  "end": 1.125
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.125,
+  "end": 1.262
+ },
+ {
+  "id": "w6",
+  "text": "home.",
+  "start": 1.262,
+  "end": 1.49
+ },
+ {
+  "id": "w7",
+  "text": "Half,",
+  "start": 1.71,
+  "end": 2.03
+ },
+ {
+  "id": "w8",
+  "text": "half.",
+  "start": 2.03,
+  "end": 2.35
+ },
+ {
+  "id": "w9",
+  "text": "Then",
+  "start": 2.65,
+  "end": 2.863
+ },
+ {
+  "id": "w10",
+  "text": "one",
+  "start": 2.863,
+  "end": 3.077
+ },
+ {
+  "id": "w11",
+  "text": "day,",
+  "start": 3.077,
+  "end": 3.29
+ },
+ {
+  "id": "w12",
+  "text": "he's",
+  "start": 3.29,
+  "end": 3.557
+ },
+ {
+  "id": "w13",
+  "text": "gone.",
+  "start": 3.557,
+  "end": 3.77
+ },
+ {
+  "id": "w14",
+  "text": "And",
+  "start": 4.01,
+  "end": 4.196
+ },
+ {
+  "id": "w15",
+  "text": "he",
+  "start": 4.196,
+  "end": 4.381
+ },
+ {
+  "id": "w16",
+  "text": "never",
+  "start": 4.381,
+  "end": 4.613
+ },
+ {
+  "id": "w17",
+  "text": "wrote",
+  "start": 4.613,
+  "end": 4.845
+ },
+ {
+  "id": "w18",
+  "text": "a",
+  "start": 4.845,
+  "end": 4.984
+ },
+ {
+  "id": "w19",
+  "text": "will.",
+  "start": 4.984,
+  "end": 5.17
+ }
+]

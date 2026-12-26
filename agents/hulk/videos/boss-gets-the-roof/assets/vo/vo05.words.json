@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "On",
+  "start": 0.03,
+  "end": 0.197
+ },
+ {
+  "id": "w1",
+  "text": "top",
+  "start": 0.197,
+  "end": 0.476
+ },
+ {
+  "id": "w2",
+  "text": "of",
+  "start": 0.476,
+  "end": 0.644
+ },
+ {
+  "id": "w3",
+  "text": "57",
+  "start": 0.644,
+  "end": 1.314
+ },
+ {
+  "id": "w4",
+  "text": "storeys.",
+  "start": 1.314,
+  "end": 1.76
+ },
+ {
+  "id": "w5",
+  "text": "Grass.",
+  "start": 2.1,
+  "end": 2.54
+ },
+ {
+  "id": "w6",
+  "text": "A",
+  "start": 2.65,
+  "end": 2.766
+ },
+ {
+  "id": "w7",
+  "text": "hoop.",
+  "start": 2.766,
+  "end": 2.96
+ },
+ {
+  "id": "w8",
+  "text": "A",
+  "start": 3.23,
+  "end": 3.41
+ },
+ {
+  "id": "w9",
+  "text": "tunnel.",
+  "start": 3.41,
+  "end": 3.77
+ }
+]

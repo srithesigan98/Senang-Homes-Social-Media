@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.05,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "mother-in-law,",
+  "start": 0.263,
+  "end": 0.85
+ },
+ {
+  "id": "w2",
+  "text": "could",
+  "start": 0.97,
+  "end": 1.147
+ },
+ {
+  "id": "w3",
+  "text": "own",
+  "start": 1.147,
+  "end": 1.324
+ },
+ {
+  "id": "w4",
+  "text": "part",
+  "start": 1.324,
+  "end": 1.589
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.589,
+  "end": 1.722
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.722,
+  "end": 1.899
+ },
+ {
+  "id": "w7",
+  "text": "home.",
+  "start": 1.899,
+  "end": 2.12
+ },
+ {
+  "id": "w8",
+  "text": "Here's",
+  "start": 2.4,
+  "end": 2.744
+ },
+ {
+  "id": "w9",
+  "text": "how.",
+  "start": 2.744,
+  "end": 3.02
+ }
+]

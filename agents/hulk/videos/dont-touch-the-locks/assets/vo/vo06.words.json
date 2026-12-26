@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "some",
+  "start": 0.233,
+  "end": 0.425
+ },
+ {
+  "id": "w2",
+  "text": "things",
+  "start": 0.425,
+  "end": 0.666
+ },
+ {
+  "id": "w3",
+  "text": "are",
+  "start": 0.666,
+  "end": 0.859
+ },
+ {
+  "id": "w4",
+  "text": "safe.",
+  "start": 0.859,
+  "end": 1.1
+ },
+ {
+  "id": "w5",
+  "text": "Their",
+  "start": 1.39,
+  "end": 1.655
+ },
+ {
+  "id": "w6",
+  "text": "clothes.",
+  "start": 1.655,
+  "end": 2.12
+ },
+ {
+  "id": "w7",
+  "text": "Their",
+  "start": 2.29,
+  "end": 2.525
+ },
+ {
+  "id": "w8",
+  "text": "bed.",
+  "start": 2.525,
+  "end": 2.76
+ },
+ {
+  "id": "w9",
+  "text": "Even",
+  "start": 2.97,
+  "end": 3.275
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.275,
+  "end": 3.427
+ },
+ {
+  "id": "w11",
+  "text": "thing",
+  "start": 3.427,
+  "end": 3.63
+ },
+ {
+  "id": "w12",
+  "text": "in",
+  "start": 3.63,
+  "end": 3.783
+ },
+ {
+  "id": "w13",
+  "text": "their",
+  "start": 3.783,
+  "end": 3.986
+ },
+ {
+  "id": "w14",
+  "text": "hand.",
+  "start": 3.986,
+  "end": 4.24
+ }
+]

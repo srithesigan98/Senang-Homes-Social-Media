@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia?",
+  "start": 0.223,
+  "end": 0.71
+ },
+ {
+  "id": "w2",
+  "text": "Not",
+  "start": 0.89,
+  "end": 1.179
+ },
+ {
+  "id": "w3",
+  "text": "after",
+  "start": 1.179,
+  "end": 1.469
+ },
+ {
+  "id": "w4",
+  "text": "ten",
+  "start": 1.469,
+  "end": 1.701
+ },
+ {
+  "id": "w5",
+  "text": "years.",
+  "start": 1.701,
+  "end": 1.99
+ },
+ {
+  "id": "w6",
+  "text": "Not",
+  "start": 2.26,
+  "end": 2.527
+ },
+ {
+  "id": "w7",
+  "text": "after",
+  "start": 2.527,
+  "end": 2.795
+ },
+ {
+  "id": "w8",
+  "text": "forty.",
+  "start": 2.795,
+  "end": 3.169
+ },
+ {
+  "id": "w9",
+  "text": "Not",
+  "start": 3.169,
+  "end": 3.436
+ },
+ {
+  "id": "w10",
+  "text": "ever.",
+  "start": 3.436,
+  "end": 3.65
+ }
+]
