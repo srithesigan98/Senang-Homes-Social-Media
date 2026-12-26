@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "here's",
+  "start": 0.233,
+  "end": 0.487
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.487,
+  "end": 0.64
+ },
+ {
+  "id": "w3",
+  "text": "scary",
+  "start": 0.64,
+  "end": 0.945
+ },
+ {
+  "id": "w4",
+  "text": "part.",
+  "start": 0.945,
+  "end": 1.25
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.56,
+  "end": 1.719
+ },
+ {
+  "id": "w6",
+  "text": "land",
+  "start": 1.719,
+  "end": 1.983
+ },
+ {
+  "id": "w7",
+  "text": "office",
+  "start": 1.983,
+  "end": 2.3
+ },
+ {
+  "id": "w8",
+  "text": "won't",
+  "start": 2.3,
+  "end": 2.618
+ },
+ {
+  "id": "w9",
+  "text": "check",
+  "start": 2.618,
+  "end": 2.882
+ },
+ {
+  "id": "w10",
+  "text": "if",
+  "start": 2.882,
+  "end": 3.041
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.041,
+  "end": 3.2
+ },
+ {
+  "id": "w12",
+  "text": "claim",
+  "start": 3.2,
+  "end": 3.517
+ },
+ {
+  "id": "w13",
+  "text": "is",
+  "start": 3.517,
+  "end": 3.676
+ },
+ {
+  "id": "w14",
+  "text": "true.",
+  "start": 3.676,
+  "end": 3.94
+ }
+]

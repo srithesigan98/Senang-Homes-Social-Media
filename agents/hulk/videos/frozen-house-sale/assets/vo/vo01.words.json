@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Someone",
+  "start": 0.04,
+  "end": 0.406
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.406,
+  "end": 0.615
+ },
+ {
+  "id": "w2",
+  "text": "freeze",
+  "start": 0.615,
+  "end": 0.928
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.928,
+  "end": 1.137
+ },
+ {
+  "id": "w4",
+  "text": "house",
+  "start": 1.137,
+  "end": 1.399
+ },
+ {
+  "id": "w5",
+  "text": "sale.",
+  "start": 1.399,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "Just",
+  "start": 1.96,
+  "end": 2.313
+ },
+ {
+  "id": "w7",
+  "text": "by",
+  "start": 2.313,
+  "end": 2.548
+ },
+ {
+  "id": "w8",
+  "text": "saying,",
+  "start": 2.548,
+  "end": 2.902
+ },
+ {
+  "id": "w9",
+  "text": "\u201cthat's",
+  "start": 2.902,
+  "end": 3.196
+ },
+ {
+  "id": "w10",
+  "text": "mine!\u201d",
+  "start": 3.196,
+  "end": 3.49
+ }
+]
