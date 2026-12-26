@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "ask",
+  "start": 0.253,
+  "end": 0.465
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.465,
+  "end": 0.731
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.731,
+  "end": 0.891
+ },
+ {
+  "id": "w4",
+  "text": "copy,",
+  "start": 0.891,
+  "end": 1.21
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.32,
+  "end": 1.518
+ },
+ {
+  "id": "w6",
+  "text": "writing.",
+  "start": 1.518,
+  "end": 1.98
+ },
+ {
+  "id": "w7",
+  "text": "They",
+  "start": 2.24,
+  "end": 2.404
+ },
+ {
+  "id": "w8",
+  "text": "have",
+  "start": 2.404,
+  "end": 2.569
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.569,
+  "end": 2.733
+ },
+ {
+  "id": "w10",
+  "text": "give",
+  "start": 2.733,
+  "end": 2.898
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 2.898,
+  "end": 3.021
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.021,
+  "end": 3.186
+ },
+ {
+  "id": "w13",
+  "text": "you.",
+  "start": 3.186,
+  "end": 3.35
+ }
+]

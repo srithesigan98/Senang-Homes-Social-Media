@@ -17,11 +17,13 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 8 | Floor 88 is really floor 46 | `floor-88-is-46` | on `main`, 23 Feb 2027 |
 | 10 | Your pet has three days | `your-pet-has-three-days` | on `main`, 8 Mar 2027 |
 | 11 | Your condo can clamp your car | `your-condo-can-clamp-your-car` | on `main`, 24 Mar 2027 |
+| 12 | Your condo is insured. Your sofa is not | `your-sofa-is-not-insured` | on the branch, waiting for the owner's date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **Your building is insured. Your sofa is not.** Act 757, section 93: the management insures "the building". What a policy leaves out is not in the Act, so it needs an insurer's page.
+- **Your towel is not allowed out.** By-law 15 (drying of laundry): no "washing, towel, bedding, clothing or other article" may stick out of your home without written approval, except where the building lets you.
+- **At 11pm your karaoke has to whisper.** By-law 10(3): electrical and musical sound "at a low volume after 11.00 p.m.", unless the management approves your event in writing first.
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 
