@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Think",
+  "start": 0.04,
+  "end": 0.284
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.284,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.43,
+  "end": 0.625
+ },
+ {
+  "id": "w3",
+  "text": "condo",
+  "start": 0.625,
+  "end": 1.015
+ },
+ {
+  "id": "w4",
+  "text": "as",
+  "start": 1.015,
+  "end": 1.161
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.161,
+  "end": 1.308
+ },
+ {
+  "id": "w6",
+  "text": "school.",
+  "start": 1.308,
+  "end": 1.6
+ },
+ {
+  "id": "w7",
+  "text": "Your",
+  "start": 1.91,
+  "end": 2.126
+ },
+ {
+  "id": "w8",
+  "text": "door",
+  "start": 2.126,
+  "end": 2.395
+ },
+ {
+  "id": "w9",
+  "text": "wears",
+  "start": 2.395,
+  "end": 2.665
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.665,
+  "end": 2.827
+ },
+ {
+  "id": "w11",
+  "text": "uniform.",
+  "start": 2.827,
+  "end": 3.42
+ }
+]

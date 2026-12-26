@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.02,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "can't",
+  "start": 0.243,
+  "end": 0.522
+ },
+ {
+  "id": "w2",
+  "text": "pick",
+  "start": 0.522,
+  "end": 0.746
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.746,
+  "end": 0.913
+ },
+ {
+  "id": "w4",
+  "text": "colour",
+  "start": 0.913,
+  "end": 1.192
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.192,
+  "end": 1.36
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.36,
+  "end": 1.583
+ },
+ {
+  "id": "w7",
+  "text": "own",
+  "start": 1.583,
+  "end": 1.806
+ },
+ {
+  "id": "w8",
+  "text": "front",
+  "start": 1.806,
+  "end": 2.141
+ },
+ {
+  "id": "w9",
+  "text": "door.",
+  "start": 2.141,
+  "end": 2.42
+ }
+]

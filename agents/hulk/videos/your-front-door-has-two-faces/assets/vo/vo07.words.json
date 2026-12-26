@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.351
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.351,
+  "end": 0.507
+ },
+ {
+  "id": "w2",
+  "text": "home",
+  "start": 0.507,
+  "end": 0.766
+ },
+ {
+  "id": "w3",
+  "text": "with",
+  "start": 0.766,
+  "end": 0.974
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.974,
+  "end": 1.129
+ },
+ {
+  "id": "w5",
+  "text": "fancy",
+  "start": 1.129,
+  "end": 1.441
+ },
+ {
+  "id": "w6",
+  "text": "door?",
+  "start": 1.441,
+  "end": 1.7
+ },
+ {
+  "id": "w7",
+  "text": "Ask",
+  "start": 2.0,
+  "end": 2.212
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.212,
+  "end": 2.371
+ },
+ {
+  "id": "w9",
+  "text": "seller",
+  "start": 2.371,
+  "end": 2.635
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 2.635,
+  "end": 2.9
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 2.9,
+  "end": 3.059
+ },
+ {
+  "id": "w12",
+  "text": "approval",
+  "start": 3.059,
+  "end": 3.535
+ },
+ {
+  "id": "w13",
+  "text": "letter.",
+  "start": 3.535,
+  "end": 3.8
+ }
+]
