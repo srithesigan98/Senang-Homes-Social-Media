@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Ignore",
+  "start": 0.03,
+  "end": 0.408
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.408,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "letter,",
+  "start": 0.57,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 1.05,
+  "end": 1.251
+ },
+ {
+  "id": "w4",
+  "text": "they",
+  "start": 1.251,
+  "end": 1.453
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.453,
+  "end": 1.654
+ },
+ {
+  "id": "w6",
+  "text": "remove",
+  "start": 1.654,
+  "end": 2.006
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.006,
+  "end": 2.157
+ },
+ {
+  "id": "w8",
+  "text": "themselves.",
+  "start": 2.157,
+  "end": 2.61
+ },
+ {
+  "id": "w9",
+  "text": "And",
+  "start": 2.9,
+  "end": 3.108
+ },
+ {
+  "id": "w10",
+  "text": "send",
+  "start": 3.108,
+  "end": 3.368
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 3.368,
+  "end": 3.576
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.576,
+  "end": 3.732
+ },
+ {
+  "id": "w13",
+  "text": "bill.",
+  "start": 3.732,
+  "end": 3.94
+ }
+]

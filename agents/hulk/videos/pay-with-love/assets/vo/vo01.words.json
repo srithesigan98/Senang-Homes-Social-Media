@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.202
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia,",
+  "start": 0.202,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.85,
+  "end": 1.031
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 1.031,
+  "end": 1.211
+ },
+ {
+  "id": "w4",
+  "text": "pay",
+  "start": 1.211,
+  "end": 1.392
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.392,
+  "end": 1.618
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.618,
+  "end": 1.753
+ },
+ {
+  "id": "w7",
+  "text": "house,",
+  "start": 1.753,
+  "end": 1.979
+ },
+ {
+  "id": "w8",
+  "text": "with",
+  "start": 1.979,
+  "end": 2.159
+ },
+ {
+  "id": "w9",
+  "text": "love.",
+  "start": 2.159,
+  "end": 2.34
+ }
+]

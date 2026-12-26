@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "No,",
+  "start": 0.05,
+  "end": 0.298
+ },
+ {
+  "id": "w1",
+  "text": "really.",
+  "start": 0.298,
+  "end": 0.67
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.94,
+  "end": 1.063
+ },
+ {
+  "id": "w3",
+  "text": "law",
+  "start": 1.063,
+  "end": 1.228
+ },
+ {
+  "id": "w4",
+  "text": "has",
+  "start": 1.228,
+  "end": 1.392
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.392,
+  "end": 1.516
+ },
+ {
+  "id": "w6",
+  "text": "name",
+  "start": 1.516,
+  "end": 1.721
+ },
+ {
+  "id": "w7",
+  "text": "for",
+  "start": 1.721,
+  "end": 1.927
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 1.927,
+  "end": 2.05
+ },
+ {
+  "id": "w9",
+  "text": "Natural",
+  "start": 2.28,
+  "end": 2.795
+ },
+ {
+  "id": "w10",
+  "text": "love,",
+  "start": 2.795,
+  "end": 3.024
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.024,
+  "end": 3.252
+ },
+ {
+  "id": "w12",
+  "text": "affection.",
+  "start": 3.252,
+  "end": 3.71
+ }
+]

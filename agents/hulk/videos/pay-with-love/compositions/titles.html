@@ -1,0 +1,56 @@
+<template>
+  <style>
+    @font-face { font-family: "Shrik"; src: url("assets/fonts/shrikhand-latin-400-normal.woff2"); }
+    @font-face { font-family: "Baloo"; src: url("assets/fonts/baloo-2-latin-800-normal.woff2"); font-weight: 800; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .t { position: absolute; left: 84px; width: 840px; top: 296px; height: 150px; text-align: center; }
+    .t > span { display: inline-block; padding: 10px 20px; font: 400 90px/1.15 Shrik; color: #F0127E; white-space: nowrap; -webkit-text-stroke: 21px #FFFFFF; paint-order: stroke fill; stroke-linejoin: round; filter: drop-shadow(0 8px 0 #C7146A); }
+    .n { position: absolute; left: 84px; width: 840px; top: 450px; height: 48px; text-align: center; }
+    .n > span { display: inline-block; font: 800 28px/1 Baloo; color: #7A1452; background: #FFF3F9; border-radius: 24px; padding: 12px 18px 7px; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="titles" data-width="1080" data-height="1920">
+    <div id="t0" class="t clip" data-start="0.00" data-duration="2.80" data-track-index="0"><span id="ts0">Pay with love?</span></div>
+    <div id="t1" class="t clip" data-start="4.29" data-duration="2.55" data-track-index="0"><span id="ts1">It’s in the law</span></div>
+    <div id="t2" class="t clip" data-start="7.49" data-duration="1.86" data-track-index="0"><span id="ts2">Skip the roses</span></div>
+    <div id="t3" class="t clip" data-start="9.80" data-duration="1.38" data-track-index="0"><span id="ts3">Half the condo</span></div>
+    <div id="t4" class="t clip" data-start="13.09" data-duration="2.20" data-track-index="0"><span id="ts4">Stamp duty: 0</span></div>
+    <div id="t5" class="t clip" data-start="15.94" data-duration="4.44" data-track-index="0"><span id="ts5">Just dating?</span></div>
+    <div id="t6" class="t clip" data-start="21.13" data-duration="6.48" data-track-index="0"><span id="ts6">Still got a loan?</span></div>
+    <div id="t7" class="t clip" data-start="28.38" data-duration="1.14" data-track-index="0"><span id="ts7">Roses die.</span></div>
+    <div id="t8" class="t clip" data-start="29.82" data-duration="1.44" data-track-index="0"><span id="ts8">Names stay.</span></div>
+    <div id="t9" class="t clip" data-start="32.11" data-duration="3.64" data-track-index="0"><span id="ts9">Follow us</span></div>
+    <div id="t10" class="t clip" data-start="35.90" data-duration="0.60" data-track-index="0"><span id="ts10">Pay with love?</span></div>
+    <div id="n0" class="n clip" data-start="9.88" data-duration="1.30" data-track-index="1"><span id="ns0">or your husband</span></div>
+    <div id="n1" class="n clip" data-start="11.96" data-duration="3.33" data-track-index="1"><span id="ns1">Lawyer and land office fees still apply. Dec 2026 rules.</span></div>
+    <div id="n2" class="n clip" data-start="23.44" data-duration="4.17" data-track-index="1"><span id="ns2">Each bank has its own steps. Ask yours first.</span></div>
+  </div>
+  <script>
+    (() => {
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#ts0", { scale: 0, duration: .16, ease: "power2.in" }, 2.63);
+    tl.fromTo("#ts1", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 4.29);
+    tl.to("#ts1", { scale: 0, duration: .16, ease: "power2.in" }, 6.67);
+    tl.fromTo("#ts2", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 7.49);
+    tl.to("#ts2", { scale: 0, duration: .16, ease: "power2.in" }, 9.18);
+    tl.fromTo("#ts3", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 9.80);
+    tl.to("#ts3", { scale: 0, duration: .16, ease: "power2.in" }, 11.01);
+    tl.fromTo("#ts4", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 13.09);
+    tl.to("#ts4", { scale: 0, duration: .16, ease: "power2.in" }, 15.12);
+    tl.fromTo("#ts5", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 15.94);
+    tl.to("#ts5", { scale: 0, duration: .16, ease: "power2.in" }, 20.21);
+    tl.fromTo("#ts6", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 21.13);
+    tl.to("#ts6", { scale: 0, duration: .16, ease: "power2.in" }, 27.44);
+    tl.fromTo("#ts7", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 28.38);
+    tl.to("#ts7", { scale: 0, duration: .16, ease: "power2.in" }, 29.35);
+    tl.fromTo("#ts8", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 29.82);
+    tl.to("#ts8", { scale: 0, duration: .16, ease: "power2.in" }, 31.09);
+    tl.fromTo("#ts9", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 32.11);
+    tl.to("#ts9", { scale: 0, duration: .16, ease: "power2.in" }, 35.58);
+    tl.fromTo("#ts10", { scale: 0, rotation: -7 }, { scale: 1, rotation: 0, duration: .45, ease: "back.out(2.2)" }, 35.90);
+    tl.fromTo("#ns0", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .25 }, 9.88);
+    tl.fromTo("#ns1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .25 }, 11.96);
+    tl.fromTo("#ns2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .25 }, 23.44);
+    window.__timelines = window.__timelines || {}; window.__timelines["titles"] = tl;
+    })();
+  </script>
+</template>

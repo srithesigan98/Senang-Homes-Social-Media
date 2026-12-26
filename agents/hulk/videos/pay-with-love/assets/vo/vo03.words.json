@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.285
+ },
+ {
+  "id": "w1",
+  "text": "this",
+  "start": 0.285,
+  "end": 0.529
+ },
+ {
+  "id": "w2",
+  "text": "Valentine\u2019s,",
+  "start": 0.529,
+  "end": 1.202
+ },
+ {
+  "id": "w3",
+  "text": "skip",
+  "start": 1.202,
+  "end": 1.508
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.508,
+  "end": 1.692
+ },
+ {
+  "id": "w5",
+  "text": "roses.",
+  "start": 1.692,
+  "end": 2.12
+ },
+ {
+  "id": "w6",
+  "text": "Give",
+  "start": 2.5,
+  "end": 2.68
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 2.68,
+  "end": 2.86
+ },
+ {
+  "id": "w8",
+  "text": "wife",
+  "start": 2.86,
+  "end": 3.085
+ },
+ {
+  "id": "w9",
+  "text": "half",
+  "start": 3.085,
+  "end": 3.265
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.265,
+  "end": 3.4
+ },
+ {
+  "id": "w11",
+  "text": "condo.",
+  "start": 3.4,
+  "end": 3.76
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.253,
+  "end": 0.466
+ },
+ {
+  "id": "w2",
+  "text": "building",
+  "start": 0.466,
+  "end": 0.839
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 0.839,
+  "end": 1.052
+ },
+ {
+  "id": "w4",
+  "text": "add",
+  "start": 1.052,
+  "end": 1.212
+ },
+ {
+  "id": "w5",
+  "text": "its",
+  "start": 1.212,
+  "end": 1.425
+ },
+ {
+  "id": "w6",
+  "text": "own",
+  "start": 1.425,
+  "end": 1.638
+ },
+ {
+  "id": "w7",
+  "text": "pet",
+  "start": 1.638,
+  "end": 1.851
+ },
+ {
+  "id": "w8",
+  "text": "rules.",
+  "start": 1.851,
+  "end": 2.17
+ },
+ {
+  "id": "w9",
+  "text": "Your",
+  "start": 2.49,
+  "end": 2.7
+ },
+ {
+  "id": "w10",
+  "text": "neighbours",
+  "start": 2.7,
+  "end": 3.069
+ },
+ {
+  "id": "w11",
+  "text": "vote",
+  "start": 3.069,
+  "end": 3.332
+ },
+ {
+  "id": "w12",
+  "text": "on",
+  "start": 3.332,
+  "end": 3.49
+ },
+ {
+  "id": "w13",
+  "text": "them.",
+  "start": 3.49,
+  "end": 3.7
+ }
+]
