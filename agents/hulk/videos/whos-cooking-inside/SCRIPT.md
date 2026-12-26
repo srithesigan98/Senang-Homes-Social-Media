@@ -24,7 +24,7 @@
 | vo05 | And the bank doesn't promise you an empty house. | Empty? Not promised | Mother and son look up from their dinner |
 | vo06 | You can't break the door. You knock. You talk. | Knock. Talk. | He holds out a bag of oranges |
 | vo07 | And if talking fails, you ask a court. That can take months. | Then a court. Months. | He walks up the courthouse steps and the tower clock starts to race |
-| vo08 | So before you bid, go there at seven in the evening. Look for lights. Listen for a wok. | 7 pm: look, listen | He stops his bicycle and listens |
+| vo08 | So before you bid, go there at seven in the evening. Look for lights. Listen for a wok. | 7 pm. Look. Listen. | He stops his bicycle and listens |
 | vo09 | Because a cheap house, can still be somebody's home. | Somebody's home | He kneels in the empty room: height marks climb the door, a toy car was left behind |
 | vo10 | Follow Senang Homes, for more information like this. | Follow senanghomes for more information like this | Back to the first picture |
 

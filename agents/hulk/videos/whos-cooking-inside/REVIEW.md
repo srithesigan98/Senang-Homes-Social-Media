@@ -7,4 +7,4 @@
 - **Looked at:** two frames per second of the finished file and larger stills of every scene, checked for wrong hands, faces and stray lettering in the paintings.
 - **Fixed on the way:** the letterbox floated in an open doorway and got a door to hang on, unreadable lettering was cleaned off the moving boxes, the tower clock was given a new face so it can race, and eight faces somebody had drawn on the last door became a child's height marks. The cracked house was reframed because a caption crossed his mouth.
 - **Not done:** nobody has listened to it. Some sources were read through search results only, see SCRIPT.md.
-- **Weakest shot:** the courthouse shot is the stillest of the film.
+- **Weakest shot:** the auction room holds one picture for four seconds.
