@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "yes,",
+  "start": 0.25,
+  "end": 0.47
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.56,
+  "end": 0.722
+ },
+ {
+  "id": "w3",
+  "text": "rules",
+  "start": 0.722,
+  "end": 1.045
+ },
+ {
+  "id": "w4",
+  "text": "really",
+  "start": 1.045,
+  "end": 1.369
+ },
+ {
+  "id": "w5",
+  "text": "name",
+  "start": 1.369,
+  "end": 1.638
+ },
+ {
+  "id": "w6",
+  "text": "it.",
+  "start": 1.638,
+  "end": 1.8
+ },
+ {
+  "id": "w7",
+  "text": "Washing,",
+  "start": 2.14,
+  "end": 2.576
+ },
+ {
+  "id": "w8",
+  "text": "towel,",
+  "start": 2.576,
+  "end": 2.949
+ },
+ {
+  "id": "w9",
+  "text": "bedding,",
+  "start": 2.949,
+  "end": 3.322
+ },
+ {
+  "id": "w10",
+  "text": "clothing.",
+  "start": 3.322,
+  "end": 3.82
+ }
+]

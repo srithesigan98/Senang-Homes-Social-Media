@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "towel",
+  "start": 0.28,
+  "end": 0.655
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.655,
+  "end": 0.843
+ },
+ {
+  "id": "w3",
+  "text": "not",
+  "start": 0.843,
+  "end": 1.155
+ },
+ {
+  "id": "w4",
+  "text": "allowed",
+  "start": 1.155,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "out.",
+  "start": 1.53,
+  "end": 1.78
+ }
+]

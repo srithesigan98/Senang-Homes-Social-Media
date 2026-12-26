@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Inside",
+  "start": 0.04,
+  "end": 0.434
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.434,
+  "end": 0.659
+ },
+ {
+  "id": "w2",
+  "text": "balcony?",
+  "start": 0.659,
+  "end": 1.11
+ },
+ {
+  "id": "w3",
+  "text": "This",
+  "start": 1.4,
+  "end": 1.663
+ },
+ {
+  "id": "w4",
+  "text": "rule",
+  "start": 1.663,
+  "end": 1.992
+ },
+ {
+  "id": "w5",
+  "text": "says,",
+  "start": 1.992,
+  "end": 2.255
+ },
+ {
+  "id": "w6",
+  "text": "okay.",
+  "start": 2.255,
+  "end": 2.65
+ },
+ {
+  "id": "w7",
+  "text": "But",
+  "start": 2.96,
+  "end": 3.16
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 3.16,
+  "end": 3.36
+ },
+ {
+  "id": "w9",
+  "text": "building",
+  "start": 3.36,
+  "end": 3.71
+ },
+ {
+  "id": "w10",
+  "text": "can",
+  "start": 3.71,
+  "end": 3.91
+ },
+ {
+  "id": "w11",
+  "text": "add",
+  "start": 3.91,
+  "end": 4.06
+ },
+ {
+  "id": "w12",
+  "text": "its",
+  "start": 4.06,
+  "end": 4.26
+ },
+ {
+  "id": "w13",
+  "text": "own.",
+  "start": 4.26,
+  "end": 4.46
+ }
+]
