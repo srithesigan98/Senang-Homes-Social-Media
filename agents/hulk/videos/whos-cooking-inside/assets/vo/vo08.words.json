@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.251
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.251,
+  "end": 0.619
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.619,
+  "end": 0.829
+ },
+ {
+  "id": "w3",
+  "text": "bid,",
+  "start": 0.829,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "go",
+  "start": 1.2,
+  "end": 1.411
+ },
+ {
+  "id": "w5",
+  "text": "there",
+  "start": 1.411,
+  "end": 1.621
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 1.621,
+  "end": 1.779
+ },
+ {
+  "id": "w7",
+  "text": "seven",
+  "start": 1.779,
+  "end": 2.095
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.095,
+  "end": 2.253
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.253,
+  "end": 2.411
+ },
+ {
+  "id": "w10",
+  "text": "evening.",
+  "start": 2.411,
+  "end": 2.78
+ },
+ {
+  "id": "w11",
+  "text": "Look",
+  "start": 3.1,
+  "end": 3.305
+ },
+ {
+  "id": "w12",
+  "text": "for",
+  "start": 3.305,
+  "end": 3.562
+ },
+ {
+  "id": "w13",
+  "text": "lights.",
+  "start": 3.562,
+  "end": 3.87
+ },
+ {
+  "id": "w14",
+  "text": "Listen",
+  "start": 4.13,
+  "end": 4.408
+ },
+ {
+  "id": "w15",
+  "text": "for",
+  "start": 4.408,
+  "end": 4.639
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 4.639,
+  "end": 4.778
+ },
+ {
+  "id": "w17",
+  "text": "wok.",
+  "start": 4.778,
+  "end": 5.01
+ }
+]

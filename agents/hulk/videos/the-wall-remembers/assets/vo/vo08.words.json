@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.307
+ },
+ {
+  "id": "w1",
+  "text": "visit",
+  "start": 0.307,
+  "end": 0.709
+ },
+ {
+  "id": "w2",
+  "text": "twice.",
+  "start": 0.709,
+  "end": 1.11
+ },
+ {
+  "id": "w3",
+  "text": "Once",
+  "start": 1.35,
+  "end": 1.653
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.653,
+  "end": 1.835
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.835,
+  "end": 2.017
+ },
+ {
+  "id": "w6",
+  "text": "sun.",
+  "start": 2.017,
+  "end": 2.26
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.49,
+  "end": 2.708
+ },
+ {
+  "id": "w8",
+  "text": "once",
+  "start": 2.708,
+  "end": 2.981
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.981,
+  "end": 3.144
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.144,
+  "end": 3.308
+ },
+ {
+  "id": "w11",
+  "text": "rain.",
+  "start": 3.308,
+  "end": 3.58
+ }
+]

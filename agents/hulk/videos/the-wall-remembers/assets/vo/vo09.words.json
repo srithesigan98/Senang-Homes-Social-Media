@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.3
+ },
+ {
+  "id": "w1",
+  "text": "ask",
+  "start": 0.3,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.57,
+  "end": 0.773
+ },
+ {
+  "id": "w3",
+  "text": "seller,",
+  "start": 0.773,
+  "end": 1.11
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.23,
+  "end": 1.434
+ },
+ {
+  "id": "w5",
+  "text": "writing.",
+  "start": 1.434,
+  "end": 1.91
+ },
+ {
+  "id": "w6",
+  "text": "Has",
+  "start": 2.21,
+  "end": 2.426
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.426,
+  "end": 2.587
+ },
+ {
+  "id": "w8",
+  "text": "ever",
+  "start": 2.587,
+  "end": 2.803
+ },
+ {
+  "id": "w9",
+  "text": "flooded?",
+  "start": 2.803,
+  "end": 3.18
+ }
+]

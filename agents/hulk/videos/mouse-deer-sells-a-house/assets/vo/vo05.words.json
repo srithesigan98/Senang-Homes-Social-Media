@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia,",
+  "start": 0.226,
+  "end": 0.75
+ },
+ {
+  "id": "w2",
+  "text": "anyone",
+  "start": 0.98,
+  "end": 1.398
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 1.398,
+  "end": 1.636
+ },
+ {
+  "id": "w4",
+  "text": "ask",
+  "start": 1.636,
+  "end": 1.875
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.875,
+  "end": 2.054
+ },
+ {
+  "id": "w6",
+  "text": "land",
+  "start": 2.054,
+  "end": 2.352
+ },
+ {
+  "id": "w7",
+  "text": "office",
+  "start": 2.352,
+  "end": 2.71
+ },
+ {
+  "id": "w8",
+  "text": "who",
+  "start": 3.01,
+  "end": 3.228
+ },
+ {
+  "id": "w9",
+  "text": "owns",
+  "start": 3.228,
+  "end": 3.5
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.5,
+  "end": 3.663
+ },
+ {
+  "id": "w11",
+  "text": "piece",
+  "start": 3.663,
+  "end": 3.935
+ },
+ {
+  "id": "w12",
+  "text": "of",
+  "start": 3.935,
+  "end": 4.098
+ },
+ {
+  "id": "w13",
+  "text": "land.",
+  "start": 4.098,
+  "end": 4.37
+ }
+]

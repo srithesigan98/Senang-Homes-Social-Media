@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.04,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.269,
+  "end": 0.497
+ },
+ {
+  "id": "w2",
+  "text": "does,",
+  "start": 0.497,
+  "end": 0.802
+ },
+ {
+  "id": "w3",
+  "text": "lovely.",
+  "start": 0.802,
+  "end": 1.26
+ },
+ {
+  "id": "w4",
+  "text": "Bring",
+  "start": 1.46,
+  "end": 1.764
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.764,
+  "end": 1.946
+ },
+ {
+  "id": "w6",
+  "text": "goat.",
+  "start": 1.946,
+  "end": 2.25
+ }
+]

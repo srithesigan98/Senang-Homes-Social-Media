@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.298
+ },
+ {
+  "id": "w1",
+  "text": "mouse-deer",
+  "start": 0.298,
+  "end": 0.833
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.833,
+  "end": 1.033
+ },
+ {
+  "id": "w3",
+  "text": "selling",
+  "start": 1.033,
+  "end": 1.435
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.435,
+  "end": 1.636
+ },
+ {
+  "id": "w5",
+  "text": "house.",
+  "start": 1.636,
+  "end": 1.97
+ },
+ {
+  "id": "w6",
+  "text": "It",
+  "start": 2.26,
+  "end": 2.424
+ },
+ {
+  "id": "w7",
+  "text": "isn't",
+  "start": 2.424,
+  "end": 2.752
+ },
+ {
+  "id": "w8",
+  "text": "his.",
+  "start": 2.752,
+  "end": 2.97
+ }
+]

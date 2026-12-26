@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "what's",
+  "start": 0.28,
+  "end": 0.58
+ },
+ {
+  "id": "w2",
+  "text": "missing?",
+  "start": 0.58,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "A",
+  "start": 1.21,
+  "end": 1.431
+ },
+ {
+  "id": "w4",
+  "text": "road.",
+  "start": 1.431,
+  "end": 1.8
+ },
+ {
+  "id": "w5",
+  "text": "Every",
+  "start": 2.08,
+  "end": 2.392
+ },
+ {
+  "id": "w6",
+  "text": "side",
+  "start": 2.392,
+  "end": 2.704
+ },
+ {
+  "id": "w7",
+  "text": "belongs",
+  "start": 2.704,
+  "end": 3.14
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 3.14,
+  "end": 3.389
+ },
+ {
+  "id": "w9",
+  "text": "somebody",
+  "start": 3.389,
+  "end": 3.951
+ },
+ {
+  "id": "w10",
+  "text": "else.",
+  "start": 3.951,
+  "end": 4.2
+ }
+]

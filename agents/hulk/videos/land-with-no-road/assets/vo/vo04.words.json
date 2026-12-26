@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.02,
+  "end": 0.264
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.264,
+  "end": 0.508
+ },
+ {
+  "id": "w2",
+  "text": "walk",
+  "start": 0.508,
+  "end": 0.813
+ },
+ {
+  "id": "w3",
+  "text": "in,",
+  "start": 0.813,
+  "end": 0.996
+ },
+ {
+  "id": "w4",
+  "text": "sure.",
+  "start": 0.996,
+  "end": 1.24
+ },
+ {
+  "id": "w5",
+  "text": "Through",
+  "start": 1.49,
+  "end": 1.74
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.74,
+  "end": 1.89
+ },
+ {
+  "id": "w7",
+  "text": "neighbour's",
+  "start": 1.89,
+  "end": 2.24
+ },
+ {
+  "id": "w8",
+  "text": "garden.",
+  "start": 2.24,
+  "end": 2.64
+ },
+ {
+  "id": "w9",
+  "text": "He's",
+  "start": 2.88,
+  "end": 3.121
+ },
+ {
+  "id": "w10",
+  "text": "just",
+  "start": 3.121,
+  "end": 3.411
+ },
+ {
+  "id": "w11",
+  "text": "being",
+  "start": 3.411,
+  "end": 3.7
+ },
+ {
+  "id": "w12",
+  "text": "kind.",
+  "start": 3.7,
+  "end": 3.99
+ }
+]

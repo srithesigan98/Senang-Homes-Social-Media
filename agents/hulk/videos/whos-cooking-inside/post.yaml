@@ -1,0 +1,51 @@
+# Post copy for "Who's cooking in your house?" (hand-painted animated film look). Sources for every claim: SCRIPT.md. No money amounts, no home projects.
+# On the calendar for 31 March 2027, owner approved the date on 26 Dec 2026.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-whos-cooking-inside.mp4
+cover: senang-homes-video-whos-cooking-inside-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You just bought this house. So who's cooking dinner inside? 🍳
+    You won it at a lelong. The old owner couldn't pay the bank, so the bank sold it. As it is: the cracks, the old bills, sometimes even the people.
+    You can't break the door. You knock. You talk. If that fails, you ask a court, and that can take months.
+    Before you bid, go at seven in the evening. Look for lights. Listen for a wok.
+    Would you buy a lelong house?
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🍳 YOU JUST BOUGHT THIS HOUSE. SO WHO'S COOKING DINNER INSIDE?
+
+    You won it at an auction. In Malaysia, we call it a LELONG. 🔨
+
+    The old owner couldn't pay the bank, so the bank sold the house. But it's sold AS IT IS:
+    🧱 the cracks
+    ✉️ the old bills
+    👨‍👩‍👦 sometimes, even the PEOPLE
+
+    And the bank DOESN'T promise you an empty house.
+
+    🚪 You can't break the door. You knock. You talk.
+    ⚖️ If talking fails, you ask a COURT. That can take months.
+
+    🕖 BEFORE YOU BID
+    ✅ Go there at SEVEN in the evening
+    ✅ Look for LIGHTS. Listen for a WOK
+    ✅ Read the proclamation and conditions of sale
+
+    Because a cheap house can still be somebody's home. 🧡
+
+    Would you buy a lelong house? Tell us below. 👇
+
+    Save this before your first auction, and follow senanghomes for more information like this.
+
+    #rumahlelong #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
+  tiktok: |-
+    🍳 You just bought this house. So who's cooking dinner inside?
+
+    A lelong house is sold as it is, sometimes with people in it. Before you bid, go at seven in the evening. Look for lights. Listen for a wok.
+
+    Would you buy a lelong house?
+
+    Follow senanghomes for more information like this.
+
+    #rumahlelong #malaysiaproperty #klangvalley #homebuyingtips #senanghomes

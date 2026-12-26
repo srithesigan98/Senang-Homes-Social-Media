@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "seller",
+  "start": 0.218,
+  "end": 0.497
+ },
+ {
+  "id": "w2",
+  "text": "forgot",
+  "start": 0.497,
+  "end": 0.888
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.888,
+  "end": 1.112
+ },
+ {
+  "id": "w4",
+  "text": "tell",
+  "start": 1.112,
+  "end": 1.335
+ },
+ {
+  "id": "w5",
+  "text": "you",
+  "start": 1.335,
+  "end": 1.559
+ },
+ {
+  "id": "w6",
+  "text": "something.",
+  "start": 1.559,
+  "end": 1.95
+ },
+ {
+  "id": "w7",
+  "text": "But",
+  "start": 2.25,
+  "end": 2.494
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.494,
+  "end": 2.677
+ },
+ {
+  "id": "w9",
+  "text": "wall",
+  "start": 2.677,
+  "end": 2.981
+ },
+ {
+  "id": "w10",
+  "text": "remembers.",
+  "start": 2.981,
+  "end": 3.53
+ }
+]

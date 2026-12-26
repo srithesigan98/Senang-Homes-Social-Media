@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Ask",
+  "start": 0.03,
+  "end": 0.271
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.271,
+  "end": 0.453
+ },
+ {
+  "id": "w2",
+  "text": "auntie",
+  "start": 0.453,
+  "end": 0.754
+ },
+ {
+  "id": "w3",
+  "text": "across",
+  "start": 0.754,
+  "end": 1.177
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.177,
+  "end": 1.358
+ },
+ {
+  "id": "w5",
+  "text": "road.",
+  "start": 1.358,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "She",
+  "start": 2.04,
+  "end": 2.282
+ },
+ {
+  "id": "w7",
+  "text": "remembers",
+  "start": 2.282,
+  "end": 2.827
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.827,
+  "end": 3.008
+ },
+ {
+  "id": "w9",
+  "text": "year,",
+  "start": 3.008,
+  "end": 3.25
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.41,
+  "end": 3.579
+ },
+ {
+  "id": "w11",
+  "text": "month,",
+  "start": 3.579,
+  "end": 3.86
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 4.14,
+  "end": 4.355
+ },
+ {
+  "id": "w13",
+  "text": "whose",
+  "start": 4.355,
+  "end": 4.624
+ },
+ {
+  "id": "w14",
+  "text": "slippers",
+  "start": 4.624,
+  "end": 5.001
+ },
+ {
+  "id": "w15",
+  "text": "floated",
+  "start": 5.001,
+  "end": 5.431
+ },
+ {
+  "id": "w16",
+  "text": "away.",
+  "start": 5.431,
+  "end": 5.7
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.253,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.52,
+  "end": 0.733
+ },
+ {
+  "id": "w3",
+  "text": "thing",
+  "start": 0.733,
+  "end": 0.947
+ },
+ {
+  "id": "w4",
+  "text": "he",
+  "start": 0.947,
+  "end": 1.16
+ },
+ {
+  "id": "w5",
+  "text": "can't",
+  "start": 1.16,
+  "end": 1.427
+ },
+ {
+  "id": "w6",
+  "text": "borrow.",
+  "start": 1.427,
+  "end": 1.8
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.14,
+  "end": 2.35
+ },
+ {
+  "id": "w8",
+  "text": "name",
+  "start": 2.35,
+  "end": 2.7
+ },
+ {
+  "id": "w9",
+  "text": "on",
+  "start": 2.7,
+  "end": 2.91
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.91,
+  "end": 3.12
+ },
+ {
+  "id": "w11",
+  "text": "title.",
+  "start": 3.12,
+  "end": 3.61
+ }
+]
