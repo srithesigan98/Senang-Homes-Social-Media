@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "50",
+  "start": 0.06,
+  "end": 0.397
+ },
+ {
+  "id": "w1",
+  "text": "metres.",
+  "start": 0.397,
+  "end": 0.79
+ },
+ {
+  "id": "w2",
+  "text": "It",
+  "start": 0.92,
+  "end": 1.062
+ },
+ {
+  "id": "w3",
+  "text": "runs",
+  "start": 1.062,
+  "end": 1.3
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 1.3,
+  "end": 1.49
+ },
+ {
+  "id": "w5",
+  "text": "here.",
+  "start": 1.49,
+  "end": 1.68
+ },
+ {
+  "id": "w6",
+  "text": "26",
+  "start": 1.93,
+  "end": 2.49
+ },
+ {
+  "id": "w7",
+  "text": "metres",
+  "start": 2.49,
+  "end": 2.846
+ },
+ {
+  "id": "w8",
+  "text": "short.",
+  "start": 2.846,
+  "end": 3.1
+ }
+]

@@ -1,0 +1,12 @@
+# Review: This pool is 76 metres long
+- **Built:** owner said "do both" on 2026-12-25 (this one and One Eleven Menerung). Architect's 3D model, one camera move, no cuts. The model and the city are made up.
+- **Measured:** 1080x1920, 30 fps, 33.3 s, 999 frames; no black or frozen stretches; delivery copy 30.0 MB, -13.8 LUFS, -1.7 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** 0 errors. Warnings kept: the small print sits near the top edge, some labels near the bottom or left edge of the strictest app margins, and the closing headline, which is short because the loop continues it.
+- **Looked at:** two frames per second of the finished file, the joins between the three rendered parts, the loop join. Fixed on the way: one damaged model frame (988), and headlines that showed in full for one frame before they rose into place when they started exactly on a frame. A check of every frame finds no one-frame flashes now.
+- **Speech:** a speech-to-text pass on the delivery copy read back every line; "onsen" and "Olympic pool" come back by sound. Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 999 (owner rule, 2026-12-23).
+- **No name on purpose:** the developer's advertising rules for agents. No project or developer name, no exact place, no brochure picture, no price or discount, on screen or in the captions.
+- **Confirm with the developer:** that a film without the name is fine under their current rules, including "Kuala Lumpur", the pool length and the floor numbers.
+- **Before posting:** a SWIM reply has to be set up in Zernio and switched on; it does not exist yet. The film says "Under construction (Dec 2026)": check that this is still true.
+- **Never:** answer "which one is it?" in a public comment; the name goes in the private chat only.
+- **Render:** model frames about 45 minutes on four shared cores (`tools/render_model.js`), then `tools/encode_model.py`, then three parts of 333 frames. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Now.",
+  "start": 0.05,
+  "end": 0.244
+ },
+ {
+  "id": "w1",
+  "text": "There",
+  "start": 0.244,
+  "end": 0.437
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.437,
+  "end": 0.631
+ },
+ {
+  "id": "w3",
+  "text": "back",
+  "start": 0.631,
+  "end": 0.824
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 0.824,
+  "end": 0.97
+ },
+ {
+  "id": "w5",
+  "text": "152",
+  "start": 0.97,
+  "end": 2.131
+ },
+ {
+  "id": "w6",
+  "text": "metres.",
+  "start": 2.131,
+  "end": 2.47
+ },
+ {
+  "id": "w7",
+  "text": "Ready?",
+  "start": 2.84,
+  "end": 3.2
+ },
+ {
+  "id": "w8",
+  "text": "Go.",
+  "start": 3.48,
+  "end": 3.76
+ }
+]
