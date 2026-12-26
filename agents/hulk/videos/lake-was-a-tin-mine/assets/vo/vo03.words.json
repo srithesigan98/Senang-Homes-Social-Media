@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Deep",
+  "start": 0.02,
+  "end": 0.299
+ },
+ {
+  "id": "w1",
+  "text": "enough",
+  "start": 0.299,
+  "end": 0.578
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.578,
+  "end": 0.801
+ },
+ {
+  "id": "w3",
+  "text": "hide",
+  "start": 0.801,
+  "end": 1.08
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.08,
+  "end": 1.248
+ },
+ {
+  "id": "w5",
+  "text": "30-storey",
+  "start": 1.248,
+  "end": 1.973
+ },
+ {
+  "id": "w6",
+  "text": "condo.",
+  "start": 1.973,
+  "end": 2.42
+ }
+]

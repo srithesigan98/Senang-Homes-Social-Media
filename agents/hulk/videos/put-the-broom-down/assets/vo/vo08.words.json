@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.02,
+  "end": 0.193
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.193,
+  "end": 0.423
+ },
+ {
+  "id": "w2",
+  "text": "luck",
+  "start": 0.423,
+  "end": 0.653
+ },
+ {
+  "id": "w3",
+  "text": "lands",
+  "start": 0.653,
+  "end": 0.999
+ },
+ {
+  "id": "w4",
+  "text": "upside",
+  "start": 0.999,
+  "end": 1.402
+ },
+ {
+  "id": "w5",
+  "text": "down,",
+  "start": 1.402,
+  "end": 1.689
+ },
+ {
+  "id": "w6",
+  "text": "leave",
+  "start": 1.689,
+  "end": 1.977
+ },
+ {
+  "id": "w7",
+  "text": "it.",
+  "start": 1.977,
+  "end": 2.15
+ },
+ {
+  "id": "w8",
+  "text": "In",
+  "start": 2.56,
+  "end": 2.74
+ },
+ {
+  "id": "w9",
+  "text": "Chinese,",
+  "start": 2.74,
+  "end": 3.28
+ },
+ {
+  "id": "w10",
+  "text": "\u201cupside",
+  "start": 3.53,
+  "end": 3.932
+ },
+ {
+  "id": "w11",
+  "text": "down\u201d",
+  "start": 3.932,
+  "end": 4.219
+ },
+ {
+  "id": "w12",
+  "text": "sounds",
+  "start": 4.219,
+  "end": 4.621
+ },
+ {
+  "id": "w13",
+  "text": "like",
+  "start": 4.621,
+  "end": 4.908
+ },
+ {
+  "id": "w14",
+  "text": "\u201carrived\u201d.",
+  "start": 4.908,
+  "end": 5.31
+ }
+]

@@ -1,6 +1,6 @@
 # Review: Don't knock down this wall
 
-- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 21 March 2027.
+- **Status:** built 26 Dec 2026, on the calendar for 21 March 2027 (owner approved the date on 26 Dec 2026).
 - **Measured (the finished file):** 1080x1920, 30 fps, 35.8 s, 25.7 MB, -14.56 LUFS, peak -2.18 dB, no black stretches. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** the mixed audio gives every line back. Local words and the brand name come back misspelt.
 - **Captions against the voice:** the speaking rate of every phrase was measured, after one line in two of the five films was found out of step.

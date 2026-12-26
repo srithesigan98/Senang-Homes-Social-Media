@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.233,
+  "end": 0.426
+ },
+ {
+  "id": "w2",
+  "text": "deposit?",
+  "start": 0.426,
+  "end": 0.86
+ },
+ {
+  "id": "w3",
+  "text": "Never",
+  "start": 1.14,
+  "end": 1.416
+ },
+ {
+  "id": "w4",
+  "text": "into",
+  "start": 1.416,
+  "end": 1.692
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.692,
+  "end": 1.857
+ },
+ {
+  "id": "w6",
+  "text": "agent's",
+  "start": 1.857,
+  "end": 2.353
+ },
+ {
+  "id": "w7",
+  "text": "own",
+  "start": 2.353,
+  "end": 2.574
+ },
+ {
+  "id": "w8",
+  "text": "account.",
+  "start": 2.574,
+  "end": 2.96
+ }
+]

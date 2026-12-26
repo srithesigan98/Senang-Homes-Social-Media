@@ -51,7 +51,7 @@
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true }), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
-      const inn = (id, a, o = {}) => { tl.set(id, { autoAlpha: 1 }, a); tl.fromTo(id + " .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .62, ease: "power3.out", stagger: .09, immediateRender: false, ...o }, a); };
+      const inn = (id, a, o = {}) => { tl.set(id + " .ln > span", { yPercent: 105 }, a - .1); tl.set(id, { autoAlpha: 1 }, a); tl.fromTo(id + " .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .62, ease: "power3.out", stagger: .09, immediateRender: false, ...o }, a); };
       const out = (id, b) => { tl.to(id, { opacity: 0, y: -26, duration: .32, ease: "power2.in" }, b); tl.set(id, { autoAlpha: 0 }, b + .33); };
       out("#hook", 2.05);
       tl.set("#quiet", { autoAlpha: 1 }, 7.4); [7.5, 8.24, 9.28].forEach((t, i) => tl.fromTo($("#quiet").querySelectorAll(".w")[i], { opacity: 0 }, { opacity: 1, duration: .5, ease: "power1.out", immediateRender: false }, t)); out("#quiet", 10.85);
@@ -61,7 +61,7 @@
       inn("#lift", 18.05); out("#lift", 19.9);
       inn("#first", 20.4); out("#first", 21.45); inn("#turn", 21.8); out("#turn", 23.02);
       inn("#cta", 24.0); out("#cta", 26.45);
-      tl.set("#hook", { autoAlpha: 1, y: 0 }, 26.85); tl.fromTo("#hook .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .5, ease: "power3.out", stagger: .06, immediateRender: false }, 26.85);
+      tl.set("#hook .ln > span", { yPercent: 105 }, 26.75); tl.set("#hook", { autoAlpha: 1, y: 0 }, 26.85); tl.fromTo("#hook .ln > span", { yPercent: 105 }, { yPercent: 0, duration: .5, ease: "power3.out", stagger: .06, immediateRender: false }, 26.85);
       tl.fromTo("#haze", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 11.3); tl.to("#haze", { opacity: 0, duration: .25 }, 15.36);
       tl.fromTo("#dusk", { opacity: 0 }, { opacity: 1, duration: .5, immediateRender: false }, 15.6); tl.to("#dusk", { opacity: 0, duration: .35 }, 23.0);
       tl.to("#n-model", { opacity: 0, duration: .2 }, 15.12); tl.to("#n-art", { opacity: 1, duration: .3 }, 15.5); tl.to("#n-art", { opacity: 0, duration: .25 }, 23.0); tl.to("#n-model", { opacity: 1, duration: .25 }, 23.5);

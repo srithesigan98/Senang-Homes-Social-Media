@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Three",
+  "start": 0.04,
+  "end": 0.272
+ },
+ {
+  "id": "w1",
+  "text": "days",
+  "start": 0.272,
+  "end": 0.503
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.503,
+  "end": 0.688
+ },
+ {
+  "id": "w3",
+  "text": "move",
+  "start": 0.688,
+  "end": 0.92
+ },
+ {
+  "id": "w4",
+  "text": "out",
+  "start": 0.92,
+  "end": 1.105
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.105,
+  "end": 1.244
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.244,
+  "end": 1.429
+ },
+ {
+  "id": "w7",
+  "text": "condo,",
+  "start": 1.429,
+  "end": 1.8
+ },
+ {
+  "id": "w8",
+  "text": "once",
+  "start": 2.08,
+  "end": 2.391
+ },
+ {
+  "id": "w9",
+  "text": "this",
+  "start": 2.391,
+  "end": 2.639
+ },
+ {
+  "id": "w10",
+  "text": "letter",
+  "start": 2.639,
+  "end": 2.949
+ },
+ {
+  "id": "w11",
+  "text": "comes.",
+  "start": 2.949,
+  "end": 3.26
+ }
+]

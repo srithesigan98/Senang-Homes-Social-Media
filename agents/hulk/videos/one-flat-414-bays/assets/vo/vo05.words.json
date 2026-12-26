@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Sell",
+  "start": 0.03,
+  "end": 0.282
+ },
+ {
+  "id": "w1",
+  "text": "only",
+  "start": 0.282,
+  "end": 0.659
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.659,
+  "end": 0.848
+ },
+ {
+  "id": "w3",
+  "text": "bay?",
+  "start": 0.848,
+  "end": 1.1
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.34,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "law",
+  "start": 1.53,
+  "end": 1.783
+ },
+ {
+  "id": "w6",
+  "text": "says",
+  "start": 1.783,
+  "end": 2.037
+ },
+ {
+  "id": "w7",
+  "text": "no.",
+  "start": 2.037,
+  "end": 2.29
+ }
+]

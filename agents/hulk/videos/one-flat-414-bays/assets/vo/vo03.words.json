@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.04,
+  "end": 0.346
+ },
+ {
+  "id": "w1",
+  "text": "you",
+  "start": 0.346,
+  "end": 0.549
+ },
+ {
+  "id": "w2",
+  "text": "can't",
+  "start": 0.549,
+  "end": 0.804
+ },
+ {
+  "id": "w3",
+  "text": "buy",
+  "start": 0.804,
+  "end": 1.008
+ },
+ {
+  "id": "w4",
+  "text": "just",
+  "start": 1.008,
+  "end": 1.313
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.313,
+  "end": 1.466
+ },
+ {
+  "id": "w6",
+  "text": "bay.",
+  "start": 1.466,
+  "end": 1.67
+ },
+ {
+  "id": "w7",
+  "text": "On",
+  "start": 1.98,
+  "end": 2.2
+ },
+ {
+  "id": "w8",
+  "text": "paper,",
+  "start": 2.2,
+  "end": 2.64
+ },
+ {
+  "id": "w9",
+  "text": "it's",
+  "start": 2.81,
+  "end": 3.021
+ },
+ {
+  "id": "w10",
+  "text": "tied",
+  "start": 3.021,
+  "end": 3.286
+ },
+ {
+  "id": "w11",
+  "text": "to",
+  "start": 3.286,
+  "end": 3.497
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 3.497,
+  "end": 3.656
+ },
+ {
+  "id": "w13",
+  "text": "flat.",
+  "start": 3.656,
+  "end": 3.92
+ }
+]

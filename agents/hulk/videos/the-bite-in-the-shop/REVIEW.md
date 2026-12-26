@@ -1,6 +1,6 @@
 # Review: Something took a bite out of this shop
 
-- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 15 March 2027.
+- **Status:** built 26 Dec 2026, on the calendar for 15 March 2027 (owner approved the date on 26 Dec 2026).
 - **Measured (the finished file):** 1080x1920, 30 fps, 34.7 s, 24.4 MB, -14.47 LUFS, peak -2.36 dB, no black stretches. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** the mixed audio gives every line back. Local words and the brand name come back misspelt.
 - **Captions against the voice:** the speaking rate of every phrase was measured, after one line in two of the five films was found out of step.

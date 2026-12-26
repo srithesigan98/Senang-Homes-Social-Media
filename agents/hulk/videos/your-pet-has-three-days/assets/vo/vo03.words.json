@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "here's",
+  "start": 0.253,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.52,
+  "end": 0.68
+ },
+ {
+  "id": "w3",
+  "text": "twist.",
+  "start": 0.68,
+  "end": 1.0
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.32,
+  "end": 1.507
+ },
+ {
+  "id": "w5",
+  "text": "law",
+  "start": 1.507,
+  "end": 1.757
+ },
+ {
+  "id": "w6",
+  "text": "never",
+  "start": 1.757,
+  "end": 2.069
+ },
+ {
+  "id": "w7",
+  "text": "says,",
+  "start": 2.069,
+  "end": 2.318
+ },
+ {
+  "id": "w8",
+  "text": "no",
+  "start": 2.318,
+  "end": 2.568
+ },
+ {
+  "id": "w9",
+  "text": "pets.",
+  "start": 2.568,
+  "end": 2.88
+ },
+ {
+  "id": "w10",
+  "text": "It",
+  "start": 3.06,
+  "end": 3.216
+ },
+ {
+  "id": "w11",
+  "text": "says,",
+  "start": 3.216,
+  "end": 3.424
+ },
+ {
+  "id": "w12",
+  "text": "not",
+  "start": 3.424,
+  "end": 3.684
+ },
+ {
+  "id": "w13",
+  "text": "this",
+  "start": 3.684,
+  "end": 3.892
+ },
+ {
+  "id": "w14",
+  "text": "pet.",
+  "start": 3.892,
+  "end": 4.1
+ }
+]

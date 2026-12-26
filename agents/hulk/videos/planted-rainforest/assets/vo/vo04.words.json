@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.03,
+  "end": 0.215
+ },
+ {
+  "id": "w1",
+  "text": "problem.",
+  "start": 0.215,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "Baby",
+  "start": 0.96,
+  "end": 1.285
+ },
+ {
+  "id": "w3",
+  "text": "rainforest",
+  "start": 1.285,
+  "end": 1.934
+ },
+ {
+  "id": "w4",
+  "text": "trees",
+  "start": 1.934,
+  "end": 2.259
+ },
+ {
+  "id": "w5",
+  "text": "need",
+  "start": 2.259,
+  "end": 2.529
+ },
+ {
+  "id": "w6",
+  "text": "shade.",
+  "start": 2.529,
+  "end": 2.8
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 3.04,
+  "end": 3.175
+ },
+ {
+  "id": "w8",
+  "text": "there",
+  "start": 3.175,
+  "end": 3.31
+ },
+ {
+  "id": "w9",
+  "text": "was",
+  "start": 3.31,
+  "end": 3.445
+ },
+ {
+  "id": "w10",
+  "text": "none.",
+  "start": 3.445,
+  "end": 3.58
+ }
+]

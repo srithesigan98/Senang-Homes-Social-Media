@@ -1,0 +1,46 @@
+# Post copy for "KL is lying to you today". Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 7 February 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-kl-is-lying-today.mp4
+cover: senang-homes-video-kl-is-lying-today-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    KL is lying to you today. 🧧
+    It's Chinese New Year, the roads are empty and every condo looks perfect. Town in 10 minutes. The lift, all yours.
+    Then the holiday ends.
+    In 2025, the average KL driver lost 84 hours to rush hour. That's 3 and a half days.
+    So go back on a weekday, at 6 pm. Drive it. Wait for the lift. Find parking. Still in love?
+    Follow Senang Homes for more info.
+  instagram: |-
+    🧧 KL IS LYING TO YOU TODAY
+
+    It's Chinese New Year and the roads are empty. In the old story, a monster comes every New Year. In KL, the monster LEAVES. His name is Traffic.
+
+    So today every condo looks perfect: town in 10 minutes, the lift all yours, the pool all yours.
+
+    Then the holiday ends, and he comes home. In 2025, the average KL driver lost 84 HOURS to rush hour. That's 3 and a half days.
+
+    📝 Before you fall in love with a home, go back on a WEEKDAY at 6 PM:
+    1. Drive it
+    2. Wait for the lift
+    3. Find parking
+
+    Still in love? Then it's real. ❤️
+
+    How long is your drive home on a normal day? 👇
+    Follow Senang Homes for more info.
+
+    Source: TomTom Traffic Index 2025, Kuala Lumpur.
+
+    #klproperty #kualalumpur #cny2027 #homebuyertips #senanghomes
+  tiktok: |-
+    🧧 KL is lying to you today. It's Chinese New Year, the roads are empty and every condo looks perfect.
+
+    Go back on a weekday at 6 pm. Drive it. Wait for the lift. Find parking. Still in love?
+
+    Follow Senang Homes for more info.
+
+    Source: TomTom Traffic Index 2025, Kuala Lumpur.
+
+    #klproperty #kualalumpur #cny2027 #homebuyertips #senanghomes

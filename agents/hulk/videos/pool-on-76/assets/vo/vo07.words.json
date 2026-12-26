@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Want",
+  "start": 0.05,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "to",
+  "start": 0.259,
+  "end": 0.426
+ },
+ {
+  "id": "w2",
+  "text": "know",
+  "start": 0.426,
+  "end": 0.593
+ },
+ {
+  "id": "w3",
+  "text": "which",
+  "start": 0.593,
+  "end": 0.802
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 0.802,
+  "end": 0.969
+ },
+ {
+  "id": "w5",
+  "text": "it",
+  "start": 0.969,
+  "end": 1.095
+ },
+ {
+  "id": "w6",
+  "text": "is?",
+  "start": 1.095,
+  "end": 1.22
+ },
+ {
+  "id": "w7",
+  "text": "Comment",
+  "start": 1.52,
+  "end": 1.894
+ },
+ {
+  "id": "w8",
+  "text": "\u201cSWIM\u201d,",
+  "start": 1.894,
+  "end": 2.161
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.161,
+  "end": 2.375
+ },
+ {
+  "id": "w10",
+  "text": "we'll",
+  "start": 2.375,
+  "end": 2.642
+ },
+ {
+  "id": "w11",
+  "text": "tell",
+  "start": 2.642,
+  "end": 2.856
+ },
+ {
+  "id": "w12",
+  "text": "you.",
+  "start": 2.856,
+  "end": 3.07
+ }
+]

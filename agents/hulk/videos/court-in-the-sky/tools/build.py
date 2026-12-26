@@ -75,7 +75,7 @@ def head(i, rows, size, top=300, cls=''):
   <script>
     (function () {{
       const tl = gsap.timeline({{ paused: true }}), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
-      const inn = (id, a, d = .55) => {{ tl.set(id, {{ autoAlpha: 1, y: 0 }}, a); tl.fromTo(id + " .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }}, a); }};
+      const inn = (id, a, d = .55) => {{ tl.set(id + " .ln > span", {{ yPercent: 108 }}, a - .1); tl.set(id, {{ autoAlpha: 1, y: 0 }}, a); tl.fromTo(id + " .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }}, a); }};
       const fade = (id, a) => {{ tl.set(id, {{ autoAlpha: 1, y: 0 }}, a); tl.fromTo(id, {{ opacity: 0 }}, {{ opacity: 1, duration: .35, immediateRender: false }}, a); }};
       const out = (id, b) => {{ tl.to(id, {{ opacity: 0, y: -24, duration: .26, ease: "power2.in" }}, b); tl.set(id, {{ autoAlpha: 0 }}, b + .27); }};
       const haze = (a, v, d = .4) => tl.to("#haze", {{ opacity: v, duration: d, ease: "none" }}, a);
@@ -88,7 +88,7 @@ def head(i, rows, size, top=300, cls=''):
       inn("#name", 23.95, .5); fade("#where", 24.2); out("#name", 25.5); out("#where", 25.5);
       inn("#early", 26.6); fade("#oneq", 25.8); out("#early", 28.35); out("#oneq", 28.35);
       inn("#cta", 28.75); out("#cta", 30.75); inn("#serve", 31.12); out("#serve", 32.42);
-      tl.set("#hook", {{ autoAlpha: 1, y: 0 }}, 32.7); tl.fromTo("#hook .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }}, 32.7);
+      tl.set("#hook .ln > span", {{ yPercent: 108 }}, 32.60); tl.set("#hook", {{ autoAlpha: 1, y: 0 }}, 32.7); tl.fromTo("#hook .ln > span", {{ yPercent: 108 }}, {{ yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }}, 32.7);
       tl.fromTo("#n2", {{ opacity: 0 }}, {{ opacity: 1, duration: .3, immediateRender: false }}, 24.2); tl.to("#n2", {{ opacity: 0, duration: .25 }}, 30.4);
       // plates follow the camera
       const PIN = {json.dumps([[i, k, a, b, x, y, w] for i, n, t, k, a, b, x, y, w in PIN])}, W = {{}};

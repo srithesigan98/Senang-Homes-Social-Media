@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.185
+ },
+ {
+  "id": "w1",
+  "text": "what",
+  "start": 0.185,
+  "end": 0.33
+ },
+ {
+  "id": "w2",
+  "text": "holds",
+  "start": 0.33,
+  "end": 0.583
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 0.583,
+  "end": 0.691
+ },
+ {
+  "id": "w4",
+  "text": "up?",
+  "start": 0.691,
+  "end": 0.8
+ },
+ {
+  "id": "w5",
+  "text": "2",
+  "start": 1.07,
+  "end": 1.315
+ },
+ {
+  "id": "w6",
+  "text": "towers,",
+  "start": 1.315,
+  "end": 1.682
+ },
+ {
+  "id": "w7",
+  "text": "side",
+  "start": 1.682,
+  "end": 1.989
+ },
+ {
+  "id": "w8",
+  "text": "by",
+  "start": 1.989,
+  "end": 2.234
+ },
+ {
+  "id": "w9",
+  "text": "side.",
+  "start": 2.234,
+  "end": 2.54
+ },
+ {
+  "id": "w10",
+  "text": "78",
+  "start": 2.81,
+  "end": 3.453
+ },
+ {
+  "id": "w11",
+  "text": "storeys.",
+  "start": 3.453,
+  "end": 3.92
+ }
+]

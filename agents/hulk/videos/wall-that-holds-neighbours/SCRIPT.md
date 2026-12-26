@@ -1,6 +1,6 @@
 # Don't knock down this wall
 
-**Status: built 26 Dec 2026, not scheduled.** Suggested date: 21 March 2027, the owner has not approved one.
+**Status: built 26 Dec 2026, on the calendar for 21 March 2027** (owner approved the date on 26 Dec 2026).
 
 **Style:** paper cut, Vox style, as the owner asked on 25 Dec 2026 ("do another 5 contents in paper cut vox style"). **Topic:** Malaysian real estate only, as the owner asked the same day ("make sure they within the scope"). World, characters and copy are our own. Logo top right for the whole video.
 

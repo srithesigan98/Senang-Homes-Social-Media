@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Can\u2019t",
+  "start": 0.04,
+  "end": 0.329
+ },
+ {
+  "id": "w1",
+  "text": "wait?",
+  "start": 0.329,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "There\u2019s",
+  "start": 0.7,
+  "end": 0.926
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.926,
+  "end": 1.062
+ },
+ {
+  "id": "w4",
+  "text": "loophole.",
+  "start": 1.062,
+  "end": 1.47
+ },
+ {
+  "id": "w5",
+  "text": "Start",
+  "start": 1.66,
+  "end": 1.981
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 1.981,
+  "end": 2.141
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.141,
+  "end": 2.301
+ },
+ {
+  "id": "w8",
+  "text": "door,",
+  "start": 2.301,
+  "end": 2.515
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.515,
+  "end": 2.729
+ },
+ {
+  "id": "w10",
+  "text": "sweep",
+  "start": 2.729,
+  "end": 3.05
+ },
+ {
+  "id": "w11",
+  "text": "in.",
+  "start": 3.05,
+  "end": 3.21
+ },
+ {
+  "id": "w12",
+  "text": "Never",
+  "start": 3.46,
+  "end": 3.816
+ },
+ {
+  "id": "w13",
+  "text": "out.",
+  "start": 3.816,
+  "end": 4.1
+ }
+]

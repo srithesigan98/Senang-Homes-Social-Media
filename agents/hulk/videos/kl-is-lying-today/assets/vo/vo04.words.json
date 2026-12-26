@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "KL,",
+  "start": 0.233,
+  "end": 0.62
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.62,
+  "end": 0.813
+ },
+ {
+  "id": "w3",
+  "text": "monster",
+  "start": 0.813,
+  "end": 1.264
+ },
+ {
+  "id": "w4",
+  "text": "leaves.",
+  "start": 1.264,
+  "end": 1.65
+ },
+ {
+  "id": "w5",
+  "text": "His",
+  "start": 1.97,
+  "end": 2.202
+ },
+ {
+  "id": "w6",
+  "text": "name",
+  "start": 2.202,
+  "end": 2.491
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.491,
+  "end": 2.665
+ },
+ {
+  "id": "w8",
+  "text": "Traffic.",
+  "start": 2.665,
+  "end": 3.07
+ }
+]

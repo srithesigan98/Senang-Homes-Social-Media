@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.306
+ },
+ {
+  "id": "w1",
+  "text": "pet",
+  "start": 0.306,
+  "end": 0.583
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.583,
+  "end": 0.859
+ },
+ {
+  "id": "w3",
+  "text": "three",
+  "start": 0.859,
+  "end": 1.205
+ },
+ {
+  "id": "w4",
+  "text": "days.",
+  "start": 1.205,
+  "end": 1.55
+ }
+]

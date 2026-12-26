@@ -1,0 +1,91 @@
+<template>
+  <style>
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-400-normal.woff2");font-weight:400}
+    @font-face{font-family:"Jost";src:url("assets/fonts/jost-latin-500-normal.woff2");font-weight:500}
+    
+    #root { position: absolute; inset: 0; color: #23282D; font-variant-numeric: lining-nums; }
+    .t { position: absolute; left: 120px; white-space: nowrap; visibility: hidden; opacity: 0; }
+    .h { font: 500 96px/1.06 Jost; letter-spacing: -.022em; }
+    .h .ln { display: block; overflow: hidden; padding-bottom: 16px; margin-bottom: -16px; } .h .ln > span { display: inline-block; }
+    .q { color: #8A5F33; }
+    #hook { visibility: visible; opacity: 1; }
+    #haze { position: absolute; left: 0; right: 0; top: 0; height: 820px; opacity: .8; background: linear-gradient(rgba(236,240,243,.95) 0%, rgba(236,240,243,.86) 54%, rgba(236,240,243,0) 100%); }
+    #note { letter-spacing: 0; position: absolute; left: 120px; top: 190px; font: 400 28px/1.2 Jost; padding: 4px 14px 7px; margin-left: -14px; border-radius: 4px; white-space: nowrap; background: rgba(255,255,255,.9); }
+    #n2 { letter-spacing: .008em; position: absolute; left: 120px; top: 1452px; font: 500 30px/1.25 Jost; padding: 7px 15px 9px; border-radius: 4px; white-space: nowrap; background: #23282D; color: #fff; opacity: 0; }
+    .pin { position: absolute; left: 0; top: 0; height: 116px; background: #fff; border-radius: 6px; padding: 12px 24px 14px; white-space: nowrap; box-shadow: 0 12px 30px rgba(35,45,55,.22); visibility: hidden; opacity: 0; }
+    .pin b { display: block; font: 500 42px/1.1 Jost; letter-spacing: -.01em; } .pin span { display: block; font: 400 32px/1.2 Jost; letter-spacing: .004em; color: #8A5F33; }
+    #lines { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; fill: none; } #lines g { opacity: 0; }
+    #brand { position: absolute; left: 714px; top: 198px; width: 316px; height: 66px; border-radius: 6px; background: #FBF7EE; box-shadow: 0 3px 14px rgba(20,36,31,.18); overflow: hidden; }   /* owner rule: logo top right on every video */
+    #brand img { position: absolute; left: 0; top: 1px; width: 320px; height: 64px; }
+    #num { font-style: normal; font-variant-numeric: tabular-nums lining-nums; }
+  </style>
+  <div id="root" data-composition-id="words" data-width="1080" data-height="1920">
+    <div id="haze"></div>
+    <svg id="lines" viewBox="0 0 1080 1920"><g id="l-deck"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-m76"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-o50"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-o26"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-onsen"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-gym"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-top"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g>
+      <g id="l-roof"><path stroke="#23282D" stroke-width="3" /><circle r="9" fill="#A87A4A" stroke="#FFFFFF" stroke-width="4" /></g></svg>
+    <div class="pin" id="p-deck" style="width:240px"><b>Level 76</b><span>The pool</span></div>
+    <div class="pin" id="p-m76" style="width:190px"><b>76 m</b><span>Up here</span></div>
+    <div class="pin" id="p-o50" style="width:250px"><b>50 m</b><span>Olympic pool</span></div>
+    <div class="pin" id="p-o26" style="width:230px"><b>26 m</b><span>Still going</span></div>
+    <div class="pin" id="p-onsen" style="width:230px"><b>Level 76</b><span>Onsen</span></div>
+    <div class="pin" id="p-gym" style="width:230px"><b>Level 77</b><span>Gym</span></div>
+    <div class="pin" id="p-top" style="width:260px"><b>Level 78</b><span>Viewing deck</span></div>
+    <div class="pin" id="p-roof" style="width:360px"><b>Name: ?</b><span>We tell you in chat</span></div>
+    <div class="t h " id="hook" style="top:300px;font-size:108px"><span class="ln"><span>This pool is</span></span><span class="ln"><span>76 metres long.</span></span></div>
+    <div class="t h " id="level" style="top:300px;font-size:108px"><span class="ln"><span>And it’s on</span></span><span class="ln"><span>level 76.</span></span></div>
+    <div class="t h " id="alot" style="top:300px;font-size:104px"><span class="ln"><span>76 metres.</span></span><span class="ln"><span>Is that a lot?</span></span></div>
+    <div class="t h " id="oly" style="top:300px;font-size:104px"><span class="ln"><span>Here’s an</span></span><span class="ln"><span>Olympic pool.</span></span></div>
+    <div class="t h " id="fifty" style="top:300px;font-size:104px"><span class="ln"><span>It runs out</span></span><span class="ln"><span>at 50 metres.</span></span></div>
+    <div class="t h q" id="short" style="top:300px;font-size:104px"><span class="ln"><span>26 metres</span></span><span class="ln"><span>short.</span></span></div>
+    <div class="t h " id="holds" style="top:300px;font-size:104px"><span class="ln"><span>So what</span></span><span class="ln"><span>holds it up?</span></span></div>
+    <div class="t h " id="count" style="top:296px;font-size:112px"><span class="ln"><span><i id="num">0</i> storeys</span></span></div>
+    <div class="t h q" id="two" style="top:412px;font-size:92px"><span class="ln"><span>Two towers</span></span></div>
+    <div class="t h " id="onsen" style="top:300px;font-size:104px"><span class="ln"><span>An onsen,</span></span><span class="ln"><span>same floor.</span></span></div>
+    <div class="t h " id="gym" style="top:300px;font-size:104px"><span class="ln"><span>The gym,</span></span><span class="ln"><span>one floor up.</span></span></div>
+    <div class="t h " id="sky" style="top:300px;font-size:104px"><span class="ln"><span>Then a deck,</span></span><span class="ln"><span>and the sky.</span></span></div>
+    <div class="t h " id="free" style="top:292px;font-size:92px"><span class="ln"><span>Freehold</span></span></div>
+    <div class="t h " id="kl" style="top:390px;font-size:92px"><span class="ln"><span>Kuala Lumpur</span></span></div>
+    <div class="t h q" id="site" style="top:488px;font-size:92px"><span class="ln"><span>Being built now</span></span></div>
+    <div class="t h " id="which" style="top:300px;font-size:104px"><span class="ln"><span>Which one is it?</span></span></div>
+    <div class="t h " id="cta" style="top:300px;font-size:100px"><span class="ln"><span>Comment SWIM</span></span><span class="ln"><span>and we’ll tell you.</span></span></div>
+    <div class="t h " id="back" style="top:300px;font-size:104px"><span class="ln"><span>There and back:</span></span><span class="ln"><span>152 metres.</span></span></div>
+    <div class="t h " id="ready" style="top:300px;font-size:116px"><span class="ln"><span>Ready?</span></span></div>
+    <div class="t h q" id="go" style="top:424px;font-size:116px"><span class="ln"><span>Go.</span></span></div>
+    <div id="n2">Not finished yet. Under construction (Dec 2026)</div>
+    <div id="note">Indicative model, not the real<br>drawings. Sizes approximate.</div>
+    <div id="brand"><img src="assets/horizontal-primary.svg" alt="Senang Homes" /></div>
+  </div>
+  <script src="assets/lib/path.js"></script>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true }), $ = s => document.querySelector('[data-composition-id="words"] ' + s) || document.querySelector(s);
+      const inn = (id, a, d = .5) => { tl.set(id + " .ln > span", { yPercent: 108 }, a - .1); tl.set(id, { autoAlpha: 1, y: 0 }, a); tl.fromTo(id + " .ln > span", { yPercent: 108 }, { yPercent: 0, duration: d, ease: "power3.out", stagger: .08, immediateRender: false }, a); };
+      const out = (id, b) => { tl.to(id, { opacity: 0, y: -24, duration: .24, ease: "power2.in" }, b); tl.set(id, { autoAlpha: 0 }, b + .25); };
+      const haze = (a, v, d = .4) => tl.to("#haze", { opacity: v, duration: d, ease: "none" }, a), say = (id, a, b, d) => { inn(id, a, d); out(id, b); };
+      out("#hook", 2.1); haze(2.3, .2); say("#level", 2.42, 3.98); haze(4.4, .92); say("#alot", 4.26, 6.2); say("#oly", 6.5, 8.0); say("#fifty", 8.3, 9.85); say("#short", 10.14, 11.4); haze(11.7, .2);
+      say("#holds", 11.72, 13.14); inn("#count", 13.4); inn("#two", 13.55); out("#count", 15.62); out("#two", 15.62);
+      const n = { v: 0 }; tl.to(n, { v: 1, duration: 2.94, ease: "none", onUpdate: () => { const p = n.v * n.v * (3 - 2 * n.v); $("#num").textContent = Math.min(78, Math.round(p * 78)); } }, 12.15);
+      haze(15.9, 1); say("#onsen", 16.05, 17.86); say("#gym", 18.1, 19.55); say("#sky", 19.8, 21.75); haze(20.6, .3); inn("#free", 22.2); inn("#kl", 22.95); inn("#site", 24.35); for (const i of ["#free", "#kl", "#site"]) out(i, 25.5);
+      say("#which", 25.8, 27.2); say("#cta", 27.36, 29.1); haze(29.2, .8); say("#back", 29.4, 31.72); inn("#ready", 31.95); inn("#go", 32.62, .2); out("#ready", 32.78); out("#go", 32.78);
+      tl.set("#hook .ln > span", { yPercent: 108 }, 32.9); tl.set("#hook", { autoAlpha: 1, y: 0 }, 33.0); tl.fromTo("#hook .ln > span", { yPercent: 108 }, { yPercent: 0, duration: .24, ease: "power3.out", stagger: .03, immediateRender: false }, 33.0);
+      tl.fromTo("#n2", { opacity: 0 }, { opacity: 1, duration: .3, immediateRender: false }, 22.2); tl.to("#n2", { opacity: 0, duration: .25 }, 29.0);
+      // plates follow the camera
+      const PIN = [["deck", "deck", 3.05, 4.25, 120, 170, 240], ["m76", "m76", 5.55, 9.9, -330, -40, 190], ["o50", "o50", 8.75, 11.5, 90, 130, 250], ["o26", "o26", 10.6, 11.5, 130, -150, 230], ["onsen", "onsen", 16.5, 18.0, 130, 260, 230], ["gym", "gym", 18.4, 19.75, 130, 250, 230], ["top", "top", 20.45, 21.9, 60, 240, 260], ["roof", "roof", 25.95, 29.0, -180, 170, 360]], W = {};
+      PIN.forEach(([i]) => { W[i] = { el: $("#p-" + i), g: $("#l-" + i) }; W[i].path = W[i].g.querySelector("path"); W[i].dot = W[i].g.querySelector("circle"); });
+      const cl = (t, a, b) => { const s = Math.max(0, Math.min(1, (t - a) / (b - a))); return s * s * (3 - 2 * s); };
+      const place = t => PIN.forEach(([i, k, a, b, ox, oy, pw]) => {
+        const e = W[i], u = cl(t, a, a + .3) * (1 - cl(t, b - .25, b)); e.el.style.visibility = u > .003 ? "visible" : "hidden"; e.el.style.opacity = u; e.g.style.opacity = u; if (u <= .003) return;
+        const q = FILM.project(t, FILM.PLACE[k]); if (!q) return; const ph = 116, x = Math.max(60, Math.min(980 - pw, q.x + ox)), y = Math.max(292, Math.min(1230, q.y + oy)), sx = Math.max(x + 26, Math.min(x + pw - 26, q.x)), sy = q.y < y ? y : q.y > y + ph ? y + ph : q.y;
+        const ex = q.y >= y && q.y <= y + ph ? (q.x > x ? x + pw : x) : sx; e.el.style.transform = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px)`; e.path.setAttribute("d", `M${ex.toFixed(2)} ${sy.toFixed(2)} L${q.x.toFixed(2)} ${q.y.toFixed(2)}`); e.dot.setAttribute("cx", q.x.toFixed(2)); e.dot.setAttribute("cy", q.y.toFixed(2));
+      });
+      const clock = { t: 0 }; place(0); tl.fromTo(clock, { t: 0 }, { t: 33.3, duration: 33.3, ease: "none", onUpdate: () => place(clock.t) }, 0);
+      window.__timelines = window.__timelines || {}; window.__timelines["words"] = tl;
+    })();
+  </script>
+</template>

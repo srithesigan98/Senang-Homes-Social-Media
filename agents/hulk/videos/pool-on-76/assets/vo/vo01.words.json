@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.254
+ },
+ {
+  "id": "w1",
+  "text": "pool",
+  "start": 0.254,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.534,
+  "end": 0.702
+ },
+ {
+  "id": "w3",
+  "text": "76",
+  "start": 0.702,
+  "end": 1.374
+ },
+ {
+  "id": "w4",
+  "text": "metres",
+  "start": 1.374,
+  "end": 1.766
+ },
+ {
+  "id": "w5",
+  "text": "long.",
+  "start": 1.766,
+  "end": 1.99
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.34,
+  "end": 2.536
+ },
+ {
+  "id": "w7",
+  "text": "it's",
+  "start": 2.536,
+  "end": 2.732
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.732,
+  "end": 2.879
+ },
+ {
+  "id": "w9",
+  "text": "level",
+  "start": 2.879,
+  "end": 3.172
+ },
+ {
+  "id": "w10",
+  "text": "76.",
+  "start": 3.172,
+  "end": 3.76
+ }
+]

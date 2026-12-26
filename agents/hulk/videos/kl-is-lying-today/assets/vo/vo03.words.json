@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.2,
+  "end": 0.36
+ },
+ {
+  "id": "w2",
+  "text": "old",
+  "start": 0.36,
+  "end": 0.627
+ },
+ {
+  "id": "w3",
+  "text": "story,",
+  "start": 0.627,
+  "end": 1.0
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.24,
+  "end": 1.434
+ },
+ {
+  "id": "w5",
+  "text": "monster",
+  "start": 1.434,
+  "end": 1.886
+ },
+ {
+  "id": "w6",
+  "text": "comes",
+  "start": 1.886,
+  "end": 2.21
+ },
+ {
+  "id": "w7",
+  "text": "every",
+  "start": 2.21,
+  "end": 2.533
+ },
+ {
+  "id": "w8",
+  "text": "New",
+  "start": 2.533,
+  "end": 2.791
+ },
+ {
+  "id": "w9",
+  "text": "Year.",
+  "start": 2.791,
+  "end": 3.05
+ }
+]
