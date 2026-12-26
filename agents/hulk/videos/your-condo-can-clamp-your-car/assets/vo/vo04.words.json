@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Sorry.",
+  "start": 0.03,
+  "end": 0.36
+ },
+ {
+  "id": "w1",
+  "text": "The",
+  "start": 0.51,
+  "end": 0.683
+ },
+ {
+  "id": "w2",
+  "text": "law",
+  "start": 0.683,
+  "end": 0.914
+ },
+ {
+  "id": "w3",
+  "text": "has",
+  "start": 0.914,
+  "end": 1.145
+ },
+ {
+  "id": "w4",
+  "text": "no",
+  "start": 1.145,
+  "end": 1.376
+ },
+ {
+  "id": "w5",
+  "text": "five",
+  "start": 1.376,
+  "end": 1.665
+ },
+ {
+  "id": "w6",
+  "text": "minute",
+  "start": 1.665,
+  "end": 2.011
+ },
+ {
+  "id": "w7",
+  "text": "rule.",
+  "start": 2.011,
+  "end": 2.3
+ }
+]

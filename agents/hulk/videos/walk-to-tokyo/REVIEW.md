@@ -1,0 +1,13 @@
+# Review: You can walk to Tokyo from this condo. In slippers.
+- **Built:** owner said "next content" on 2026-12-26. Sentral Suites was picked because it had no film of its own, and because one fact about it is easy to test: about 420 m to KL Sentral. All characters and drawings are our own.
+- **Measured:** 1080x1920, 30 fps, 40.7 s, 1,221 frames; no black or frozen stretches; delivery copy 33.5 MB, -13.9 LUFS, -1.9 dBFS peak; the last frame runs into the first.
+- **`hyperframes check`:** 0 errors. Warnings kept: the small print is under 28 px and sits near the top edge, the counting digits, sound effects that overlap on purpose. "KL SENTRAL, KUALA LUMPUR" and "OUR WORD FOR IT" now stay longer than in the first check.
+- **Looked at:** two frames per second of the finished file, stills of every scene change, the joins between the three rendered parts, the loop join, and the jump into Tokyo frame by frame.
+- **Fixed on the way:** panels from the front door that stood next to the railway; two suitcases for three frames at the jump; sound effects that sat on the words "slippers", "wings" and "shoes".
+- **Speech:** a speech-to-text pass on the final sound read back every line, the three punchlines included; "Sentral" comes back as "Central". Nobody has listened to it yet. Voice is local Kokoro.
+- **Logo:** Senang Homes logo top right on every frame, measured on all 1,221 (owner rule, 2026-12-23).
+- **Checked against the source:** see the table in SCRIPT.md.
+- **Confirm with the developer:** that agents' posts are allowed and covered, the use of the picture, and which homes are for sale.
+- **Before posting:** add a SENTRAL reply in Zernio (no automation had that word on 2026-12-26). Recheck that airlines still take bags at KL Sentral, the 28 minutes, and the price in the Instagram caption, or take that line out.
+- **Never:** say the walk is covered or indoors all the way, or how many minutes it takes. No short stays, no rental returns.
+- **Render:** in three parts (`--start`, `--end`) of 407 frames, joined in the delivery copy. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Selling",
+  "start": 0.03,
+  "end": 0.353
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.353,
+  "end": 0.514
+ },
+ {
+  "id": "w2",
+  "text": "by",
+  "start": 0.514,
+  "end": 0.73
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.73,
+  "end": 0.891
+ },
+ {
+  "id": "w4",
+  "text": "lorry,",
+  "start": 0.891,
+  "end": 1.16
+ },
+ {
+  "id": "w5",
+  "text": "without",
+  "start": 1.33,
+  "end": 1.639
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.639,
+  "end": 1.771
+ },
+ {
+  "id": "w7",
+  "text": "permit?",
+  "start": 1.771,
+  "end": 2.08
+ },
+ {
+  "id": "w8",
+  "text": "That",
+  "start": 2.42,
+  "end": 2.624
+ },
+ {
+  "id": "w9",
+  "text": "can",
+  "start": 2.624,
+  "end": 2.828
+ },
+ {
+  "id": "w10",
+  "text": "mean",
+  "start": 2.828,
+  "end": 3.083
+ },
+ {
+  "id": "w11",
+  "text": "up",
+  "start": 3.083,
+  "end": 3.236
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.236,
+  "end": 3.441
+ },
+ {
+  "id": "w13",
+  "text": "five",
+  "start": 3.441,
+  "end": 3.696
+ },
+ {
+  "id": "w14",
+  "text": "years",
+  "start": 3.696,
+  "end": 3.951
+ },
+ {
+  "id": "w15",
+  "text": "in",
+  "start": 3.951,
+  "end": 4.104
+ },
+ {
+  "id": "w16",
+  "text": "jail.",
+  "start": 4.104,
+  "end": 4.41
+ }
+]

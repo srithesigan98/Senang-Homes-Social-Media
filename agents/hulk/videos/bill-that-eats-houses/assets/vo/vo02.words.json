@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.256
+ },
+ {
+  "id": "w1",
+  "text": "called",
+  "start": 0.256,
+  "end": 0.595
+ },
+ {
+  "id": "w2",
+  "text": "land",
+  "start": 0.595,
+  "end": 0.877
+ },
+ {
+  "id": "w3",
+  "text": "rent.",
+  "start": 0.877,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "Cukai",
+  "start": 1.43,
+  "end": 1.935
+ },
+ {
+  "id": "w5",
+  "text": "tanah.",
+  "start": 1.935,
+  "end": 2.25
+ },
+ {
+  "id": "w6",
+  "text": "It",
+  "start": 2.55,
+  "end": 2.701
+ },
+ {
+  "id": "w7",
+  "text": "comes",
+  "start": 2.701,
+  "end": 2.954
+ },
+ {
+  "id": "w8",
+  "text": "once",
+  "start": 2.954,
+  "end": 3.206
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.206,
+  "end": 3.358
+ },
+ {
+  "id": "w10",
+  "text": "year,",
+  "start": 3.358,
+  "end": 3.56
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 3.69,
+  "end": 3.887
+ },
+ {
+  "id": "w12",
+  "text": "it's",
+  "start": 3.887,
+  "end": 4.084
+ },
+ {
+  "id": "w13",
+  "text": "very",
+  "start": 4.084,
+  "end": 4.331
+ },
+ {
+  "id": "w14",
+  "text": "easy",
+  "start": 4.331,
+  "end": 4.577
+ },
+ {
+  "id": "w15",
+  "text": "to",
+  "start": 4.577,
+  "end": 4.774
+ },
+ {
+  "id": "w16",
+  "text": "forget.",
+  "start": 4.774,
+  "end": 5.07
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.278,
+  "end": 0.773
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.773,
+  "end": 1.021
+ },
+ {
+  "id": "w3",
+  "text": "clamp",
+  "start": 1.021,
+  "end": 1.393
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 1.393,
+  "end": 1.64
+ },
+ {
+  "id": "w5",
+  "text": "car.",
+  "start": 1.64,
+  "end": 1.95
+ }
+]

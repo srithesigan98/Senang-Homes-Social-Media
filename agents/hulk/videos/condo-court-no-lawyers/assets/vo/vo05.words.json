@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.266
+ },
+ {
+  "id": "w1",
+  "text": "comes",
+  "start": 0.266,
+  "end": 0.548
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.548,
+  "end": 0.718
+ },
+ {
+  "id": "w3",
+  "text": "decision.",
+  "start": 0.718,
+  "end": 1.17
+ },
+ {
+  "id": "w4",
+  "text": "It's",
+  "start": 1.39,
+  "end": 1.619
+ },
+ {
+  "id": "w5",
+  "text": "final.",
+  "start": 1.619,
+  "end": 2.02
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.27,
+  "end": 2.487
+ },
+ {
+  "id": "w7",
+  "text": "ignoring",
+  "start": 2.487,
+  "end": 2.976
+ },
+ {
+  "id": "w8",
+  "text": "it,",
+  "start": 2.976,
+  "end": 3.139
+ },
+ {
+  "id": "w9",
+  "text": "is",
+  "start": 3.139,
+  "end": 3.301
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.301,
+  "end": 3.464
+ },
+ {
+  "id": "w11",
+  "text": "crime.",
+  "start": 3.464,
+  "end": 3.79
+ }
+]

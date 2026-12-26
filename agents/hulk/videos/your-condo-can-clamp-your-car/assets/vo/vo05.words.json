@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "if",
+  "start": 0.226,
+  "end": 0.374
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.374,
+  "end": 0.521
+ },
+ {
+  "id": "w3",
+  "text": "clamp",
+  "start": 0.521,
+  "end": 0.816
+ },
+ {
+  "id": "w4",
+  "text": "scratches",
+  "start": 0.816,
+  "end": 1.258
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.258,
+  "end": 1.454
+ },
+ {
+  "id": "w6",
+  "text": "car?",
+  "start": 1.454,
+  "end": 1.7
+ },
+ {
+  "id": "w7",
+  "text": "They",
+  "start": 1.94,
+  "end": 2.105
+ },
+ {
+  "id": "w8",
+  "text": "don't",
+  "start": 2.105,
+  "end": 2.354
+ },
+ {
+  "id": "w9",
+  "text": "have",
+  "start": 2.354,
+  "end": 2.519
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 2.519,
+  "end": 2.685
+ },
+ {
+  "id": "w11",
+  "text": "pay.",
+  "start": 2.685,
+  "end": 2.85
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Want",
+  "start": 0.03,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "to",
+  "start": 0.283,
+  "end": 0.485
+ },
+ {
+  "id": "w2",
+  "text": "pay",
+  "start": 0.485,
+  "end": 0.688
+ },
+ {
+  "id": "w3",
+  "text": "half?",
+  "start": 0.688,
+  "end": 0.89
+ },
+ {
+  "id": "w4",
+  "text": "They",
+  "start": 1.11,
+  "end": 1.346
+ },
+ {
+  "id": "w5",
+  "text": "can't",
+  "start": 1.346,
+  "end": 1.64
+ },
+ {
+  "id": "w6",
+  "text": "take",
+  "start": 1.64,
+  "end": 1.934
+ },
+ {
+  "id": "w7",
+  "text": "half.",
+  "start": 1.934,
+  "end": 2.17
+ }
+]

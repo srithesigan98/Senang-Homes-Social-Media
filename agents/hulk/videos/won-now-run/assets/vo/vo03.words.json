@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "When",
+  "start": 0.04,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.236,
+  "end": 0.382
+ },
+ {
+  "id": "w2",
+  "text": "hammer",
+  "start": 0.382,
+  "end": 0.627
+ },
+ {
+  "id": "w3",
+  "text": "falls,",
+  "start": 0.627,
+  "end": 0.92
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.11,
+  "end": 1.265
+ },
+ {
+  "id": "w5",
+  "text": "clock",
+  "start": 1.265,
+  "end": 1.576
+ },
+ {
+  "id": "w6",
+  "text": "starts.",
+  "start": 1.576,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "One",
+  "start": 2.31,
+  "end": 2.503
+ },
+ {
+  "id": "w8",
+  "text": "hundred",
+  "start": 2.503,
+  "end": 2.888
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.888,
+  "end": 3.081
+ },
+ {
+  "id": "w10",
+  "text": "twenty",
+  "start": 3.081,
+  "end": 3.418
+ },
+ {
+  "id": "w11",
+  "text": "days,",
+  "start": 3.418,
+  "end": 3.659
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.659,
+  "end": 3.852
+ },
+ {
+  "id": "w13",
+  "text": "pay",
+  "start": 3.852,
+  "end": 4.045
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 4.045,
+  "end": 4.189
+ },
+ {
+  "id": "w15",
+  "text": "rest.",
+  "start": 4.189,
+  "end": 4.43
+ }
+]

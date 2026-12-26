@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "1",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "flight.",
+  "start": 0.278,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "About",
+  "start": 0.84,
+  "end": 1.232
+ },
+ {
+  "id": "w3",
+  "text": "7",
+  "start": 1.232,
+  "end": 1.624
+ },
+ {
+  "id": "w4",
+  "text": "hours.",
+  "start": 1.624,
+  "end": 1.95
+ }
+]

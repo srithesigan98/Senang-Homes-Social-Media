@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.24,
+  "end": 0.39
+ },
+ {
+  "id": "w2",
+  "text": "soil?",
+  "start": 0.39,
+  "end": 0.64
+ },
+ {
+  "id": "w3",
+  "text": "Dig",
+  "start": 0.76,
+  "end": 0.949
+ },
+ {
+  "id": "w4",
+  "text": "it.",
+  "start": 0.949,
+  "end": 1.09
+ },
+ {
+  "id": "w5",
+  "text": "Move",
+  "start": 1.2,
+  "end": 1.487
+ },
+ {
+  "id": "w6",
+  "text": "it.",
+  "start": 1.487,
+  "end": 1.66
+ },
+ {
+  "id": "w7",
+  "text": "Use",
+  "start": 1.93,
+  "end": 2.178
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.178,
+  "end": 2.327
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.327,
+  "end": 2.475
+ },
+ {
+  "id": "w10",
+  "text": "your",
+  "start": 2.475,
+  "end": 2.673
+ },
+ {
+  "id": "w11",
+  "text": "garden.",
+  "start": 2.673,
+  "end": 3.07
+ },
+ {
+  "id": "w12",
+  "text": "But",
+  "start": 3.34,
+  "end": 3.528
+ },
+ {
+  "id": "w13",
+  "text": "it",
+  "start": 3.528,
+  "end": 3.668
+ },
+ {
+  "id": "w14",
+  "text": "can't",
+  "start": 3.668,
+  "end": 3.903
+ },
+ {
+  "id": "w15",
+  "text": "leave",
+  "start": 3.903,
+  "end": 4.138
+ },
+ {
+  "id": "w16",
+  "text": "your",
+  "start": 4.138,
+  "end": 4.325
+ },
+ {
+  "id": "w17",
+  "text": "gate.",
+  "start": 4.325,
+  "end": 4.56
+ }
+]

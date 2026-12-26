@@ -1,0 +1,20 @@
+[
+ {
+  "id": "w0",
+  "text": "Passport.",
+  "start": 0.03,
+  "end": 0.585
+ },
+ {
+  "id": "w1",
+  "text": "Suitcase.",
+  "start": 0.585,
+  "end": 1.14
+ },
+ {
+  "id": "w2",
+  "text": "Shoes?",
+  "start": 1.27,
+  "end": 1.77
+ }
+]

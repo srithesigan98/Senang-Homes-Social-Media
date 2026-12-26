@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.04,
+  "end": 0.289
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.289,
+  "end": 0.787
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.787,
+  "end": 0.974
+ },
+ {
+  "id": "w3",
+  "text": "insured.",
+  "start": 0.974,
+  "end": 1.41
+ },
+ {
+  "id": "w4",
+  "text": "Your",
+  "start": 1.68,
+  "end": 1.924
+ },
+ {
+  "id": "w5",
+  "text": "sofa",
+  "start": 1.924,
+  "end": 2.291
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 2.291,
+  "end": 2.474
+ },
+ {
+  "id": "w7",
+  "text": "not.",
+  "start": 2.474,
+  "end": 2.78
+ }
+]

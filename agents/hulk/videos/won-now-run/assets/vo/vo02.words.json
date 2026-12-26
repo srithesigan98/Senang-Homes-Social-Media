@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Auction",
+  "start": 0.04,
+  "end": 0.4
+ },
+ {
+  "id": "w1",
+  "text": "homes",
+  "start": 0.4,
+  "end": 0.709
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.709,
+  "end": 0.915
+ },
+ {
+  "id": "w3",
+  "text": "look",
+  "start": 0.915,
+  "end": 1.121
+ },
+ {
+  "id": "w4",
+  "text": "cheap.",
+  "start": 1.121,
+  "end": 1.43
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.75,
+  "end": 1.971
+ },
+ {
+  "id": "w6",
+  "text": "here's",
+  "start": 1.971,
+  "end": 2.248
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.248,
+  "end": 2.414
+ },
+ {
+  "id": "w8",
+  "text": "catch.",
+  "start": 2.414,
+  "end": 2.69
+ }
+]

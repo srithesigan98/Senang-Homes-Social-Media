@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "After",
+  "start": 0.03,
+  "end": 0.313
+ },
+ {
+  "id": "w1",
+  "text": "that,",
+  "start": 0.313,
+  "end": 0.54
+ },
+ {
+  "id": "w2",
+  "text": "everything",
+  "start": 0.64,
+  "end": 1.178
+ },
+ {
+  "id": "w3",
+  "text": "has",
+  "start": 1.178,
+  "end": 1.447
+ },
+ {
+  "id": "w4",
+  "text": "wheels.",
+  "start": 1.447,
+  "end": 1.85
+ },
+ {
+  "id": "w5",
+  "text": "Or",
+  "start": 2.1,
+  "end": 2.402
+ },
+ {
+  "id": "w6",
+  "text": "wings.",
+  "start": 2.402,
+  "end": 2.78
+ }
+]

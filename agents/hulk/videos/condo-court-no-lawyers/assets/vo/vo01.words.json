@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.219
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.219,
+  "end": 0.407
+ },
+ {
+  "id": "w2",
+  "text": "take",
+  "start": 0.407,
+  "end": 0.643
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.643,
+  "end": 0.831
+ },
+ {
+  "id": "w4",
+  "text": "condo",
+  "start": 0.831,
+  "end": 1.209
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.209,
+  "end": 1.397
+ },
+ {
+  "id": "w6",
+  "text": "court.",
+  "start": 1.397,
+  "end": 1.68
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.97,
+  "end": 2.207
+ },
+ {
+  "id": "w8",
+  "text": "lawyers",
+  "start": 2.207,
+  "end": 2.562
+ },
+ {
+  "id": "w9",
+  "text": "aren't",
+  "start": 2.562,
+  "end": 2.917
+ },
+ {
+  "id": "w10",
+  "text": "allowed",
+  "start": 2.917,
+  "end": 3.272
+ },
+ {
+  "id": "w11",
+  "text": "in.",
+  "start": 3.272,
+  "end": 3.45
+ }
+]
