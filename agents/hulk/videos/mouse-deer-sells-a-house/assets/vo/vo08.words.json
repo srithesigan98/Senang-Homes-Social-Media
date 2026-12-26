@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.23,
+  "end": 0.563
+ },
+ {
+  "id": "w2",
+  "text": "any",
+  "start": 0.563,
+  "end": 0.754
+ },
+ {
+  "id": "w3",
+  "text": "money",
+  "start": 0.754,
+  "end": 0.991
+ },
+ {
+  "id": "w4",
+  "text": "leaves",
+  "start": 0.991,
+  "end": 1.277
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.277,
+  "end": 1.467
+ },
+ {
+  "id": "w6",
+  "text": "pocket,",
+  "start": 1.467,
+  "end": 1.8
+ },
+ {
+  "id": "w7",
+  "text": "match",
+  "start": 2.0,
+  "end": 2.323
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.323,
+  "end": 2.517
+ },
+ {
+  "id": "w9",
+  "text": "name.",
+  "start": 2.517,
+  "end": 2.84
+ },
+ {
+  "id": "w10",
+  "text": "The",
+  "start": 3.24,
+  "end": 3.429
+ },
+ {
+  "id": "w11",
+  "text": "title,",
+  "start": 3.429,
+  "end": 3.87
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 4.11,
+  "end": 4.39
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 4.39,
+  "end": 4.6
+ },
+ {
+  "id": "w14",
+  "text": "seller's",
+  "start": 4.6,
+  "end": 5.02
+ },
+ {
+  "id": "w15",
+  "text": "IC.",
+  "start": 5.02,
+  "end": 5.44
+ }
+]

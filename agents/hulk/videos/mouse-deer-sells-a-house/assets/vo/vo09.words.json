@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.267
+ },
+ {
+  "id": "w1",
+  "text": "this",
+  "start": 0.267,
+  "end": 0.504
+ },
+ {
+  "id": "w2",
+  "text": "house?",
+  "start": 0.504,
+  "end": 0.8
+ },
+ {
+  "id": "w3",
+  "text": "It",
+  "start": 1.02,
+  "end": 1.201
+ },
+ {
+  "id": "w4",
+  "text": "belongs",
+  "start": 1.201,
+  "end": 1.624
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.624,
+  "end": 1.866
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.866,
+  "end": 2.047
+ },
+ {
+  "id": "w7",
+  "text": "tiger.",
+  "start": 2.047,
+  "end": 2.41
+ }
+]
