@@ -16,7 +16,7 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 9 | Your shoes are breaking the rules | `your-shoes-break-the-rules` | on `main`, 20 Feb 2027 |
 | 8 | Floor 88 is really floor 46 | `floor-88-is-46` | on `main`, 23 Feb 2027 |
 | 10 | Your pet has three days | `your-pet-has-three-days` | on `main`, 8 Mar 2027 |
-| 11 | Your condo can clamp your car | `your-condo-can-clamp-your-car` | on the branch, waiting for the owner's date (keep a week away from `two-bays-one-way-out`, 17 Mar 2027) |
+| 11 | Your condo can clamp your car | `your-condo-can-clamp-your-car` | on `main`, 24 Mar 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 

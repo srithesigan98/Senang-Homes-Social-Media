@@ -564,6 +564,10 @@ calendar:
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; it names 29 March 2027 as the next day without shadows, so it must post BEFORE that day; date, time and sun per side are our own sums (tools/sun.py)", status: ready}
+    - {date: 2027-03-24, slug: your-condo-can-clamp-your-car, type: education, angle: curiosity-loop,
+       title: "Your condo can clamp your car", object: "a wheel clamp as a yellow car park creature with one eye that bites a small red car",
+       project: videos/your-condo-can-clamp-your-car,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Threads and Instagram text; every rule is quoted from the Strata Management Regulations 2015, by-law 25; a week after two-bays-one-way-out (17 March), which also has a red car", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
