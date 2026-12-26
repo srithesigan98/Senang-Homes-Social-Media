@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Broken",
+  "start": 0.04,
+  "end": 0.458
+ },
+ {
+  "id": "w1",
+  "text": "lift?",
+  "start": 0.458,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "Leaking",
+  "start": 0.85,
+  "end": 1.258
+ },
+ {
+  "id": "w3",
+  "text": "roof?",
+  "start": 1.258,
+  "end": 1.55
+ },
+ {
+  "id": "w4",
+  "text": "Missing",
+  "start": 1.74,
+  "end": 2.096
+ },
+ {
+  "id": "w5",
+  "text": "accounts?",
+  "start": 2.096,
+  "end": 2.57
+ },
+ {
+  "id": "w6",
+  "text": "Bring",
+  "start": 2.76,
+  "end": 3.006
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 3.006,
+  "end": 3.153
+ },
+ {
+  "id": "w8",
+  "text": "here.",
+  "start": 3.153,
+  "end": 3.35
+ }
+]

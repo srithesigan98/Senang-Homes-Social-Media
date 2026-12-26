@@ -1,0 +1,44 @@
+# Post copy for "You won this house at an auction. Now, run!" Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-won-now-run.mp4
+cover: senang-homes-video-won-now-run-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You just won this house at an auction. Now, run! 🏃
+    When the hammer falls, a clock starts. 120 days to pay the rest.
+    Need more time? The law says no extension. One day late, and your deposit is gone. Ten percent of the starting price.
+    And guess where it goes? After the costs, it helps pay off the old owner's loan.
+    So talk to a bank first. Then raise your hand.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🏃 YOU JUST WON THIS HOUSE AT AN AUCTION. NOW, RUN!
+
+    Auction homes can look cheap. Here's the catch.
+
+    🔨 When the hammer falls, a clock starts: 120 DAYS to pay the rest.
+    ⏰ Need more time? The law says NO EXTENSION.
+    💸 One day late, and your deposit is gone. Ten percent of the starting price.
+    🏚️ And guess where it goes? After the costs of the sale, it helps pay off the old owner's loan.
+
+    So talk to a bank first. Then raise your hand. ✋
+
+    Court and land office auctions. Other auctions have their own terms, so read them first.
+
+    Send this to someone who is looking at auction homes. 👇
+    Follow Senang Homes for more info.
+
+    National Land Code, Peninsular Malaysia. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🏃 You just won this house at an auction. Now, run!
+
+    When the hammer falls, a clock starts: 120 days to pay the rest, no extension. One day late, and your deposit is gone.
+
+    So talk to a bank first. Then raise your hand.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.231
+ },
+ {
+  "id": "w1",
+  "text": "stop",
+  "start": 0.231,
+  "end": 0.546
+ },
+ {
+  "id": "w2",
+  "text": "fighting",
+  "start": 0.546,
+  "end": 0.915
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.915,
+  "end": 1.073
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.073,
+  "end": 1.231
+ },
+ {
+  "id": "w5",
+  "text": "group",
+  "start": 1.231,
+  "end": 1.547
+ },
+ {
+  "id": "w6",
+  "text": "chat.",
+  "start": 1.547,
+  "end": 1.81
+ },
+ {
+  "id": "w7",
+  "text": "File",
+  "start": 2.1,
+  "end": 2.411
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.411,
+  "end": 2.597
+ },
+ {
+  "id": "w9",
+  "text": "claim.",
+  "start": 2.597,
+  "end": 2.97
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.188
+ },
+ {
+  "id": "w1",
+  "text": "what",
+  "start": 0.188,
+  "end": 0.346
+ },
+ {
+  "id": "w2",
+  "text": "do",
+  "start": 0.346,
+  "end": 0.504
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.504,
+  "end": 0.662
+ },
+ {
+  "id": "w4",
+  "text": "own?",
+  "start": 0.662,
+  "end": 0.82
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.07,
+  "end": 1.186
+ },
+ {
+  "id": "w6",
+  "text": "top.",
+  "start": 1.186,
+  "end": 1.38
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.77,
+  "end": 1.978
+ },
+ {
+  "id": "w8",
+  "text": "as",
+  "start": 1.978,
+  "end": 2.134
+ },
+ {
+  "id": "w9",
+  "text": "much",
+  "start": 2.134,
+  "end": 2.393
+ },
+ {
+  "id": "w10",
+  "text": "sky,",
+  "start": 2.393,
+  "end": 2.653
+ },
+ {
+  "id": "w11",
+  "text": "and",
+  "start": 2.653,
+  "end": 2.861
+ },
+ {
+  "id": "w12",
+  "text": "ground,",
+  "start": 2.861,
+  "end": 3.225
+ },
+ {
+  "id": "w13",
+  "text": "as",
+  "start": 3.225,
+  "end": 3.381
+ },
+ {
+  "id": "w14",
+  "text": "you",
+  "start": 3.381,
+  "end": 3.588
+ },
+ {
+  "id": "w15",
+  "text": "really",
+  "start": 3.588,
+  "end": 3.9
+ },
+ {
+  "id": "w16",
+  "text": "need.",
+  "start": 3.9,
+  "end": 4.16
+ }
+]

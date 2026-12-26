@@ -1,0 +1,41 @@
+# Post copy for "Take your condo to court. No lawyers allowed." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-condo-court-no-lawyers.mp4
+cover: senang-homes-video-condo-court-no-lawyers-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You can take your condo to court. And lawyers aren't allowed in. ⚖️
+    It's called the Strata Management Tribunal. A tiny court, just for condo fights. Broken lift, leaking roof, missing accounts.
+    You tell your side. They tell theirs. Then comes a decision. It's final, and ignoring it is a crime.
+    But the door swings both ways. Stopped paying your fees? Your condo can take you there too.
+    Follow Senang Homes for more info.
+  instagram: |-
+    ⚖️ YOU CAN TAKE YOUR CONDO TO COURT. AND LAWYERS AREN'T ALLOWED IN.
+
+    It's called the STRATA MANAGEMENT TRIBUNAL. A tiny court, just for condo fights.
+
+    🛗 Broken lift? Leaking roof? Missing accounts? Bring it here.
+    🗣️ You tell your side. They tell theirs. Lawyers only come in if the case is complex and one side would suffer without one.
+    🔨 The decision is FINAL. Ignoring it is a crime.
+    🚪 But the door swings both ways. Stopped paying your fees? Your condo can take you there too.
+
+    So stop fighting in the group chat. File a claim.
+
+    Send this to your condo group chat. 👇
+    Follow Senang Homes for more info.
+
+    Strata Management Act 2013, Peninsular Malaysia. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    ⚖️ You can take your condo to court. And lawyers aren't allowed in.
+
+    It's called the Strata Management Tribunal. Broken lift, leaking roof, missing accounts: bring it here. The decision is final.
+
+    But the door swings both ways. Stopped paying your fees? Your condo can take you there too.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Need",
+  "start": 0.04,
+  "end": 0.323
+ },
+ {
+  "id": "w1",
+  "text": "more",
+  "start": 0.323,
+  "end": 0.607
+ },
+ {
+  "id": "w2",
+  "text": "time?",
+  "start": 0.607,
+  "end": 0.89
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.12,
+  "end": 1.306
+ },
+ {
+  "id": "w4",
+  "text": "law",
+  "start": 1.306,
+  "end": 1.554
+ },
+ {
+  "id": "w5",
+  "text": "says,",
+  "start": 1.554,
+  "end": 1.802
+ },
+ {
+  "id": "w6",
+  "text": "no",
+  "start": 1.802,
+  "end": 2.05
+ },
+ {
+  "id": "w7",
+  "text": "extension.",
+  "start": 2.05,
+  "end": 2.67
+ }
+]

@@ -1,0 +1,41 @@
+# Post copy for "Found gold in your garden? It's not yours." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Not queued yet: it needs an entry in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-gold-in-your-garden.mp4
+cover: senang-homes-video-gold-in-your-garden-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Found gold in your garden? Sorry. It's not yours. ⛏️
+    In Malaysia you own the land, but the metals and minerals inside it belong to the state. Even right under your tomatoes.
+    The soil? Dig it, move it, use it in your garden. But it can't leave your gate without a permit. Selling it by the lorry without one can mean up to five years in jail.
+    So what do you own? The top. And as much sky and ground as you really need.
+    Follow Senang Homes for more info.
+  instagram: |-
+    ⛏️ FOUND GOLD IN YOUR GARDEN? SORRY. IT'S NOT YOURS.
+
+    In Malaysia, you own the land. But the metals and minerals inside it belong to the STATE.
+
+    🪙 Gold. Tin. Iron. Even if it's right under your tomatoes.
+    🪴 The soil? Dig it, move it, use it in your garden. But it can't leave your gate without a permit.
+    🚛 Selling it by the lorry without one? A fine, up to FIVE YEARS in jail, or both.
+    ☁️ So what do you own? The top. And as much sky, and ground, as you really need.
+
+    Found something shiny? Ask the state first. Tell your friends later.
+
+    Send this to someone with a garden. 👇
+    Follow Senang Homes for more info.
+
+    National Land Code, Peninsular Malaysia. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    ⛏️ Found gold in your garden? Sorry. It's not yours.
+
+    In Malaysia you own the land, but the metals and minerals inside it belong to the state. Even right under your tomatoes.
+
+    And the soil can't leave your gate without a permit.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

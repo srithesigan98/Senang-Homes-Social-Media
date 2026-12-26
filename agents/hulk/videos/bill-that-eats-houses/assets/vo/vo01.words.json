@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.287
+ },
+ {
+  "id": "w1",
+  "text": "tiny",
+  "start": 0.287,
+  "end": 0.673
+ },
+ {
+  "id": "w2",
+  "text": "bill,",
+  "start": 0.673,
+  "end": 0.93
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 1.11,
+  "end": 1.35
+ },
+ {
+  "id": "w4",
+  "text": "eat",
+  "start": 1.35,
+  "end": 1.59
+ },
+ {
+  "id": "w5",
+  "text": "your",
+  "start": 1.59,
+  "end": 1.83
+ },
+ {
+  "id": "w6",
+  "text": "house.",
+  "start": 1.83,
+  "end": 2.13
+ }
+]

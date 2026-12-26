@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "talk",
+  "start": 0.25,
+  "end": 0.513
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.513,
+  "end": 0.724
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.724,
+  "end": 0.881
+ },
+ {
+  "id": "w4",
+  "text": "bank",
+  "start": 0.881,
+  "end": 1.144
+ },
+ {
+  "id": "w5",
+  "text": "first.",
+  "start": 1.144,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "Then",
+  "start": 1.74,
+  "end": 1.987
+ },
+ {
+  "id": "w7",
+  "text": "raise",
+  "start": 1.987,
+  "end": 2.295
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.295,
+  "end": 2.542
+ },
+ {
+  "id": "w9",
+  "text": "hand.",
+  "start": 2.542,
+  "end": 2.85
+ }
+]
