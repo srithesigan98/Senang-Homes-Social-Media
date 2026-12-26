@@ -28,3 +28,7 @@ All of them were made for Senang Homes. Papers, grain, fonts and the pointing ha
 - rubber is assets/img/rubber.webp of december-or-january
 - sofa is assets/img/sofa.webp of kl-skyline-tug-of-war
 - pot is assets/img/pot.webp of batu-caves-in-your-condo
+
+## Sound
+
+Voice: Kokoro, run locally. Music: made for this film by `tools/music.py`. Sound effects: the shared house set of `your-floor-your-interest` and `the-other-14`.

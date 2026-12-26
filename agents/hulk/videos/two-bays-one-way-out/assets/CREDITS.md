@@ -25,3 +25,7 @@ All of them were made for Senang Homes. Papers, grain, fonts and the pointing ha
 - lamp is assets/img/lamp.webp of kl-skyline-tug-of-war
 - u_ha is assets/img/u_ha.webp of kl-skyline-tug-of-war
 - tree0 is assets/img/tree0.webp of ampang-river-behind
+
+## Sound
+
+Voice: Kokoro, run locally. Music: made for this film by `tools/music.py`. Sound effects: the shared house set of `your-floor-your-interest` and `the-other-14`. The car horn (`honk.ogg`) was synthesised for `selangor-gave-up-capital`.

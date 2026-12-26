@@ -39,3 +39,7 @@ All of them were made for Senang Homes. Papers, grain, fonts and the pointing ha
 - rubber is assets/img/rubber.webp of december-or-january
 - cup is assets/img/cup.webp of rm600k-biggest-area
 - tape is assets/img/tape.webp of rm600k-biggest-area
+
+## Sound
+
+Voice: Kokoro, run locally. Music: made for this film by `tools/music.py`. Sound effects: the shared house set of `your-floor-your-interest` and `the-other-14`.

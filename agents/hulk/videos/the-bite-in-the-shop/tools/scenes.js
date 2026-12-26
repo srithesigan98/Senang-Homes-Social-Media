@@ -109,7 +109,7 @@
     { at: A("vo08", 0) - 0.36, from: "r", draw: (t) => {
       const T = on2(t), n = A("vo08", 4) - 0.1, f = A("vo08", 8) - 0.1, z = pr(t, n - 0.05, 0.5, E.io);
       if (z < 1) { bgd("teal"); put("floor", 0, 0); sect(t, { look: [0.9, 1] }); const q = 0.5 + 0.5 * Math.sin(T * 10); g.save(); g.globalAlpha = 0.35 + 0.25 * q; rect(SX + 566, SY - 396, 250, 396, C.must); g.restore(); arrow(SX + 690, SY - 520, SX + 690, SY - 230, pr(t, A("vo08", 1), 0.3), C.red, 18, 0.12); }
-      if (z > 0) { g.save(); g.beginPath(); g.arc(794, 1500, 1500 * z, 0, TAU); g.clip(); arch(t, -30 * t, () => {}); legs(t, -120, 1200, 1250, 9, { s: 1.62, sp: 7, seed: 1 }); const X = 1250 - 330 * (T - n); pic("dog", X, 1840, 300, { f: -1, r: 0.05 * Math.sin(T * 12) }); g.restore(); }
+      if (z > 0) { g.save(); g.beginPath(); g.arc(794, 1500, 1760 * z, 0, TAU); g.clip(); arch(t, -30 * t, () => {}); legs(t, -120, 1200, 1250, 9, { s: 1.62, sp: 7, seed: 1 }); const X = 1250 - 330 * (T - n); pic("dog", X, 1840, 300, { f: -1, r: 0.05 * Math.sin(T * 12) }); g.restore(); }
       heads(t, [["h1", A("vo08", 0), n, -0.018]]); heads(t, [["h2", n, 99, -0.016], ["h3", f, 99, 0.012]]);
     } },
     { at: A("vo09", 0) - 0.3, from: "l", draw: (t) => {

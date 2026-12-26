@@ -1,0 +1,46 @@
+# Post copy for "Someone just bought your view" (paper cut, Vox style). Sources for every claim: SCRIPT.md. No money amounts, no home projects.
+# Not scheduled: suggested for 19 March 2027, the owner has not approved a date.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-someone-bought-your-view.mp4
+cover: senang-homes-video-someone-bought-your-view-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Someone just bought your view. And there was a map that could have warned you. 🗺️
+    In Kuala Lumpur, every plot has a colour on the city's plan.
+    🟡 Houses, up to three floors.
+    🔵 Shops and towers, up to eight times the land in floors.
+    🟢 Park. The safest view, but plans can change.
+    Before you pay extra for a view, ask what colour it's sitting on.
+    What's outside your window now?
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🗺️ SOMEONE JUST BOUGHT YOUR VIEW. AND A MAP COULD HAVE WARNED YOU.
+
+    You paid extra for trees, sky and a nice empty field. But EMPTY LAND isn't always a park. Sometimes it's just waiting. 🏗️
+
+    In Kuala Lumpur, EVERY PLOT HAS A COLOUR on the city's plan:
+    🟡 PALE YELLOW (Residential 1): houses, up to three floors
+    🔵 BLUE (Major Commercial): shops and towers, up to eight times the land, in floors
+    🟢 GREEN: park. The safest view
+
+    Plans can change, so check again before you sign.
+
+    🔑 BEFORE YOU PAY FOR A VIEW
+    ✅ Find the land next door on the KL Local Plan 2040 (DBKL)
+    ✅ Ask what colour it's sitting on
+    ✅ Buying outside KL? Ask that city's planning department
+
+    What's outside your window, and is it staying? Tell us below. 👇
+
+    Save this for your next viewing, and follow senanghomes for more information like this.
+
+    #kualalumpur #condomalaysia #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
+  tiktok: |-
+    🗺️ Someone just bought your view. And a map could have warned you.
+
+    In KL, every plot has a colour on the city's plan. What's outside your window now?
+
+    Follow senanghomes for more information like this.
+
+    #kualalumpur #condomalaysia #malaysiaproperty #klangvalley #homebuyingtips #senanghomes

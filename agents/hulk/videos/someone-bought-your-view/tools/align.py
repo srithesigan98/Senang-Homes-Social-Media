@@ -20,7 +20,7 @@ DISPLAY = {
     "vo09": "Follow senanghomes,{2} for more information like this.",
 }
 JOIN = {}  # phrases the voice runs together
-SPLIT = {}  # one phrase the loudness test cut in two
+SPLIT = {"vo03": [0]}  # one phrase the loudness test cut in two
 tok = Tokenizer()
 
 

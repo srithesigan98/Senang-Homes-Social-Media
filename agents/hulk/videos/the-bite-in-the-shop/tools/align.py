@@ -19,8 +19,8 @@ DISPLAY = {
     "vo08": "The bit in between? That belongs to everybody's feet.",
     "vo09": "Follow senanghomes,{2} for more information like this.",
 }
-JOIN = {}  # phrases the voice runs together
-SPLIT = {}  # one phrase the loudness test cut in two
+JOIN = {"vo02": [1]}  # phrases the voice runs together
+SPLIT = {"vo02": [0]}  # one phrase the loudness test cut in two
 tok = Tokenizer()
 
 

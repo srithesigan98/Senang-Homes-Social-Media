@@ -37,3 +37,7 @@ All of them were made for Senang Homes. Papers, grain, fonts and the pointing ha
 - pen is assets/img/pen.webp of december-or-january
 - hold is assets/img/h_hold.webp of december-or-january
 - st_tok is assets/img/st_tok.webp of six-kapas-next-door
+
+## Sound
+
+Voice: Kokoro, run locally. Music: made for this film by `tools/music.py`. Sound effects: the shared house set of `your-floor-your-interest` and `the-other-14`.
