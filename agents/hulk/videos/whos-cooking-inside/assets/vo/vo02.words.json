@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "won",
+  "start": 0.237,
+  "end": 0.433
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.433,
+  "end": 0.581
+ },
+ {
+  "id": "w3",
+  "text": "at",
+  "start": 0.581,
+  "end": 0.728
+ },
+ {
+  "id": "w4",
+  "text": "an",
+  "start": 0.728,
+  "end": 0.876
+ },
+ {
+  "id": "w5",
+  "text": "auction.",
+  "start": 0.876,
+  "end": 1.22
+ },
+ {
+  "id": "w6",
+  "text": "In",
+  "start": 1.55,
+  "end": 1.763
+ },
+ {
+  "id": "w7",
+  "text": "Malaysia,",
+  "start": 1.763,
+  "end": 2.33
+ },
+ {
+  "id": "w8",
+  "text": "we",
+  "start": 2.45,
+  "end": 2.654
+ },
+ {
+  "id": "w9",
+  "text": "call",
+  "start": 2.654,
+  "end": 2.909
+ },
+ {
+  "id": "w10",
+  "text": "it",
+  "start": 2.909,
+  "end": 3.061
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.061,
+  "end": 3.214
+ },
+ {
+  "id": "w12",
+  "text": "lelong.",
+  "start": 3.214,
+  "end": 3.52
+ }
+]

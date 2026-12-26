@@ -593,6 +593,8 @@ backlog:   # pull from here when a slot frees up or for January
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
+    - {slug: whos-cooking-inside, title: "Who's cooking in your house?", object: "A young bidder at the gate of the house he just won, somebody cooks in the lit window", type: education, angle: curiosity-loop, project: videos/whos-cooking-inside,
+       note: "built 2026-12-26, hand-painted animated film look; 2027-03-31 suggested, the owner has not approved a date; the 120 days and the deposit are in won-now-run (2027-03-12)", status: scripted}
     - {slug: the-wall-remembers, title: "The wall remembers", object: "A buyer in a yellow raincoat touching a brown water line on a wall", type: education, angle: curiosity-loop, project: videos/the-wall-remembers,
        note: "built 2026-12-26, hand-painted animated film look; 2027-03-29 suggested, the owner has not approved a date", status: scripted}
     - {slug: land-with-no-road, title: "You can't get to this land", object: "A buyer at the fence of a lovely plot with no road in", type: education, angle: curiosity-loop, project: videos/land-with-no-road,
