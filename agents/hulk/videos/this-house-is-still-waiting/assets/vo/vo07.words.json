@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.247
+ },
+ {
+  "id": "w1",
+  "text": "developer's",
+  "start": 0.247,
+  "end": 0.904
+ },
+ {
+  "id": "w2",
+  "text": "licence.",
+  "start": 0.904,
+  "end": 1.43
+ },
+ {
+  "id": "w3",
+  "text": "And",
+  "start": 1.77,
+  "end": 2.004
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 2.004,
+  "end": 2.18
+ },
+ {
+  "id": "w5",
+  "text": "permit",
+  "start": 2.18,
+  "end": 2.59
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 2.59,
+  "end": 2.824
+ },
+ {
+  "id": "w7",
+  "text": "advertise",
+  "start": 2.824,
+  "end": 3.351
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 3.351,
+  "end": 3.586
+ },
+ {
+  "id": "w9",
+  "text": "sell.",
+  "start": 3.586,
+  "end": 3.82
+ }
+]

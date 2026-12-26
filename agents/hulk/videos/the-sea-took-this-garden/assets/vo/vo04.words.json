@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "gate",
+  "start": 0.226,
+  "end": 0.519
+ },
+ {
+  "id": "w2",
+  "text": "was",
+  "start": 0.519,
+  "end": 0.753
+ },
+ {
+  "id": "w3",
+  "text": "still",
+  "start": 0.753,
+  "end": 1.046
+ },
+ {
+  "id": "w4",
+  "text": "there.",
+  "start": 1.046,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.57,
+  "end": 1.78
+ },
+ {
+  "id": "w6",
+  "text": "well.",
+  "start": 1.78,
+  "end": 2.06
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.25,
+  "end": 2.472
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.472,
+  "end": 2.638
+ },
+ {
+  "id": "w9",
+  "text": "boundary",
+  "start": 2.638,
+  "end": 3.137
+ },
+ {
+  "id": "w10",
+  "text": "stone.",
+  "start": 3.137,
+  "end": 3.47
+ }
+]

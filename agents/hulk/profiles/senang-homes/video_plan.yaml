@@ -667,6 +667,16 @@ backlog:   # pull from here when a slot frees up or for January
   education:
     - {slug: grandmas-house, title: "We can't sell Grandma's house", object: "A girl looking up at her grandmother's kampung house", type: education, angle: curiosity-loop, project: videos/grandmas-house,
        note: "built 2026-12-26, hand-painted animated film look; the owner approved 2027-03-27 on 2026-12-26, but your-sofa-is-not-insured already has that day, so a new date is needed", status: scripted}
+    - {slug: four-oclock-bear, title: "Every day at 4, a bear comes in", object: "A golden bear as big as the room steps in from a condo balcony", type: education, angle: curiosity-loop, project: videos/four-oclock-bear,
+       note: "built 2026-12-26, hand-painted animated cinema look; the afternoon sun in a west-facing home; suggested for 2027-04-06, the owner has not approved a date", status: scripted}
+    - {slug: the-wind-cant-get-in, title: "The wind can't get in", object: "A big glassy bird, the wind, waits at the only open window of a hot room", type: education, angle: curiosity-loop, project: videos/the-wind-cant-get-in,
+       note: "built 2026-12-26, hand-painted animated cinema look; cross ventilation and what to try at a viewing; suggested for 2027-04-08, the owner has not approved a date", status: scripted}
+    - {slug: the-sea-took-this-garden, title: "The sea took this garden", object: "Grandfather and granddaughter look at the fence that walks into the sea", type: education, angle: curiosity-loop, project: videos/the-sea-took-this-garden,
+       note: "built 2026-12-26, hand-painted animated cinema look; land the sea covers goes to the State; a lawyer or land surveyor should look at the wording first; suggested for 2027-04-10, the owner has not approved a date", status: scripted}
+    - {slug: this-hill-is-asleep, title: "This hill is asleep", object: "A sleeping pangolin as big as a hill with a house on its back", type: education, angle: curiosity-loop, project: videos/this-hill-is-asleep,
+       note: "built 2026-12-26, hand-painted animated cinema look; hillside homes: weep holes, warning signs, ask an engineer; an engineer should look at it first; suggested for 2027-04-13, the owner has not approved a date", status: scripted}
+    - {slug: this-house-is-still-waiting, title: "This house is still waiting", object: "A man with an umbrella in front of a house nobody finished", type: education, angle: curiosity-loop, project: videos/this-house-is-still-waiting,
+       note: "built 2026-12-26, hand-painted animated cinema look; abandoned projects, developer licence, advertising permit, Teduh; check the names again before it posts, a new law is planned; suggested for 2027-04-15, the owner has not approved a date", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}

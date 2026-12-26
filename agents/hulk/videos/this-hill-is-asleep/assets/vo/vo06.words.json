@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "hill",
+  "start": 0.218,
+  "end": 0.456
+ },
+ {
+  "id": "w2",
+  "text": "like",
+  "start": 0.456,
+  "end": 0.752
+ },
+ {
+  "id": "w3",
+  "text": "that,",
+  "start": 0.752,
+  "end": 0.99
+ },
+ {
+  "id": "w4",
+  "text": "may",
+  "start": 1.18,
+  "end": 1.443
+ },
+ {
+  "id": "w5",
+  "text": "turn",
+  "start": 1.443,
+  "end": 1.771
+ },
+ {
+  "id": "w6",
+  "text": "over.",
+  "start": 1.771,
+  "end": 2.1
+ }
+]

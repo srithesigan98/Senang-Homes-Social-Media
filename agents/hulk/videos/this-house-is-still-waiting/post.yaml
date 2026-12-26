@@ -1,0 +1,46 @@
+# Post copy for "This house is still waiting" (hand-painted animated cinema look). Sources for every claim: SCRIPT.md. No money amounts, no home projects.
+# Not scheduled: suggested for 15 April 2027, the owner has not approved a date.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-this-house-is-still-waiting.mp4
+cover: senang-homes-video-this-house-is-still-waiting-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    This house is still waiting for its family. 🏚️
+    He has the brochure. He has the loan. He does not have a door. The rain moved in first, then the ferns, then a pair of hornbills.
+    It's called an abandoned project (projek terbengkalai).
+    Before you sign or pay anything, ask for the developer's licence and the permit to advertise and sell. Then check both on Teduh, the housing ministry's website.
+    Sometimes, somebody does come back.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🏚️ THIS HOUSE IS STILL WAITING FOR ITS FAMILY.
+
+    He has the BROCHURE. He has the LOAN. He does not have a DOOR.
+
+    The rain moved in first. Then the ferns. Then a pair of hornbills. And at night, the fireflies pretend that somebody is home. ✨
+
+    In Malaysia, it's called an ABANDONED PROJECT (projek terbengkalai).
+
+    ✅ BEFORE YOU SIGN, OR PAY ANYTHING, ASK FOR TWO THINGS
+    📄 The developer's LICENCE (lesen pemaju)
+    📄 The PERMIT to advertise and sell (permit iklan dan jualan)
+
+    🔎 Then check them yourself on TEDUH, the housing ministry's website. It also lists late, sick and abandoned projects.
+
+    And sometimes, somebody comes back. And the house wakes up. 🌤️
+
+    Do you know a house that is still waiting? Tell us below. 👇
+
+    Save this before your next booking, and follow senanghomes for more information like this.
+
+    #projekterbengkalai #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
+  tiktok: |-
+    🏚️ This house is still waiting for its family.
+
+    Before you sign or pay anything, ask for the developer's licence and the permit to advertise and sell. Then check both on Teduh, the housing ministry's website.
+
+    Do you know a house that is still waiting?
+
+    Follow senanghomes for more information like this.
+
+    #projekterbengkalai #malaysiaproperty #klangvalley #homebuyingtips #senanghomes

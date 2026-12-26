@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "When",
+  "start": 0.04,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.283,
+  "end": 0.465
+ },
+ {
+  "id": "w2",
+  "text": "rains,",
+  "start": 0.465,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.06,
+  "end": 1.255
+ },
+ {
+  "id": "w4",
+  "text": "hill",
+  "start": 1.255,
+  "end": 1.515
+ },
+ {
+  "id": "w5",
+  "text": "drinks.",
+  "start": 1.515,
+  "end": 1.97
+ }
+]

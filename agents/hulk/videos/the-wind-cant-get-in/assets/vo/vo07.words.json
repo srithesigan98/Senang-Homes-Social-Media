@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "at",
+  "start": 0.242,
+  "end": 0.401
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.401,
+  "end": 0.559
+ },
+ {
+  "id": "w3",
+  "text": "viewing,",
+  "start": 0.559,
+  "end": 0.93
+ },
+ {
+  "id": "w4",
+  "text": "don't",
+  "start": 1.11,
+  "end": 1.396
+ },
+ {
+  "id": "w5",
+  "text": "look",
+  "start": 1.396,
+  "end": 1.587
+ },
+ {
+  "id": "w6",
+  "text": "at",
+  "start": 1.587,
+  "end": 1.73
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 1.73,
+  "end": 1.874
+ },
+ {
+  "id": "w8",
+  "text": "sofa.",
+  "start": 1.874,
+  "end": 2.16
+ },
+ {
+  "id": "w9",
+  "text": "Open",
+  "start": 2.46,
+  "end": 2.845
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.845,
+  "end": 3.037
+ },
+ {
+  "id": "w11",
+  "text": "windows.",
+  "start": 3.037,
+  "end": 3.55
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.253,
+  "end": 0.625
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.625,
+  "end": 0.837
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.837,
+  "end": 1.05
+ },
+ {
+  "id": "w4",
+  "text": "visit",
+  "start": 1.2,
+  "end": 1.614
+ },
+ {
+  "id": "w5",
+  "text": "after",
+  "start": 1.614,
+  "end": 1.96
+ },
+ {
+  "id": "w6",
+  "text": "heavy",
+  "start": 1.96,
+  "end": 2.305
+ },
+ {
+  "id": "w7",
+  "text": "rain.",
+  "start": 2.305,
+  "end": 2.65
+ },
+ {
+  "id": "w8",
+  "text": "Look",
+  "start": 2.98,
+  "end": 3.211
+ },
+ {
+  "id": "w9",
+  "text": "at",
+  "start": 3.211,
+  "end": 3.384
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.384,
+  "end": 3.556
+ },
+ {
+  "id": "w11",
+  "text": "drains.",
+  "start": 3.556,
+  "end": 3.96
+ },
+ {
+  "id": "w12",
+  "text": "Look",
+  "start": 4.28,
+  "end": 4.51
+ },
+ {
+  "id": "w13",
+  "text": "behind",
+  "start": 4.51,
+  "end": 4.97
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 4.97,
+  "end": 5.143
+ },
+ {
+  "id": "w15",
+  "text": "house.",
+  "start": 5.143,
+  "end": 5.43
+ }
+]

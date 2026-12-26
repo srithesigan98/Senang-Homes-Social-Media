@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.04,
+  "end": 0.289
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.289,
+  "end": 0.476
+ },
+ {
+  "id": "w2",
+  "text": "he?",
+  "start": 0.476,
+  "end": 0.724
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 0.724,
+  "end": 0.911
+ },
+ {
+  "id": "w4",
+  "text": "afternoon",
+  "start": 0.911,
+  "end": 1.471
+ },
+ {
+  "id": "w5",
+  "text": "sun.",
+  "start": 1.471,
+  "end": 1.72
+ },
+ {
+  "id": "w6",
+  "text": "This",
+  "start": 2.03,
+  "end": 2.304
+ },
+ {
+  "id": "w7",
+  "text": "home",
+  "start": 2.304,
+  "end": 2.647
+ },
+ {
+  "id": "w8",
+  "text": "faces",
+  "start": 2.647,
+  "end": 3.127
+ },
+ {
+  "id": "w9",
+  "text": "west.",
+  "start": 3.127,
+  "end": 3.47
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "Malaysia,",
+  "start": 0.24,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "it's",
+  "start": 1.05,
+  "end": 1.286
+ },
+ {
+  "id": "w3",
+  "text": "called",
+  "start": 1.286,
+  "end": 1.641
+ },
+ {
+  "id": "w4",
+  "text": "an",
+  "start": 1.641,
+  "end": 1.818
+ },
+ {
+  "id": "w5",
+  "text": "abandoned",
+  "start": 1.818,
+  "end": 2.349
+ },
+ {
+  "id": "w6",
+  "text": "project.",
+  "start": 2.349,
+  "end": 2.94
+ }
+]

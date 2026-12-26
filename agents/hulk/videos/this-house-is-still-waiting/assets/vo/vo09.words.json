@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.276
+ },
+ {
+  "id": "w1",
+  "text": "sometimes,",
+  "start": 0.276,
+  "end": 0.83
+ },
+ {
+  "id": "w2",
+  "text": "somebody",
+  "start": 0.99,
+  "end": 1.565
+ },
+ {
+  "id": "w3",
+  "text": "comes",
+  "start": 1.565,
+  "end": 1.884
+ },
+ {
+  "id": "w4",
+  "text": "back.",
+  "start": 1.884,
+  "end": 2.14
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 2.47,
+  "end": 2.68
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.68,
+  "end": 2.837
+ },
+ {
+  "id": "w7",
+  "text": "house",
+  "start": 2.837,
+  "end": 3.099
+ },
+ {
+  "id": "w8",
+  "text": "wakes",
+  "start": 3.099,
+  "end": 3.413
+ },
+ {
+  "id": "w9",
+  "text": "up.",
+  "start": 3.413,
+  "end": 3.57
+ }
+]

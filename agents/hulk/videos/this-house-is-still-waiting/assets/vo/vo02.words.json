@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.05,
+  "end": 0.266
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.266,
+  "end": 0.482
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.482,
+  "end": 0.644
+ },
+ {
+  "id": "w3",
+  "text": "brochure.",
+  "start": 0.644,
+  "end": 1.13
+ },
+ {
+  "id": "w4",
+  "text": "He",
+  "start": 1.45,
+  "end": 1.682
+ },
+ {
+  "id": "w5",
+  "text": "has",
+  "start": 1.682,
+  "end": 1.915
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.915,
+  "end": 2.089
+ },
+ {
+  "id": "w7",
+  "text": "loan.",
+  "start": 2.089,
+  "end": 2.38
+ },
+ {
+  "id": "w8",
+  "text": "He",
+  "start": 2.6,
+  "end": 2.789
+ },
+ {
+  "id": "w9",
+  "text": "does",
+  "start": 2.789,
+  "end": 2.978
+ },
+ {
+  "id": "w10",
+  "text": "not",
+  "start": 2.978,
+  "end": 3.214
+ },
+ {
+  "id": "w11",
+  "text": "have",
+  "start": 3.214,
+  "end": 3.402
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 3.402,
+  "end": 3.544
+ },
+ {
+  "id": "w13",
+  "text": "door.",
+  "start": 3.544,
+  "end": 3.78
+ }
+]

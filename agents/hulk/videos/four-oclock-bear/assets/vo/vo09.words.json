@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Some",
+  "start": 0.03,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "families",
+  "start": 0.28,
+  "end": 0.779
+ },
+ {
+  "id": "w2",
+  "text": "keep",
+  "start": 0.779,
+  "end": 1.09
+ },
+ {
+  "id": "w3",
+  "text": "him.",
+  "start": 1.09,
+  "end": 1.34
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.62,
+  "end": 1.803
+ },
+ {
+  "id": "w5",
+  "text": "curtains",
+  "start": 1.803,
+  "end": 2.292
+ },
+ {
+  "id": "w6",
+  "text": "are",
+  "start": 2.292,
+  "end": 2.536
+ },
+ {
+  "id": "w7",
+  "text": "thick.",
+  "start": 2.536,
+  "end": 2.78
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 3.12,
+  "end": 3.309
+ },
+ {
+  "id": "w9",
+  "text": "laundry",
+  "start": 3.309,
+  "end": 3.813
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 3.813,
+  "end": 4.001
+ },
+ {
+  "id": "w11",
+  "text": "always",
+  "start": 4.001,
+  "end": 4.505
+ },
+ {
+  "id": "w12",
+  "text": "dry.",
+  "start": 4.505,
+  "end": 4.82
+ }
+]

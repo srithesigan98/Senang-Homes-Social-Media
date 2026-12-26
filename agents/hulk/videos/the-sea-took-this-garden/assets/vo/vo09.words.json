@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "sea",
+  "start": 0.221,
+  "end": 0.463
+ },
+ {
+  "id": "w2",
+  "text": "kept",
+  "start": 0.463,
+  "end": 0.765
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.765,
+  "end": 0.947
+ },
+ {
+  "id": "w4",
+  "text": "garden.",
+  "start": 0.947,
+  "end": 1.43
+ },
+ {
+  "id": "w5",
+  "text": "Grandpa",
+  "start": 1.7,
+  "end": 2.26
+ },
+ {
+  "id": "w6",
+  "text": "kept",
+  "start": 2.26,
+  "end": 2.572
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.572,
+  "end": 2.759
+ },
+ {
+  "id": "w8",
+  "text": "swing.",
+  "start": 2.759,
+  "end": 3.07
+ }
+]
