@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.274
+ },
+ {
+  "id": "w1",
+  "text": "problem.",
+  "start": 0.274,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "He",
+  "start": 1.02,
+  "end": 1.241
+ },
+ {
+  "id": "w3",
+  "text": "can't",
+  "start": 1.241,
+  "end": 1.517
+ },
+ {
+  "id": "w4",
+  "text": "reach",
+  "start": 1.517,
+  "end": 1.848
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.848,
+  "end": 2.014
+ },
+ {
+  "id": "w6",
+  "text": "button.",
+  "start": 2.014,
+  "end": 2.29
+ }
+]

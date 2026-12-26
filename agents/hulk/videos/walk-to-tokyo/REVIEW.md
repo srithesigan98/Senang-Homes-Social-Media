@@ -8,6 +8,6 @@
 - **Logo:** Senang Homes logo top right on every frame, measured on all 1,221 (owner rule, 2026-12-23).
 - **Checked against the source:** see the table in SCRIPT.md.
 - **Confirm with the developer:** that agents' posts are allowed and covered, the use of the picture, and which homes are for sale.
-- **Before posting:** add a SENTRAL reply in Zernio (no automation had that word on 2026-12-26). Recheck that airlines still take bags at KL Sentral, the 28 minutes, and the price in the Instagram caption, or take that line out.
+- **Before posting (11 March 2027, 20:30 Malaysia time):** the SENTRAL reply in Zernio is still switched on (set up 2026-12-26, "Chat with us" and "See price" buttons, not tried with a real comment). Recheck that airlines still take bags at KL Sentral, the 28 minutes, and the price in the Instagram caption, or take that line out.
 - **Never:** say the walk is covered or indoors all the way, or how many minutes it takes. No short stays, no rental returns.
 - **Render:** in three parts (`--start`, `--end`) of 407 frames, joined in the delivery copy. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "No",
+  "start": 0.04,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "children?",
+  "start": 0.255,
+  "end": 0.74
+ },
+ {
+  "id": "w2",
+  "text": "Then",
+  "start": 0.92,
+  "end": 1.108
+ },
+ {
+  "id": "w3",
+  "text": "his",
+  "start": 1.108,
+  "end": 1.297
+ },
+ {
+  "id": "w4",
+  "text": "parents",
+  "start": 1.297,
+  "end": 1.674
+ },
+ {
+  "id": "w5",
+  "text": "get",
+  "start": 1.674,
+  "end": 1.862
+ },
+ {
+  "id": "w6",
+  "text": "even",
+  "start": 1.862,
+  "end": 2.145
+ },
+ {
+  "id": "w7",
+  "text": "more.",
+  "start": 2.145,
+  "end": 2.38
+ },
+ {
+  "id": "w8",
+  "text": "Half.",
+  "start": 2.63,
+  "end": 3.03
+ }
+]

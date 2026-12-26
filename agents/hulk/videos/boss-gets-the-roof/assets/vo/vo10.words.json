@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.249
+ },
+ {
+  "id": "w1",
+  "text": "before",
+  "start": 0.249,
+  "end": 0.632
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.632,
+  "end": 0.851
+ },
+ {
+  "id": "w3",
+  "text": "buy,",
+  "start": 0.851,
+  "end": 1.07
+ },
+ {
+  "id": "w4",
+  "text": "check",
+  "start": 1.27,
+  "end": 1.556
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.556,
+  "end": 1.727
+ },
+ {
+  "id": "w6",
+  "text": "dog",
+  "start": 1.727,
+  "end": 2.013
+ },
+ {
+  "id": "w7",
+  "text": "licence,",
+  "start": 2.013,
+  "end": 2.47
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.64,
+  "end": 2.844
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.844,
+  "end": 2.998
+ },
+ {
+  "id": "w10",
+  "text": "house",
+  "start": 2.998,
+  "end": 3.253
+ },
+ {
+  "id": "w11",
+  "text": "rules.",
+  "start": 3.253,
+  "end": 3.56
+ }
+]

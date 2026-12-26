@@ -1,0 +1,45 @@
+# Post copy for "You get one free pass on this tax. In your whole life." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 26 March 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-one-free-pass-for-life.mp4
+cover: senang-homes-video-one-free-pass-for-life-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    You get one free pass on this tax. One. In your whole life. 🎟️
+    Sell your home for more than you paid, and the taxman wants a slice. First three years: 30% of the gain. Year four: 20%. Year five: 15%. From year six: nothing.
+    Can't wait that long? Use the pass on one home, and the tax on that gain is gone. But you can't take it back, and you never get another.
+    So don't waste it on a home you've kept till year six. That one is already free.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🎟️ YOU GET ONE FREE PASS ON THIS TAX. ONE. IN YOUR WHOLE LIFE.
+
+    Sell your home for more than you paid, and the taxman wants a slice of the gain:
+
+    🥧 First three years: 30%
+    🥧 Year four: 20%
+    🥧 Year five: 15%
+    ✅ From year six: NOTHING
+
+    Can't wait that long? That's what the pass is for. Use it on ONE home, and the tax on that gain is gone.
+
+    ⚠️ But then it's used up. You can't take it back. And you never get another.
+
+    So don't waste it. If you've kept your home till year six, it's already free. SAVE THE PASS.
+
+    Save this before you sell. 👇
+    Follow Senang Homes for more info.
+
+    Real property gains tax, for citizens and permanent residents. Real Property Gains Tax Act 1976. You still file the forms. General info, not tax advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🎟️ You get one free pass on this tax. One. In your whole life.
+
+    Sell your home for more than you paid, and the taxman wants a slice of the gain. From year six he gets nothing.
+
+    Can't wait? Use the pass on one home. But you can't take it back, and you never get another. For citizens and permanent residents.
+
+    Follow Senang Homes for more info. General info, not tax advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.197
+ },
+ {
+  "id": "w1",
+  "text": "fix",
+  "start": 0.197,
+  "end": 0.474
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.474,
+  "end": 0.641
+ },
+ {
+  "id": "w3",
+  "text": "one",
+  "start": 0.641,
+  "end": 0.863
+ },
+ {
+  "id": "w4",
+  "text": "piece",
+  "start": 0.863,
+  "end": 1.14
+ },
+ {
+  "id": "w5",
+  "text": "of",
+  "start": 1.14,
+  "end": 1.307
+ },
+ {
+  "id": "w6",
+  "text": "paper.",
+  "start": 1.307,
+  "end": 1.64
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 1.89,
+  "end": 2.073
+ },
+ {
+  "id": "w8",
+  "text": "will.",
+  "start": 2.073,
+  "end": 2.317
+ },
+ {
+  "id": "w9",
+  "text": "So",
+  "start": 2.317,
+  "end": 2.562
+ },
+ {
+  "id": "w10",
+  "text": "write",
+  "start": 2.562,
+  "end": 2.867
+ },
+ {
+  "id": "w11",
+  "text": "it.",
+  "start": 2.867,
+  "end": 3.05
+ },
+ {
+  "id": "w12",
+  "text": "Both",
+  "start": 3.25,
+  "end": 3.496
+ },
+ {
+  "id": "w13",
+  "text": "of",
+  "start": 3.496,
+  "end": 3.643
+ },
+ {
+  "id": "w14",
+  "text": "you.",
+  "start": 3.643,
+  "end": 3.84
+ }
+]

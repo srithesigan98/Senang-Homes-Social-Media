@@ -1,0 +1,128 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "law",
+  "start": 0.17,
+  "end": 0.357
+ },
+ {
+  "id": "w2",
+  "text": "cuts",
+  "start": 0.357,
+  "end": 0.59
+ },
+ {
+  "id": "w3",
+  "text": "it,",
+  "start": 0.59,
+  "end": 0.73
+ },
+ {
+  "id": "w4",
+  "text": "like",
+  "start": 0.82,
+  "end": 1.062
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.062,
+  "end": 1.208
+ },
+ {
+  "id": "w6",
+  "text": "cake.",
+  "start": 1.208,
+  "end": 1.45
+ },
+ {
+  "id": "w7",
+  "text": "Half",
+  "start": 1.78,
+  "end": 1.951
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 1.951,
+  "end": 2.166
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.166,
+  "end": 2.294
+ },
+ {
+  "id": "w10",
+  "text": "children.",
+  "start": 2.294,
+  "end": 2.68
+ },
+ {
+  "id": "w11",
+  "text": "A",
+  "start": 2.84,
+  "end": 2.975
+ },
+ {
+  "id": "w12",
+  "text": "quarter",
+  "start": 2.975,
+  "end": 3.335
+ },
+ {
+  "id": "w13",
+  "text": "for",
+  "start": 3.335,
+  "end": 3.56
+ },
+ {
+  "id": "w14",
+  "text": "you.",
+  "start": 3.56,
+  "end": 3.74
+ },
+ {
+  "id": "w15",
+  "text": "And",
+  "start": 3.97,
+  "end": 4.147
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 4.147,
+  "end": 4.281
+ },
+ {
+  "id": "w17",
+  "text": "quarter,",
+  "start": 4.281,
+  "end": 4.636
+ },
+ {
+  "id": "w18",
+  "text": "for",
+  "start": 4.636,
+  "end": 4.857
+ },
+ {
+  "id": "w19",
+  "text": "his",
+  "start": 4.857,
+  "end": 5.035
+ },
+ {
+  "id": "w20",
+  "text": "parents.",
+  "start": 5.035,
+  "end": 5.39
+ }
+]

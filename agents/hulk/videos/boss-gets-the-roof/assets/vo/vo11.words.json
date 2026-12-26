@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Comment",
+  "start": 0.04,
+  "end": 0.445
+ },
+ {
+  "id": "w1",
+  "text": "\u201cBANGSAR\u201d",
+  "start": 0.445,
+  "end": 0.85
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.85,
+  "end": 1.103
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.103,
+  "end": 1.255
+ },
+ {
+  "id": "w4",
+  "text": "details,",
+  "start": 1.255,
+  "end": 1.71
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 2.01,
+  "end": 2.273
+ },
+ {
+  "id": "w6",
+  "text": "follow",
+  "start": 2.273,
+  "end": 2.732
+ },
+ {
+  "id": "w7",
+  "text": "senanghomes.",
+  "start": 2.732,
+  "end": 3.52
+ }
+]
