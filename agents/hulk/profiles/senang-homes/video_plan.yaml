@@ -104,7 +104,7 @@ calendar:
     - {date: 2026-12-26, slug: eskala-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Eskala Residence by the numbers", project: videos/eskala-by-the-numbers, sheet_projects: [Eskala Residence],
        campaign: campaigns/eskala.yaml,
-       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices, no rental/yield/short-stay claims", status: ready}
+       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices, no rental/yield/short-stay claims", status: posted}
     - {date: 2026-12-27, slug: rail-last-mile, type: education, angle: checklist,
        title: "Near the LRT on the map? Walk the last mile", project: videos/rail-last-mile,
        note: "Codex clip (Daily Social Content/2026-12-02), taken in 2026-12-17: Senang cover + rewritten captions", status: ready}
