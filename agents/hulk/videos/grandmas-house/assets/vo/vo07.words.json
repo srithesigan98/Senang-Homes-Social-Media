@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Only",
+  "start": 0.04,
+  "end": 0.412
+ },
+ {
+  "id": "w1",
+  "text": "after",
+  "start": 0.412,
+  "end": 0.722
+ },
+ {
+  "id": "w2",
+  "text": "that,",
+  "start": 0.722,
+  "end": 0.97
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 1.13,
+  "end": 1.335
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.335,
+  "end": 1.49
+ },
+ {
+  "id": "w5",
+  "text": "house",
+  "start": 1.49,
+  "end": 1.746
+ },
+ {
+  "id": "w6",
+  "text": "be",
+  "start": 1.746,
+  "end": 1.952
+ },
+ {
+  "id": "w7",
+  "text": "sold.",
+  "start": 1.952,
+  "end": 2.26
+ },
+ {
+  "id": "w8",
+  "text": "Or",
+  "start": 2.53,
+  "end": 2.779
+ },
+ {
+  "id": "w9",
+  "text": "kept.",
+  "start": 2.779,
+  "end": 3.09
+ }
+]

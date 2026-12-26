@@ -593,6 +593,8 @@ backlog:   # pull from here when a slot frees up or for January
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
+    - {slug: grandmas-house, title: "We can't sell Grandma's house", object: "A girl looking up at her grandmother's kampung house", type: education, angle: curiosity-loop, project: videos/grandmas-house,
+       note: "built 2026-12-26, hand-painted animated film look; 2027-03-26 suggested, the owner has not approved a date", status: scripted}
     - {slug: mouse-deer-sells-a-house, title: "This house isn't his to sell", object: "A mouse-deer selling a house that belongs to a tiger", type: education, angle: curiosity-loop, project: videos/mouse-deer-sells-a-house,
        note: "built 2026-12-26, hand-painted animated film look; 2027-03-24 suggested, the owner has not approved a date", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}

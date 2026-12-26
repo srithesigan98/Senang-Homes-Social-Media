@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.302
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.302,
+  "end": 0.506
+ },
+ {
+  "id": "w2",
+  "text": "land",
+  "start": 0.506,
+  "end": 0.846
+ },
+ {
+  "id": "w3",
+  "text": "office",
+  "start": 0.846,
+  "end": 1.253
+ },
+ {
+  "id": "w4",
+  "text": "writes",
+  "start": 1.253,
+  "end": 1.661
+ },
+ {
+  "id": "w5",
+  "text": "that",
+  "start": 1.661,
+  "end": 1.933
+ },
+ {
+  "id": "w6",
+  "text": "person's",
+  "start": 1.933,
+  "end": 2.477
+ },
+ {
+  "id": "w7",
+  "text": "name",
+  "start": 2.477,
+  "end": 2.816
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.816,
+  "end": 3.02
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.02,
+  "end": 3.224
+ },
+ {
+  "id": "w10",
+  "text": "title.",
+  "start": 3.224,
+  "end": 3.7
+ }
+]

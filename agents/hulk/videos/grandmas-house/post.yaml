@@ -1,0 +1,46 @@
+# Post copy for "We can't sell Grandma's house" (hand-painted animated film look). Sources for every claim: SCRIPT.md. No money amounts, no home projects.
+# Not scheduled: suggested for 26 March 2027, the owner has not approved a date.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-grandmas-house.mp4
+cover: senang-homes-video-grandmas-house-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Grandma left us her house. But we can't sell it. Not yet. 🥭
+    The title in the biscuit tin still says Grandma, and nobody can sign for her. Not even if everyone agrees.
+    First, a paper that says who may act for her. Then the land office writes that name on the title. Then sell it, or keep it.
+    Buying an inherited house? Ask whose name is on the title today.
+    And if your grandma is still around, call her tonight. Not about the house.
+    Follow senanghomes for more information like this.
+  instagram: |-
+    🥭 GRANDMA LEFT US HER HOUSE. BUT WE CAN'T SELL IT. NOT YET.
+
+    The clock still ticks. The mangoes still fall. And the TITLE, in the biscuit tin, still says GRANDMA.
+
+    Everybody agrees to sell. But NOBODY can sign for her. ✍️
+
+    📜 FIRST: a paper that says who may act for her
+    (with a will: probate; without one: letters of administration)
+    🏛️ THEN: the land office writes that person's name on the title
+    🔑 ONLY AFTER THAT: sell it. Or keep it.
+
+    🏠 BUYING AN INHERITED HOUSE?
+    Ask whose name is on the title TODAY.
+
+    And if your grandma is still around? Call her tonight. Not about the house. ☎️
+
+    What's in your grandma's biscuit tin? Tell us below. 👇
+
+    Every family is different, so ask a lawyer first. Save this, and follow senanghomes for more information like this.
+
+    #rumahpusaka #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
+  tiktok: |-
+    🥭 Grandma left us her house. But we can't sell it. Not yet.
+
+    The title still says Grandma, and nobody can sign for her until the land office writes in the person who may act.
+
+    What's in your grandma's biscuit tin?
+
+    Follow senanghomes for more information like this.
+
+    #rumahpusaka #malaysiaproperty #klangvalley #homebuyingtips #senanghomes
