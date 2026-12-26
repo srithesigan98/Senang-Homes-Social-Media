@@ -513,6 +513,11 @@
           "at": "2026-12-20T12:32:03.447504+00:00",
           "platform": "tiktok_failed",
           "post_id": "TikTok publish failed: {'message': 'TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue'}"
+        },
+        {
+          "at": "2026-12-26T12:42:28.531774+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7723591717001202951"
         }
       ]
     },
