@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.266
+ },
+ {
+  "id": "w1",
+  "text": "remember",
+  "start": 0.266,
+  "end": 0.739
+ },
+ {
+  "id": "w2",
+  "text": "who's",
+  "start": 0.739,
+  "end": 1.034
+ },
+ {
+  "id": "w3",
+  "text": "boss.",
+  "start": 1.034,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "Because...",
+  "start": 1.47,
+  "end": 1.99
+ }
+]

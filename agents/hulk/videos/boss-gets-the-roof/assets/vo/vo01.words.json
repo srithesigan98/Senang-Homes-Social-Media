@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.213
+ },
+ {
+  "id": "w1",
+  "text": "best",
+  "start": 0.213,
+  "end": 0.519
+ },
+ {
+  "id": "w2",
+  "text": "view",
+  "start": 0.519,
+  "end": 0.825
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.825,
+  "end": 1.009
+ },
+ {
+  "id": "w4",
+  "text": "this",
+  "start": 1.009,
+  "end": 1.253
+ },
+ {
+  "id": "w5",
+  "text": "condo",
+  "start": 1.253,
+  "end": 1.743
+ },
+ {
+  "id": "w6",
+  "text": "belongs",
+  "start": 1.743,
+  "end": 2.171
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.171,
+  "end": 2.415
+ },
+ {
+  "id": "w8",
+  "text": "him.",
+  "start": 2.415,
+  "end": 2.66
+ }
+]

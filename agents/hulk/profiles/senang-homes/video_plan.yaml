@@ -588,10 +588,10 @@ calendar:
        title: "The day KL has no shadows", object: "the shadows of KL on a beach holiday under the street",
        project: videos/kl-has-no-shadows,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-25; no prices, project or developer names; it names 29 March 2027 as the next day without shadows, so it must post BEFORE that day; date, time and sun per side are our own sums (tools/sun.py)", status: ready}
-    - {date: 2027-03-23, slug: dont-touch-the-locks, type: education, angle: curiosity-loop,
-       title: "Your tenant stopped paying. Don't touch the locks.", object: "a padlock that bites a goose at its own front door",
-       project: videos/dont-touch-the-locks,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; no money amounts; Specific Relief Act 1950 sections 7(2) and 8, Distress Act 1951 sections 5 to 9; look again if the Residential Tenancy Act passes first; no lawyer has looked at it", status: ready}
+    - {date: 2027-03-23, slug: boss-gets-the-roof, type: property, angle: curiosity-loop,
+       title: "The best view in this condo belongs to the dog", object: "Boss, a two-kilo Chihuahua in red sunglasses on a rooftop sofa", sheet_projects: [Bangsar Hill Park Talisa],
+       project: videos/boss-gets-the-roof,
+       note: "paper cut, Vox style, English Kokoro voice, 39.6 s seamless loop; owner approved the date 2026-12-26; no prices on screen; before it posts: the BANGSAR reply in Zernio is still switched on, recheck RM907,200 in the IG caption and Q1 2028 on senanghomes.com, that the pet-friendly rooftop park is on Tower B's own roof, and that agents may advertise it and use the rooftop picture; the dog rules in KL were read through search only; never say that every pet is allowed, that a home has the best view, or that it is the tallest", status: ready}
     - {date: 2027-03-24, slug: your-condo-can-clamp-your-car, type: education, angle: curiosity-loop,
        title: "Your condo can clamp your car", object: "a wheel clamp as a yellow car park creature with one eye that bites a small red car",
        project: videos/your-condo-can-clamp-your-car,
