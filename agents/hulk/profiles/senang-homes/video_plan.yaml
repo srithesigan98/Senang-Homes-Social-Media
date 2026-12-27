@@ -656,10 +656,18 @@ calendar:
        title: "The sea just ate your garden. It's not yours any more.", object: "a wave with teeth biting off a garden",
        project: videos/the-sea-ate-your-garden,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 49 and 353; about 15% of the coast is from the National Coastal Erosion Study 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-09, slug: four-oclock-bear, type: education, angle: curiosity-loop,
+       title: "Every day at 4, a bear comes in", object: "a golden bear as big as the room steps in from a condo balcony",
+       project: videos/four-oclock-bear,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; the afternoon sun in a west-facing home; sources read through search only, see SCRIPT.md", status: ready}
     - {date: 2027-04-10, slug: termites-ate-your-title, type: education, angle: curiosity-loop,
        title: "Termites ate your land title. Is the house still yours?", object: "termites with bibs and forks eating a land title",
        project: videos/termites-ate-your-title,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 85 to 89 and 166 to 169; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-11, slug: the-wind-cant-get-in, type: education, angle: curiosity-loop,
+       title: "The wind can't get in", object: "a big glassy bird, the wind, waits at the only open window of a hot room",
+       project: videos/the-wind-cant-get-in,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; cross ventilation and what to try at a viewing; sources read through search only, see SCRIPT.md", status: ready}
     - {date: 2027-04-12, slug: your-karaoke-has-to-whisper, type: education, angle: curiosity-loop,
        title: "At 11pm your karaoke has to whisper", object: "a karaoke microphone as a stadium star that shrinks when a goose pops out of the cuckoo clock",
        project: videos/your-karaoke-has-to-whisper,
@@ -684,6 +692,10 @@ calendar:
        title: "You can't pick the colour of your own front door", object: "a condo front door with a tie outside and a pink mohawk inside",
        project: videos/your-front-door-has-two-faces,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-laws 8, 11, 27 and 29 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-24, slug: the-sea-took-this-garden, type: education, angle: curiosity-loop,
+       title: "The sea took this garden", object: "grandfather and granddaughter look at the fence that walks into the sea",
+       project: videos/the-sea-took-this-garden,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 49 and 353 were read in the National Land Code; no lawyer or land surveyor has looked at it; the-sea-ate-your-garden (8 April) has the same law, keep them apart", status: ready}
     - {date: 2027-04-26, slug: your-stove-needs-a-babysitter, type: education, angle: curiosity-loop,
        title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
        project: videos/your-stove-needs-a-babysitter,
@@ -717,12 +729,6 @@ backlog:   # pull from here when a slot frees up or for January
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
-    - {slug: four-oclock-bear, title: "Every day at 4, a bear comes in", object: "A golden bear as big as the room steps in from a condo balcony", type: education, angle: curiosity-loop, project: videos/four-oclock-bear,
-       note: "built 2026-12-26, hand-painted animated cinema look; the afternoon sun in a west-facing home; the owner approved 2027-04-06 on 2026-12-27, but another video took that day first, so a new date is needed", status: scripted}
-    - {slug: the-wind-cant-get-in, title: "The wind can't get in", object: "A big glassy bird, the wind, waits at the only open window of a hot room", type: education, angle: curiosity-loop, project: videos/the-wind-cant-get-in,
-       note: "built 2026-12-26, hand-painted animated cinema look; cross ventilation and what to try at a viewing; the owner approved 2027-04-08 on 2026-12-27, but another video took that day first, so a new date is needed", status: scripted}
-    - {slug: the-sea-took-this-garden, title: "The sea took this garden", object: "Grandfather and granddaughter look at the fence that walks into the sea", type: education, angle: curiosity-loop, project: videos/the-sea-took-this-garden,
-       note: "built 2026-12-26, hand-painted animated cinema look; land the sea covers goes to the State; a lawyer or land surveyor should look at the wording first; the owner approved 2027-04-10 on 2026-12-27, but another video took that day first, so a new date is needed; the-sea-ate-your-garden (8 April) has the same law, keep them apart", status: scripted}
     # Scripted 2026-12-23 (owner picked 4 of 10 pitched ideas): open/close loop + spoken hook under 2 s.
     # Owner 2026-12-23: sold-one-day-early stays as a comic; every video made after it is paper collage, Vox style. Logo top right on all videos.
     - {slug: sold-one-day-early, title: "He sold one day early (RPGT)", angle: two-sides-story, project: videos/sold-one-day-early,
