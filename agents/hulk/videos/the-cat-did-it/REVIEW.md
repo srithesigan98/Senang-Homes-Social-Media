@@ -1,5 +1,5 @@
 # Review: Your cat pushed the plant. You broke the rule
-- **Status:** built 27 Dec 2026, waiting for a date from the owner. Not on the calendar, not on `main`.
+- **Status:** built 27 Dec 2026, on the calendar for 10 May 2027, 8:30pm (owner, 27 Dec 2026).
 - **Built:** one shot without a cut. The camera falls with a flowerpot past 20 floors, each one its own colour with its own small scene, lands on a car and flies back up. New: a bored grey cat, the falling clock, neighbours with score cards, a speed-camera photo, a snail that overtakes in slow motion, a caught cloud, a mosquito pool party, a train under the car park. The birds and the drawing helpers are reused. Not copied from Kurzgesagt's own videos. No building or developer names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 38.0 s, 23 MB, -15.0 LUFS, peak -3.0 dB, no black or frozen stretches. The render came out at -13.0 LUFS, so the whole mix was turned down by 2 dB. Last frame against first frame: 37.7 dB, the loop does not show. A speech-to-text pass on the mix gives the whole script back ("Senang" is heard as "Sunang").
 - **`hyperframes check`:** 0 errors, 13 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

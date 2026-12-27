@@ -700,6 +700,14 @@ calendar:
        title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
        project: videos/your-stove-needs-a-babysitter,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 18 quoted from the Strata Management Regulations 2015; no fire officer has looked at it; no lawyer has looked at it", status: ready}
+    - {date: 2027-05-03, slug: say-no-to-the-plumber, type: education, angle: curiosity-loop,
+       title: "Say no to this plumber and you could go to jail", object: "an octopus plumber with a tool in every arm at a condo door",
+       project: videos/say-no-to-the-plumber,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts in the video or on TikTok, the maximum fine is in the Instagram text; regulation 63 and by-law 8 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-05-10, slug: the-cat-did-it, type: education, angle: curiosity-loop,
+       title: "Your cat pushed the plant. You broke the rule", object: "a bored grey cat pushing a flowerpot off a balcony on floor 20",
+       project: videos/the-cat-did-it,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 21 quoted from the Strata Management Regulations 2015, the falling time and speed are our own sum; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

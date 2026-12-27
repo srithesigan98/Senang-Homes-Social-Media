@@ -22,8 +22,8 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 14 | At 11pm your karaoke has to whisper | `your-karaoke-has-to-whisper` | on `main`, 12 Apr 2027 |
 | 15 | You can't pick the colour of your own front door | `your-front-door-has-two-faces` | on `main`, 19 Apr 2027 |
 | 16 | Your stove is not allowed to be home alone | `your-stove-needs-a-babysitter` | on `main`, 26 Apr 2027 |
-| 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | finished 27 Dec 2026, waiting for a date |
-| 18 | Your cat pushed the plant. You broke the rule | `the-cat-did-it` | finished 27 Dec 2026, waiting for a date |
+| 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | on `main`, 3 May 2027 |
+| 18 | Your cat pushed the plant. You broke the rule | `the-cat-did-it` | on `main`, 10 May 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
