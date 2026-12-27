@@ -191,9 +191,9 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 - The calendar is `profiles/senang-homes/video_plan.yaml` on `main`, and all sessions share it. Take the newest copy just before saving, and stop if the change would remove another session's line.
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
-- Round 1 holds 17, 18, 20 to 23, 25, and 27 to 29 April 2027. The next empty days are 30 April, then May except the 3rd and 10th (27 December).
+- Round 1 holds 20 to 23, 25, and 27 April to 1 May 2027. After that, May is empty except the 3rd, 10th and 17th (27 December).
 - **[Owner]** The scheduled task that builds a flat cartoon every five hours stays on flat cartoons only (27 Dec 2026). It makes more facts than the mix can use, so only 4 of every 10 new dates go to them. The rest wait.
-- From 28 December the calendar holds 91 education films and 24 property films. They stay where they are, so the new mix starts on 17 April.
+- From 28 December the calendar holds 91 education films and 24 property films. They stay where they are, so the new mix starts on 20 April.
 
 ## 11. Where the sessions do not agree
 

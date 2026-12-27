@@ -4,12 +4,12 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 | Round | Films | Where it stands on 27 December 2026 |
 |---|---|---|
-| 1 | The ten below | Days held on the calendar, 17 to 29 April 2027. Films not made yet |
+| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films not made yet |
 | 2 | [Draft](#round-2-draft) further down | Topics only |
 
 **No video here is finished.** The held days post nothing until a film is marked ready. The facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
 
-## Round 1, in posting order
+## Round 1
 
 | # | Type and look | First line | What it is about | Series |
 |---|---|---|---|---|
@@ -28,13 +28,13 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 | Day | Film | Day | Film |
 |---|---|---|---|
-| Sat 17 April | 1, Abdullah Hukum | Fri 23 April | 6, stolen land part 2 |
-| Sun 18 April | 2, Viia Residence | Sun 25 April | 10, AOSIS |
-| Tue 20 April | 3, stolen land part 1 | Tue 27 April | 7, quartz ridge |
-| Wed 21 April | 4, Conlay | Wed 28 April | 8, Hana Hills |
-| Thu 22 April | 5, The Conlay | Thu 29 April | 9, Chan Sow Lin |
+| Tue 20 April | 3, stolen land part 1 | Tue 27 April | 4, Conlay |
+| Wed 21 April | 1, Abdullah Hukum | Wed 28 April | 5, The Conlay |
+| Thu 22 April | 2, Viia Residence | Thu 29 April | 7, quartz ridge |
+| Fri 23 April | 6, stolen land part 2 | Fri 30 April | 8, Hana Hills |
+| Sun 25 April | 10, AOSIS | Sat 1 May | 9, Chan Sow Lin |
 
-AOSIS moved up to 25 April so that films 7 and 8 stay on neighbouring days.
+The order moved a little so that each fact still posts the day before its project, and the two story parts are 3 days apart.
 
 None of these four projects has its own film yet. Two are finished homes that people can view now (Viia and The Conlay).
 
