@@ -1,10 +1,15 @@
 # The next 10 videos
 
-Ideas from 27 December 2026, for the owner's new mix: 4 project films, 4 property facts, 2 real stories. The goal is more watch time.
+The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stories, then the next ten. The goal is more watch time. How the cycle runs is in [`VIDEO_RULES.md`](VIDEO_RULES.md), section 1.
+
+| Round | Films | Where it stands on 27 December 2026 |
+|---|---|---|
+| 1 | The ten below | Ideas ready, nothing made |
+| 2 | [Draft](#round-2-draft) further down | Topics only |
 
 **Nothing here is made or scheduled.** The facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
 
-## The ten, in posting order
+## Round 1, in posting order
 
 | # | Type and look | First line | What it is about | Series |
 |---|---|---|---|---|
@@ -43,14 +48,41 @@ None of these four projects has its own film yet. Two are finished homes that pe
 3. **Next door** (a fact one day, the project beside it the next). The fact film ends with "Tomorrow, who lives next to it?" This turns fact viewers into project viewers.
 4. **That looks wrong** (every project film). Always open on something odd about the building. "Who cut this tower?" was the first, and has our widest reach of the reels we checked.
 5. **The house that waited** (real stories, for the ten after this):
-   - "Nobody could sell this house until his last son died." The Blue Mansion, Penang. Sold in 1989 or 1990.
+   - "Nobody could sell this house until his last son died." The Blue Mansion, Penang. Now in round 2.
    - "This castle never got its lift." Kellie's Castle, Perak. Its owner died in 1926.
    - "This tower stopped in 1997." Plaza Rakyat, KL. Check its status first, it was still in the news in May 2026.
-   - "The day the rent woke up." Penang rent control ended on 1 January 2000.
+   - "The day the rent woke up." Penang rent control. Now in round 2.
 
-**Spare project ideas:** Pinnacle Bangsar (only 18 homes in the building), The Minh (Indochine design), Binastra Cochrane (linked to the MRT).
+**Spare project ideas:** Pinnacle Bangsar (only 18 homes in the building), Aricia (on Jalan Chan Sow Lin).
 
-## Check before writing the script
+## Round 2, draft
+
+The same order as round 1. First lines are drafts, and film 9 stays open so round 1 can decide it.
+
+| # | Type | First line | What it is about |
+|---|---|---|---|
+| 1 | Fact | "He opened KL's first department store. Now he's a monorail stop." | Loke Chow Kit, the man behind Chow Kit |
+| 2 | Project | Still open. Look at the building first | **Quill Residences**: finished in 2023, about 8 minutes' walk from Medan Tuanku monorail |
+| 3 | Real story | "Nobody could sell this house until his last son died." | The Blue Mansion, Penang |
+| 4 | Fact | "This MRT station once ran the country's paperwork." | C.W.H. Cochrane, a Chief Secretary under the British |
+| 5 | Project | "This home has two front doors. On purpose." | **Binastra Cochrane**: dual-key layouts, linked to MRT Cochrane |
+| 6 | Real story | "The day the rent woke up." | Penang rent control, ended 1 January 2000 |
+| 7 | Fact | "Setapak means one step. One step from where?" | How Setapak got its name. Nobody is sure, and that is the story |
+| 8 | Project | "Everyone in this building shares level 47." | **Park Green**, Bukit Jalil: sky facilities on level 47 |
+| 9 | Fact | Open | A second film in the style of round 1's best fact |
+| 10 | Project | "This KL tower is dressed as old Indochina." | **The Minh**, Mont Kiara: French colonial lines with Vietnamese details |
+
+**Check first**
+- 1: sources differ on his birth year. "First department store" comes from Wikipedia, so find a second source.
+- 3: sold in 1989 or 1990, and the exact words of the will.
+- 4: the dates of his posts differ by source. "The country" was the Federated Malay States, so the line may need changing.
+- 5: how the two doors work on the developer's floor plan. Due in June 2031.
+- 6: sources give 1997 for the law and 2000 for the end of the controls. Rent rises differ widely by source, so give no figure without a study behind it.
+- 7: the origin is disputed, so show the versions and do not pick a winner.
+- 8: which facilities are on level 47, and whether every home may use them. Also confirm with the developer that the site has no link to the former Bukit Jalil estate homes (below).
+- 10: "Mont Kiara is half French" already lists The Minh. Post them well apart.
+
+## Check before writing the script (round 1)
 
 | # | Check |
 |---|---|
@@ -66,6 +98,7 @@ None of these four projects has its own film yet. Two are finished homes that pe
 
 **Left out on purpose**
 - **SUTERA (KL City Gateway).** Its address is Jalan Sungai Baru. News reports in 2025 covered evictions in Kampung Sungai Baru. We could not confirm whether the project is connected. Ask the developer before promoting it.
+- **The Bukit Jalil estate.** Former estate families were still waiting for permanent homes in October 2024, the latest report we found. Not a light fact film.
 - **Highland Towers.** People died. Not a story to use for watch time.
 
 ## Sources read, in search results only
@@ -78,3 +111,4 @@ None of these four projects has its own film yet. Two are finished homes that pe
 - AOSIS: [EdgeProp](https://www.edgeprop.my/content/1917389/aosis-mont-kiara-—-low-density-nature-led-retreat-heart-mont-kiara)
 - Blue Mansion: [Wikipedia](https://en.wikipedia.org/wiki/Cheong_Fatt_Tze_Mansion). Kellie's Castle: [Wikipedia](https://en.wikipedia.org/wiki/Kellie%27s_Castle). Plaza Rakyat: [FMT, May 2026](https://www.freemalaysiatoday.com/category/nation/2026/05/29/govt-looking-into-best-solution-for-abandoned-plaza-rakyat). Rent control: [Malaysiakini](https://www.malaysiakini.com/news/15625)
 - Kampung Sungai Baru: [The Star, September 2025](https://www.thestar.com.my/metro/metro-news/2025/09/11/cops-barricade-kampung-sungai-baru-residents-ordered-to-vacate)
+- Round 2: [Loke Chow Kit](https://en.wikipedia.org/wiki/Loke_Chow_Kit), [Jalan Cochrane](https://en.wikipedia.org/wiki/Jalan_Cochrane,_Kuala_Lumpur), [Setapak and other names, EdgeProp](https://www.edgeprop.my/content/1581116/what-do-names-these-places-mean), [Bukit Jalil estate, The Star](https://www.thestar.com.my/metro/metro-news/2024/10/19/kl-residents-living-in-limbo), [Penang rent control, The Star](https://www.thestar.com.my/news/nation/2016/07/05/penang-may-restore-rent-control-move-aimed-at-cooling-down-skyrocketing-rentals-in-city-heritage-zo)

@@ -19,7 +19,7 @@ How the four video sessions make their films, written down on 27 December 2026 s
 
 - **[Owner]** Malaysian real estate only (25 Dec 2026). Two finished films about air-con and lifts were dropped for this.
 - **[Owner]** Project films only for homes listed on senanghomes.com.
-- **[Owner]** Project films come before education (27 Dec 2026). Out of every 10 new films:
+- **[Owner]** Project films come before education (27 Dec 2026). The mix repeats as a cycle, ten films after ten:
 
 | Films | Type | Look | Example |
 |---|---|---|---|
@@ -28,6 +28,16 @@ How the four video sessions make their films, written down on 27 December 2026 s
 | 2 | Real story that happened in this market | Hand-painted | "She never sold her land. It was sold anyway" |
 
 - This replaces the older rule that education and property take turns (21 Dec 2026).
+
+**How the cycle runs.** The owner set the mix and that it repeats. The steps are **[Suggestion]**.
+
+1. **Same order every round:** fact, project, story, fact, project, story, fact, project, fact, project. Two films of one type never follow each other, also from one round to the next.
+2. **Projects:** pick four with no film of their own yet. When every listed project has one, start again with a new angle.
+3. **Facts:** where possible, the fact is about the place next door to the project that follows it.
+4. **Stories:** two parts of one story, or two separate stories.
+5. **Flat cartoons that already have a date** inside a round fill its fact places, from round 2 on. Otherwise facts would outnumber projects again.
+6. **Next list:** while film 6 is being made, write the next ten in `NEXT_10.md` and show the owner.
+7. **Look back:** 7 days after film 10 posts, compare the three types (section 12). The mix stays 4, 4 and 2 unless the owner changes it.
 - **[Habit]** One film, one idea. Start from something strange but true, not from a lesson: "Termites ate your land title", not "How to replace a land title".
 - **[Habit]** Check the calendar, `SERIES.md` and every branch for the same topic or the same law first. Two sessions have already made a film about the sea taking land.
 - **[Habit]** The film leaves the viewer with one thing to do: a question to ask, a paper to check, a time to visit.
@@ -180,9 +190,9 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 - The calendar is `profiles/senang-homes/video_plan.yaml` on `main`, and all sessions share it. Take the newest copy just before saving, and stop if the change would remove another session's line.
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
-- Free days in April 2027 on 27 December: 17, 18, 20, 21, 22, 23, 25, and 27 to 30. Every day before 17 April is taken.
+- Free days on 27 December: 17, 18, 20 to 23, 25, and 27 to 30 April 2027, then May except the 3rd and 10th. Every day before 17 April is taken.
 - **[Owner]** The scheduled task that builds a flat cartoon every five hours stays on flat cartoons only (27 Dec 2026). It makes more facts than the mix can use, so only 4 of every 10 new dates go to them. The rest wait.
-- From 28 December the calendar holds 90 education films and 24 property films. To reach the new mix before April, approved films have to swap days, and the owner decides which.
+- From 28 December the calendar holds 91 education films and 24 property films. To reach the new mix before April, approved films have to swap days, and the owner decides which.
 
 ## 11. Where the sessions do not agree
 
@@ -230,11 +240,12 @@ What our Instagram numbers said on 27 December 2026:
 
 ## 13. Brief for a new video
 
-Copy this into a new session and fill in the first three lines.
+Copy this into a new session and fill in the first four lines.
 
 ```text
 Make one Senang Homes video. Follow agents/hulk/videos/VIDEO_RULES.md.
 Topic:
+Round and number in the cycle (see NEXT_10.md):
 Type and look: project = paper collage / property fact = flat cartoon with the hornbill / real story = hand-painted
 Series and part, if any:
 
