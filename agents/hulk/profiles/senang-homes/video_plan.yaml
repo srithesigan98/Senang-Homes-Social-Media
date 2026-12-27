@@ -756,7 +756,7 @@ calendar:
     - {date: 2027-05-17, slug: he-sold-his-land, type: education, angle: curiosity-loop,
        title: "He sold his land to go to Mecca", object: "a farmer's field that turns into a ship's ticket",
        project: videos/he-sold-his-land,
-       note: "Hari Raya Aidiladha; true story of how Tabung Haji began, hand-painted animated-cinema look, English Kokoro voice, 52 s loop, follow CTA (no comment keyword); owner, 2026-12-28, picked it from three stories for each Hari Raya; the farmer is made up and the film says so; the line that villagers sold land for the haj was read through search only, so open one of the sources in SCRIPT.md before it posts; a royal commission report on Tabung Haji came out on 2026-07-29, so look at the news and at the moon sighting the week before; no money amounts on TikTok", status: ready}
+       note: "Hari Raya Aidiladha; true story of how Tabung Haji began, hand-painted animated-cinema look, English Kokoro voice, 52 s loop, follow CTA (no comment keyword); owner, 2026-12-28, picked it from three stories for each Hari Raya; the farmer is made up and the film says so; the sources say some villagers sold property for the haj, so never say many; a royal commission report on Tabung Haji came out on 2026-07-29, so look at the news and at the moon sighting the week before; no money amounts on TikTok", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

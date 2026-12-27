@@ -5,7 +5,7 @@ def amb(n, d, a, b, v):  # a quiet bed of one sound from a to b
     while t < b - .5: o.append((n, t, v)); t += d
     return o
 def notes(W, E, F):
-    return [(W("vo02", 0) - .1, W("vo03", 0) - .4, "The farmer is made up.<br>Many villagers paid this way.<br>Scenes are painted."), (W("vo07", 0) - .1, W("vo08", 0) - .4, "Ungku Aziz, economics<br>lecturer, Universiti Malaya,<br>30 Sept 1959."), (W("vo09", 0) - .1, W("vo10", 0) - .4, "First savings, 30 Sept 1963:<br>1,281 people,<br>RM46,610 in all.")]
+    return [(W("vo02", 0) - .1, W("vo03", 0) - .4, "The farmer is made up.<br>Some villagers paid this way.<br>Scenes are painted."), (W("vo07", 0) - .1, W("vo08", 0) - .4, "Ungku Aziz, economics<br>lecturer, Universiti Malaya,<br>30 Sept 1959."), (W("vo09", 0) - .1, W("vo10", 0) - .4, "First savings, 30 Sept 1963:<br>1,281 people,<br>RM46,610 in all.")]
 def sfx(W, E, F):
     return [*[("swish" if i % 2 else "swish-a", W(v, 0) - .3, .07) for i, v in enumerate(["vo02", "vo03", "vo04", "vo05", "vo06", "vo07", "vo08", "vo09", "vo10"])],
         *amb("breeze", 7, .1, W("vo03", 0), .22), *amb("chirp", 2.8, .6, W("vo02", 0) + 3, .08), ("splash", W("vo02", 0) + .1, .12), ("splash", W("vo02", 13), .10),
