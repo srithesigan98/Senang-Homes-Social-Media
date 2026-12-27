@@ -48,5 +48,5 @@ tr = [track(ch, *m) for ch, m in MIX.items()]
 with tempfile.TemporaryDirectory() as d:
     m = Path(d) / "a.mid"; m.write_bytes(b"MThd" + struct.pack(">IHHH", 6, 1, len(tr), 480) + b"".join(tr))
     subprocess.run(["fluidsynth", "-niq", "-g", "0.7", "-r", "44100", "-o", "synth.reverb.room-size=0.82", "-o", "synth.reverb.level=0.75", "-o", "synth.reverb.damp=0.25", "-F", f"{d}/a.wav", SF, str(m)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/a.wav", "-af", f"atrim={FILM}:{2 * FILM},asetpts=PTS-STARTPTS,apad=whole_dur={FILM},highpass=f=45,equalizer=f=2600:t=q:w=1:g=-2.5,loudnorm=I=-17:TP=-3:LRA=9:linear=true", "-ar", "44100", "-ac", "2", sys.argv[1]], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/a.wav", "-af", f"atrim={FILM}:{2 * FILM},asetpts=PTS-STARTPTS,apad=whole_dur={FILM},highpass=f=45,equalizer=f=2600:t=q:w=1:g=-2.5,loudnorm=I=-17:TP=-3:LRA=9:linear=true,afade=t=in:d=0.006,afade=t=out:st={FILM - .006}:d=0.006", "-ar", "44100", "-ac", "2", sys.argv[1]], check=True)
 print(f"{n} bars of {BEATS}, {60 / beat:.0f} beats a minute, {FILM} s")
