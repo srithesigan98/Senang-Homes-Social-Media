@@ -20,7 +20,7 @@
 | 0:24 | Sixty-seven each. That's a ping-pong table per guest, with space to spare. | Forty tables drop in, one in each place. Forty games | SAME 40 GUESTS · 67 SQ FT EACH · A PING-PONG TABLE PER GUEST |
 | 0:28 | And a private lift lobby. So the shoes stay in the family. | The lift opens on their own lobby. The shoes fly onto one shelf | PRIVATE LIFT LOBBY · 80 SHOES. SORTED. |
 | 0:32 | Keys are expected in early twenty thirty. Plenty of time to practise the rendang. | The show gallery picture, taped on. Then four pots, one a year | KEYS EXPECTED EARLY 2030 · SHOW GALLERY · 2027: BURNT · 2028: SMOKY · 2029: SOUP · 2030: PERFECT |
-| 0:37 | Comment Rendang for the details, and follow Senang Homes. | The host with a ladle and the good pot | COMMENT "RENDANG" FOR THE DETAILS · FOLLOW |
+| 0:37 | Follow Senang Homes, for more information like this. | The host with a ladle and the good pot | SELAMAT HARI RAYA · FOLLOW SENANGHOMES FOR MORE INFORMATION LIKE THIS |
 | 0:40 | Wait. Who's at the door? | A knock. The door opens on the forty guests | WAIT. WHO'S AT THE DOOR? |
 
 The Senang Homes logo sits top right for the whole film (owner rule for every video, 2026-12-23). Small print changes with the scene:
@@ -29,7 +29,7 @@ The Senang Homes logo sits top right for the whole film (owner rule for every vi
 - "650 ÷ 40 = about 16 sq ft each. A single mattress is about 18.7 sq ft."
 - "The bigger of the 2 layouts on our list. Area to scale, not the real floor plan."
 - "2,689 ÷ 40 = 67 sq ft, walls included. A ping-pong table is 45 sq ft."
-- "Under construction (Dec 2026). Dates and details may change. Ask us for the latest."
+- "Under construction (Dec 2026). Dates and details may change."
 
 ## Where each claim comes from
 

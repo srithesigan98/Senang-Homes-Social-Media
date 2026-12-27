@@ -4,7 +4,7 @@ import html, json, random, subprocess
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent; rnd = random.Random(40)
 FILM = 43.2; INK, CREAM, RED = "#1D2023", "#FBF6EA", "#E4512B"
-START = {"vo01": .08, "vo02": 3.4, "vo03": 6.8, "vo04": 10.7, "vo05": 16.1, "vo06": 18.2, "vo07": 24.2, "vo08": 28.85, "vo09": 32.2, "vo10": 37.15, "vo11": 40.8}
+START = {"vo01": .08, "vo02": 3.4, "vo03": 6.8, "vo04": 10.7, "vo05": 16.1, "vo06": 18.2, "vo07": 24.2, "vo08": 28.85, "vo09": 32.2, "vo10": 37.45, "vo11": 40.8}
 SFX = json.loads((R / "tools/cues.json").read_text())  # file, time, volume
 dur = lambda f: round(float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(R / f)])), 2)
 
@@ -90,13 +90,12 @@ P = [(34.96, "27", "2027: BURNT"), (35.5, "28", "2028: SMOKY"), (36.02, "29", "2
 for n, (a, k, _) in enumerate(P):
     e = P[n + 1][0] if n < 3 else 37.12; H.append(f'<img id="pot{k}" class="pup" src="assets/img/pot{k}.webp" alt="" style="left:146px;top:640px;width:788px" data-layout-allow-overlap data-layout-allow-overflow>')
     T.append(f'tl.set("#pot{k}", {{ opacity: 0, transformOrigin: "50% 90%" }}, 0); tl.set("#pot{k}", {{ opacity: 1 }}, {a}); tl.fromTo("#pot{k}", {{ scale: {.7 if n == 0 else .93} }}, {{ scale: 1, duration: .24, ease: "back.out(3)" }}, {a}); ' + (f'tl.set("#pot{k}", {{ opacity: 0 }}, {e});' if n < 3 else f'tl.to("#pot{k}", {{ x: -1200, duration: .28, ease: "power2.in" }}, 36.94); tl.set("#pot{k}", {{ opacity: 0 }}, 37.24);'))
-# the ask
+# the wish, and the follow line: nothing else to ask for
 A0, A1 = 37.04, 40.5; sheet("cta", "teal", A0, A1)
-one("c0", "COMMENT", 300, 100, 37.3, 40.64); H.append(strip("word", "“RENDANG”", X + 4, 424, 186, "mustard", pad=(34, 12, 28))); show("word", 37.6, 40.66, -2, "slam"); one("det", "FOR THE DETAILS", 664, 84, 38.2, 40.68, "ink", CREAM, 1, dx=12)
+one("c0", "SELAMAT", 292, 108, 37.2, 40.64); H.append(strip("word", "HARI RAYA", X + 4, 424, 186, "mustard", pad=(34, 12, 28))); show("word", 37.42, 40.66, -2, "slam"); one("fl", "FOLLOW SENANGHOMES", 664, 92, 37.92, 40.68, "red", CREAM, .8, dx=8); one("det", "FOR MORE INFORMATION LIKE THIS", 794, 62, 38.88, 40.7, "ink", CREAM, -.7, dx=14)
 H.append(f'<div id="ledge" data-layout-allow-overflow><i style="clip-path:{torn(9)};background-image:url(assets/img/p_red.webp)"></i></div>'); T.append(f'tl.set("#ledge", {{ y: 700, opacity: 0 }}, 0); tl.set("#ledge", {{ opacity: 1 }}, 37.24); tl.to("#ledge", {{ y: 0, duration: .34, ease: "power3.out" }}, 37.26); tl.to("#ledge", {{ x: -1420, duration: .42, ease: "power2.in" }}, {A1}); tl.set("#ledge", {{ opacity: 0 }}, {A1 + .44:.2f});')
 pic("cpot", "pot30", 560, 990, 400, 38.0, 40.74, 0, "y:700", "x:-1200", .36)
-pic("host", "host_ladle", -96, 730, 700, 37.5, 40.72, 0, "y:800", "x:-1200", .36); T.append('tl.to("#host", { rotation: 3, duration: .24, ease: "steps(3)", yoyo: true, repeat: 9 }, 37.95);')
-H.append('<div id="fol" class="card" data-layout-allow-overlap><span><img src="assets/img/logo.svg" alt="senanghomes"></span><b>FOLLOW</b></div>'); show("fol", 39.3, 40.74, -2.4, "slam")
+pic("host", "host_ladle", -96, 850, 700, 37.5, 40.72, 0, "y:800", "x:-1200", .36); T.append('tl.to("#host", { rotation: 3, duration: .24, ease: "steps(3)", yoyo: true, repeat: 9 }, 37.95);')
 # somebody is at the door, and round again
 one("wt", "WAIT.", 296, 150, 40.86, 42.2); one("wh", "WHO’S AT THE DOOR?", 484, 96, 41.2, 42.24, "red", CREAM, .9)
 for n, (t, y, s, bg, ink, q) in enumerate(hk): one(f"loop{n}", t, y, s, round(42.34 + n * .16, 2), 99, bg, ink, q, dx=6 * n)
@@ -114,7 +113,6 @@ for n, (t, y, s, bg, ink, q) in enumerate(hk): one(f"loop{n}", t, y, s, round(42
     .st s {{ text-decoration: none; opacity: 0; }} .st u {{ position: absolute; left: 0; top: 0; text-decoration: none; }}
     .sheet {{ z-index: 2; }} .wp {{ z-index: 7; }} .st, .ph {{ z-index: 5; }} #brand, #fine {{ z-index: 9; }}
     #ledge {{ position: absolute; z-index: 4; left: -60px; top: 1392px; width: 1200px; height: 660px; filter: drop-shadow(0 -8px 0 rgba(22,16,10,.28)); }} #ledge i {{ position: absolute; inset: 0; background-size: 1300px 2140px; }}
-    .card {{ position: absolute; z-index: 6; left: 566px; top: 806px; width: 400px; filter: drop-shadow(8px 12px 0 rgba(22,16,10,.36)); padding: 26px 20px 22px; text-align: center; }} .card span {{ position: relative; display: block; }} .card img {{ width: 330px; display: block; margin: 0 auto; }} .card::before {{ content: ""; position: absolute; inset: 0; background: {CREAM}; }} .card b {{ position: relative; display: inline-block; margin-top: 18px; background: {INK}; color: {CREAM}; font: 400 54px/1 Anton; padding: 12px 30px 16px; }}
     .pup {{ position: absolute; z-index: 3; filter: drop-shadow(8px 12px 0 rgba(22,16,10,.3)); }}
     #brand {{ position: absolute; left: 714px; top: 198px; width: 316px; height: 66px; background: {CREAM}; box-shadow: 4px 6px 0 rgba(22,16,10,.32); display: flex; align-items: center; justify-content: center; }} #brand img {{ height: 48px; display: block; }}
     #fine p {{ position: absolute; left: 14px; top: 2px; white-space: nowrap; }}
@@ -122,7 +120,7 @@ for n, (t, y, s, bg, ink, q) in enumerate(hk): one(f"loop{n}", t, y, s, round(42
   </style>
   <div id="root" data-composition-id="heads" data-width="1080" data-height="1920">
     {(chr(10) + "    ").join(H)}
-    <div id="fine" data-layout-allow-overlap><p id="fa">Made-up guests in a made-up condo: 650 sq ft,<br>a lift for 13. The sums are ours.</p><p id="fb">650 ÷ 40 = about 16 sq ft each.<br>A single mattress is about 18.7 sq ft.</p><p id="fc">The bigger of the 2 layouts on our list. Area<br>to scale, not the real floor plan.</p><p id="fd">2,689 ÷ 40 = 67 sq ft, walls included.<br>A ping-pong table is 45 sq ft.</p><p id="fe">Under construction (Dec 2026). Dates and<br>details may change. Ask us for the latest.</p></div>
+    <div id="fine" data-layout-allow-overlap><p id="fa">Made-up guests in a made-up condo: 650 sq ft,<br>a lift for 13. The sums are ours.</p><p id="fb">650 ÷ 40 = about 16 sq ft each.<br>A single mattress is about 18.7 sq ft.</p><p id="fc">The bigger of the 2 layouts on our list. Area<br>to scale, not the real floor plan.</p><p id="fd">2,689 ÷ 40 = 67 sq ft, walls included.<br>A ping-pong table is 45 sq ft.</p><p id="fe">Under construction (Dec 2026). Dates and<br>details may change.</p></div>
     <div id="brand" data-layout-allow-overlap><img src="assets/img/logo.svg" alt="senanghomes" /></div>
   </div>
   <script>
@@ -137,7 +135,7 @@ for n, (t, y, s, bg, ink, q) in enumerate(hk): one(f"loop{n}", t, y, s, round(42
 </template>
 ''')
 
-GROUPS = {"vo01": (4, 2, 3, 2), "vo02": (3, 3, 3, 3), "vo03": (4, 3, 4), "vo04": (1, 3, 2, 3, 2), "vo05": (3, 2), "vo06": (4, 2, 2, 3, 1), "vo07": (2, 4, 2, 4), "vo08": (3, 2, 3, 4), "vo09": (3, 3, 3, 2, 2), "vo10": (2, 3, 2, 1), "vo11": (1, 4)}   # words per caption, broken where the sentence breathes
+GROUPS = {"vo01": (4, 2, 3, 2), "vo02": (3, 3, 3, 3), "vo03": (4, 3, 4), "vo04": (1, 3, 2, 3, 2), "vo05": (3, 2), "vo06": (4, 2, 2, 3, 1), "vo07": (2, 4, 2, 4), "vo08": (3, 2, 3, 4), "vo09": (3, 3, 3, 2, 2), "vo10": (2, 3, 2), "vo11": (1, 4)}   # words per caption, broken where the sentence breathes
 groups = []
 for vid, s0 in START.items():
     words = [(w["text"], round(s0 + w["start"], 2), round(s0 + w["end"], 2)) for w in json.loads((R / f"assets/vo/{vid}.words.json").read_text())]; assert sum(GROUPS[vid]) == len(words), (vid, len(words))

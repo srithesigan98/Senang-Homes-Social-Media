@@ -14,7 +14,7 @@
 - **Second loop:** who did something about it?
 - **Close:** a savings fund, so that people could go and keep the land
 - **What the viewer takes away:** land is slow to buy and quick to sell. Before you sell, ask what you will come home to
-- **CTA:** "Follow Senang Homes, for more stories like this."
+- **CTA (owner, 28 Dec 2026):** only the wish, "Selamat Hari Raya Aidiladha", and "Follow Senang Homes, for more information like this."
 
 **Tone:** the pilgrimage is never the mistake. He went, and it was everything he had hoped for. The story is about having to sell the land that fed the family.
 
@@ -30,7 +30,7 @@
 | vo08 | Save a few coins at a time. And keep the land. | Save a little. Keep the land. | A coin drops into a bamboo tube on the window sill, the field outside |
 | vo09 | It opened in nineteen sixty-three. Twelve hundred people came, with about thirty-six ringgit each. Today, it's called Tabung Haji. | 1963 / Tabung Haji, the pilgrims' savings fund | A counter, a queue, a small savings book |
 | vo10 | Land is slow to buy, and quick to sell. So before you sell, ask what you will come home to. | What will you come home to? | He walks along his field with his granddaughter and a kite |
-| vo11 | Follow Senang Homes, for more stories like this. | Selamat Hari Raya Aidiladha | Same picture, then back to the first one |
+| vo11 | Follow Senang Homes, for more information like this. | Selamat Hari Raya Aidiladha | Same picture, then back to the first one |
 
 Small print, as on screen:
 

@@ -19,7 +19,7 @@ DISPLAY = {
     "vo08": 'Save a few coins at a time. And keep the land.',
     "vo09": "It opened in 1963.{2} 1,200{2} people came, with about RM36{2} each. Today, it's called Tabung Haji.",
     "vo10": 'Land is slow to buy, and quick to sell. So before you sell, ask what you will come home to.',
-    "vo11": 'Follow senanghomes,{2} for more stories like this.',
+    "vo11": 'Follow senanghomes,{2} for more information like this.',
 }
 JOIN = {}
 SPLIT = {}  # one phrase the loudness test cut in two

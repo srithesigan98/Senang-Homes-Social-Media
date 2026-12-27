@@ -15,7 +15,7 @@
 - **The wait (25-31 s):** one packet a Raya. The years run to 6877. He grows a beard and moves in on another planet.
 - **Payoff (31-34 s):** a saucer lands. It's the auntie: "When are you buying the second one?"
 - **Loop:** the camera flies into her glasses, which is frame 0.
-- **CTA (owner's words):** "Follow senanghomes for more information like this."
+- **CTA (owner, 28 Dec 2026):** only the wish, "Selamat Hari Raya. Maaf zahir dan batin.", and "Follow senanghomes for more information like this."
 
 | id | voice | spoken | on screen |
 |---|---|---|---|
@@ -29,14 +29,13 @@
 | vo08 | narrator | One down. Four thousand, nine hundred and ninety-nine to go. | 1 DOWN, 4,999 TO GO |
 | vo09 | narrator | At one packet a Raya, he moves in, in the year sixty-eight seventy-seven. | ONE A RAYA / MOVE-IN YEAR 6877 |
 | vo10 | auntie | When are you buying the second one? | WHEN ARE YOU BUYING THE SECOND ONE? |
-| vo11 | narrator | Follow Senang Homes, for more information like this. | FOLLOW SENANGHOMES |
+| vo11 | narrator | Follow Senang Homes, for more information like this. | SELAMAT HARI RAYA / Maaf zahir dan batin / FOLLOW SENANGHOMES for more information like this |
 
 Small print, as on screen:
 
 - vo02: "Selamat Hari Raya Aidilfitri!"
 - vo07: "Our own example: a RM500,000 home with a 90% loan. Fees and stamp duty come on top." Then "10% of RM500,000 is RM50,000: 5,000 packets of RM10. All 5,000 are drawn here."
 - vo09: "Our own sum: 4,999 more Rayas, one about every 354 days."
-- vo11: "Selamat Hari Raya. Maaf zahir dan batin."
 
 Voices: local Kokoro. Narrator `bm_george` at 1.2x, auntie `bf_emma` (columns 3 and 4 of `tools/lines.tsv`).
 

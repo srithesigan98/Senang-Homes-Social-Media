@@ -9,4 +9,4 @@
 - **Not done:** nobody has listened to it. The voice is a computer voice (Kokoro).
 - **Strongest shot:** the walls being pulled apart, with the same forty people on the floor.
 - **Easy to get wrong:** the floors are areas to scale, not floor plans, and built-up area counts walls. The guests and the small condo are made up. The picture is the show gallery.
-- **Before it posts:** read the ASA page again (sizes, list price, keys in the first quarter of 2030), and make sure that Zernio answers the word RENDANG.
+- **Before it posts:** read the ASA page again (sizes, list price, keys in the first quarter of 2030). There is no comment keyword: the film ends on the wish and the follow line only (owner, 28 Dec 2026).

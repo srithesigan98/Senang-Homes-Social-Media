@@ -18,7 +18,7 @@ DISPLAY = {
     "vo07": "67 each. That's a ping-pong table per guest, with space to spare.",
     "vo08": 'And a private lift lobby. So the shoes stay in the family.',
     "vo09": 'Keys are expected in early 2030.{2} Plenty of time to practise the rendang.',
-    "vo10": 'Comment “RENDANG” for the details, and follow senanghomes.{2}',
+    "vo10": 'Follow senanghomes,{2} for more information like this.',
     "vo11": "Wait. Who's at the door?",
 }
 tok = Tokenizer()

@@ -324,6 +324,10 @@
     at2(540, 331, () => { rect(-352, -62, 704, 142, "#8E2340", 44); at2(0, 12 * p1, () => { rect(-352, -74, 704, 138, C.coral, 44); rect(-328, -65, 656, 18, "rgba(255,255,255,.22)", 9); text("Follow senanghomes", 0, 20, 66, "#FFF", { sh: C.coralS }); }); }, { s: 0.88 * k * (1 + 0.04 * hit(t, n, 0.4)) });
     const q = pr(t, m - 0.05, 0.35, E.back) * gone; if (q > 0) at2(540, 426, () => text("for more information like this", 0, 12, 42, C.cream, { sh: C.ink }), { s: q });
   }
+  function wish(t) { // the wish, as big as a headline, on the empty ground
+    const o = 1 - pr(t, PUSH + 0.05, 0.25, E.in), a = pr(t, CTA + 0.12, 0.35, E.back) * o, b = pr(t, CTA + 0.45, 0.35, E.back) * o;
+    if (a > 0) at2(512, 1296, () => text("SELAMAT HARI RAYA", 0, 26, 86, C.yel, { sh: C.ink }), { s: a }); if (b > 0) at2(512, 1396, () => text("Maaf zahir dan batin", 0, 18, 60, C.cream, { sh: C.ink }), { s: b });
+  }
   function heads(t) {
     const fit = (s, z) => { g.font = `800 ${z}px Outfit`; return Math.min(z, (z * 800) / g.measureText(s).width); }, one = (a, b, s, size, c, sub, sc, { ss = 50, sa = a } = {}) => { if (b < 90) b -= 0.05; if (t < a - 0.05 || t >= b) return; size = fit(s, size); if (sub) ss = fit(sub, ss); const k = a <= 0 ? 1 : pr(t, a - 0.05, 0.3, E.back), o = 1 - pr(t, b - 0.12, 0.12, E.in), u = a <= 0 ? 1 : pr(t, sa - 0.05, 0.3, E.back); at2(512, 322, () => text(s, 0, 28, size, c, { sh: C.ink }), { s: k * o }); if (sub && u > 0) at2(512, 446, () => text(sub, 0, 14, ss, sc, { sh: C.ink }), { s: u * o }); };
     const w = (v, i) => at(v, i) - 0.02, A = C.cream, Y = C.yel, T1 = ["WHEN ARE YOU", 116, A, "BUYING A HOUSE?", Y, { ss: 108 }];
@@ -342,7 +346,6 @@
     [HOME + 0.2, FIVE - 0.25, ["Our own example: a RM500,000 home with a 90% loan.", "Fees and stamp duty come on top."]],
     [FIVE - 0.05, YEARS - 0.1, ["10% of RM500,000 is RM50,000: 5,000 packets of RM10.", "All 5,000 are drawn here."]],
     [YEARS + 0.1, UFO - 0.05, ["Our own sum: 4,999 more Rayas,", "one about every 354 days."]],
-    [CTA + 0.15, PUSH + 0.1, ["Selamat Hari Raya. Maaf zahir dan batin."]],
   ];
   function small(t) { NOTES.forEach(([a, b, ls]) => { if (t < a || t > b + 0.1) return; g.save(); g.globalAlpha *= pr(t, a, 0.25) * (1 - pr(t, b, 0.1)); rect(150, 1174, 780, 20 + ls.length * 32, "rgba(20,10,56,.72)", 16); ls.forEach((s, i) => text(s, 540, 1207 + i * 32, 27, C.cream, { sh: "rgba(10,2,40,.75)", d: 2 })); g.restore(); }); }
   // ---------- order ----------
@@ -350,7 +353,7 @@
   function scene(t) {
     rect(0, 0, W, H, C.ink); const i = CUTS.findIndex(([b]) => t < b), a = i ? CUTS[i - 1][0] : -9; CUTS[i][1](t);
     const w = 1 - pr(t, a, 0.16, E.out); if (w > 0 && i) { const c = [GOLD, "#4CE0B3", "#FF5E5B"][i % 3]; g.save(); g.translate(W * 1.5 * (1 - w), 0); poly([[-W * 0.5, 0], [W * 0.9 * w + 80, 0], [W * 0.9 * w - 120, H], [-W * 0.7, H]], c); g.restore(); } // a colour runs through on every cut
-    heads(t); small(t); button(t);
+    heads(t); small(t); wish(t); button(t);
   }
   function draw(t) { g = main; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; scene(t); }
   const ready = (async () => {

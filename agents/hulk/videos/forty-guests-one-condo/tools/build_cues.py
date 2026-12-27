@@ -26,7 +26,7 @@ c("ding.wav", q("ding"), .4); c("liftdoor.wav", q("ding") + .1, .4); c("crowd.wa
 c("paper-flip.mp3", 32.34, .2); c("tape.wav", 32.78, .3); c("tear3.wav", 33.28, .24); c("thump.wav", 33.42, .3); c("paper-flip.mp3", 34.82, .2)
 for f, a in (("fire", 34.96), ("smoke", 35.5), ("soup", 36.02), ("sparkle", 36.52)): c(f + ".wav", a, .4)
 # the ask, and the door again
-c("whoosh-short.mp3", q("cta"), .26); c("tear2.wav", 37.28, .2); c("tear1.wav", 37.58, .28); c("thump.wav", 37.72, .34); c("paper-flip.mp3", 38.2, .22); c("thump.wav", 39.42, .28); c("whoosh-short.mp3", q("back") - .06, .26)
+c("whoosh-short.mp3", q("cta"), .26); c("tear2.wav", 37.28, .2); c("tear1.wav", 37.4, .28); c("thump.wav", 37.54, .34); c("thump.wav", 38.04, .28); c("paper-flip.mp3", 38.88, .22); c("whoosh-short.mp3", q("back") - .06, .26)
 for a in arr("knock")[::2]: c("knock.wav", a - .01, .46)
 c("paper-flip.mp3", 40.84, .18); c("door.wav", q("door") - .02, .5); c("crowd.wav", q("door") + .12, .3); c("paper-flip.mp3", 42.34, .2); c("paper-flip.mp3", 42.5, .2)
 C.sort(key=lambda x: x[1]); (R / "tools/cues.json").write_text(json.dumps(C)); print(len(C), "cues")
