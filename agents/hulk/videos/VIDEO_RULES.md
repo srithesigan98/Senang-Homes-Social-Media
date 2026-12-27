@@ -2,7 +2,9 @@
 
 How the four video sessions make their films, written down on 27 December 2026 so any new session can work the same way.
 
-**Two kinds of rule.** **[Owner]** means the owner asked for it or approved it. **[Habit]** means the sessions settled on it themselves, and the owner can change it at any time.
+**Updated the same day** with the owner's new mix: more project films, one look per type, and more watch time as the goal. The next ten films are in [`NEXT_10.md`](NEXT_10.md).
+
+**Three kinds of rule.** **[Owner]** means the owner asked for it or approved it. **[Habit]** means the sessions settled on it themselves. **[Suggestion]** is new advice nobody has tried yet. The owner can change any of them at any time.
 
 **Based on:** the scripts, specs, reviews, captions and build tools of the 110 films these sessions put on the calendar, plus the shared calendar and the owner's saved rules. The full chats were too long to read, so a wish the owner only said in chat may be missing.
 
@@ -17,7 +19,15 @@ How the four video sessions make their films, written down on 27 December 2026 s
 
 - **[Owner]** Malaysian real estate only (25 Dec 2026). Two finished films about air-con and lifts were dropped for this.
 - **[Owner]** Project films only for homes listed on senanghomes.com.
-- **[Owner]** Education and property films take turns (21 Dec 2026). See section 11: this is no longer happening.
+- **[Owner]** Project films come before education (27 Dec 2026). Out of every 10 new films:
+
+| Films | Type | Look | Example |
+|---|---|---|---|
+| 4 | Project promotion | Paper collage | Khaya: "Someone cut a giant curve out of this Bangsar tower" |
+| 4 | Malaysian property fact, such as how a place got its name | Flat cartoon, led by the hornbill | "This train station is a person" |
+| 2 | Real story that happened in this market | Hand-painted | "She never sold her land. It was sold anyway" |
+
+- This replaces the older rule that education and property take turns (21 Dec 2026).
 - **[Habit]** One film, one idea. Start from something strange but true, not from a lesson: "Termites ate your land title", not "How to replace a land title".
 - **[Habit]** Check the calendar, `SERIES.md` and every branch for the same topic or the same law first. Two sessions have already made a film about the sea taking land.
 - **[Habit]** The film leaves the viewer with one thing to do: a question to ask, a paper to check, a time to visit.
@@ -35,6 +45,7 @@ How the four video sessions make their films, written down on 27 December 2026 s
 - **[Habit]** Keep the careful words: "usually", "may", "can". Never make a line stronger than its source.
 - **[Habit]** List what the film does not claim, and name its weakest fact.
 - **[Habit]** Say who should check it before it posts: a lawyer, an engineer or the developer.
+- **Real stories.** **[Suggestion]** Work from the court judgment or an official record, not only from news. Do not name living people or show victims. Say on screen "Based on a real case. Scenes are painted." If the story is about a tragedy, ask the owner before starting.
 - **Never:** promised returns, rental income, loan approval, a view or a completion date. No short stays unless the project allows them. No fake "last unit".
 
 ## 3. Script
@@ -56,6 +67,7 @@ How the four video sessions make their films, written down on 27 December 2026 s
 | Film | Line |
 |---|---|
 | Education **[Owner]** | "Follow senanghomes for more information like this." (sessions A and B) or "Follow senanghomes, for more info." (session C) |
+| Real story **[Suggestion]** | The education line, or "Follow senanghomes for part two." in a series |
 | Project **[Habit]** | "Comment BEVERLY for the floor plans, and follow Senang Homes." One keyword per project |
 
 A new keyword only works once its reply exists in Zernio. **[Owner]** That reply uses buttons, with "Chat with us" first and then "See price".
@@ -81,17 +93,21 @@ A new keyword only works once its reply exists in Zernio. **[Owner]** That reply
 
 **[Owner]** Never the Infographics Show look again (26 Dec 2026). The old "In this town" stories are paused.
 
+**[Owner]** The type of film decides the look (27 Dec 2026): project = paper collage, property fact = flat cartoon, real story = hand-painted.
+
 **[Habit]** For every look: our own characters, worlds and words. Borrow the feeling only. Never name the studio, channel or brand in a post.
 
 ### Flat cartoon (the owner's "kurzgesagt style"): 63 films
-- **Best for:** law, by-laws, fees, how things work.
-- **Look:** flat shapes, saturated colours, objects with faces, and our bird cast: goose, hornbill, kingfisher.
+- **Use for:** Malaysian property facts: place names, law, fees, how things work.
+- **[Owner]** The hornbill is the main mascot. It leads every new film in this look. The goose and kingfisher can still play small parts.
+- **[Suggestion]** Start from the `hornbill` bird already drawn in `assets/lib/world.js`. Keep the same colours, casque and size in every film, so people start to recognise it.
+- **Look:** flat shapes, saturated colours, objects with faces.
 - **Colours:** ink `#1B1147`, violet `#24135A`, cream `#FFF6E3`, yellow `#FFC93C`, coral `#FF5E5B`, mint `#4CE0B3`.
 - **Letters:** Outfit ExtraBold, yellow and cream, in capitals.
 - **Made with:** one drawing file, `assets/lib/world.js`. Copy the newest film in this look.
 
 ### Paper collage (the owner's "paper cut vox style"): 31 films
-- **Best for:** project films, history, place names.
+- **Use for:** project promotion. (Older films also used it for history and place names.)
 - **Look:** cut-outs with a scissor edge and newsprint dots, torn paper, brass pins. Scenes change with a torn sheet.
 - **Movement:** cut-outs hold 12 poses a second, like stop-motion. The camera stays smooth at 30.
 - **Colours:** red `#E4512B`, blue `#3B6FB5`, mustard `#EFB136`, teal `#5FA8A0`, cream `#FBF6EA`, ink `#1D2023`.
@@ -99,13 +115,14 @@ A new keyword only works once its reply exists in Zernio. **[Owner]** That reply
 - **Made with:** a flat canvas (sessions A, B, C) or a Three.js paper stage (session D).
 
 ### Hand-painted cinema (the owner's "ghibli style"): 10 films
-- **Best for:** feelings: a family home, sun, wind, rain, waiting.
+- **Use for:** real stories from this market. (Older films used it for feelings: a family home, sun, wind, rain.)
 - **Look:** big skies, a gentle giant, quiet moments, soft film grain. A slower voice and soft dissolves.
 - **Letters:** Kiwi Maru, cream with a thin dark edge.
 - **Made with:** pictures from FLUX.2 [klein] 4B on our own machine, then moved with a depth map. Check every painting for wrong hands, faces and stray letters.
 
 ### Architect's model (the owner's "architect 3d clean model"): 3 films
-- **Best for:** one tower, its height, pool or address.
+- **Only when the owner asks for it.** Project films now use paper collage.
+- **Good at:** one tower, its height, pool or address.
 - **Look:** a clean white city and one building, one long camera move, few words. Three.js.
 - Always show "Indicative model" and, if it applies, "Not built yet".
 
@@ -163,28 +180,62 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 - The calendar is `profiles/senang-homes/video_plan.yaml` on `main`, and all sessions share it. Take the newest copy just before saving, and stop if the change would remove another session's line.
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
-- Free days in April 2027 on 27 December: 17, 18, 20, 21, 22, 23, 25, and 27 to 30.
+- Free days in April 2027 on 27 December: 17, 18, 20, 21, 22, 23, 25, and 27 to 30. Every day before 17 April is taken.
+- From 28 December the calendar holds 90 education films and 24 property films. To reach the new mix before April, approved films have to swap days, and the owner decides which.
 
 ## 11. Where the sessions do not agree
 
 | Point | Now | Suggestion |
 |---|---|---|
-| Which look comes next | Paper collage (23 Dec), then flat cartoon (24 Dec), then a hand-painted batch (26 Dec) | Choose by topic, as in section 5 |
 | Closing line | Two versions | "Follow senanghomes for more information like this." Most education films use it |
 | Voice for project films | `af_heart`, then `bm_george` | `bm_george` everywhere |
-| Education and property in turn | April 2027 has 18 education films and 1 property film | Give the free April days to project films |
 | Trial reel captions | Session B writes one for every new film, the newest films of A, C and D have none | Write one every time, or stop |
 | `formats/animated-explainer.yaml` | Still says 55 to 65 seconds, `af_heart`, another look and no approval step | Follow this file where the two differ |
 
-## 12. Brief for a new video
+## 12. Watch time and series
+
+**[Owner]** The goal is more watch time (27 Dec 2026).
+
+What our Instagram numbers said on 27 December 2026:
+
+| Reel | Length | Average watch | Left in the first seconds | Reach |
+|---|---|---|---|---|
+| Aetas, "Mum's empty lift" | 47 s | 15.3 s | 42% | 792 |
+| Khaya, the umbrella that resigned | 43 s | 15.0 s | 37% | 175 |
+| Santa in a condo, trial reel | 34 s | 15.0 s | 32% | 252 |
+| Khaya, "Who cut this tower?" | 38 s | 14.7 s | 41% | 2,434 |
+| Santa in a condo, normal post, same video | 34 s | 6.5 s | 70% | 890 |
+| One Seputeh, by the numbers | 64 s | 4.7 s | 80% | 154 |
+| Eskala, by the numbers | 54 s | 4.0 s | 92% | 47 |
+| Khaya, by the numbers | 60 s | 12.3 s | 69% | 40 |
+| Eleven tip and how-to reels we looked at | 11 to 62 s | 2.0 to 6.0 s | 77 to 92% | 76 to 395 |
+
+- Four of the five story reels held people for about 15 seconds. The tip reels held them for 2 to 6.
+- Read this with care. These are few reels with small reach. The same Santa video scored 15.0 s and 6.5 s, and Khaya by the numbers did well with only 40 people, so one result proves little.
+
+**Rules for every new film**
+- **[Suggestion]** No tip lists and no "by the numbers" films. Put the fact inside a story.
+- **[Suggestion]** Open on something that looks wrong, and give the answer in the last 5 seconds.
+- **[Suggestion]** Stay between 30 and 45 seconds, and loop.
+
+**Rules for a series**
+- **[Suggestion]** Every part makes sense alone, because most people will meet part 2 first. Recap in one line, 3 seconds at most.
+- **[Suggestion]** End on the question the next part answers. The closing line becomes "Follow senanghomes for part two."
+- **[Suggestion]** Post parts no more than 3 days apart, with matching covers and a small part number. Never open on the words "Part 2".
+- **[Suggestion]** Finish and check all parts before the first one posts.
+- **[Suggestion]** Link the parts in the first comment, and in a playlist where the app has one.
+
+**Check after ten films:** compare average watch time and early exits for the three types, 7 days after each post. Aim for 15 seconds and 40% or lower. Make more of the type that wins, if the owner agrees.
+
+## 13. Brief for a new video
 
 Copy this into a new session and fill in the first three lines.
 
 ```text
 Make one Senang Homes video. Follow agents/hulk/videos/VIDEO_RULES.md.
 Topic:
-Look: flat cartoon / paper collage / hand-painted / architect's model
-Type: education (follow line) / project (comment keyword)
+Type and look: project = paper collage / property fact = flat cartoon with the hornbill / real story = hand-painted
+Series and part, if any:
 
 1. Check the calendar, SERIES.md and all branches for the same topic.
 2. Research it and put every claim with its source in SCRIPT.md.
