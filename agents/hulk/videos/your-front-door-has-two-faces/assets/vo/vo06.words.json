@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.207
+ },
+ {
+  "id": "w1",
+  "text": "good",
+  "start": 0.207,
+  "end": 0.444
+ },
+ {
+  "id": "w2",
+  "text": "news?",
+  "start": 0.444,
+  "end": 0.74
+ },
+ {
+  "id": "w3",
+  "text": "Your",
+  "start": 0.95,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "door",
+  "start": 1.16,
+  "end": 1.422
+ },
+ {
+  "id": "w5",
+  "text": "has",
+  "start": 1.422,
+  "end": 1.632
+ },
+ {
+  "id": "w6",
+  "text": "two",
+  "start": 1.632,
+  "end": 1.842
+ },
+ {
+  "id": "w7",
+  "text": "faces.",
+  "start": 1.842,
+  "end": 2.21
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 2.53,
+  "end": 2.693
+ },
+ {
+  "id": "w9",
+  "text": "inside",
+  "start": 2.693,
+  "end": 3.073
+ },
+ {
+  "id": "w10",
+  "text": "one",
+  "start": 3.073,
+  "end": 3.291
+ },
+ {
+  "id": "w11",
+  "text": "is",
+  "start": 3.291,
+  "end": 3.454
+ },
+ {
+  "id": "w12",
+  "text": "yours.",
+  "start": 3.454,
+  "end": 3.78
+ }
+]

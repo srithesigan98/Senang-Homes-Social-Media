@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.04,
+  "end": 0.275
+ },
+ {
+  "id": "w1",
+  "text": "stove",
+  "start": 0.275,
+  "end": 0.628
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.628,
+  "end": 0.805
+ },
+ {
+  "id": "w3",
+  "text": "not",
+  "start": 0.805,
+  "end": 1.099
+ },
+ {
+  "id": "w4",
+  "text": "allowed",
+  "start": 1.099,
+  "end": 1.452
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.452,
+  "end": 1.687
+ },
+ {
+  "id": "w6",
+  "text": "be",
+  "start": 1.687,
+  "end": 1.923
+ },
+ {
+  "id": "w7",
+  "text": "home",
+  "start": 1.923,
+  "end": 2.217
+ },
+ {
+  "id": "w8",
+  "text": "alone.",
+  "start": 2.217,
+  "end": 2.57
+ }
+]

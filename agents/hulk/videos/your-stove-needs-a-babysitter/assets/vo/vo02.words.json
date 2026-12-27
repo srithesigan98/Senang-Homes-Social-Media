@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Think",
+  "start": 0.05,
+  "end": 0.302
+ },
+ {
+  "id": "w1",
+  "text": "of",
+  "start": 0.302,
+  "end": 0.453
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.453,
+  "end": 0.605
+ },
+ {
+  "id": "w3",
+  "text": "as",
+  "start": 0.605,
+  "end": 0.756
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.756,
+  "end": 0.907
+ },
+ {
+  "id": "w5",
+  "text": "toddler.",
+  "start": 0.907,
+  "end": 1.26
+ },
+ {
+  "id": "w6",
+  "text": "With",
+  "start": 1.45,
+  "end": 1.73
+ },
+ {
+  "id": "w7",
+  "text": "fire.",
+  "start": 1.73,
+  "end": 2.08
+ }
+]

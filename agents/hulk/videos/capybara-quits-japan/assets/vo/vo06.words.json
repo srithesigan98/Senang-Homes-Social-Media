@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.233
+ },
+ {
+  "id": "w1",
+  "text": "ice",
+  "start": 0.233,
+  "end": 0.489
+ },
+ {
+  "id": "w2",
+  "text": "bath?",
+  "start": 0.489,
+  "end": 0.746
+ },
+ {
+  "id": "w3",
+  "text": "3\u00b0C.",
+  "start": 0.746,
+  "end": 1.58
+ },
+ {
+  "id": "w4",
+  "text": "He",
+  "start": 1.87,
+  "end": 2.054
+ },
+ {
+  "id": "w5",
+  "text": "got",
+  "start": 2.054,
+  "end": 2.284
+ },
+ {
+  "id": "w6",
+  "text": "cold",
+  "start": 2.284,
+  "end": 2.56
+ },
+ {
+  "id": "w7",
+  "text": "feet.",
+  "start": 2.56,
+  "end": 2.79
+ },
+ {
+  "id": "w8",
+  "text": "All",
+  "start": 2.89,
+  "end": 3.148
+ },
+ {
+  "id": "w9",
+  "text": "four.",
+  "start": 3.148,
+  "end": 3.47
+ }
+]

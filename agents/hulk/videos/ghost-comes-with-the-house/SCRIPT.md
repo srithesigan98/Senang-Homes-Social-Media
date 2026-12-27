@@ -1,6 +1,6 @@
 # This house has a ghost. Does the seller have to tell you?
 
-**Status: built 26 Dec 2026, queued for 6 April 2027, 20:30 MYT.**
+**Status: built 26 Dec 2026, queued for 7 April 2027, 20:30 MYT.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best`. World and characters are our own; the ghost, the hornbill seller with the zipped beak and the sick horse are new. Logo top right for the whole video.
 
