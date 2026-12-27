@@ -1,10 +1,11 @@
 # Review: When are you buying a house?
 - **Status:** built 27 Dec 2026, on the calendar for 10 March 2027, 8:30pm (owner picked the story and the day). Hari Raya follows the moon sighting: check the date the week before.
 - **Built:** new for this film: the auntie (a pink hen with big glasses, her own voice), three hiding places, the ketupat, the pot of rendang, the green packet, a home sliced into ten, a wall of 5,000 packets, the runaway calendar, the moon base and the saucer, and a joget in F for the music. The hornbill and the drawing helpers are reused. No building or developer names or logos.
-- **Measured:** 1080x1920, 30 fps, 38.0 s, 10.7 MB, -16.2 LUFS, peak -4.5 dB, no black or frozen stretches. Last frame against first frame: 0.98 (SSIM), the loop does not show.
+- **Measured:** 1080x1920, 30 fps, 38.0 s, 10.8 MB, -16.2 LUFS, peak -4.5 dB, no black or frozen stretches. Last frame against first frame: 0.98 (SSIM), the loop does not show.
 - **`hyperframes check`:** 0 errors, 0 warnings.
 - **Looked at:** stills of every shot, one frame per 1.6 seconds of the final render, the loop at ten frames a second, the cover.
 - **Fixed on the way:** the year sign sat on the auntie's face, the table cut her off, the RM10 note covered the hornbill, and his beard was longer than he was. The cross-fade at the loop looked see-through; it now blends whole pictures.
+- **Changed 28 Dec 2026 (owner):** the end asks for one thing only, the follow, next to a big "Selamat Hari Raya, Maaf zahir dan batin". The other questions left the captions.
 - **Not done:** nobody has listened to it. The voices are computer voices (Kokoro).
 - **Strongest shot:** the wall. It really is 5,000 packets.
 - **Easy to get wrong:** ten percent down is usual, not a rule, and the small print calls the home our own example.
