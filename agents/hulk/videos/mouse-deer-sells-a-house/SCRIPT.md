@@ -52,4 +52,4 @@ Voice: local Kokoro, the house voice, a little slower than usual.
 
 **Simplified:** Sabah and Sarawak have their own land laws. A flat without a strata title yet is not in the register under the buyer's unit: the developer or the master title has to be checked instead.
 
-**Close to other videos:** `scan-your-agent` (6 March, checking an agent) and `frozen-house-sale` (10 March, caveats). This one is about the owner's name.
+**Close to other videos:** `scan-your-agent` (6 March, checking an agent) and `frozen-house-sale` (17 April, caveats). This one is about the owner's name.

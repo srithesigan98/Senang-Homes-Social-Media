@@ -536,14 +536,14 @@ calendar:
        title: "This pool is 76 metres long", object: "a swimmer races along a pool that floats over a white model city, until two towers rise under it",
        project: videos/pool-on-76,
        note: "clean architect's 3D model, English Kokoro voice, 33 s seamless loop; owner approved the date 2026-12-26; no project or developer name anywhere, on purpose (the developer's advertising rules), so never name it here or in a public comment; no prices; before it posts: the SWIM reply in Zernio is still switched on (set up 2026-12-26, chat button only, no project name), get the developer's OK for a film without the name, and check it is still under construction (the film says Dec 2026)", status: ready}
-    - {date: 2027-03-10, slug: frozen-house-sale, type: education, angle: curiosity-loop,
-       title: "Someone can freeze your house sale", object: "a sold house, its seller and its buyer frozen in one block of ice, with a penguin's MINE! flag on top",
-       project: videos/frozen-house-sale,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 322 to 329, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only", status: ready}
-    - {date: 2027-03-11, slug: walk-to-tokyo, type: property, angle: curiosity-loop,
-       title: "You can walk to Tokyo from this condo. In slippers.", object: "a traveller in pyjamas and pink bunny slippers, with a suitcase that has a face", sheet_projects: [Sentral Suites],
-       project: videos/walk-to-tokyo,
-       note: "paper cut, Vox style, English Kokoro voice, 40.7 s seamless loop; owner approved the date 2026-12-26; no prices on screen; before it posts: the SENTRAL reply in Zernio is still switched on, recheck RM770,000 in the IG caption on senanghomes.com, the bag drop at KL Sentral and the 28 minutes on the airport train, and that agents may advertise it; never say the walk is covered all the way or how many minutes it takes", status: ready}
+    - {date: 2027-03-10, slug: when-are-you-buying-a-house, type: education, angle: curiosity-loop,
+       title: "When are you buying a house?", object: "a green packet with RM10 in it, and 4,999 more to go",
+       project: videos/when-are-you-buying-a-house,
+       note: "Hari Raya Aidilfitri, day 1; flat kurzgesagt look, hornbill as the lead; owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: planned}
+    - {date: 2027-03-11, slug: forty-guests-one-condo, type: property, angle: curiosity-loop,
+       title: "40 guests are coming. Where do they sit?", object: "forty pairs of shoes in one condo corridor",
+       project: videos/forty-guests-one-condo,
+       note: "Hari Raya Aidilfitri, day 2; paper cut, Vox style, project promotion; owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: planned}
     - {date: 2027-03-12, slug: won-now-run, type: education, angle: curiosity-loop,
        title: "You won this house at an auction. Now, run!", object: "an angry alarm clock that chases a goose with a house key",
        project: videos/won-now-run,
@@ -688,6 +688,14 @@ calendar:
        title: "Your baby can't own a house.", object: "a baby chick in a nappy reaching for a house with a key",
        project: videos/your-baby-cant-own-a-house,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 43, 205, 320 and 344, Age of Majority Act 1971, Contracts Act 1950 section 11; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-17, slug: frozen-house-sale, type: education, angle: curiosity-loop,
+       title: "Someone can freeze your house sale", object: "a sold house, its seller and its buyer frozen in one block of ice, with a penguin's MINE! flag on top",
+       project: videos/frozen-house-sale,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; every rule is from the National Land Code, Act 828, sections 322 to 329, read by us and not by a lawyer: a lawyer should watch it before it posts; Peninsular Malaysia only; moved from 2027-03-10 for a Hari Raya film (owner, 2026-12-28)", status: ready}
+    - {date: 2027-04-18, slug: walk-to-tokyo, type: property, angle: curiosity-loop,
+       title: "You can walk to Tokyo from this condo. In slippers.", object: "a traveller in pyjamas and pink bunny slippers, with a suitcase that has a face", sheet_projects: [Sentral Suites],
+       project: videos/walk-to-tokyo,
+       note: "paper cut, Vox style, English Kokoro voice, 40.7 s seamless loop; owner approved the date 2026-12-26; no prices on screen; before it posts: the SENTRAL reply in Zernio is still switched on, recheck RM770,000 in the IG caption on senanghomes.com, the bag drop at KL Sentral and the 28 minutes on the airport train, and that agents may advertise it; never say the walk is covered all the way or how many minutes it takes; moved from 2027-03-11 for a Hari Raya film (owner, 2026-12-28)", status: ready}
     - {date: 2027-04-19, slug: your-front-door-has-two-faces, type: education, angle: curiosity-loop,
        title: "You can't pick the colour of your own front door", object: "a condo front door with a tie outside and a pink mohawk inside",
        project: videos/your-front-door-has-two-faces,
@@ -708,6 +716,10 @@ calendar:
        title: "Your cat pushed the plant. You broke the rule", object: "a bored grey cat pushing a flowerpot off a balcony on floor 20",
        project: videos/the-cat-did-it,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 21 quoted from the Strata Management Regulations 2015, the falling time and speed are our own sum; no lawyer has looked at it", status: ready}
+    - {date: 2027-05-17, slug: he-sold-his-land, type: education, angle: curiosity-loop,
+       title: "He sold his land to go to Mecca", object: "a farmer's field that turns into a ship's ticket",
+       project: videos/he-sold-his-land,
+       note: "Hari Raya Aidiladha; true story, painted anime look; owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: planned}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
