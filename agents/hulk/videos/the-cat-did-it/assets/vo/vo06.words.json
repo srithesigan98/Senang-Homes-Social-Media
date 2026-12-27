@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "put",
+  "start": 0.234,
+  "end": 0.438
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.438,
+  "end": 0.591
+ },
+ {
+  "id": "w3",
+  "text": "pots",
+  "start": 0.591,
+  "end": 0.898
+ },
+ {
+  "id": "w4",
+  "text": "on",
+  "start": 0.898,
+  "end": 1.051
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.051,
+  "end": 1.204
+ },
+ {
+  "id": "w6",
+  "text": "floor.",
+  "start": 1.204,
+  "end": 1.51
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.77,
+  "end": 1.97
+ },
+ {
+  "id": "w8",
+  "text": "give",
+  "start": 1.97,
+  "end": 2.17
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.17,
+  "end": 2.32
+ },
+ {
+  "id": "w10",
+  "text": "cat",
+  "start": 2.32,
+  "end": 2.52
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 2.52,
+  "end": 2.67
+ },
+ {
+  "id": "w12",
+  "text": "box.",
+  "start": 2.67,
+  "end": 2.97
+ }
+]

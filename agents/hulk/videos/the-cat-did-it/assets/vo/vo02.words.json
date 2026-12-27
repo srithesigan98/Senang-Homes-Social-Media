@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "From",
+  "start": 0.04,
+  "end": 0.279
+ },
+ {
+  "id": "w1",
+  "text": "floor",
+  "start": 0.279,
+  "end": 0.566
+ },
+ {
+  "id": "w2",
+  "text": "twenty,",
+  "start": 0.566,
+  "end": 0.9
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 1.11,
+  "end": 1.284
+ },
+ {
+  "id": "w4",
+  "text": "lands",
+  "start": 1.284,
+  "end": 1.632
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.632,
+  "end": 1.806
+ },
+ {
+  "id": "w6",
+  "text": "under",
+  "start": 1.806,
+  "end": 2.096
+ },
+ {
+  "id": "w7",
+  "text": "four",
+  "start": 2.096,
+  "end": 2.386
+ },
+ {
+  "id": "w8",
+  "text": "seconds.",
+  "start": 2.386,
+  "end": 2.85
+ },
+ {
+  "id": "w9",
+  "text": "At",
+  "start": 3.2,
+  "end": 3.361
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.361,
+  "end": 3.522
+ },
+ {
+  "id": "w11",
+  "text": "hundred",
+  "start": 3.522,
+  "end": 3.952
+ },
+ {
+  "id": "w12",
+  "text": "kilometres",
+  "start": 3.952,
+  "end": 4.544
+ },
+ {
+  "id": "w13",
+  "text": "an",
+  "start": 4.544,
+  "end": 4.705
+ },
+ {
+  "id": "w14",
+  "text": "hour.",
+  "start": 4.705,
+  "end": 4.92
+ }
+]

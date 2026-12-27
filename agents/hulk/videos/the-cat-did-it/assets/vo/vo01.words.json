@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.239
+ },
+ {
+  "id": "w1",
+  "text": "cat",
+  "start": 0.239,
+  "end": 0.448
+ },
+ {
+  "id": "w2",
+  "text": "pushed",
+  "start": 0.448,
+  "end": 0.71
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.71,
+  "end": 0.866
+ },
+ {
+  "id": "w4",
+  "text": "plant.",
+  "start": 0.866,
+  "end": 1.18
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.43,
+  "end": 1.619
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.619,
+  "end": 1.808
+ },
+ {
+  "id": "w7",
+  "text": "broke",
+  "start": 1.808,
+  "end": 2.092
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.092,
+  "end": 2.234
+ },
+ {
+  "id": "w9",
+  "text": "rule.",
+  "start": 2.234,
+  "end": 2.47
+ }
+]

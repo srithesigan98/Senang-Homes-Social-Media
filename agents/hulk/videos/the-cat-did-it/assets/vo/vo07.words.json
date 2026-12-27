@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Viewing",
+  "start": 0.04,
+  "end": 0.371
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.371,
+  "end": 0.512
+ },
+ {
+  "id": "w2",
+  "text": "condo?",
+  "start": 0.512,
+  "end": 0.89
+ },
+ {
+  "id": "w3",
+  "text": "Look",
+  "start": 1.09,
+  "end": 1.261
+ },
+ {
+  "id": "w4",
+  "text": "up,",
+  "start": 1.261,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "before",
+  "start": 1.49,
+  "end": 1.828
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.828,
+  "end": 2.021
+ },
+ {
+  "id": "w7",
+  "text": "park.",
+  "start": 2.021,
+  "end": 2.31
+ }
+]

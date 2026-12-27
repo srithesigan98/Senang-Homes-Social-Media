@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.238
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.238,
+  "end": 0.485
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.485,
+  "end": 0.634
+ },
+ {
+  "id": "w3",
+  "text": "by-law.",
+  "start": 0.634,
+  "end": 0.98
+ },
+ {
+  "id": "w4",
+  "text": "Nothing",
+  "start": 1.21,
+  "end": 1.505
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.505,
+  "end": 1.653
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.653,
+  "end": 1.8
+ },
+ {
+  "id": "w7",
+  "text": "edge",
+  "start": 1.8,
+  "end": 1.997
+ },
+ {
+  "id": "w8",
+  "text": "of",
+  "start": 1.997,
+  "end": 2.145
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 2.145,
+  "end": 2.341
+ },
+ {
+  "id": "w10",
+  "text": "home",
+  "start": 2.341,
+  "end": 2.587
+ },
+ {
+  "id": "w11",
+  "text": "may",
+  "start": 2.587,
+  "end": 2.784
+ },
+ {
+  "id": "w12",
+  "text": "fall.",
+  "start": 2.784,
+  "end": 3.03
+ },
+ {
+  "id": "w13",
+  "text": "No",
+  "start": 3.34,
+  "end": 3.576
+ },
+ {
+  "id": "w14",
+  "text": "plant.",
+  "start": 3.576,
+  "end": 3.93
+ },
+ {
+  "id": "w15",
+  "text": "No",
+  "start": 4.09,
+  "end": 4.286
+ },
+ {
+  "id": "w16",
+  "text": "lamp.",
+  "start": 4.286,
+  "end": 4.53
+ },
+ {
+  "id": "w17",
+  "text": "No",
+  "start": 4.79,
+  "end": 5.014
+ },
+ {
+  "id": "w18",
+  "text": "garden",
+  "start": 5.014,
+  "end": 5.461
+ },
+ {
+  "id": "w19",
+  "text": "gnome.",
+  "start": 5.461,
+  "end": 5.74
+ }
+]

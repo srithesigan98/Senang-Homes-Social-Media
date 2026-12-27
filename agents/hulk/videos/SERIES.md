@@ -23,13 +23,15 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 15 | You can't pick the colour of your own front door | `your-front-door-has-two-faces` | on `main`, 19 Apr 2027 |
 | 16 | Your stove is not allowed to be home alone | `your-stove-needs-a-babysitter` | on `main`, 26 Apr 2027 |
 | 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | finished 27 Dec 2026, waiting for a date |
+| 18 | Your cat pushed the plant. You broke the rule | `the-cat-did-it` | finished 27 Dec 2026, waiting for a date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **Your plant pot is not allowed to jump.** By-law 21(5): potted plants and "any other solid objects placed, hung or displayed" at the edge of your home "shall not fall". 21(4): use a pot that does not drip on the neighbours and does not breed mosquitoes. `your-shoes-break-the-rules` covers plants in the corridor, `mosquito-on-floor-21` covers mosquitoes.
 - **What you may add without a fight: a lock, an insect screen, a child safety grille.** By-law 22(3) says an owner "may install" them, if they fit well, stay off the common property and match the building. Read it together with by-laws 11 and 29 (the outside look), and 13 (pest netting needs approval first).
 - **Whose cockroach is it?** By-law 13: every owner "shall take all necessary steps" against termites, rodents, pests and insects in their own home. By-law 3 is the other side: what the management must look after.
+- **One nail can flood three homes.** By-law 29(1): no hacking, drilling or nails within 300 mm of hidden pipes and wires, and the contractor must use a metal detector first. The building's plans are kept at the management office. `half-this-wall` uses the 30 cm in one line, so this one needs the detector and the plans as its story.
+- **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 

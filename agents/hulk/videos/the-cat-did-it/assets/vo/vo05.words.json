@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Watering",
+  "start": 0.02,
+  "end": 0.555
+ },
+ {
+  "id": "w1",
+  "text": "counts",
+  "start": 0.555,
+  "end": 0.972
+ },
+ {
+  "id": "w2",
+  "text": "too.",
+  "start": 0.972,
+  "end": 1.21
+ },
+ {
+  "id": "w3",
+  "text": "Don't",
+  "start": 1.5,
+  "end": 1.775
+ },
+ {
+  "id": "w4",
+  "text": "drip",
+  "start": 1.775,
+  "end": 2.004
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 2.004,
+  "end": 2.142
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.142,
+  "end": 2.279
+ },
+ {
+  "id": "w7",
+  "text": "neighbours.",
+  "start": 2.279,
+  "end": 2.6
+ },
+ {
+  "id": "w8",
+  "text": "And",
+  "start": 2.88,
+  "end": 3.061
+ },
+ {
+  "id": "w9",
+  "text": "don't",
+  "start": 3.061,
+  "end": 3.333
+ },
+ {
+  "id": "w10",
+  "text": "run",
+  "start": 3.333,
+  "end": 3.514
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.514,
+  "end": 3.649
+ },
+ {
+  "id": "w12",
+  "text": "pool",
+  "start": 3.649,
+  "end": 3.876
+ },
+ {
+  "id": "w13",
+  "text": "for",
+  "start": 3.876,
+  "end": 4.102
+ },
+ {
+  "id": "w14",
+  "text": "mosquitoes.",
+  "start": 4.102,
+  "end": 4.6
+ }
+]

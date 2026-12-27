@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Blame",
+  "start": 0.03,
+  "end": 0.343
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.343,
+  "end": 0.499
+ },
+ {
+  "id": "w2",
+  "text": "wind?",
+  "start": 0.499,
+  "end": 0.76
+ },
+ {
+  "id": "w3",
+  "text": "Nice",
+  "start": 0.93,
+  "end": 1.265
+ },
+ {
+  "id": "w4",
+  "text": "try.",
+  "start": 1.265,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "It's",
+  "start": 1.85,
+  "end": 2.035
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 2.035,
+  "end": 2.22
+ },
+ {
+  "id": "w7",
+  "text": "job",
+  "start": 2.22,
+  "end": 2.498
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.498,
+  "end": 2.683
+ },
+ {
+  "id": "w9",
+  "text": "make",
+  "start": 2.683,
+  "end": 2.915
+ },
+ {
+  "id": "w10",
+  "text": "sure.",
+  "start": 2.915,
+  "end": 3.1
+ }
+]
