@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "he",
+  "start": 0.237,
+  "end": 0.434
+ },
+ {
+  "id": "w2",
+  "text": "hides.",
+  "start": 0.434,
+  "end": 0.73
+ },
+ {
+  "id": "w3",
+  "text": "Behind",
+  "start": 0.93,
+  "end": 1.314
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.314,
+  "end": 1.458
+ },
+ {
+  "id": "w5",
+  "text": "ketupat.",
+  "start": 1.458,
+  "end": 1.89
+ },
+ {
+  "id": "w6",
+  "text": "Under",
+  "start": 2.11,
+  "end": 2.34
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.34,
+  "end": 2.478
+ },
+ {
+  "id": "w8",
+  "text": "table.",
+  "start": 2.478,
+  "end": 2.8
+ },
+ {
+  "id": "w9",
+  "text": "Inside",
+  "start": 3.07,
+  "end": 3.515
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.515,
+  "end": 3.705
+ },
+ {
+  "id": "w11",
+  "text": "rendang.",
+  "start": 3.705,
+  "end": 4.15
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Every",
+  "start": 0.03,
+  "end": 0.345
+ },
+ {
+  "id": "w1",
+  "text": "Raya.",
+  "start": 0.345,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "Same",
+  "start": 0.84,
+  "end": 1.22
+ },
+ {
+  "id": "w3",
+  "text": "auntie.",
+  "start": 1.22,
+  "end": 1.6
+ },
+ {
+  "id": "w4",
+  "text": "Same",
+  "start": 1.69,
+  "end": 1.99
+ },
+ {
+  "id": "w5",
+  "text": "question.",
+  "start": 1.99,
+  "end": 2.53
+ }
+]

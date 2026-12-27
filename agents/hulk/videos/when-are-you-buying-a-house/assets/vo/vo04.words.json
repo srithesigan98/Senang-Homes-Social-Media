@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "She",
+  "start": 0.03,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "finds",
+  "start": 0.222,
+  "end": 0.558
+ },
+ {
+  "id": "w2",
+  "text": "him.",
+  "start": 0.558,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "Every",
+  "start": 0.92,
+  "end": 1.265
+ },
+ {
+  "id": "w4",
+  "text": "time.",
+  "start": 1.265,
+  "end": 1.61
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.89,
+  "end": 2.091
+ },
+ {
+  "id": "w6",
+  "text": "gives",
+  "start": 2.091,
+  "end": 2.343
+ },
+ {
+  "id": "w7",
+  "text": "him",
+  "start": 2.343,
+  "end": 2.545
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.545,
+  "end": 2.696
+ },
+ {
+  "id": "w9",
+  "text": "green",
+  "start": 2.696,
+  "end": 2.998
+ },
+ {
+  "id": "w10",
+  "text": "packet.",
+  "start": 2.998,
+  "end": 3.3
+ }
+]

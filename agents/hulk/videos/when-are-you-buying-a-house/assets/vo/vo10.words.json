@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "When",
+  "start": 0.05,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "are",
+  "start": 0.237,
+  "end": 0.425
+ },
+ {
+  "id": "w2",
+  "text": "you",
+  "start": 0.425,
+  "end": 0.613
+ },
+ {
+  "id": "w3",
+  "text": "buying",
+  "start": 0.613,
+  "end": 0.894
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 0.894,
+  "end": 1.034
+ },
+ {
+  "id": "w5",
+  "text": "second",
+  "start": 1.034,
+  "end": 1.363
+ },
+ {
+  "id": "w6",
+  "text": "one?",
+  "start": 1.363,
+  "end": 1.55
+ }
+]

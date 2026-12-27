@@ -542,7 +542,7 @@ calendar:
     - {date: 2027-03-10, slug: when-are-you-buying-a-house, type: education, angle: curiosity-loop,
        title: "When are you buying a house?", object: "a green packet with RM10 in it, and 4,999 more to go",
        project: videos/when-are-you-buying-a-house,
-       note: "Hari Raya Aidilfitri, day 1; flat kurzgesagt look, hornbill as the lead; owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: planned}
+       note: "Hari Raya Aidilfitri, day 1; flat kurzgesagt look, hornbill as the lead, two English Kokoro voices, 38 s seamless loop, follow CTA (no keyword); owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: ready}
     - {date: 2027-03-11, slug: forty-guests-one-condo, type: property, angle: curiosity-loop,
        title: "40 guests are coming. Where do they sit?", object: "forty pairs of shoes in one condo corridor",
        project: videos/forty-guests-one-condo,

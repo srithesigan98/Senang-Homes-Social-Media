@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.211
+ },
+ {
+  "id": "w1",
+  "text": "half",
+  "start": 0.211,
+  "end": 0.44
+ },
+ {
+  "id": "w2",
+  "text": "million",
+  "start": 0.44,
+  "end": 0.84
+ },
+ {
+  "id": "w3",
+  "text": "ringgit",
+  "start": 0.84,
+  "end": 1.297
+ },
+ {
+  "id": "w4",
+  "text": "home",
+  "start": 1.297,
+  "end": 1.582
+ },
+ {
+  "id": "w5",
+  "text": "usually",
+  "start": 1.582,
+  "end": 2.153
+ },
+ {
+  "id": "w6",
+  "text": "needs",
+  "start": 2.153,
+  "end": 2.496
+ },
+ {
+  "id": "w7",
+  "text": "ten",
+  "start": 2.496,
+  "end": 2.725
+ },
+ {
+  "id": "w8",
+  "text": "percent",
+  "start": 2.725,
+  "end": 3.124
+ },
+ {
+  "id": "w9",
+  "text": "down.",
+  "start": 3.124,
+  "end": 3.41
+ },
+ {
+  "id": "w10",
+  "text": "That's",
+  "start": 3.78,
+  "end": 4.075
+ },
+ {
+  "id": "w11",
+  "text": "five",
+  "start": 4.075,
+  "end": 4.37
+ },
+ {
+  "id": "w12",
+  "text": "thousand",
+  "start": 4.37,
+  "end": 4.843
+ },
+ {
+  "id": "w13",
+  "text": "green",
+  "start": 4.843,
+  "end": 5.197
+ },
+ {
+  "id": "w14",
+  "text": "packets.",
+  "start": 5.197,
+  "end": 5.61
+ }
+]
