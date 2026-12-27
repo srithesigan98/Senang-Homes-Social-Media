@@ -648,6 +648,14 @@ calendar:
        title: "At 11pm your karaoke has to whisper", object: "a karaoke microphone as a stadium star that shrinks when a goose pops out of the cuckoo clock",
        project: videos/your-karaoke-has-to-whisper,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 10 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-19, slug: your-front-door-has-two-faces, type: education, angle: curiosity-loop,
+       title: "You can't pick the colour of your own front door", object: "a condo front door with a tie outside and a pink mohawk inside",
+       project: videos/your-front-door-has-two-faces,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-laws 8, 11, 27 and 29 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-26, slug: your-stove-needs-a-babysitter, type: education, angle: curiosity-loop,
+       title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
+       project: videos/your-stove-needs-a-babysitter,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 18 quoted from the Strata Management Regulations 2015; no fire officer has looked at it; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
