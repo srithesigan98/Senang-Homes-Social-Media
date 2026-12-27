@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Termites.",
+  "start": 0.04,
+  "end": 0.606
+ },
+ {
+  "id": "w1",
+  "text": "Rats.",
+  "start": 0.606,
+  "end": 0.92
+ },
+ {
+  "id": "w2",
+  "text": "Insects.",
+  "start": 1.03,
+  "end": 1.56
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.81,
+  "end": 1.95
+ },
+ {
+  "id": "w4",
+  "text": "whole",
+  "start": 1.95,
+  "end": 2.183
+ },
+ {
+  "id": "w5",
+  "text": "guest",
+  "start": 2.183,
+  "end": 2.417
+ },
+ {
+  "id": "w6",
+  "text": "list.",
+  "start": 2.417,
+  "end": 2.65
+ }
+]
