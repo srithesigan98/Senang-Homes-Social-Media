@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "Who",
+  "start": 0.05,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "else",
+  "start": 0.228,
+  "end": 0.406
+ },
+ {
+  "id": "w2",
+  "text": "needs",
+  "start": 0.406,
+  "end": 0.672
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.672,
+  "end": 0.806
+ },
+ {
+  "id": "w4",
+  "text": "babysitter?",
+  "start": 0.806,
+  "end": 1.25
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.45,
+  "end": 1.637
+ },
+ {
+  "id": "w6",
+  "text": "iron.",
+  "start": 1.637,
+  "end": 1.95
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.22,
+  "end": 2.382
+ },
+ {
+  "id": "w8",
+  "text": "candle.",
+  "start": 2.382,
+  "end": 2.76
+ },
+ {
+  "id": "w9",
+  "text": "The",
+  "start": 2.95,
+  "end": 3.133
+ },
+ {
+  "id": "w10",
+  "text": "air",
+  "start": 3.133,
+  "end": 3.315
+ },
+ {
+  "id": "w11",
+  "text": "fryer.",
+  "start": 3.315,
+  "end": 3.68
+ },
+ {
+  "id": "w12",
+  "text": "Even",
+  "start": 3.95,
+  "end": 4.268
+ },
+ {
+  "id": "w13",
+  "text": "your",
+  "start": 4.268,
+  "end": 4.479
+ },
+ {
+  "id": "w14",
+  "text": "hair",
+  "start": 4.479,
+  "end": 4.691
+ },
+ {
+  "id": "w15",
+  "text": "straightener.",
+  "start": 4.691,
+  "end": 5.22
+ }
+]
