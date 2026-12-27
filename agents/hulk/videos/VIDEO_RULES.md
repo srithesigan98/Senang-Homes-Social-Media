@@ -31,7 +31,7 @@ How the four video sessions make their films, written down on 27 December 2026 s
 
 **How the cycle runs.** The owner set the mix and that it repeats. The steps are **[Suggestion]**.
 
-1. **Same order every round:** fact, project, story, fact, project, story, fact, project, fact, project. Two films of one type never follow each other, also from one round to the next.
+1. **Same order every round:** fact, project, story, fact, project, story, fact, project, fact, project. Two new films of one type never follow each other. Swap two films when a taken day gets in the way.
 2. **Projects:** pick four with no film of their own yet. When every listed project has one, start again with a new angle.
 3. **Facts:** where possible, the fact is about the place next door to the project that follows it.
 4. **Stories:** two parts of one story, or two separate stories.
@@ -186,13 +186,14 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 ## 10. Calendar
 
 - **[Owner]** One film a day at 8:30 pm Malaysia time, on Threads, Facebook, YouTube, Instagram and TikTok.
-- **[Owner]** Build first, then ask for a date. Nothing goes on the calendar until the owner approves the day.
+- **[Owner]** A video that already has a day keeps it. If the day you want is taken, use another empty day (27 Dec 2026).
+- **[Habit]** Days for the cycle are held with `status: planned`, which posts nothing. A film becomes `ready` only after the owner has seen it.
 - The calendar is `profiles/senang-homes/video_plan.yaml` on `main`, and all sessions share it. Take the newest copy just before saving, and stop if the change would remove another session's line.
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
-- Free days on 27 December: 17, 18, 20 to 23, 25, and 27 to 30 April 2027, then May except the 3rd and 10th. Every day before 17 April is taken.
+- Round 1 holds 17, 18, 20 to 23, 25, and 27 to 29 April 2027. The next empty days are 30 April, then May except the 3rd and 10th (27 December).
 - **[Owner]** The scheduled task that builds a flat cartoon every five hours stays on flat cartoons only (27 Dec 2026). It makes more facts than the mix can use, so only 4 of every 10 new dates go to them. The rest wait.
-- From 28 December the calendar holds 91 education films and 24 property films. To reach the new mix before April, approved films have to swap days, and the owner decides which.
+- From 28 December the calendar holds 91 education films and 24 property films. They stay where they are, so the new mix starts on 17 April.
 
 ## 11. Where the sessions do not agree
 
@@ -253,5 +254,5 @@ Series and part, if any:
 2. Research it and put every claim with its source in SCRIPT.md.
 3. Build it: voice, word timings, picture, music, captions.
 4. Do every check in section 9 and write REVIEW.md.
-5. Send me the video and suggest a free date. Do not schedule it until I say yes.
+5. Send me the video. Use its held day, or another empty day if that one is taken. Mark it ready only after I have seen it.
 ```

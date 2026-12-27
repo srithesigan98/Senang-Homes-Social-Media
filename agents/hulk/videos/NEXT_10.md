@@ -4,10 +4,10 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 | Round | Films | Where it stands on 27 December 2026 |
 |---|---|---|
-| 1 | The ten below | Ideas ready, nothing made |
+| 1 | The ten below | Days held on the calendar, 17 to 29 April 2027. Films not made yet |
 | 2 | [Draft](#round-2-draft) further down | Topics only |
 
-**Nothing here is made or scheduled.** The facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
+**No video here is finished.** The held days post nothing until a film is marked ready. The facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
 
 ## Round 1, in posting order
 
@@ -23,6 +23,18 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 | 8 | Project, paper collage | "Your neighbour is 14 kilometres long." | **Hana Hills**, Taman Melawati: near the ridge, 297 homes, 50 m rooftop pool | Next door to film 7 |
 | 9 | Fact, hornbill | "Three train lines meet at this man." | Chan Sow Lin, tin miner and "Father of Iron Works" | Station names, 3 |
 | 10 | Project, paper collage | "This semi-D needs a lift." | **AOSIS Mont' Kiara**: a semi-D house lifted into a tower. The developer says two homes per wing | One-off |
+
+**Held days (2027).** Videos that already had a day did not move.
+
+| Day | Film | Day | Film |
+|---|---|---|---|
+| Sat 17 April | 1, Abdullah Hukum | Fri 23 April | 6, stolen land part 2 |
+| Sun 18 April | 2, Viia Residence | Sun 25 April | 10, AOSIS |
+| Tue 20 April | 3, stolen land part 1 | Tue 27 April | 7, quartz ridge |
+| Wed 21 April | 4, Conlay | Wed 28 April | 8, Hana Hills |
+| Thu 22 April | 5, The Conlay | Thu 29 April | 9, Chan Sow Lin |
+
+AOSIS moved up to 25 April so that films 7 and 8 stay on neighbouring days.
 
 None of these four projects has its own film yet. Two are finished homes that people can view now (Viia and The Conlay).
 
