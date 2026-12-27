@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "No",
+  "start": 0.04,
+  "end": 0.315
+ },
+ {
+  "id": "w1",
+  "text": "yes?",
+  "start": 0.315,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "They",
+  "start": 0.71,
+  "end": 0.899
+ },
+ {
+  "id": "w3",
+  "text": "can",
+  "start": 0.899,
+  "end": 1.087
+ },
+ {
+  "id": "w4",
+  "text": "send",
+  "start": 1.087,
+  "end": 1.323
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.323,
+  "end": 1.464
+ },
+ {
+  "id": "w6",
+  "text": "letter.",
+  "start": 1.464,
+  "end": 1.7
+ },
+ {
+  "id": "w7",
+  "text": "Take",
+  "start": 1.96,
+  "end": 2.158
+ },
+ {
+  "id": "w8",
+  "text": "it",
+  "start": 2.158,
+  "end": 2.276
+ },
+ {
+  "id": "w9",
+  "text": "down",
+  "start": 2.276,
+  "end": 2.474
+ },
+ {
+  "id": "w10",
+  "text": "yourself,",
+  "start": 2.474,
+  "end": 2.83
+ },
+ {
+  "id": "w11",
+  "text": "by",
+  "start": 2.92,
+  "end": 3.117
+ },
+ {
+  "id": "w12",
+  "text": "this",
+  "start": 3.117,
+  "end": 3.314
+ },
+ {
+  "id": "w13",
+  "text": "date.",
+  "start": 3.314,
+  "end": 3.56
+ }
+]

@@ -1,0 +1,46 @@
+# Post copy for "This house has a ghost. Does the seller have to tell you?" Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 7 April 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-ghost-comes-with-the-house.mp4
+cover: senang-homes-video-ghost-comes-with-the-house-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    This house has a ghost. Does the seller have to tell you? 👻
+    Usually, no. In Malaysia, keeping quiet is not the same as lying. The law book even has an example: a man sells a sick horse, says nothing, and it isn't fraud.
+    But lying is. So ask. Did someone die here? Does it flood?
+    And here's the trick, right from the law book. Text them: "If you keep quiet, I'll take it there's no ghost." Now their silence is an answer.
+    Follow Senang Homes for more info.
+  instagram: |-
+    👻 THIS HOUSE HAS A GHOST. DOES THE SELLER HAVE TO TELL YOU?
+
+    Usually, NO. In Malaysia, keeping quiet is not the same as lying.
+
+    🐴 The law even has an example. A man sells a sick horse. He knows, and says nothing. That's not fraud.
+
+    🤥 But LYING is. So ask:
+    • Did someone die here?
+    • Does it flood?
+
+    If they lie, and that's why you bought it, you may be able to cancel the deal. Painting over the damp on purpose can be fraud too.
+
+    📱 And here's a trick, right from the law book. Send this:
+    "If you keep quiet, I'll take it there's no ghost."
+    Now their silence is an answer.
+
+    Send this to someone who is house hunting. 👇
+    Follow Senang Homes for more info.
+
+    Contracts Act 1950, Sections 17 and 19. A court may have to decide. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    👻 This house has a ghost. Does the seller have to tell you?
+
+    Usually, no. In Malaysia, keeping quiet is not the same as lying. But lying is. So ask.
+
+    The trick, right from the law book: "If you keep quiet, I'll take it there's no ghost." Now their silence is an answer.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "it's",
+  "start": 0.2,
+  "end": 0.371
+ },
+ {
+  "id": "w2",
+  "text": "not",
+  "start": 0.371,
+  "end": 0.584
+ },
+ {
+  "id": "w3",
+  "text": "just",
+  "start": 0.584,
+  "end": 0.839
+ },
+ {
+  "id": "w4",
+  "text": "kitchens.",
+  "start": 0.839,
+  "end": 1.18
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.49,
+  "end": 1.624
+ },
+ {
+  "id": "w6",
+  "text": "new",
+  "start": 1.624,
+  "end": 1.804
+ },
+ {
+  "id": "w7",
+  "text": "roof",
+  "start": 1.804,
+  "end": 2.028
+ },
+ {
+  "id": "w8",
+  "text": "over",
+  "start": 2.028,
+  "end": 2.252
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.252,
+  "end": 2.386
+ },
+ {
+  "id": "w10",
+  "text": "porch,",
+  "start": 2.386,
+  "end": 2.7
+ },
+ {
+  "id": "w11",
+  "text": "can",
+  "start": 2.86,
+  "end": 3.114
+ },
+ {
+  "id": "w12",
+  "text": "count",
+  "start": 3.114,
+  "end": 3.496
+ },
+ {
+  "id": "w13",
+  "text": "too.",
+  "start": 3.496,
+  "end": 3.75
+ }
+]

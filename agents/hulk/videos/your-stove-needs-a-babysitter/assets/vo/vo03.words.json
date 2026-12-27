@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.247
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.247,
+  "end": 0.41
+ },
+ {
+  "id": "w2",
+  "text": "by-law.",
+  "start": 0.41,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "If",
+  "start": 1.05,
+  "end": 1.186
+ },
+ {
+  "id": "w4",
+  "text": "it",
+  "start": 1.186,
+  "end": 1.322
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.322,
+  "end": 1.503
+ },
+ {
+  "id": "w6",
+  "text": "overheat,",
+  "start": 1.503,
+  "end": 1.91
+ },
+ {
+  "id": "w7",
+  "text": "somebody",
+  "start": 2.03,
+  "end": 2.449
+ },
+ {
+  "id": "w8",
+  "text": "has",
+  "start": 2.449,
+  "end": 2.635
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.635,
+  "end": 2.821
+ },
+ {
+  "id": "w10",
+  "text": "stay",
+  "start": 2.821,
+  "end": 3.054
+ },
+ {
+  "id": "w11",
+  "text": "with",
+  "start": 3.054,
+  "end": 3.24
+ },
+ {
+  "id": "w12",
+  "text": "it.",
+  "start": 3.24,
+  "end": 3.38
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.235
+ },
+ {
+  "id": "w1",
+  "text": "it's",
+  "start": 0.235,
+  "end": 0.43
+ },
+ {
+  "id": "w2",
+  "text": "due",
+  "start": 0.43,
+  "end": 0.625
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.625,
+  "end": 0.771
+ },
+ {
+  "id": "w4",
+  "text": "2032.",
+  "start": 0.771,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.81,
+  "end": 2.005
+ },
+ {
+  "id": "w6",
+  "text": "he's",
+  "start": 2.005,
+  "end": 2.249
+ },
+ {
+  "id": "w7",
+  "text": "waiting.",
+  "start": 2.249,
+  "end": 2.59
+ },
+ {
+  "id": "w8",
+  "text": "In",
+  "start": 2.82,
+  "end": 2.992
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 2.992,
+  "end": 3.165
+ },
+ {
+  "id": "w10",
+  "text": "bucket.",
+  "start": 3.165,
+  "end": 3.51
+ }
+]

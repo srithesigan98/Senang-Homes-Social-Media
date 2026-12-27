@@ -1,0 +1,134 @@
+[
+ {
+  "id": "w0",
+  "text": "Ignore",
+  "start": 0.03,
+  "end": 0.325
+ },
+ {
+  "id": "w1",
+  "text": "it,",
+  "start": 0.325,
+  "end": 0.452
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.452,
+  "end": 0.62
+ },
+ {
+  "id": "w3",
+  "text": "they",
+  "start": 0.62,
+  "end": 0.789
+ },
+ {
+  "id": "w4",
+  "text": "can",
+  "start": 0.789,
+  "end": 0.958
+ },
+ {
+  "id": "w5",
+  "text": "come",
+  "start": 0.958,
+  "end": 1.126
+ },
+ {
+  "id": "w6",
+  "text": "and",
+  "start": 1.126,
+  "end": 1.295
+ },
+ {
+  "id": "w7",
+  "text": "do",
+  "start": 1.295,
+  "end": 1.464
+ },
+ {
+  "id": "w8",
+  "text": "it.",
+  "start": 1.464,
+  "end": 1.59
+ },
+ {
+  "id": "w9",
+  "text": "Then",
+  "start": 1.95,
+  "end": 2.14
+ },
+ {
+  "id": "w10",
+  "text": "you",
+  "start": 2.14,
+  "end": 2.33
+ },
+ {
+  "id": "w11",
+  "text": "pay.",
+  "start": 2.33,
+  "end": 2.52
+ },
+ {
+  "id": "w12",
+  "text": "For",
+  "start": 2.78,
+  "end": 2.988
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 2.988,
+  "end": 3.112
+ },
+ {
+  "id": "w14",
+  "text": "hammer.",
+  "start": 3.112,
+  "end": 3.32
+ },
+ {
+  "id": "w15",
+  "text": "The",
+  "start": 3.52,
+  "end": 3.715
+ },
+ {
+  "id": "w16",
+  "text": "lorry.",
+  "start": 3.715,
+  "end": 4.04
+ },
+ {
+  "id": "w17",
+  "text": "Even",
+  "start": 4.2,
+  "end": 4.514
+ },
+ {
+  "id": "w18",
+  "text": "for",
+  "start": 4.514,
+  "end": 4.777
+ },
+ {
+  "id": "w19",
+  "text": "storing",
+  "start": 4.777,
+  "end": 5.196
+ },
+ {
+  "id": "w20",
+  "text": "your",
+  "start": 5.196,
+  "end": 5.406
+ },
+ {
+  "id": "w21",
+  "text": "fridge.",
+  "start": 5.406,
+  "end": 5.72
+ }
+]

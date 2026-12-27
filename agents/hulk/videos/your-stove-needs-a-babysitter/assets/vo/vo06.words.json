@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Viewing",
+  "start": 0.05,
+  "end": 0.353
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.353,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "condo?",
+  "start": 0.483,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "Meet",
+  "start": 0.99,
+  "end": 1.273
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.273,
+  "end": 1.442
+ },
+ {
+  "id": "w5",
+  "text": "red",
+  "start": 1.442,
+  "end": 1.668
+ },
+ {
+  "id": "w6",
+  "text": "team",
+  "start": 1.668,
+  "end": 1.951
+ },
+ {
+  "id": "w7",
+  "text": "first.",
+  "start": 1.951,
+  "end": 2.29
+ },
+ {
+  "id": "w8",
+  "text": "One",
+  "start": 2.58,
+  "end": 2.824
+ },
+ {
+  "id": "w9",
+  "text": "missing?",
+  "start": 2.824,
+  "end": 3.19
+ },
+ {
+  "id": "w10",
+  "text": "Ask",
+  "start": 3.29,
+  "end": 3.605
+ },
+ {
+  "id": "w11",
+  "text": "why.",
+  "start": 3.605,
+  "end": 3.92
+ }
+]

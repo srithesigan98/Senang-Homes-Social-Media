@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.04,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "have",
+  "start": 0.226,
+  "end": 0.412
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.412,
+  "end": 0.598
+ },
+ {
+  "id": "w3",
+  "text": "be",
+  "start": 0.598,
+  "end": 0.784
+ },
+ {
+  "id": "w4",
+  "text": "eighteen.",
+  "start": 0.784,
+  "end": 1.11
+ },
+ {
+  "id": "w5",
+  "text": "Before",
+  "start": 1.38,
+  "end": 1.768
+ },
+ {
+  "id": "w6",
+  "text": "that,",
+  "start": 1.768,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "your",
+  "start": 2.15,
+  "end": 2.346
+ },
+ {
+  "id": "w8",
+  "text": "name",
+  "start": 2.346,
+  "end": 2.591
+ },
+ {
+  "id": "w9",
+  "text": "can't",
+  "start": 2.591,
+  "end": 2.836
+ },
+ {
+  "id": "w10",
+  "text": "go",
+  "start": 2.836,
+  "end": 3.033
+ },
+ {
+  "id": "w11",
+  "text": "on",
+  "start": 3.033,
+  "end": 3.18
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.18,
+  "end": 3.327
+ },
+ {
+  "id": "w13",
+  "text": "title.",
+  "start": 3.327,
+  "end": 3.67
+ }
+]

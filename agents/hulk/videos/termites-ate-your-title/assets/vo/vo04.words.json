@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.211
+ },
+ {
+  "id": "w1",
+  "text": "that's",
+  "start": 0.211,
+  "end": 0.437
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.437,
+  "end": 0.572
+ },
+ {
+  "id": "w3",
+  "text": "one",
+  "start": 0.572,
+  "end": 0.753
+ },
+ {
+  "id": "w4",
+  "text": "that",
+  "start": 0.753,
+  "end": 0.934
+ },
+ {
+  "id": "w5",
+  "text": "counts.",
+  "start": 0.934,
+  "end": 1.25
+ },
+ {
+  "id": "w6",
+  "text": "Your",
+  "start": 1.51,
+  "end": 1.747
+ },
+ {
+  "id": "w7",
+  "text": "name",
+  "start": 1.747,
+  "end": 2.042
+ },
+ {
+  "id": "w8",
+  "text": "is",
+  "start": 2.042,
+  "end": 2.22
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.22,
+  "end": 2.398
+ },
+ {
+  "id": "w10",
+  "text": "there,",
+  "start": 2.398,
+  "end": 2.634
+ },
+ {
+  "id": "w11",
+  "text": "safe.",
+  "start": 2.634,
+  "end": 2.93
+ }
+]

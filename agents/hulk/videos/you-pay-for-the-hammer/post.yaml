@@ -1,0 +1,48 @@
+# Post copy for "The council can knock down your new kitchen. And send you the bill." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 14 April 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-you-pay-for-the-hammer.mp4
+cover: senang-homes-video-you-pay-for-the-hammer-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    The council can knock down your new kitchen. And send you the bill. 🔨
+    To build at home, you need a yes from the council first. On paper. And it's not just kitchens. A new roof over the porch can count too.
+    No yes? They can send a letter: take it down yourself, by this date. Ignore it, and they can do it for you. Then you pay. For the hammer. The lorry. Even for storing your fridge.
+    The scary part? Maybe the old owner built it. The letter can still come to you.
+    So before you buy, ask for the approved plan. And count the rooms.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🔨 THE COUNCIL CAN KNOCK DOWN YOUR NEW KITCHEN. AND SEND YOU THE BILL.
+
+    To build at home, you need a YES from the council first. On paper.
+
+    🏠 And it's not just kitchens. A new roof over the porch can count too.
+
+    No yes? They can send a letter: take it down yourself, by this date.
+
+    Ignore it, and they can come and do it. Then YOU pay for:
+    🔨 The hammer
+    🚚 The lorry
+    🧊 Even storing your fridge
+
+    😱 Now the scary part. Maybe you didn't build it. The old owner did. The letter can still come to you.
+
+    ✅ So before you buy, ask for the APPROVED PLAN. And count the rooms. One too many? Ask why.
+
+    Send this to someone who just started renovating. 👇
+    Follow Senang Homes for more info.
+
+    Street, Drainage and Building Act 1974, Sections 70 and 72, Peninsular Malaysia. For work done without approval. Rules for small works differ, so ask your own council. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🔨 The council can knock down your new kitchen. And send you the bill.
+
+    To build at home, you need a yes from the council first. On paper. No yes? You can be told to take it down.
+
+    And if the old owner built it, the letter can still come to you. So before you buy, ask for the approved plan. And count the rooms.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes

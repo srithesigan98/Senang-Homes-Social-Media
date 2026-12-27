@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "His",
+  "start": 0.04,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "new",
+  "start": 0.28,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "office?",
+  "start": 0.52,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "Kuala",
+  "start": 1.13,
+  "end": 1.492
+ },
+ {
+  "id": "w4",
+  "text": "Lumpur's",
+  "start": 1.492,
+  "end": 1.906
+ },
+ {
+  "id": "w5",
+  "text": "financial",
+  "start": 1.906,
+  "end": 2.424
+ },
+ {
+  "id": "w6",
+  "text": "district.",
+  "start": 2.424,
+  "end": 2.89
+ }
+]

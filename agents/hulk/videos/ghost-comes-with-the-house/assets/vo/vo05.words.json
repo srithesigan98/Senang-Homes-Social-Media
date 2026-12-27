@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.04,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "they",
+  "start": 0.236,
+  "end": 0.498
+ },
+ {
+  "id": "w2",
+  "text": "lie,",
+  "start": 0.498,
+  "end": 0.76
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 0.92,
+  "end": 1.101
+ },
+ {
+  "id": "w4",
+  "text": "that's",
+  "start": 1.101,
+  "end": 1.327
+ },
+ {
+  "id": "w5",
+  "text": "why",
+  "start": 1.327,
+  "end": 1.508
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.508,
+  "end": 1.688
+ },
+ {
+  "id": "w7",
+  "text": "bought",
+  "start": 1.688,
+  "end": 1.914
+ },
+ {
+  "id": "w8",
+  "text": "it,",
+  "start": 1.914,
+  "end": 2.05
+ },
+ {
+  "id": "w9",
+  "text": "you",
+  "start": 2.34,
+  "end": 2.508
+ },
+ {
+  "id": "w10",
+  "text": "may",
+  "start": 2.508,
+  "end": 2.675
+ },
+ {
+  "id": "w11",
+  "text": "be",
+  "start": 2.675,
+  "end": 2.843
+ },
+ {
+  "id": "w12",
+  "text": "able",
+  "start": 2.843,
+  "end": 3.094
+ },
+ {
+  "id": "w13",
+  "text": "to",
+  "start": 3.094,
+  "end": 3.262
+ },
+ {
+  "id": "w14",
+  "text": "cancel",
+  "start": 3.262,
+  "end": 3.555
+ },
+ {
+  "id": "w15",
+  "text": "the",
+  "start": 3.555,
+  "end": 3.681
+ },
+ {
+  "id": "w16",
+  "text": "deal.",
+  "start": 3.681,
+  "end": 3.89
+ }
+]

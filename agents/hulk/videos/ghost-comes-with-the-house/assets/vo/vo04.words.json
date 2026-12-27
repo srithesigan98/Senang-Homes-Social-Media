@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.271
+ },
+ {
+  "id": "w1",
+  "text": "lying",
+  "start": 0.271,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "is.",
+  "start": 0.617,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "So",
+  "start": 0.9,
+  "end": 1.18
+ },
+ {
+  "id": "w4",
+  "text": "ask.",
+  "start": 1.18,
+  "end": 1.46
+ },
+ {
+  "id": "w5",
+  "text": "Did",
+  "start": 1.8,
+  "end": 2.011
+ },
+ {
+  "id": "w6",
+  "text": "someone",
+  "start": 2.011,
+  "end": 2.379
+ },
+ {
+  "id": "w7",
+  "text": "die",
+  "start": 2.379,
+  "end": 2.589
+ },
+ {
+  "id": "w8",
+  "text": "here?",
+  "start": 2.589,
+  "end": 2.8
+ },
+ {
+  "id": "w9",
+  "text": "Does",
+  "start": 2.89,
+  "end": 3.1
+ },
+ {
+  "id": "w10",
+  "text": "it",
+  "start": 3.1,
+  "end": 3.258
+ },
+ {
+  "id": "w11",
+  "text": "flood?",
+  "start": 3.258,
+  "end": 3.52
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.217,
+  "end": 0.357
+ },
+ {
+  "id": "w2",
+  "text": "baby",
+  "start": 0.357,
+  "end": 0.637
+ },
+ {
+  "id": "w3",
+  "text": "can't",
+  "start": 0.637,
+  "end": 0.87
+ },
+ {
+  "id": "w4",
+  "text": "sign",
+  "start": 0.87,
+  "end": 1.103
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.103,
+  "end": 1.243
+ },
+ {
+  "id": "w6",
+  "text": "contract.",
+  "start": 1.243,
+  "end": 1.71
+ },
+ {
+  "id": "w7",
+  "text": "Nice",
+  "start": 1.99,
+  "end": 2.307
+ },
+ {
+  "id": "w8",
+  "text": "try,",
+  "start": 2.307,
+  "end": 2.623
+ },
+ {
+  "id": "w9",
+  "text": "crayon.",
+  "start": 2.623,
+  "end": 3.13
+ }
+]

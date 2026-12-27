@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "same",
+  "start": 0.2,
+  "end": 0.483
+ },
+ {
+  "id": "w2",
+  "text": "group",
+  "start": 0.483,
+  "end": 0.823
+ },
+ {
+  "id": "w3",
+  "text": "finished",
+  "start": 0.823,
+  "end": 1.22
+ },
+ {
+  "id": "w4",
+  "text": "One",
+  "start": 1.22,
+  "end": 1.447
+ },
+ {
+  "id": "w5",
+  "text": "Equine",
+  "start": 1.447,
+  "end": 1.843
+ },
+ {
+  "id": "w6",
+  "text": "15",
+  "start": 1.843,
+  "end": 2.297
+ },
+ {
+  "id": "w7",
+  "text": "months",
+  "start": 2.297,
+  "end": 2.637
+ },
+ {
+  "id": "w8",
+  "text": "early.",
+  "start": 2.637,
+  "end": 2.92
+ },
+ {
+  "id": "w9",
+  "text": "He",
+  "start": 3.27,
+  "end": 3.478
+ },
+ {
+  "id": "w10",
+  "text": "checked.",
+  "start": 3.478,
+  "end": 3.79
+ }
+]
