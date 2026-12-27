@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Inside?",
+  "start": 0.03,
+  "end": 0.39
+ },
+ {
+  "id": "w1",
+  "text": "650",
+  "start": 0.39,
+  "end": 1.574
+ },
+ {
+  "id": "w2",
+  "text": "square",
+  "start": 1.574,
+  "end": 1.883
+ },
+ {
+  "id": "w3",
+  "text": "feet.",
+  "start": 1.883,
+  "end": 2.14
+ },
+ {
+  "id": "w4",
+  "text": "16",
+  "start": 2.45,
+  "end": 2.945
+ },
+ {
+  "id": "w5",
+  "text": "each.",
+  "start": 2.945,
+  "end": 3.22
+ },
+ {
+  "id": "w6",
+  "text": "Smaller",
+  "start": 3.52,
+  "end": 3.913
+ },
+ {
+  "id": "w7",
+  "text": "than",
+  "start": 3.913,
+  "end": 4.137
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 4.137,
+  "end": 4.305
+ },
+ {
+  "id": "w9",
+  "text": "single",
+  "start": 4.305,
+  "end": 4.698
+ },
+ {
+  "id": "w10",
+  "text": "mattress.",
+  "start": 4.698,
+  "end": 5.09
+ }
+]

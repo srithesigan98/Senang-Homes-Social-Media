@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "First,",
+  "start": 0.05,
+  "end": 0.414
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.414,
+  "end": 0.596
+ },
+ {
+  "id": "w2",
+  "text": "shoes.",
+  "start": 0.596,
+  "end": 0.9
+ },
+ {
+  "id": "w3",
+  "text": "80",
+  "start": 1.15,
+  "end": 1.438
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.438,
+  "end": 1.61
+ },
+ {
+  "id": "w5",
+  "text": "them.",
+  "start": 1.61,
+  "end": 1.84
+ },
+ {
+  "id": "w6",
+  "text": "All",
+  "start": 1.95,
+  "end": 2.133
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.133,
+  "end": 2.27
+ },
+ {
+  "id": "w8",
+  "text": "way",
+  "start": 2.27,
+  "end": 2.452
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.452,
+  "end": 2.635
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.635,
+  "end": 2.772
+ },
+ {
+  "id": "w11",
+  "text": "lift.",
+  "start": 2.772,
+  "end": 3.0
+ }
+]

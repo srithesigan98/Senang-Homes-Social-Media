@@ -1,0 +1,48 @@
+# Post copy for "He sold his land to go to Mecca" (hand-painted animated cinema look). Sources for every claim: SCRIPT.md. No home projects.
+# TikTok: no money amounts. Never say the pilgrimage was the mistake. Never call the farmer a real person.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-he-sold-his-land.mp4
+cover: senang-homes-video-he-sold-his-land-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    He sold his land to go to Mecca.
+    A rice field used to be a savings account. So when their turn came, many villagers sold it. They came home as Haji, and the field was somebody else's.
+    In 1959, a young lecturer, Ungku Aziz, sent the government a plan: save a little at a time, and keep the land. Today it's Tabung Haji.
+    Did somebody in your family sell land for the haj?
+    Selamat Hari Raya Aidiladha. Follow senanghomes for more stories like this.
+  instagram: |-
+    HE SOLD HIS LAND TO GO TO MECCA.
+
+    In those days, a rice field was a savings account. So was the buffalo. And when his turn came, the savings had to be sold.
+
+    He went. It was everything he had hoped for. He came home, and people called him Haji.
+
+    Next morning, he walked to his field. It was somebody else's.
+
+    In 1959, a young lecturer, Ungku Aziz, sent the government a plan. Save a few coins at a time, and keep the land. It opened on 30 September 1963. 1,281 people came, with about RM36 each.
+
+    Today, it's called Tabung Haji.
+
+    Land is slow to buy, and quick to sell. Before you sell, ask what you will come home to.
+
+    Did somebody in your family sell land for the haj? Tell us their story.
+
+    Selamat Hari Raya Aidiladha. The farmer is made up, the story happened to many. Scenes are painted.
+
+    #HariRayaAidiladha #TabungHaji #SejarahMalaysia #tanah #SenangHomes
+  tiktok: |-
+    He sold his land to go to Mecca. He came home as Haji, and next morning his field was somebody else's. Many villagers paid this way, until a young lecturer sent the government a plan in 1959: save a few coins at a time, and keep the land. Did somebody in your family sell land for the haj? Follow senanghomes for more stories like this.
+    #HariRayaAidiladha #sejarah #tanah #kampung #SenangHomes
+  trial: |-
+    A RICE FIELD USED TO BE A SAVINGS ACCOUNT.
+
+    So when it was time to go to Mecca, many villagers sold it, and came home to a field that was somebody else's.
+
+    Then a young lecturer had an idea: save a few coins at a time, and keep the land.
+
+    Would you sell your land for one journey?
+
+    Selamat Hari Raya Aidiladha.
+
+    #HariRayaAidiladha #sejarah #tanah #SenangHomes

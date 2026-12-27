@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.215
+ },
+ {
+  "id": "w1",
+  "text": "those",
+  "start": 0.215,
+  "end": 0.522
+ },
+ {
+  "id": "w2",
+  "text": "days,",
+  "start": 0.522,
+  "end": 0.83
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 1.06,
+  "end": 1.23
+ },
+ {
+  "id": "w4",
+  "text": "rice",
+  "start": 1.23,
+  "end": 1.513
+ },
+ {
+  "id": "w5",
+  "text": "field",
+  "start": 1.513,
+  "end": 1.853
+ },
+ {
+  "id": "w6",
+  "text": "was",
+  "start": 1.853,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.08,
+  "end": 2.25
+ },
+ {
+  "id": "w8",
+  "text": "savings",
+  "start": 2.25,
+  "end": 2.703
+ },
+ {
+  "id": "w9",
+  "text": "account.",
+  "start": 2.703,
+  "end": 3.1
+ },
+ {
+  "id": "w10",
+  "text": "So",
+  "start": 3.44,
+  "end": 3.684
+ },
+ {
+  "id": "w11",
+  "text": "was",
+  "start": 3.684,
+  "end": 3.928
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.928,
+  "end": 4.112
+ },
+ {
+  "id": "w13",
+  "text": "buffalo.",
+  "start": 4.112,
+  "end": 4.6
+ }
+]

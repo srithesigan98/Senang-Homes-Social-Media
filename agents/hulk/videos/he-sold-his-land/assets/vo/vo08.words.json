@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Save",
+  "start": 0.04,
+  "end": 0.313
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.313,
+  "end": 0.477
+ },
+ {
+  "id": "w2",
+  "text": "few",
+  "start": 0.477,
+  "end": 0.751
+ },
+ {
+  "id": "w3",
+  "text": "coins",
+  "start": 0.751,
+  "end": 1.079
+ },
+ {
+  "id": "w4",
+  "text": "at",
+  "start": 1.079,
+  "end": 1.243
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.243,
+  "end": 1.407
+ },
+ {
+  "id": "w6",
+  "text": "time.",
+  "start": 1.407,
+  "end": 1.68
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.94,
+  "end": 2.159
+ },
+ {
+  "id": "w8",
+  "text": "keep",
+  "start": 2.159,
+  "end": 2.432
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.432,
+  "end": 2.596
+ },
+ {
+  "id": "w10",
+  "text": "land.",
+  "start": 2.596,
+  "end": 2.87
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.03,
+  "end": 0.213
+ },
+ {
+  "id": "w1",
+  "text": "young",
+  "start": 0.213,
+  "end": 0.457
+ },
+ {
+  "id": "w2",
+  "text": "lecturer",
+  "start": 0.457,
+  "end": 1.007
+ },
+ {
+  "id": "w3",
+  "text": "kept",
+  "start": 1.007,
+  "end": 1.312
+ },
+ {
+  "id": "w4",
+  "text": "hearing",
+  "start": 1.312,
+  "end": 1.678
+ },
+ {
+  "id": "w5",
+  "text": "this",
+  "start": 1.678,
+  "end": 1.923
+ },
+ {
+  "id": "w6",
+  "text": "story.",
+  "start": 1.923,
+  "end": 2.35
+ },
+ {
+  "id": "w7",
+  "text": "So",
+  "start": 2.74,
+  "end": 2.957
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.957,
+  "end": 3.12
+ },
+ {
+  "id": "w9",
+  "text": "1959,",
+  "start": 3.12,
+  "end": 4.15
+ },
+ {
+  "id": "w10",
+  "text": "he",
+  "start": 4.45,
+  "end": 4.646
+ },
+ {
+  "id": "w11",
+  "text": "sent",
+  "start": 4.646,
+  "end": 4.891
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 4.891,
+  "end": 5.038
+ },
+ {
+  "id": "w13",
+  "text": "government",
+  "start": 5.038,
+  "end": 5.528
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 5.528,
+  "end": 5.675
+ },
+ {
+  "id": "w15",
+  "text": "plan.",
+  "start": 5.675,
+  "end": 5.92
+ }
+]

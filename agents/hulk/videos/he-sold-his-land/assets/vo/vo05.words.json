@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.06,
+  "end": 0.297
+ },
+ {
+  "id": "w1",
+  "text": "came",
+  "start": 0.297,
+  "end": 0.594
+ },
+ {
+  "id": "w2",
+  "text": "home,",
+  "start": 0.594,
+  "end": 0.89
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 1.14,
+  "end": 1.367
+ },
+ {
+  "id": "w4",
+  "text": "people",
+  "start": 1.367,
+  "end": 1.763
+ },
+ {
+  "id": "w5",
+  "text": "called",
+  "start": 1.763,
+  "end": 2.103
+ },
+ {
+  "id": "w6",
+  "text": "him",
+  "start": 2.103,
+  "end": 2.33
+ },
+ {
+  "id": "w7",
+  "text": "Haji.",
+  "start": 2.33,
+  "end": 2.67
+ }
+]

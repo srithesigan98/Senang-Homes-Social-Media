@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w0",
+  "text": "Land",
+  "start": 0.03,
+  "end": 0.337
+ },
+ {
+  "id": "w1",
+  "text": "is",
+  "start": 0.337,
+  "end": 0.521
+ },
+ {
+  "id": "w2",
+  "text": "slow",
+  "start": 0.521,
+  "end": 0.829
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.829,
+  "end": 1.074
+ },
+ {
+  "id": "w4",
+  "text": "buy,",
+  "start": 1.074,
+  "end": 1.32
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.41,
+  "end": 1.612
+ },
+ {
+  "id": "w6",
+  "text": "quick",
+  "start": 1.612,
+  "end": 1.865
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 1.865,
+  "end": 2.068
+ },
+ {
+  "id": "w8",
+  "text": "sell.",
+  "start": 2.068,
+  "end": 2.27
+ },
+ {
+  "id": "w9",
+  "text": "So",
+  "start": 2.65,
+  "end": 2.848
+ },
+ {
+  "id": "w10",
+  "text": "before",
+  "start": 2.848,
+  "end": 3.194
+ },
+ {
+  "id": "w11",
+  "text": "you",
+  "start": 3.194,
+  "end": 3.392
+ },
+ {
+  "id": "w12",
+  "text": "sell,",
+  "start": 3.392,
+  "end": 3.59
+ },
+ {
+  "id": "w13",
+  "text": "ask",
+  "start": 3.82,
+  "end": 4.032
+ },
+ {
+  "id": "w14",
+  "text": "what",
+  "start": 4.032,
+  "end": 4.245
+ },
+ {
+  "id": "w15",
+  "text": "you",
+  "start": 4.245,
+  "end": 4.457
+ },
+ {
+  "id": "w16",
+  "text": "will",
+  "start": 4.457,
+  "end": 4.67
+ },
+ {
+  "id": "w17",
+  "text": "come",
+  "start": 4.67,
+  "end": 4.882
+ },
+ {
+  "id": "w18",
+  "text": "home",
+  "start": 4.882,
+  "end": 5.148
+ },
+ {
+  "id": "w19",
+  "text": "to.",
+  "start": 5.148,
+  "end": 5.36
+ }
+]

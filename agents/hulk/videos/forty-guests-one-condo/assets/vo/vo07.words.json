@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "67",
+  "start": 0.03,
+  "end": 0.764
+ },
+ {
+  "id": "w1",
+  "text": "each.",
+  "start": 0.764,
+  "end": 1.07
+ },
+ {
+  "id": "w2",
+  "text": "That's",
+  "start": 1.37,
+  "end": 1.637
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 1.637,
+  "end": 1.798
+ },
+ {
+  "id": "w4",
+  "text": "ping-pong",
+  "start": 1.798,
+  "end": 2.225
+ },
+ {
+  "id": "w5",
+  "text": "table",
+  "start": 2.225,
+  "end": 2.599
+ },
+ {
+  "id": "w6",
+  "text": "per",
+  "start": 2.599,
+  "end": 2.813
+ },
+ {
+  "id": "w7",
+  "text": "guest,",
+  "start": 2.813,
+  "end": 3.08
+ },
+ {
+  "id": "w8",
+  "text": "with",
+  "start": 3.28,
+  "end": 3.493
+ },
+ {
+  "id": "w9",
+  "text": "space",
+  "start": 3.493,
+  "end": 3.812
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 3.812,
+  "end": 4.024
+ },
+ {
+  "id": "w11",
+  "text": "spare.",
+  "start": 4.024,
+  "end": 4.29
+ }
+]

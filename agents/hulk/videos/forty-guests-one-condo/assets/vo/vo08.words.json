@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.224
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.224,
+  "end": 0.369
+ },
+ {
+  "id": "w2",
+  "text": "private",
+  "start": 0.369,
+  "end": 0.757
+ },
+ {
+  "id": "w3",
+  "text": "lift",
+  "start": 0.757,
+  "end": 0.999
+ },
+ {
+  "id": "w4",
+  "text": "lobby.",
+  "start": 0.999,
+  "end": 1.29
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.54,
+  "end": 1.739
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.739,
+  "end": 1.888
+ },
+ {
+  "id": "w7",
+  "text": "shoes",
+  "start": 1.888,
+  "end": 2.136
+ },
+ {
+  "id": "w8",
+  "text": "stay",
+  "start": 2.136,
+  "end": 2.384
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.384,
+  "end": 2.533
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.533,
+  "end": 2.682
+ },
+ {
+  "id": "w11",
+  "text": "family.",
+  "start": 2.682,
+  "end": 3.03
+ }
+]

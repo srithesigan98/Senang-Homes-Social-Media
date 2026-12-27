@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Next",
+  "start": 0.04,
+  "end": 0.357
+ },
+ {
+  "id": "w1",
+  "text": "morning,",
+  "start": 0.357,
+  "end": 0.78
+ },
+ {
+  "id": "w2",
+  "text": "he",
+  "start": 0.92,
+  "end": 1.107
+ },
+ {
+  "id": "w3",
+  "text": "walked",
+  "start": 1.107,
+  "end": 1.387
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.387,
+  "end": 1.573
+ },
+ {
+  "id": "w5",
+  "text": "his",
+  "start": 1.573,
+  "end": 1.76
+ },
+ {
+  "id": "w6",
+  "text": "field.",
+  "start": 1.76,
+  "end": 2.04
+ },
+ {
+  "id": "w7",
+  "text": "It",
+  "start": 2.37,
+  "end": 2.547
+ },
+ {
+  "id": "w8",
+  "text": "was",
+  "start": 2.547,
+  "end": 2.784
+ },
+ {
+  "id": "w9",
+  "text": "somebody",
+  "start": 2.784,
+  "end": 3.315
+ },
+ {
+  "id": "w10",
+  "text": "else's.",
+  "start": 3.315,
+  "end": 3.67
+ }
+]

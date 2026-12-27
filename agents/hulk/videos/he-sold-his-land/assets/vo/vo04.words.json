@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.05,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "went.",
+  "start": 0.259,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "It",
+  "start": 0.72,
+  "end": 0.861
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 0.861,
+  "end": 1.049
+ },
+ {
+  "id": "w4",
+  "text": "everything",
+  "start": 1.049,
+  "end": 1.426
+ },
+ {
+  "id": "w5",
+  "text": "he",
+  "start": 1.426,
+  "end": 1.614
+ },
+ {
+  "id": "w6",
+  "text": "had",
+  "start": 1.614,
+  "end": 1.802
+ },
+ {
+  "id": "w7",
+  "text": "hoped",
+  "start": 1.802,
+  "end": 2.085
+ },
+ {
+  "id": "w8",
+  "text": "for.",
+  "start": 2.085,
+  "end": 2.32
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.05,
+  "end": 0.292
+ },
+ {
+  "id": "w1",
+  "text": "sold",
+  "start": 0.292,
+  "end": 0.656
+ },
+ {
+  "id": "w2",
+  "text": "his",
+  "start": 0.656,
+  "end": 0.898
+ },
+ {
+  "id": "w3",
+  "text": "land",
+  "start": 0.898,
+  "end": 1.201
+ },
+ {
+  "id": "w4",
+  "text": "to",
+  "start": 1.201,
+  "end": 1.443
+ },
+ {
+  "id": "w5",
+  "text": "go",
+  "start": 1.443,
+  "end": 1.685
+ },
+ {
+  "id": "w6",
+  "text": "to",
+  "start": 1.685,
+  "end": 1.927
+ },
+ {
+  "id": "w7",
+  "text": "Mecca.",
+  "start": 1.927,
+  "end": 2.23
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.05,
+  "end": 0.316
+ },
+ {
+  "id": "w1",
+  "text": "uncle",
+  "start": 0.316,
+  "end": 0.714
+ },
+ {
+  "id": "w2",
+  "text": "gets",
+  "start": 0.714,
+  "end": 1.046
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 1.046,
+  "end": 1.245
+ },
+ {
+  "id": "w4",
+  "text": "bathtub.",
+  "start": 1.245,
+  "end": 1.71
+ }
+]

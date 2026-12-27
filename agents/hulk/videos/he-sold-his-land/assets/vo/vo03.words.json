@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "when",
+  "start": 0.265,
+  "end": 0.491
+ },
+ {
+  "id": "w2",
+  "text": "his",
+  "start": 0.491,
+  "end": 0.716
+ },
+ {
+  "id": "w3",
+  "text": "turn",
+  "start": 0.716,
+  "end": 0.998
+ },
+ {
+  "id": "w4",
+  "text": "came,",
+  "start": 0.998,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.57,
+  "end": 1.726
+ },
+ {
+  "id": "w6",
+  "text": "savings",
+  "start": 1.726,
+  "end": 2.143
+ },
+ {
+  "id": "w7",
+  "text": "had",
+  "start": 2.143,
+  "end": 2.351
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.351,
+  "end": 2.559
+ },
+ {
+  "id": "w9",
+  "text": "be",
+  "start": 2.559,
+  "end": 2.768
+ },
+ {
+  "id": "w10",
+  "text": "sold.",
+  "start": 2.768,
+  "end": 3.08
+ }
+]

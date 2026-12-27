@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Wait.",
+  "start": 0.02,
+  "end": 0.325
+ },
+ {
+  "id": "w1",
+  "text": "Who's",
+  "start": 0.325,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "at",
+  "start": 0.63,
+  "end": 0.812
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.812,
+  "end": 0.995
+ },
+ {
+  "id": "w4",
+  "text": "door?",
+  "start": 0.995,
+  "end": 1.3
+ }
+]
