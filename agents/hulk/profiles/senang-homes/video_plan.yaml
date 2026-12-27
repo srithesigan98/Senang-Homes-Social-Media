@@ -5,6 +5,9 @@
 # Supply: Codex makes education + property clips into Desktop/SENANG HOMES/Daily Social Content (town stories, made
 # locally in Blender, are paused). A Sunday intake checks facts, adds the Senang cover, rewrites captions and dates only
 # READY videos into the next free slot of their type, keeping >= 7 days queued. A slot with nothing ready posts nothing.
+# From 2026-12-27 (owner): new videos follow a repeating cycle of 10: 4 property (paper collage), 4 education = property facts (flat
+# cartoon, hornbill), 2 story = real market stories (hand-painted). Dated videos stay put; a new one takes another empty day.
+# How it runs: videos/VIDEO_RULES.md section 1. The current ten: videos/NEXT_10.md. status: planned = the day is held, nothing posts.
 # Property videos only for projects listed on senanghomes.com; no prices on screen (TikTok). Education facts are checked.
 # status: planned -> scripted -> approved -> ready -> posted
 # trial: true = Instagram trial reel only (non-followers first), posted next to the day's normal video
@@ -12,7 +15,7 @@
 # <slug>-trial entries, one a day in shuffled order = the owner's trial reels for the videos from 2 January 2027 on (owner, 2026-12-25);
 #   their caption is captions.trial in the same post.yaml. after: <slug> = held until that normal video is out, so holding it back holds this too
 
-rotation: {start: 2026-12-21, order: [education, property]}   # was [education, property, town-story] from 2026-12-18
+rotation: {start: 2027-04-20, order: [education, property, story, education, property, story, education, property, education, property]}   # the 10-film cycle (owner, 2026-12-27), see videos/VIDEO_RULES.md section 1; was [education, property] from 2026-12-21
 cadence: {daily: true, time: "20:30"}   # posted by .github/workflows/hulk-senang-homes-videos.yml (Worker-triggered daily)
 
 calendar:
@@ -700,14 +703,48 @@ calendar:
        title: "You can't pick the colour of your own front door", object: "a condo front door with a tie outside and a pink mohawk inside",
        project: videos/your-front-door-has-two-faces,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-laws 8, 11, 27 and 29 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-20, slug: stolen-land-part-1, type: story, angle: curiosity-loop,
+       title: "She never sold her land. It was sold anyway", object: "a land title signed by the wrong hand",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 3, real story part 1, hand-painted; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-21, slug: station-is-a-person, type: education, angle: curiosity-loop,
+       title: "This train station is a person", object: "a hornbill meets the man an LRT station is named after",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 1, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-22, slug: viia-one-suitcase, type: property, angle: curiosity-loop,
+       title: "The removal truck came. It carried one suitcase", object: "a removal truck with one small suitcase inside",
+       sheet_projects: ["Viia Residence"],
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 2, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-23, slug: stolen-land-part-2, type: story, angle: curiosity-loop,
+       title: "It took the court ten years to say: we got it wrong", object: "a land title going back to its owner",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 6, real story part 2, hand-painted, at most 3 days after part 1; plan in videos/NEXT_10.md", status: planned}
     - {date: 2027-04-24, slug: the-sea-took-this-garden, type: education, angle: curiosity-loop,
        title: "The sea took this garden", object: "grandfather and granddaughter look at the fence that walks into the sea",
        project: videos/the-sea-took-this-garden,
        note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 49 and 353 were read in the National Land Code; no lawyer or land surveyor has looked at it; the-sea-ate-your-garden (8 April) has the same law, keep them apart", status: ready}
+    - {date: 2027-04-25, slug: aosis-semi-d-lift, type: property, angle: curiosity-loop,
+       title: "This semi-D needs a lift", object: "a semi-D house lifted into a tower",
+       sheet_projects: ["AOSIS Mont' Kiara"],
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 10, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
     - {date: 2027-04-26, slug: your-stove-needs-a-babysitter, type: education, angle: curiosity-loop,
        title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
        project: videos/your-stove-needs-a-babysitter,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 18 quoted from the Strata Management Regulations 2015; no fire officer has looked at it; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-27, slug: station-is-a-policeman, type: education, angle: curiosity-loop,
+       title: "This MRT station is a policeman", object: "a colonial police chief standing in for an MRT station",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 4, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-28, slug: conlay-heated-pool, type: property, angle: curiosity-loop,
+       title: "Why does a pool in KL need a heater?", object: "a pool with a heater in a hot city",
+       sheet_projects: ["The Conlay"],
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 5, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-29, slug: crystal-wall-behind-kl, type: education, angle: curiosity-loop,
+       title: "There is a wall of crystal behind KL", object: "a hornbill flying along the quartz ridge",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 7, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-04-30, slug: hana-hills-long-neighbour, type: property, angle: curiosity-loop,
+       title: "Your neighbour is 14 kilometres long", object: "a condo beside a very long neighbour",
+       sheet_projects: ["Hana Hills"],
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 8, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-05-01, slug: three-lines-one-man, type: education, angle: curiosity-loop,
+       title: "Three train lines meet at this man", object: "Chan Sow Lin holding three train lines",
+       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 9, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
     - {date: 2027-05-03, slug: say-no-to-the-plumber, type: education, angle: curiosity-loop,
        title: "Say no to this plumber and you could go to jail", object: "an octopus plumber with a tool in every arm at a condo door",
        project: videos/say-no-to-the-plumber,
