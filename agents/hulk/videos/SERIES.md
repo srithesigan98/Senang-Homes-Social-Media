@@ -25,8 +25,8 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | on `main`, 3 May 2027 |
 | 18 | Your cat pushed the plant. You broke the rule | `the-cat-did-it` | on `main`, 10 May 2027 |
 | 19 | When are you buying a house? (Hari Raya) | `when-are-you-buying-a-house` | on `main`, 10 Mar 2027 |
-| 20 | Your condo is your castle. No moat allowed | `your-condo-is-your-castle` | built 27 Dec 2026, waiting for a date |
-| 21 | Whose cockroach is this? | `whose-cockroach-is-this` | built 27 Dec 2026, waiting for a date |
+| 20 | Your condo is your castle. No moat allowed | `your-condo-is-your-castle` | on `main`, 24 May 2027 |
+| 21 | Whose cockroach is this? | `whose-cockroach-is-this` | on `main`, 31 May 2027 |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 

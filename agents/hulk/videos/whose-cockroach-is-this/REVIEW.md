@@ -1,5 +1,5 @@
 # Review: Whose cockroach is this?
-- **Status:** built 27 Dec 2026, waiting for a date.
+- **Status:** built 27 Dec 2026, on the calendar for 31 May 2027, 8:30pm (owner, 2026-12-28).
 - **Built:** one walk of one cockroach through six rooms. At every corner the world rolls a quarter turn, once it falls down a drain into the next room. New: the cockroach with hat, bow tie and suitcase, a rat with sunglasses, a termite with a fork, a mosquito with a hat, a dance floor, a club door with a guest list, a rubbish bag that gets wrapped, a train in a pipe, a family dinner under the sink, five little cockroach flats under the floor. The birds and the drawing helpers are reused. Not copied from Kurzgesagt's own videos. No building or developer names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 36.0 s, 15.9 MB, -15.0 LUFS, peak -2.6 dB, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.8 dB. Last frame against first frame: 36.5 dB, the loop does not show. A speech-to-text pass on the mix gives the whole script back ("Senang" is heard as "Sunang"). No bird blinks on "time below zero" in the closing scene.
 - **`hyperframes check`:** 0 errors, 12 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

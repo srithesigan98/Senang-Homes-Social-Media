@@ -1,5 +1,5 @@
 # Review: Your condo is your castle. No moat allowed
-- **Status:** built 27 Dec 2026, waiting for a date.
+- **Status:** built 27 Dec 2026, on the calendar for 24 May 2027, 8:30pm (owner, 2026-12-28).
 - **Built:** one walk through eight rooms of a home that thinks it is a castle, with the neighbours' flats underneath, a zoom out to the whole building, and back to the corridor. New: a moat with a crocodile and a tide that drains and fills, a masked civet cat, mosquito knights with lances that bend, a macaque on the mesh, a little prince on a stick horse, a tower on wheels, a pink castle flat that turns plain, a net and a golden helmet, four grille designs. The birds and the drawing helpers are reused. Not copied from Kurzgesagt's own videos. No building or developer names or logos, no ringgit amounts.
 - **Measured:** 1080x1920, 30 fps, 38.0 s, 16.6 MB, -15.0 LUFS, peak -3.0 dB, no black or frozen stretches. The render came out at -13.1 LUFS, so the whole mix was turned down by 1.9 dB. Last frame against first frame: 36.1 dB, the loop does not show. A speech-to-text pass on the mix gives the whole script back ("Senang" is heard as "Sanang").
 - **`hyperframes check`:** 0 errors, 20 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
