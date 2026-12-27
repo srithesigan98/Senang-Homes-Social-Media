@@ -1,6 +1,6 @@
 # You can't pick the colour of your own front door
 
-**Status: built 26 Dec 2026, waiting for a date.**
+**Status: built 26 Dec 2026, on the calendar for 19 April 2027.**
 
 **Style:** the flat, colourful science-cartoon look of `who-builds-best` and the reels after it, same voice and birds. World, characters and copy are our own. Logo top right for the whole video.
 
