@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.27
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.27,
+  "end": 0.75
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.75,
+  "end": 0.93
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.93,
+  "end": 1.17
+ },
+ {
+  "id": "w4",
+  "text": "castle.",
+  "start": 1.17,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.83,
+  "end": 2.037
+ },
+ {
+  "id": "w6",
+  "text": "no",
+  "start": 2.037,
+  "end": 2.244
+ },
+ {
+  "id": "w7",
+  "text": "moat",
+  "start": 2.244,
+  "end": 2.503
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.503,
+  "end": 2.659
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.659,
+  "end": 2.814
+ },
+ {
+  "id": "w10",
+  "text": "corridor.",
+  "start": 2.814,
+  "end": 3.28
+ }
+]

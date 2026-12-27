@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.268
+ },
+ {
+  "id": "w1",
+  "text": "match",
+  "start": 0.268,
+  "end": 0.565
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.565,
+  "end": 0.744
+ },
+ {
+  "id": "w3",
+  "text": "building.",
+  "start": 0.744,
+  "end": 1.16
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.03,
+  "end": 0.367
+ },
+ {
+  "id": "w1",
+  "text": "with",
+  "start": 0.367,
+  "end": 0.592
+ },
+ {
+  "id": "w2",
+  "text": "small",
+  "start": 0.592,
+  "end": 0.929
+ },
+ {
+  "id": "w3",
+  "text": "kids?",
+  "start": 0.929,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "Ask",
+  "start": 1.44,
+  "end": 1.661
+ },
+ {
+  "id": "w5",
+  "text": "which",
+  "start": 1.661,
+  "end": 1.937
+ },
+ {
+  "id": "w6",
+  "text": "grille",
+  "start": 1.937,
+  "end": 2.213
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.213,
+  "end": 2.378
+ },
+ {
+  "id": "w8",
+  "text": "approved.",
+  "start": 2.378,
+  "end": 2.82
+ }
+]

@@ -25,11 +25,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | on `main`, 3 May 2027 |
 | 18 | Your cat pushed the plant. You broke the rule | `the-cat-did-it` | on `main`, 10 May 2027 |
 | 19 | When are you buying a house? (Hari Raya) | `when-are-you-buying-a-house` | on `main`, 10 Mar 2027 |
+| 20 | Your condo is your castle. No moat allowed | `your-condo-is-your-castle` | built 27 Dec 2026, waiting for a date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **What you may add without a fight: a lock, an insect screen, a child safety grille.** By-law 22(3) says an owner "may install" them, if they fit well, stay off the common property and match the building. Read it together with by-laws 11 and 29 (the outside look), and 13 (pest netting needs approval first).
 - **Whose cockroach is it?** By-law 13: every owner "shall take all necessary steps" against termites, rodents, pests and insects in their own home. By-law 3 is the other side: what the management must look after.
 - **One nail can flood three homes.** By-law 29(1): no hacking, drilling or nails within 300 mm of hidden pipes and wires, and the contractor must use a metal detector first. The building's plans are kept at the management office. `half-this-wall` uses the 30 cm in one line, so this one needs the detector and the plans as its story.
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.

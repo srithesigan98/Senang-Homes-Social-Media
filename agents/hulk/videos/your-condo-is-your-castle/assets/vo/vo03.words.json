@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "One.",
+  "start": 0.04,
+  "end": 0.84
+ },
+ {
+  "id": "w1",
+  "text": "Locks.",
+  "start": 0.84,
+  "end": 1.24
+ },
+ {
+  "id": "w2",
+  "text": "To",
+  "start": 1.24,
+  "end": 1.36
+ },
+ {
+  "id": "w3",
+  "text": "keep",
+  "start": 1.36,
+  "end": 1.54
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.54,
+  "end": 1.66
+ },
+ {
+  "id": "w5",
+  "text": "burglars",
+  "start": 1.66,
+  "end": 2.08
+ },
+ {
+  "id": "w6",
+  "text": "out.",
+  "start": 2.08,
+  "end": 2.38
+ }
+]

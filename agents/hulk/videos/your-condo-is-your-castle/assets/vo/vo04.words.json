@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Two.",
+  "start": 0.03,
+  "end": 0.52
+ },
+ {
+  "id": "w1",
+  "text": "Screens.",
+  "start": 0.84,
+  "end": 1.332
+ },
+ {
+  "id": "w2",
+  "text": "Against",
+  "start": 1.332,
+  "end": 1.763
+ },
+ {
+  "id": "w3",
+  "text": "mosquitoes.",
+  "start": 1.763,
+  "end": 2.44
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 2.71,
+  "end": 2.954
+ },
+ {
+  "id": "w5",
+  "text": "monkeys.",
+  "start": 2.954,
+  "end": 3.38
+ }
+]

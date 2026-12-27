@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.02,
+  "end": 0.175
+ },
+ {
+  "id": "w1",
+  "text": "by-laws",
+  "start": 0.175,
+  "end": 0.589
+ },
+ {
+  "id": "w2",
+  "text": "let",
+  "start": 0.589,
+  "end": 0.796
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.796,
+  "end": 1.003
+ },
+ {
+  "id": "w4",
+  "text": "defend",
+  "start": 1.003,
+  "end": 1.365
+ },
+ {
+  "id": "w5",
+  "text": "it.",
+  "start": 1.365,
+  "end": 1.52
+ },
+ {
+  "id": "w6",
+  "text": "In",
+  "start": 1.79,
+  "end": 1.995
+ },
+ {
+  "id": "w7",
+  "text": "three",
+  "start": 1.995,
+  "end": 2.338
+ },
+ {
+  "id": "w8",
+  "text": "ways.",
+  "start": 2.338,
+  "end": 2.68
+ }
+]
