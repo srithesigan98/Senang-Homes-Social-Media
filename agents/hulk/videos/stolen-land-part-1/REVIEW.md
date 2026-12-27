@@ -1,0 +1,14 @@
+# Review: She never sold her land. It was sold anyway. (part 1)
+- **Status:** built 27 Dec 2026. Holds 20 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Built:** ten paintings made for this film with our own prompts, new music in 24 bars, new lettering. Not copied from any studio's film, character or place.
+- **Retouched by hand:** the made-up writing on the transfer paper was cleared, so the pen signs an empty sheet with the heading "Transfer of land"; the bench had two judges and now has three, as the real one; three stray letters on the buyer's jacket were painted over; one of the four listeners got a missing eye.
+- **Render:** the raw file is 158 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Measured:** 1080x1920, 30 fps, 48.1 s, 31 MB, -14.8 LUFS, peak -2.8 dB, no black or frozen stretches. The last frame and the first show the same picture. Speech-to-text gives all ten lines back right, except the brand name, which it hears as "Penang Holmes".
+- **`hyperframes check`:** 0 errors, 12 warnings, all kept (overlapping sound tails, dense captions track, the caption column near TikTok's right edge). Contrast 18 of 18.
+- **Looked at:** more than 60 stills while building, then two frames per second of the final render, the loop and the cover.
+- **Fixed on the way:** the first paintings looked like a picture book, not like the earlier hand-painted films, and were made again; the depth effect tore the chains of the scale, the palm leaves and the straw hat, so it is much smaller in those scenes; the desk bent while the hand signed; the captions covered both faces on the scale, so the camera now holds them below the text.
+- **Not done:** nobody has listened to it. No lawyer has read it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** the film is about Peninsular Malaysia's land law from December 2000 to January 2010, and the small print says so. Three newspaper and bar pages (Penang, the month of the decision) were read only as search results. "Nine years" is right; the calendar title of part 2 says "ten years" and should be changed when part 2 is made.
+- **Respect:** no names, no company, no amount of money. The captions name the case, because it is public law. She did not live to hear the last decision; the film leaves that out.
+- **Weakest shot:** 16 to 20 s, the land register; the clerk moves little.
+- **Overlap:** none of the scheduled films tells this case.

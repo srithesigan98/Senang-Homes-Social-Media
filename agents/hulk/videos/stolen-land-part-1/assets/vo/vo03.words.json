@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.04,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "somebody",
+  "start": 0.28,
+  "end": 0.82
+ },
+ {
+  "id": "w2",
+  "text": "came",
+  "start": 0.82,
+  "end": 1.12
+ },
+ {
+  "id": "w3",
+  "text": "along,",
+  "start": 1.12,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "using",
+  "start": 1.68,
+  "end": 2.083
+ },
+ {
+  "id": "w5",
+  "text": "her",
+  "start": 2.083,
+  "end": 2.312
+ },
+ {
+  "id": "w6",
+  "text": "name.",
+  "start": 2.312,
+  "end": 2.6
+ }
+]
