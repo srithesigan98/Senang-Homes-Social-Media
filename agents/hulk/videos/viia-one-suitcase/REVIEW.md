@@ -1,0 +1,12 @@
+# Review: The removal truck came. It carried one suitcase.
+- **Status:** built 27 Dec 2026. Holds 22 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Built:** new for this film: the truck, the suitcase that feels things, the uncle in the lift, the fridge, the inside of the empty truck, the tower lift, the home that opens like a pop-up card, the lost phone, the tower in a bow, the crossed-out brochure, the cupboard, the toilet, the station in a songkok, the floor plan sheet and the bed. The buyer, neighbours, sofa, pot and phone are prints from earlier paper films. New tune, 20 bars.
+- **Render:** the raw file is 91 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Measured:** 1080x1920, 30 fps, 39.8 s, 25 MB, -14.9 LUFS, peak -3.0 dB, no black or frozen stretches. The last frame and the first show the same picture; the truck moves by a few pixels. Speech-to-text gives the closing lines back right ("VIIA" is heard as "via", which is how it is said).
+- **`hyperframes check`:** 0 errors, 33 warnings about overlapping sound tails and a dense timeline, 2 about the logo edge (3 px) and the small print near the left edge; all kept. Contrast 20 of 20.
+- **Looked at:** every scene in stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Not done:** nobody has listened to it. Nobody at the developer has seen it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** "furnished" comes from the tag on our own project page. Which furniture is included is not confirmed, so the film says "ask which furniture is included". Ask the sales team before this goes out, and check that Type A is still available.
+- **Comment word:** VIIA already gets a reply on Instagram from the GENERAL message (chat button first). It does not send the floor plan by itself.
+- **Weakest shot:** 16 to 19 s, the tape measure over the sofa; the quietest two seconds of the film.
+- **Overlap:** the station is told in full in `station-is-a-person`, which posts the day before.

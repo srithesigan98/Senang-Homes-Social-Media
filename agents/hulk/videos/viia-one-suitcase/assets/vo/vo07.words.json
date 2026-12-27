@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.209
+ },
+ {
+  "id": "w1",
+  "text": "station",
+  "start": 0.209,
+  "end": 0.685
+ },
+ {
+  "id": "w2",
+  "text": "next",
+  "start": 0.685,
+  "end": 1.043
+ },
+ {
+  "id": "w3",
+  "text": "door",
+  "start": 1.043,
+  "end": 1.34
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.34,
+  "end": 1.519
+ },
+ {
+  "id": "w5",
+  "text": "named",
+  "start": 1.519,
+  "end": 1.877
+ },
+ {
+  "id": "w6",
+  "text": "after",
+  "start": 1.877,
+  "end": 2.174
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.174,
+  "end": 2.353
+ },
+ {
+  "id": "w8",
+  "text": "person.",
+  "start": 2.353,
+  "end": 2.77
+ },
+ {
+  "id": "w9",
+  "text": "That's",
+  "start": 3.12,
+  "end": 3.392
+ },
+ {
+  "id": "w10",
+  "text": "another",
+  "start": 3.392,
+  "end": 3.719
+ },
+ {
+  "id": "w11",
+  "text": "video.",
+  "start": 3.719,
+  "end": 4.1
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "636",
+  "start": 0.03,
+  "end": 1.522
+ },
+ {
+  "id": "w1",
+  "text": "square",
+  "start": 1.522,
+  "end": 1.854
+ },
+ {
+  "id": "w2",
+  "text": "feet.",
+  "start": 1.854,
+  "end": 2.13
+ },
+ {
+  "id": "w3",
+  "text": "Enough",
+  "start": 2.42,
+  "end": 2.659
+ },
+ {
+  "id": "w4",
+  "text": "for",
+  "start": 2.659,
+  "end": 2.898
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 2.898,
+  "end": 3.041
+ },
+ {
+  "id": "w6",
+  "text": "life.",
+  "start": 3.041,
+  "end": 3.28
+ },
+ {
+  "id": "w7",
+  "text": "Not",
+  "start": 3.62,
+  "end": 3.881
+ },
+ {
+  "id": "w8",
+  "text": "enough",
+  "start": 3.881,
+  "end": 4.141
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 4.141,
+  "end": 4.35
+ },
+ {
+  "id": "w10",
+  "text": "lose",
+  "start": 4.35,
+  "end": 4.611
+ },
+ {
+  "id": "w11",
+  "text": "your",
+  "start": 4.611,
+  "end": 4.819
+ },
+ {
+  "id": "w12",
+  "text": "phone.",
+  "start": 4.819,
+  "end": 5.08
+ }
+]
