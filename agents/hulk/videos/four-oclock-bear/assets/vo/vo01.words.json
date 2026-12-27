@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Every",
+  "start": 0.04,
+  "end": 0.355
+ },
+ {
+  "id": "w1",
+  "text": "day",
+  "start": 0.355,
+  "end": 0.606
+ },
+ {
+  "id": "w2",
+  "text": "at",
+  "start": 0.606,
+  "end": 0.795
+ },
+ {
+  "id": "w3",
+  "text": "four,",
+  "start": 0.795,
+  "end": 1.11
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.41,
+  "end": 1.581
+ },
+ {
+  "id": "w5",
+  "text": "bear",
+  "start": 1.581,
+  "end": 1.809
+ },
+ {
+  "id": "w6",
+  "text": "walks",
+  "start": 1.809,
+  "end": 2.151
+ },
+ {
+  "id": "w7",
+  "text": "into",
+  "start": 2.151,
+  "end": 2.436
+ },
+ {
+  "id": "w8",
+  "text": "this",
+  "start": 2.436,
+  "end": 2.664
+ },
+ {
+  "id": "w9",
+  "text": "condo.",
+  "start": 2.664,
+  "end": 3.12
+ }
+]

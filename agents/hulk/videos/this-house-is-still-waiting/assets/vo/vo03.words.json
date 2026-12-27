@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "rain",
+  "start": 0.228,
+  "end": 0.541
+ },
+ {
+  "id": "w2",
+  "text": "moved",
+  "start": 0.541,
+  "end": 0.917
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.917,
+  "end": 1.104
+ },
+ {
+  "id": "w4",
+  "text": "first.",
+  "start": 1.104,
+  "end": 1.48
+ },
+ {
+  "id": "w5",
+  "text": "Then",
+  "start": 1.77,
+  "end": 2.032
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.032,
+  "end": 2.228
+ },
+ {
+  "id": "w7",
+  "text": "ferns.",
+  "start": 2.228,
+  "end": 2.62
+ },
+ {
+  "id": "w8",
+  "text": "Then",
+  "start": 2.95,
+  "end": 3.162
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.162,
+  "end": 3.32
+ },
+ {
+  "id": "w10",
+  "text": "pair",
+  "start": 3.32,
+  "end": 3.532
+ },
+ {
+  "id": "w11",
+  "text": "of",
+  "start": 3.532,
+  "end": 3.691
+ },
+ {
+  "id": "w12",
+  "text": "hornbills.",
+  "start": 3.691,
+  "end": 4.22
+ }
+]

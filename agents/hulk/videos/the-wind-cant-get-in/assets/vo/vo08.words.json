@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Hold",
+  "start": 0.05,
+  "end": 0.368
+ },
+ {
+  "id": "w1",
+  "text": "up",
+  "start": 0.368,
+  "end": 0.527
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.527,
+  "end": 0.686
+ },
+ {
+  "id": "w3",
+  "text": "strip",
+  "start": 0.686,
+  "end": 1.003
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.003,
+  "end": 1.162
+ },
+ {
+  "id": "w5",
+  "text": "paper.",
+  "start": 1.162,
+  "end": 1.48
+ },
+ {
+  "id": "w6",
+  "text": "If",
+  "start": 1.8,
+  "end": 1.992
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 1.992,
+  "end": 2.183
+ },
+ {
+  "id": "w8",
+  "text": "dances,",
+  "start": 2.183,
+  "end": 2.63
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.89,
+  "end": 3.069
+ },
+ {
+  "id": "w10",
+  "text": "wind",
+  "start": 3.069,
+  "end": 3.367
+ },
+ {
+  "id": "w11",
+  "text": "likes",
+  "start": 3.367,
+  "end": 3.724
+ },
+ {
+  "id": "w12",
+  "text": "this",
+  "start": 3.724,
+  "end": 3.962
+ },
+ {
+  "id": "w13",
+  "text": "home.",
+  "start": 3.962,
+  "end": 4.26
+ }
+]

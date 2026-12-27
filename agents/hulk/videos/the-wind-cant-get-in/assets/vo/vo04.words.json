@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.03,
+  "end": 0.434
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.434,
+  "end": 0.637
+ },
+ {
+  "id": "w2",
+  "text": "wind",
+  "start": 0.637,
+  "end": 0.974
+ },
+ {
+  "id": "w3",
+  "text": "never",
+  "start": 0.974,
+  "end": 1.311
+ },
+ {
+  "id": "w4",
+  "text": "comes",
+  "start": 1.311,
+  "end": 1.648
+ },
+ {
+  "id": "w5",
+  "text": "in,",
+  "start": 1.648,
+  "end": 1.85
+ },
+ {
+  "id": "w6",
+  "text": "unless",
+  "start": 2.12,
+  "end": 2.437
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.437,
+  "end": 2.596
+ },
+ {
+  "id": "w8",
+  "text": "can",
+  "start": 2.596,
+  "end": 2.807
+ },
+ {
+  "id": "w9",
+  "text": "see",
+  "start": 2.807,
+  "end": 3.019
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.019,
+  "end": 3.177
+ },
+ {
+  "id": "w11",
+  "text": "way",
+  "start": 3.177,
+  "end": 3.389
+ },
+ {
+  "id": "w12",
+  "text": "out.",
+  "start": 3.389,
+  "end": 3.6
+ }
+]

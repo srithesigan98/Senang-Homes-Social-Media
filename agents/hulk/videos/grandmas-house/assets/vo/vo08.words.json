@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.397
+ },
+ {
+  "id": "w1",
+  "text": "an",
+  "start": 0.397,
+  "end": 0.576
+ },
+ {
+  "id": "w2",
+  "text": "inherited",
+  "start": 0.576,
+  "end": 1.172
+ },
+ {
+  "id": "w3",
+  "text": "house?",
+  "start": 1.172,
+  "end": 1.47
+ },
+ {
+  "id": "w4",
+  "text": "Ask",
+  "start": 1.77,
+  "end": 2.009
+ },
+ {
+  "id": "w5",
+  "text": "whose",
+  "start": 2.009,
+  "end": 2.308
+ },
+ {
+  "id": "w6",
+  "text": "name",
+  "start": 2.308,
+  "end": 2.606
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.606,
+  "end": 2.785
+ },
+ {
+  "id": "w8",
+  "text": "on",
+  "start": 2.785,
+  "end": 2.964
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.964,
+  "end": 3.144
+ },
+ {
+  "id": "w10",
+  "text": "title",
+  "start": 3.144,
+  "end": 3.562
+ },
+ {
+  "id": "w11",
+  "text": "today.",
+  "start": 3.562,
+  "end": 3.92
+ }
+]

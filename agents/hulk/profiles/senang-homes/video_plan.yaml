@@ -624,6 +624,10 @@ calendar:
        title: "Who's cooking in your house?", object: "a young bidder at the gate of the house he just won, somebody cooks in the lit window",
        project: videos/whos-cooking-inside,
        note: "hand-painted animated film look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; what a lelong buyer takes over was read through search only; won-now-run (12 March) has the 120 days and the deposit", status: ready}
+    - {date: 2027-04-01, slug: grandmas-house, type: education, angle: curiosity-loop,
+       title: "We can't sell Grandma's house", object: "a girl looking up at her grandmother's kampung house",
+       project: videos/grandmas-house,
+       note: "hand-painted animated film look with our own characters, English Kokoro voice, 41 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 346 and 348 were read in the National Land Code, the rest through search only; no lawyer has looked at it", status: ready}
     - {date: 2027-04-02, slug: land-with-no-road, type: education, angle: curiosity-loop,
        title: "You can't get to this land", object: "a buyer at the fence of a lovely plot with no road in",
        project: videos/land-with-no-road,
@@ -640,42 +644,30 @@ calendar:
        title: "Your towel is not allowed out", object: "a towel with sunglasses and a swim ring that climbs over the balcony and gets stopped by a goose",
        project: videos/your-towel-is-not-allowed-out,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 15 quoted from the Strata Management Regulations 2015; the line-up joke is also in your-shoes-break-the-rules (20 February)", status: ready}
-    - {date: 2027-04-06, slug: capybara-quits-japan, type: property, angle: curiosity-loop,
-       title: "This capybara just quit Japan", object: "a deadpan capybara with a yuzu on his head holds up a letter that says I QUIT in a hot spring", sheet_projects: [Beverly Residence],
-       project: videos/capybara-quits-japan,
-       note: "paper cut, Vox style, English Kokoro voice, 43.2 s seamless loop; owner approved the date 2026-12-27; second Beverly film after court-in-the-sky (18 Feb); no prices on screen; before it posts: the developer confirms 38, 3 and 90 degrees and that the onsen can be booked for one person (read through search only, from an agent's listing), and that agents may advertise it and use the building picture; the BEVERLY reply in Zernio is still switched on; recheck RM1,712,270 in the IG caption and Q2 2032 on senanghomes.com; not built yet, never say which floor the onsen is on, never promise a view or the completion date", status: ready}
-    - {date: 2027-04-07, slug: ghost-comes-with-the-house, type: education, angle: curiosity-loop,
-       title: "This house has a ghost. Does the seller have to tell you?", object: "a ghost waving from the roof of a house for sale",
-       project: videos/ghost-comes-with-the-house,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved 6 April on 2026-12-27, moved one day because the capybara film was merged for 6 April first; no prices, project or developer names; no money amounts; Contracts Act 1950 sections 17 and 19; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-08, slug: the-sea-ate-your-garden, type: education, angle: curiosity-loop,
-       title: "The sea just ate your garden. It's not yours any more.", object: "a wave with teeth biting off a garden",
-       project: videos/the-sea-ate-your-garden,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 49 and 353; about 15% of the coast is from the National Coastal Erosion Study 2015; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-10, slug: termites-ate-your-title, type: education, angle: curiosity-loop,
-       title: "Termites ate your land title. Is the house still yours?", object: "termites with bibs and forks eating a land title",
-       project: videos/termites-ate-your-title,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 85 to 89 and 166 to 169; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-06, slug: four-oclock-bear, type: education, angle: curiosity-loop,
+       title: "Every day at 4, a bear comes in", object: "a golden bear as big as the room steps in from a condo balcony",
+       project: videos/four-oclock-bear,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; the afternoon sun in a west-facing home; sources read through search only, see SCRIPT.md", status: ready}
+    - {date: 2027-04-08, slug: the-wind-cant-get-in, type: education, angle: curiosity-loop,
+       title: "The wind can't get in", object: "a big glassy bird, the wind, waits at the only open window of a hot room",
+       project: videos/the-wind-cant-get-in,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; cross ventilation and what to try at a viewing; sources read through search only, see SCRIPT.md", status: ready}
+    - {date: 2027-04-10, slug: the-sea-took-this-garden, type: education, angle: curiosity-loop,
+       title: "The sea took this garden", object: "grandfather and granddaughter look at the fence that walks into the sea",
+       project: videos/the-sea-took-this-garden,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 49 and 353 were read in the National Land Code; no lawyer or land surveyor has looked at it", status: ready}
     - {date: 2027-04-12, slug: your-karaoke-has-to-whisper, type: education, angle: curiosity-loop,
        title: "At 11pm your karaoke has to whisper", object: "a karaoke microphone as a stadium star that shrinks when a goose pops out of the cuckoo clock",
        project: videos/your-karaoke-has-to-whisper,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 10 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-14, slug: you-pay-for-the-hammer, type: education, angle: curiosity-loop,
-       title: "The council can knock down your new kitchen. And send you the bill.", object: "a smiling hammer in a council cap",
-       project: videos/you-pay-for-the-hammer,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; Street, Drainage and Building Act 1974 sections 70 and 72; rules for small works differ by council; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-16, slug: your-baby-cant-own-a-house, type: education, angle: curiosity-loop,
-       title: "Your baby can't own a house.", object: "a baby chick in a nappy reaching for a house with a key",
-       project: videos/your-baby-cant-own-a-house,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; no money amounts; National Land Code sections 43, 205, 320 and 344, Age of Majority Act 1971, Contracts Act 1950 section 11; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-19, slug: your-front-door-has-two-faces, type: education, angle: curiosity-loop,
-       title: "You can't pick the colour of your own front door", object: "a condo front door with a tie outside and a pink mohawk inside",
-       project: videos/your-front-door-has-two-faces,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-laws 8, 11, 27 and 29 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
-    - {date: 2027-04-26, slug: your-stove-needs-a-babysitter, type: education, angle: curiosity-loop,
-       title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
-       project: videos/your-stove-needs-a-babysitter,
-       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 18 quoted from the Strata Management Regulations 2015; no fire officer has looked at it; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-13, slug: this-hill-is-asleep, type: education, angle: curiosity-loop,
+       title: "This hill is asleep", object: "a sleeping pangolin as big as a hill with a house on its back",
+       project: videos/this-hill-is-asleep,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; weep holes, warning signs, ask an engineer; sources read through search only; no engineer has looked at it", status: ready}
+    - {date: 2027-04-15, slug: this-house-is-still-waiting, type: education, angle: curiosity-loop,
+       title: "This house is still waiting", object: "a man with an umbrella in front of a house nobody finished",
+       project: videos/this-house-is-still-waiting,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; developer licence, advertising permit, Teduh; sources read through search only; check these names again just before it posts, a new property development law is planned", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.198
+ },
+ {
+  "id": "w1",
+  "text": "came",
+  "start": 0.198,
+  "end": 0.478
+ },
+ {
+  "id": "w2",
+  "text": "over",
+  "start": 0.478,
+  "end": 0.758
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.758,
+  "end": 0.926
+ },
+ {
+  "id": "w4",
+  "text": "sea,",
+  "start": 0.926,
+  "end": 1.15
+ },
+ {
+  "id": "w5",
+  "text": "over",
+  "start": 1.46,
+  "end": 1.772
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.772,
+  "end": 1.958
+ },
+ {
+  "id": "w7",
+  "text": "hills,",
+  "start": 1.958,
+  "end": 2.27
+ },
+ {
+  "id": "w8",
+  "text": "all",
+  "start": 2.47,
+  "end": 2.687
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.687,
+  "end": 2.85
+ },
+ {
+  "id": "w10",
+  "text": "way",
+  "start": 2.85,
+  "end": 3.067
+ },
+ {
+  "id": "w11",
+  "text": "to",
+  "start": 3.067,
+  "end": 3.283
+ },
+ {
+  "id": "w12",
+  "text": "this",
+  "start": 3.283,
+  "end": 3.5
+ },
+ {
+  "id": "w13",
+  "text": "window.",
+  "start": 3.5,
+  "end": 3.88
+ }
+]

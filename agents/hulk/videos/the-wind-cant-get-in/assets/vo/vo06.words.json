@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Builders",
+  "start": 0.04,
+  "end": 0.456
+ },
+ {
+  "id": "w1",
+  "text": "call",
+  "start": 0.456,
+  "end": 0.752
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.752,
+  "end": 0.931
+ },
+ {
+  "id": "w3",
+  "text": "cross",
+  "start": 0.931,
+  "end": 1.228
+ },
+ {
+  "id": "w4",
+  "text": "ventilation.",
+  "start": 1.228,
+  "end": 1.94
+ },
+ {
+  "id": "w5",
+  "text": "Old",
+  "start": 2.32,
+  "end": 2.617
+ },
+ {
+  "id": "w6",
+  "text": "kampung",
+  "start": 2.617,
+  "end": 3.033
+ },
+ {
+  "id": "w7",
+  "text": "houses",
+  "start": 3.033,
+  "end": 3.448
+ },
+ {
+  "id": "w8",
+  "text": "just",
+  "start": 3.448,
+  "end": 3.805
+ },
+ {
+  "id": "w9",
+  "text": "call",
+  "start": 3.805,
+  "end": 4.102
+ },
+ {
+  "id": "w10",
+  "text": "it,",
+  "start": 4.102,
+  "end": 4.28
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 4.57,
+  "end": 4.776
+ },
+ {
+  "id": "w12",
+  "text": "good",
+  "start": 4.776,
+  "end": 5.051
+ },
+ {
+  "id": "w13",
+  "text": "afternoon.",
+  "start": 5.051,
+  "end": 5.67
+ }
+]

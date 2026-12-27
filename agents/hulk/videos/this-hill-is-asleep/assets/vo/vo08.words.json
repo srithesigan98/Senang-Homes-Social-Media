@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.292
+ },
+ {
+  "id": "w1",
+  "text": "ask",
+  "start": 0.292,
+  "end": 0.554
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 0.554,
+  "end": 0.751
+ },
+ {
+  "id": "w3",
+  "text": "engineer,",
+  "start": 0.751,
+  "end": 1.34
+ },
+ {
+  "id": "w4",
+  "text": "how",
+  "start": 1.6,
+  "end": 1.849
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.849,
+  "end": 2.036
+ },
+ {
+  "id": "w6",
+  "text": "hill",
+  "start": 2.036,
+  "end": 2.285
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.285,
+  "end": 2.472
+ },
+ {
+  "id": "w8",
+  "text": "sleeping.",
+  "start": 2.472,
+  "end": 2.97
+ }
+]

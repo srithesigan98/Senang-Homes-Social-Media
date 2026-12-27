@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.06,
+  "end": 0.284
+ },
+ {
+  "id": "w1",
+  "text": "never",
+  "start": 0.284,
+  "end": 0.564
+ },
+ {
+  "id": "w2",
+  "text": "knocks.",
+  "start": 0.564,
+  "end": 0.9
+ },
+ {
+  "id": "w3",
+  "text": "He",
+  "start": 1.15,
+  "end": 1.348
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.348,
+  "end": 1.497
+ },
+ {
+  "id": "w5",
+  "text": "as",
+  "start": 1.497,
+  "end": 1.646
+ },
+ {
+  "id": "w6",
+  "text": "big",
+  "start": 1.646,
+  "end": 1.844
+ },
+ {
+  "id": "w7",
+  "text": "as",
+  "start": 1.844,
+  "end": 1.993
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 1.993,
+  "end": 2.142
+ },
+ {
+  "id": "w9",
+  "text": "room.",
+  "start": 2.142,
+  "end": 2.39
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 2.62,
+  "end": 2.887
+ },
+ {
+  "id": "w11",
+  "text": "very,",
+  "start": 2.887,
+  "end": 3.22
+ },
+ {
+  "id": "w12",
+  "text": "very",
+  "start": 3.32,
+  "end": 3.684
+ },
+ {
+  "id": "w13",
+  "text": "warm.",
+  "start": 3.684,
+  "end": 4.12
+ }
+]

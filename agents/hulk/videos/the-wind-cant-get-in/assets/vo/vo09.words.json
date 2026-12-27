@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Of",
+  "start": 0.03,
+  "end": 0.21
+ },
+ {
+  "id": "w1",
+  "text": "course,",
+  "start": 0.21,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.74,
+  "end": 0.924
+ },
+ {
+  "id": "w3",
+  "text": "also",
+  "start": 0.924,
+  "end": 1.353
+ },
+ {
+  "id": "w4",
+  "text": "brings",
+  "start": 1.353,
+  "end": 1.72
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.72,
+  "end": 1.904
+ },
+ {
+  "id": "w6",
+  "text": "neighbour's",
+  "start": 1.904,
+  "end": 2.333
+ },
+ {
+  "id": "w7",
+  "text": "cooking.",
+  "start": 2.333,
+  "end": 2.7
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "At",
+  "start": 0.04,
+  "end": 0.73
+ },
+ {
+  "id": "w1",
+  "text": "night,",
+  "start": 0.73,
+  "end": 1.88
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 2.15,
+  "end": 2.239
+ },
+ {
+  "id": "w3",
+  "text": "fireflies",
+  "start": 2.239,
+  "end": 2.534
+ },
+ {
+  "id": "w4",
+  "text": "pretend",
+  "start": 2.534,
+  "end": 2.77
+ },
+ {
+  "id": "w5",
+  "text": "that",
+  "start": 2.77,
+  "end": 2.888
+ },
+ {
+  "id": "w6",
+  "text": "somebody",
+  "start": 2.888,
+  "end": 3.154
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 3.154,
+  "end": 3.242
+ },
+ {
+  "id": "w8",
+  "text": "home.",
+  "start": 3.242,
+  "end": 3.39
+ }
+]

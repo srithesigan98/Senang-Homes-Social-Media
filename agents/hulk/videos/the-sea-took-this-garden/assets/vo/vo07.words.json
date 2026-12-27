@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.03,
+  "end": 0.262
+ },
+ {
+  "id": "w1",
+  "text": "buying",
+  "start": 0.262,
+  "end": 0.609
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.609,
+  "end": 0.783
+ },
+ {
+  "id": "w3",
+  "text": "house",
+  "start": 0.783,
+  "end": 1.073
+ },
+ {
+  "id": "w4",
+  "text": "by",
+  "start": 1.073,
+  "end": 1.304
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.304,
+  "end": 1.478
+ },
+ {
+  "id": "w6",
+  "text": "sea?",
+  "start": 1.478,
+  "end": 1.71
+ },
+ {
+  "id": "w7",
+  "text": "Don't",
+  "start": 1.97,
+  "end": 2.26
+ },
+ {
+  "id": "w8",
+  "text": "only",
+  "start": 2.26,
+  "end": 2.551
+ },
+ {
+  "id": "w9",
+  "text": "read",
+  "start": 2.551,
+  "end": 2.793
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.793,
+  "end": 2.938
+ },
+ {
+  "id": "w11",
+  "text": "plan.",
+  "start": 2.938,
+  "end": 3.18
+ },
+ {
+  "id": "w12",
+  "text": "Walk",
+  "start": 3.44,
+  "end": 3.815
+ },
+ {
+  "id": "w13",
+  "text": "it.",
+  "start": 3.815,
+  "end": 4.04
+ }
+]

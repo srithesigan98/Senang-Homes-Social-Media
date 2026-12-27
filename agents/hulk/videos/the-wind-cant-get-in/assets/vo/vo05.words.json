@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.287
+ },
+ {
+  "id": "w1",
+  "text": "window:",
+  "start": 0.287,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "it",
+  "start": 0.84,
+  "end": 1.036
+ },
+ {
+  "id": "w3",
+  "text": "waits",
+  "start": 1.036,
+  "end": 1.428
+ },
+ {
+  "id": "w4",
+  "text": "outside.",
+  "start": 1.428,
+  "end": 1.95
+ },
+ {
+  "id": "w5",
+  "text": "Two",
+  "start": 2.32,
+  "end": 2.528
+ },
+ {
+  "id": "w6",
+  "text": "windows,",
+  "start": 2.528,
+  "end": 2.945
+ },
+ {
+  "id": "w7",
+  "text": "across",
+  "start": 2.945,
+  "end": 3.31
+ },
+ {
+  "id": "w8",
+  "text": "from",
+  "start": 3.31,
+  "end": 3.571
+ },
+ {
+  "id": "w9",
+  "text": "each",
+  "start": 3.571,
+  "end": 3.832
+ },
+ {
+  "id": "w10",
+  "text": "other:",
+  "start": 3.832,
+  "end": 4.04
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 4.29,
+  "end": 4.493
+ },
+ {
+  "id": "w12",
+  "text": "runs",
+  "start": 4.493,
+  "end": 4.832
+ },
+ {
+  "id": "w13",
+  "text": "through.",
+  "start": 4.832,
+  "end": 5.17
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.03,
+  "end": 0.283
+ },
+ {
+  "id": "w1",
+  "text": "six,",
+  "start": 0.283,
+  "end": 0.6
+ },
+ {
+  "id": "w2",
+  "text": "he",
+  "start": 0.85,
+  "end": 1.072
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.072,
+  "end": 1.238
+ },
+ {
+  "id": "w4",
+  "text": "lying",
+  "start": 1.238,
+  "end": 1.571
+ },
+ {
+  "id": "w5",
+  "text": "across",
+  "start": 1.571,
+  "end": 1.959
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.959,
+  "end": 2.125
+ },
+ {
+  "id": "w7",
+  "text": "whole",
+  "start": 2.125,
+  "end": 2.403
+ },
+ {
+  "id": "w8",
+  "text": "house.",
+  "start": 2.403,
+  "end": 2.68
+ }
+]

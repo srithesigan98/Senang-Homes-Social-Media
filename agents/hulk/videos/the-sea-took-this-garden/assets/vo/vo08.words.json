@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Bring",
+  "start": 0.04,
+  "end": 0.34
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.34,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "land",
+  "start": 0.52,
+  "end": 0.82
+ },
+ {
+  "id": "w3",
+  "text": "surveyor.",
+  "start": 0.82,
+  "end": 1.24
+ },
+ {
+  "id": "w4",
+  "text": "Find",
+  "start": 1.55,
+  "end": 1.945
+ },
+ {
+  "id": "w5",
+  "text": "every",
+  "start": 1.945,
+  "end": 2.273
+ },
+ {
+  "id": "w6",
+  "text": "boundary",
+  "start": 2.273,
+  "end": 2.865
+ },
+ {
+  "id": "w7",
+  "text": "stone.",
+  "start": 2.865,
+  "end": 3.26
+ },
+ {
+  "id": "w8",
+  "text": "On",
+  "start": 3.55,
+  "end": 3.758
+ },
+ {
+  "id": "w9",
+  "text": "dry",
+  "start": 3.758,
+  "end": 4.104
+ },
+ {
+  "id": "w10",
+  "text": "land.",
+  "start": 4.104,
+  "end": 4.45
+ }
+]

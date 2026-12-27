@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "At",
+  "start": 0.04,
+  "end": 0.235
+ },
+ {
+  "id": "w1",
+  "text": "four,",
+  "start": 0.235,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "he",
+  "start": 0.69,
+  "end": 0.889
+ },
+ {
+  "id": "w3",
+  "text": "only",
+  "start": 0.889,
+  "end": 1.187
+ },
+ {
+  "id": "w4",
+  "text": "sits",
+  "start": 1.187,
+  "end": 1.435
+ },
+ {
+  "id": "w5",
+  "text": "by",
+  "start": 1.435,
+  "end": 1.633
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.633,
+  "end": 1.782
+ },
+ {
+  "id": "w7",
+  "text": "window.",
+  "start": 1.782,
+  "end": 2.13
+ }
+]

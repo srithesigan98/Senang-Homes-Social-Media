@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Everybody",
+  "start": 0.04,
+  "end": 0.628
+ },
+ {
+  "id": "w1",
+  "text": "agrees",
+  "start": 0.628,
+  "end": 1.04
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 1.04,
+  "end": 1.275
+ },
+ {
+  "id": "w3",
+  "text": "sell.",
+  "start": 1.275,
+  "end": 1.51
+ },
+ {
+  "id": "w4",
+  "text": "But",
+  "start": 1.82,
+  "end": 2.016
+ },
+ {
+  "id": "w5",
+  "text": "nobody",
+  "start": 2.016,
+  "end": 2.457
+ },
+ {
+  "id": "w6",
+  "text": "can",
+  "start": 2.457,
+  "end": 2.654
+ },
+ {
+  "id": "w7",
+  "text": "sign",
+  "start": 2.654,
+  "end": 2.899
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 2.899,
+  "end": 3.144
+ },
+ {
+  "id": "w9",
+  "text": "her.",
+  "start": 3.144,
+  "end": 3.34
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.188
+ },
+ {
+  "id": "w1",
+  "text": "will",
+  "start": 0.188,
+  "end": 0.399
+ },
+ {
+  "id": "w2",
+  "text": "tell",
+  "start": 0.399,
+  "end": 0.609
+ },
+ {
+  "id": "w3",
+  "text": "you.",
+  "start": 0.609,
+  "end": 0.82
+ },
+ {
+  "id": "w4",
+  "text": "Trees",
+  "start": 1.01,
+  "end": 1.394
+ },
+ {
+  "id": "w5",
+  "text": "that",
+  "start": 1.394,
+  "end": 1.65
+ },
+ {
+  "id": "w6",
+  "text": "lean.",
+  "start": 1.65,
+  "end": 1.97
+ },
+ {
+  "id": "w7",
+  "text": "Cracks",
+  "start": 2.17,
+  "end": 2.562
+ },
+ {
+  "id": "w8",
+  "text": "that",
+  "start": 2.562,
+  "end": 2.823
+ },
+ {
+  "id": "w9",
+  "text": "grow.",
+  "start": 2.823,
+  "end": 3.15
+ },
+ {
+  "id": "w10",
+  "text": "Water",
+  "start": 3.48,
+  "end": 3.849
+ },
+ {
+  "id": "w11",
+  "text": "that",
+  "start": 3.849,
+  "end": 4.094
+ },
+ {
+  "id": "w12",
+  "text": "turns",
+  "start": 4.094,
+  "end": 4.463
+ },
+ {
+  "id": "w13",
+  "text": "muddy.",
+  "start": 4.463,
+  "end": 4.77
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "house",
+  "start": 0.28,
+  "end": 0.593
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.593,
+  "end": 0.78
+ },
+ {
+  "id": "w3",
+  "text": "still",
+  "start": 0.78,
+  "end": 1.093
+ },
+ {
+  "id": "w4",
+  "text": "waiting",
+  "start": 1.093,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "for",
+  "start": 1.53,
+  "end": 1.843
+ },
+ {
+  "id": "w6",
+  "text": "its",
+  "start": 1.843,
+  "end": 2.093
+ },
+ {
+  "id": "w7",
+  "text": "family.",
+  "start": 2.093,
+  "end": 2.53
+ }
+]

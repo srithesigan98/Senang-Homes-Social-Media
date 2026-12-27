@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.02,
+  "end": 0.196
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.196,
+  "end": 0.373
+ },
+ {
+  "id": "w2",
+  "text": "sleeps",
+  "start": 0.373,
+  "end": 0.785
+ },
+ {
+  "id": "w3",
+  "text": "well,",
+  "start": 0.785,
+  "end": 1.02
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.16,
+  "end": 1.334
+ },
+ {
+  "id": "w5",
+  "text": "view",
+  "start": 1.334,
+  "end": 1.624
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 1.624,
+  "end": 1.798
+ },
+ {
+  "id": "w7",
+  "text": "wonderful.",
+  "start": 1.798,
+  "end": 2.32
+ },
+ {
+  "id": "w8",
+  "text": "Just",
+  "start": 2.69,
+  "end": 3.008
+ },
+ {
+  "id": "w9",
+  "text": "close",
+  "start": 3.008,
+  "end": 3.326
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.326,
+  "end": 3.485
+ },
+ {
+  "id": "w11",
+  "text": "gate,",
+  "start": 3.485,
+  "end": 3.75
+ },
+ {
+  "id": "w12",
+  "text": "quietly.",
+  "start": 3.89,
+  "end": 4.5
+ }
+]

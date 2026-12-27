@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.278
+ },
+ {
+  "id": "w1",
+  "text": "bring",
+  "start": 0.278,
+  "end": 0.589
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.589,
+  "end": 0.775
+ },
+ {
+  "id": "w3",
+  "text": "compass.",
+  "start": 0.775,
+  "end": 1.21
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.54,
+  "end": 1.767
+ },
+ {
+  "id": "w5",
+  "text": "visit",
+  "start": 1.767,
+  "end": 2.107
+ },
+ {
+  "id": "w6",
+  "text": "again,",
+  "start": 2.107,
+  "end": 2.39
+ },
+ {
+  "id": "w7",
+  "text": "late",
+  "start": 2.55,
+  "end": 2.887
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.887,
+  "end": 3.09
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.09,
+  "end": 3.292
+ },
+ {
+  "id": "w10",
+  "text": "afternoon.",
+  "start": 3.292,
+  "end": 3.9
+ }
+]

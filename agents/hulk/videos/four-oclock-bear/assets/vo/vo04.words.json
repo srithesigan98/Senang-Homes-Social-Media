@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "By",
+  "start": 0.03,
+  "end": 0.306
+ },
+ {
+  "id": "w1",
+  "text": "five,",
+  "start": 0.306,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "he",
+  "start": 0.82,
+  "end": 1.069
+ },
+ {
+  "id": "w3",
+  "text": "has",
+  "start": 1.069,
+  "end": 1.319
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.319,
+  "end": 1.506
+ },
+ {
+  "id": "w5",
+  "text": "sofa.",
+  "start": 1.506,
+  "end": 1.88
+ }
+]

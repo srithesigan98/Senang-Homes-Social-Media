@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "There",
+  "start": 0.03,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "used",
+  "start": 0.218,
+  "end": 0.5
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.5,
+  "end": 0.688
+ },
+ {
+  "id": "w3",
+  "text": "be",
+  "start": 0.688,
+  "end": 0.876
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 0.876,
+  "end": 1.017
+ },
+ {
+  "id": "w5",
+  "text": "gate",
+  "start": 1.017,
+  "end": 1.252
+ },
+ {
+  "id": "w6",
+  "text": "here.",
+  "start": 1.252,
+  "end": 1.44
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 1.67,
+  "end": 1.913
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 1.913,
+  "end": 2.096
+ },
+ {
+  "id": "w9",
+  "text": "swing.",
+  "start": 2.096,
+  "end": 2.4
+ }
+]

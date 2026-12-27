@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Grandma",
+  "start": 0.04,
+  "end": 0.573
+ },
+ {
+  "id": "w1",
+  "text": "left",
+  "start": 0.573,
+  "end": 0.869
+ },
+ {
+  "id": "w2",
+  "text": "us",
+  "start": 0.869,
+  "end": 1.047
+ },
+ {
+  "id": "w3",
+  "text": "her",
+  "start": 1.047,
+  "end": 1.284
+ },
+ {
+  "id": "w4",
+  "text": "house.",
+  "start": 1.284,
+  "end": 1.58
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.78,
+  "end": 1.954
+ },
+ {
+  "id": "w6",
+  "text": "we",
+  "start": 1.954,
+  "end": 2.128
+ },
+ {
+  "id": "w7",
+  "text": "can't",
+  "start": 2.128,
+  "end": 2.345
+ },
+ {
+  "id": "w8",
+  "text": "sell",
+  "start": 2.345,
+  "end": 2.519
+ },
+ {
+  "id": "w9",
+  "text": "it.",
+  "start": 2.519,
+  "end": 2.65
+ },
+ {
+  "id": "w10",
+  "text": "Not",
+  "start": 2.94,
+  "end": 3.251
+ },
+ {
+  "id": "w11",
+  "text": "yet.",
+  "start": 3.251,
+  "end": 3.5
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.03,
+  "end": 0.281
+ },
+ {
+  "id": "w1",
+  "text": "evening,",
+  "start": 0.281,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "an",
+  "start": 0.96,
+  "end": 1.132
+ },
+ {
+  "id": "w3",
+  "text": "old",
+  "start": 1.132,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "turtle",
+  "start": 1.42,
+  "end": 1.822
+ },
+ {
+  "id": "w5",
+  "text": "took",
+  "start": 1.822,
+  "end": 2.052
+ },
+ {
+  "id": "w6",
+  "text": "her",
+  "start": 2.052,
+  "end": 2.282
+ },
+ {
+  "id": "w7",
+  "text": "down,",
+  "start": 2.282,
+  "end": 2.57
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.57,
+  "end": 2.8
+ },
+ {
+  "id": "w9",
+  "text": "look.",
+  "start": 2.8,
+  "end": 3.03
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "If",
+  "start": 0.02,
+  "end": 0.17
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.17,
+  "end": 0.32
+ },
+ {
+  "id": "w2",
+  "text": "holes",
+  "start": 0.32,
+  "end": 0.62
+ },
+ {
+  "id": "w3",
+  "text": "are",
+  "start": 0.62,
+  "end": 0.82
+ },
+ {
+  "id": "w4",
+  "text": "blocked,",
+  "start": 0.82,
+  "end": 1.17
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.37,
+  "end": 1.579
+ },
+ {
+  "id": "w6",
+  "text": "water",
+  "start": 1.579,
+  "end": 1.996
+ },
+ {
+  "id": "w7",
+  "text": "stays",
+  "start": 1.996,
+  "end": 2.413
+ },
+ {
+  "id": "w8",
+  "text": "inside.",
+  "start": 2.413,
+  "end": 2.9
+ },
+ {
+  "id": "w9",
+  "text": "And",
+  "start": 3.28,
+  "end": 3.515
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.515,
+  "end": 3.69
+ },
+ {
+  "id": "w11",
+  "text": "hill",
+  "start": 3.69,
+  "end": 3.925
+ },
+ {
+  "id": "w12",
+  "text": "can't",
+  "start": 3.925,
+  "end": 4.218
+ },
+ {
+  "id": "w13",
+  "text": "sleep.",
+  "start": 4.218,
+  "end": 4.57
+ }
+]
