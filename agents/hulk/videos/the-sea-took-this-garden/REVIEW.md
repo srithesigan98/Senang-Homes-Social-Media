@@ -1,6 +1,6 @@
 # Review: The sea took this garden
 
-- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 10 April 2027.
+- **Status:** built 26 Dec 2026, on the calendar for 10 April 2027 (owner approved the date on 27 Dec 2026).
 - **Measured (the finished file):** 1080x1920, 30 fps, 44.61 s, 33.7 MB, -14.37 LUFS, peak -2.43 dB, no black or frozen stretch found. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** every sentence was heard as written; the brand name came out as "Sonongh homes", the usual mishearing of a computer listener
 - **`hyperframes check`:** 0 errors, warnings only about duplicate_audio_track, nested_structure_needs_subcomposition, outside_safe_zone, timeline_track_too_dense

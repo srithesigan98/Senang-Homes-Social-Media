@@ -1,6 +1,6 @@
 # Review: This house is still waiting
 
-- **Status:** built 26 Dec 2026, not scheduled. Suggested date: 15 April 2027.
+- **Status:** built 26 Dec 2026, on the calendar for 15 April 2027 (owner approved the date on 27 Dec 2026).
 - **Measured (the finished file):** 1080x1920, 30 fps, 45.44 s, 37.4 MB, -14.38 LUFS, peak -2.51 dB, no black or frozen stretch found. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** every sentence was heard as written, except the website's name "Teduh", which came out as "to do", and the brand name, which came out as "Sonang Holmes"; both are names a computer listener does not know
 - **`hyperframes check`:** 0 errors, warnings only about duplicate_audio_track, nested_structure_needs_subcomposition, outside_safe_zone, timeline_track_too_dense

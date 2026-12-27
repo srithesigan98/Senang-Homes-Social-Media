@@ -1,6 +1,6 @@
 # This house is still waiting
 
-**Status: built 26 Dec 2026, not scheduled.** Suggested date: 15 April 2027, the owner has not approved one.
+**Status: built 26 Dec 2026, on the calendar for 15 April 2027** (owner approved the date on 27 Dec 2026).
 
 **Style:** hand-painted Japanese animated cinema, as the owner asked on 26 Dec 2026. Only the feeling is borrowed: big skies, wind, a gentle giant, quiet moments. Characters, places and copy are our own, and posts do not name any studio or director. **Topic:** Malaysian real estate only, as the owner asked on 25 Dec 2026. Logo top right for the whole video.
 

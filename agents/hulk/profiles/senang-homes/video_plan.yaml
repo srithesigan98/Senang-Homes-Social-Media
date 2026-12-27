@@ -624,6 +624,10 @@ calendar:
        title: "Who's cooking in your house?", object: "a young bidder at the gate of the house he just won, somebody cooks in the lit window",
        project: videos/whos-cooking-inside,
        note: "hand-painted animated film look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no prices, project or developer names; what a lelong buyer takes over was read through search only; won-now-run (12 March) has the 120 days and the deposit", status: ready}
+    - {date: 2027-04-01, slug: grandmas-house, type: education, angle: curiosity-loop,
+       title: "We can't sell Grandma's house", object: "a girl looking up at her grandmother's kampung house",
+       project: videos/grandmas-house,
+       note: "hand-painted animated film look with our own characters, English Kokoro voice, 41 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 346 and 348 were read in the National Land Code, the rest through search only; no lawyer has looked at it", status: ready}
     - {date: 2027-04-02, slug: land-with-no-road, type: education, angle: curiosity-loop,
        title: "You can't get to this land", object: "a buyer at the fence of a lovely plot with no road in",
        project: videos/land-with-no-road,
@@ -640,10 +644,30 @@ calendar:
        title: "Your towel is not allowed out", object: "a towel with sunglasses and a swim ring that climbs over the balcony and gets stopped by a goose",
        project: videos/your-towel-is-not-allowed-out,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 15 quoted from the Strata Management Regulations 2015; the line-up joke is also in your-shoes-break-the-rules (20 February)", status: ready}
+    - {date: 2027-04-06, slug: four-oclock-bear, type: education, angle: curiosity-loop,
+       title: "Every day at 4, a bear comes in", object: "a golden bear as big as the room steps in from a condo balcony",
+       project: videos/four-oclock-bear,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; the afternoon sun in a west-facing home; sources read through search only, see SCRIPT.md", status: ready}
+    - {date: 2027-04-08, slug: the-wind-cant-get-in, type: education, angle: curiosity-loop,
+       title: "The wind can't get in", object: "a big glassy bird, the wind, waits at the only open window of a hot room",
+       project: videos/the-wind-cant-get-in,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; cross ventilation and what to try at a viewing; sources read through search only, see SCRIPT.md", status: ready}
+    - {date: 2027-04-10, slug: the-sea-took-this-garden, type: education, angle: curiosity-loop,
+       title: "The sea took this garden", object: "grandfather and granddaughter look at the fence that walks into the sea",
+       project: videos/the-sea-took-this-garden,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; sections 49 and 353 were read in the National Land Code; no lawyer or land surveyor has looked at it", status: ready}
     - {date: 2027-04-12, slug: your-karaoke-has-to-whisper, type: education, angle: curiosity-loop,
        title: "At 11pm your karaoke has to whisper", object: "a karaoke microphone as a stadium star that shrinks when a goose pops out of the cuckoo clock",
        project: videos/your-karaoke-has-to-whisper,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-26; no project or developer names; no money amounts in the video or on TikTok, the RM200 limit is in the Instagram text; by-law 10 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-04-13, slug: this-hill-is-asleep, type: education, angle: curiosity-loop,
+       title: "This hill is asleep", object: "a sleeping pangolin as big as a hill with a house on its back",
+       project: videos/this-hill-is-asleep,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; weep holes, warning signs, ask an engineer; sources read through search only; no engineer has looked at it", status: ready}
+    - {date: 2027-04-15, slug: this-house-is-still-waiting, type: education, angle: curiosity-loop,
+       title: "This house is still waiting", object: "a man with an umbrella in front of a house nobody finished",
+       project: videos/this-house-is-still-waiting,
+       note: "hand-painted animated cinema look with our own characters, English Kokoro voice, 45 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no prices, project or developer names; developer licence, advertising permit, Teduh; sources read through search only; check these names again just before it posts, a new property development law is planned", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,
@@ -673,18 +697,6 @@ backlog:   # pull from here when a slot frees up or for January
        project: videos/one-seputeh-two-front-doors, campaign: campaigns/oneseputeh.yaml,
        note: "DuoB vs dual-key ready DKC, price-free with a 0.3-second cover and the sofa hook inside three seconds", was: 2027-01-04, status: paused}
   education:
-    - {slug: grandmas-house, title: "We can't sell Grandma's house", object: "A girl looking up at her grandmother's kampung house", type: education, angle: curiosity-loop, project: videos/grandmas-house,
-       note: "built 2026-12-26, hand-painted animated film look; the owner approved 2027-03-27 on 2026-12-26, but your-sofa-is-not-insured already has that day, so a new date is needed", status: scripted}
-    - {slug: four-oclock-bear, title: "Every day at 4, a bear comes in", object: "A golden bear as big as the room steps in from a condo balcony", type: education, angle: curiosity-loop, project: videos/four-oclock-bear,
-       note: "built 2026-12-26, hand-painted animated cinema look; the afternoon sun in a west-facing home; suggested for 2027-04-06, the owner has not approved a date", status: scripted}
-    - {slug: the-wind-cant-get-in, title: "The wind can't get in", object: "A big glassy bird, the wind, waits at the only open window of a hot room", type: education, angle: curiosity-loop, project: videos/the-wind-cant-get-in,
-       note: "built 2026-12-26, hand-painted animated cinema look; cross ventilation and what to try at a viewing; suggested for 2027-04-08, the owner has not approved a date", status: scripted}
-    - {slug: the-sea-took-this-garden, title: "The sea took this garden", object: "Grandfather and granddaughter look at the fence that walks into the sea", type: education, angle: curiosity-loop, project: videos/the-sea-took-this-garden,
-       note: "built 2026-12-26, hand-painted animated cinema look; land the sea covers goes to the State; a lawyer or land surveyor should look at the wording first; suggested for 2027-04-10, the owner has not approved a date", status: scripted}
-    - {slug: this-hill-is-asleep, title: "This hill is asleep", object: "A sleeping pangolin as big as a hill with a house on its back", type: education, angle: curiosity-loop, project: videos/this-hill-is-asleep,
-       note: "built 2026-12-26, hand-painted animated cinema look; hillside homes: weep holes, warning signs, ask an engineer; an engineer should look at it first; suggested for 2027-04-13, the owner has not approved a date", status: scripted}
-    - {slug: this-house-is-still-waiting, title: "This house is still waiting", object: "A man with an umbrella in front of a house nobody finished", type: education, angle: curiosity-loop, project: videos/this-house-is-still-waiting,
-       note: "built 2026-12-26, hand-painted animated cinema look; abandoned projects, developer licence, advertising permit, Teduh; check the names again before it posts, a new law is planned; suggested for 2027-04-15, the owner has not approved a date", status: scripted}
     - {slug: flexi-vs-term-loan, title: "Flexi vs term loan", angle: before-after, note: "was 2026-12-29, not built"}
     - {slug: maintenance-sinking-fund, title: "Maintenance fee and sinking fund"}
     - {slug: airbnb-rules, title: "Planning an Airbnb unit? Check these first"}

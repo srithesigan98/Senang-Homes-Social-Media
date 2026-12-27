@@ -1,8 +1,8 @@
 # We can't sell Grandma's house
 
-**Status: built 26 Dec 2026, not scheduled.** Suggested date: 27 March 2027, the owner has not approved one.
+**Status: built 26 Dec 2026, on the calendar for 1 April 2027** (owner approved the date on 27 Dec 2026).
 
-**Style:** hand-painted Japanese animated film, as the owner asked on 26 Dec 2026 ("next content batch in ghibli style"). Only the feeling is borrowed: characters, places and copy are our own, and posts do not name any studio. **Topic:** Malaysian real estate only, as the owner asked on 25 Dec 2026. Logo top right for the whole video.
+**Style:** hand-painted Japanese animated film, as the owner asked on 26 Dec 2026. Only the feeling is borrowed: characters, places and copy are our own, and posts do not name any studio. **Topic:** Malaysian real estate only, as the owner asked on 25 Dec 2026. Logo top right for the whole video.
 
 40.9 s, loops into its first frame.
 
