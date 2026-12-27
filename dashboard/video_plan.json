@@ -1,12 +1,6 @@
 {
  "rows": [
   {
-   "date": "2026-12-19",
-   "title": "Parkside Residences: three amenity floors",
-   "type": "property",
-   "status": "posted"
-  },
-  {
    "date": "2026-12-20",
    "title": "Aetas Taman Desa: Mum's Empty Lift",
    "type": "property",
@@ -58,7 +52,7 @@
    "date": "2026-12-26",
    "title": "Eskala Residence by the numbers",
    "type": "property",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2026-12-27",
@@ -275,6 +269,18 @@
    "title": "This city lost its own tree (trial reel)",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-17",
+   "title": "This road turns into a river",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-17",
+   "title": "Lightning just hit this condo (trial reel)",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -284,7 +290,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-26T00:45:19+00:00"
+   "value": "2026-12-27T00:15:26+00:00"
   }
  ]
 }
