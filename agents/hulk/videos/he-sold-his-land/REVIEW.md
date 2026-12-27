@@ -8,5 +8,5 @@
 - **Fixed on the way:** the painter kept giving other people the farmer's face and clothes, so the lecturer, the clerk and a neighbour were repainted by hand; the homecoming was painted again so that the family looks like a kampung family in baju Melayu; two bells, a scribble and a second buffalo head are gone; captions moved off the faces.
 - **Not done:** nobody has listened to it. The voice is a computer voice (Kokoro). No historian or religious adviser has looked at it.
 - **Strongest shot:** the camera pulls back from the man at the fence, and somebody else is ploughing his field.
-- **Easy to get wrong:** the farmer is made up, and the film says so. The pilgrimage is never the mistake. The film does not say how Tabung Haji is run today and does not tell anybody to save there.
-- **Before it posts:** open one of the sources in `SCRIPT.md` for the line that villagers sold land (it was read through search only), look at the news on Tabung Haji, and check the moon sighting.
+- **Easy to get wrong:** the farmer is made up, and the film says so. "Some villagers", never "many": that is what the source says. The pilgrimage is never the mistake. The film does not say how Tabung Haji is run today and does not tell anybody to save there.
+- **Before it posts:** look at the news on Tabung Haji, and check the moon sighting.

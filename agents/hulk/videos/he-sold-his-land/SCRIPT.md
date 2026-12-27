@@ -6,7 +6,7 @@
 
 52.25 s, loops into its first frame.
 
-**The cast:** a rice farmer of about sixty with a grey moustache, his buffalo, his granddaughter, a young lecturer with a typewriter. The farmer is made up; what he does is what many villagers did.
+**The cast:** a rice farmer of about sixty with a grey moustache, his buffalo, his granddaughter, a young lecturer with a typewriter. The farmer is made up; what he does is what some villagers did.
 
 - **Hook (0-2 s):** "He sold his land to go to Mecca." On screen from frame 0
 - **Open loop:** what did he come home to?
@@ -34,7 +34,7 @@
 
 Small print, as on screen:
 
-- The farmer is made up. Many villagers paid this way. Scenes are painted.
+- The farmer is made up. Some villagers paid this way. Scenes are painted.
 - Ungku Aziz, economics lecturer, Universiti Malaya, 30 Sept 1959.
 - The first day, 30 Sept 1963: 1,281 people, RM46,610 in all.
 
@@ -44,15 +44,15 @@ Voice: local Kokoro, `bm_george` at 1.1.
 
 | Claim | Source |
 |---|---|
-| Ungku Aziz, then an economics lecturer at Universiti Malaya, studied how people saved for the haj and gave the government a working paper on 30 September 1959 to improve the economy of future pilgrims | [Tabung Haji on Wikipedia](https://en.wikipedia.org/wiki/Tabung_Haji), opened 27 December 2026; the paper's title, "Rancangan Membaiki Keadaan Ekonomi Bakal-bakal Haji", is in a [Malay Mail article](https://www.malaymail.com/news/what-you-think/2024/11/16/tabung-haji-building-financial-and-spiritual-foundations-zuraini-md-ali-and-nor-hayati-hussain/157024) of 16 Nov 2024, opened 27 December 2026. One other text, read through search only, says December 1959 for the proposal |
-| The fund took its first savings on 30 September 1963: 1,281 people, RM46,610, so about RM36 each | Same page; Sinar Harian gives the same sum (read through search only). The Malay Mail article gives the same day and the same 1,281 people, but RM45,610. Both come to about RM36 each |
-| People paid by selling land and animals, and came home with nothing to live on; land, rice fields and livestock were how villagers saved | [isaham.my](https://www.isaham.my/blog/sejarah-penubuhan-tabung-haji) and other Malay histories of the fund, and a Universiti Sains Malaysia paper that says the fund was made so that people could save for the haj without selling property and suffering when they came home. All **read through search only**: the pages could not be opened from here. The Malay Mail article and the English Wikipedia page, which were opened, do not mention land being sold |
+| Ungku Aziz, then an economics lecturer at Universiti Malaya, studied how people saved for the haj and gave the government a working paper on 30 September 1959 to improve the economy of future pilgrims | [Tabung Haji on Wikipedia](https://en.wikipedia.org/wiki/Tabung_Haji), opened 27 December 2026; the paper's title, "Rancangan Membaiki Keadaan Ekonomi Bakal-bakal Haji", is in a [Malay Mail article](https://www.malaymail.com/news/what-you-think/2024/11/16/tabung-haji-building-financial-and-spiritual-foundations-zuraini-md-ali-and-nor-hayati-hussain/157024) of 16 Nov 2024, opened 27 December 2026. Sinar Harian also gives 30 September 1959 for the paper. One other text, read through search only, says December 1959 |
+| The fund took its first savings on 30 September 1963: 1,281 people, RM46,610, so about RM36 each | Same page; [Sinar Harian](https://www.sinarharian.com.my/article/8975), opened the same day, gives the same day, people and sum. The Malay Mail article gives the same day and the same 1,281 people, but RM45,610. Both come to about RM36 each |
+| Villagers saved for the haj by buying land, rice fields and livestock. Some sold livestock and inherited property to pay for the journey, and they and their families struggled during it and after they came home | Opened 27 December 2026: [isaham.my](https://www.isaham.my/blog/sejarah-penubuhan-tabung-haji) for the land, rice fields and livestock as savings; [Malay Wikipedia on Lembaga Tabung Haji](https://ms.wikipedia.org/wiki/Lembaga_Tabung_Haji) for the selling ("Ada juga yang menjual ternakan dan harta benda warisan") and the struggle. It says "some" and "inherited property", not "land", so the film says "some villagers" and sells the land of a made-up farmer |
 | It is called Tabung Haji today (formed in 1969 when the savings corporation joined the haj office; short name since 1995) | Wikipedia, same page |
 | Haji is the title of somebody who has made the haj | Common knowledge |
 
 **Not claimed:** that this is one real farmer, that the land was sold cheaply, how long the voyage took, that the lecturer heard the story from him, or that anybody should invest in Tabung Haji.
 
-**Watch out:** before it posts, somebody should open one of the Malay sources, or ask Universiti Malaya's archive, for the line about selling land. It is the heart of the film and it was read through search only.
+**Watch out:** the selling of property is told by Malay Wikipedia and general histories, not by a record of one sale. Never say "many" or give a number. Universiti Malaya keeps an Ungku Aziz archive if somebody wants a stronger source.
 
 **In the news:** the report of a royal commission on how Tabung Haji was run from 2014 to 2020 came out on 29 July 2026, and the government ordered investigations (Wikipedia, same page). The film only tells how the fund began. It says nothing on how it is run, and does not tell anybody to save there. Look at the news again the week before it posts.
 
