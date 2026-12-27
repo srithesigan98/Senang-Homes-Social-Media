@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Own",
+  "start": 0.03,
+  "end": 0.218
+ },
+ {
+  "id": "w1",
+  "text": "an",
+  "start": 0.218,
+  "end": 0.359
+ },
+ {
+  "id": "w2",
+  "text": "empty",
+  "start": 0.359,
+  "end": 0.641
+ },
+ {
+  "id": "w3",
+  "text": "unit?",
+  "start": 0.641,
+  "end": 0.97
+ },
+ {
+  "id": "w4",
+  "text": "Leave",
+  "start": 1.22,
+  "end": 1.47
+ },
+ {
+  "id": "w5",
+  "text": "them",
+  "start": 1.47,
+  "end": 1.67
+ },
+ {
+  "id": "w6",
+  "text": "your",
+  "start": 1.67,
+  "end": 1.87
+ },
+ {
+  "id": "w7",
+  "text": "number.",
+  "start": 1.87,
+  "end": 2.17
+ },
+ {
+  "id": "w8",
+  "text": "It's",
+  "start": 2.4,
+  "end": 2.609
+ },
+ {
+  "id": "w9",
+  "text": "cheaper",
+  "start": 2.609,
+  "end": 2.974
+ },
+ {
+  "id": "w10",
+  "text": "than",
+  "start": 2.974,
+  "end": 3.183
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.183,
+  "end": 3.34
+ },
+ {
+  "id": "w12",
+  "text": "new",
+  "start": 3.34,
+  "end": 3.549
+ },
+ {
+  "id": "w13",
+  "text": "door.",
+  "start": 3.549,
+  "end": 3.81
+ }
+]

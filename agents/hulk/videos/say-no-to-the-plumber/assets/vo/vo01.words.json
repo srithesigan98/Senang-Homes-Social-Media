@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Say",
+  "start": 0.02,
+  "end": 0.236
+ },
+ {
+  "id": "w1",
+  "text": "no",
+  "start": 0.236,
+  "end": 0.453
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.453,
+  "end": 0.669
+ },
+ {
+  "id": "w3",
+  "text": "this",
+  "start": 0.669,
+  "end": 0.885
+ },
+ {
+  "id": "w4",
+  "text": "plumber,",
+  "start": 0.885,
+  "end": 1.21
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.46,
+  "end": 1.642
+ },
+ {
+  "id": "w6",
+  "text": "you",
+  "start": 1.642,
+  "end": 1.823
+ },
+ {
+  "id": "w7",
+  "text": "could",
+  "start": 1.823,
+  "end": 2.005
+ },
+ {
+  "id": "w8",
+  "text": "go",
+  "start": 2.005,
+  "end": 2.186
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.186,
+  "end": 2.368
+ },
+ {
+  "id": "w10",
+  "text": "jail.",
+  "start": 2.368,
+  "end": 2.64
+ }
+]

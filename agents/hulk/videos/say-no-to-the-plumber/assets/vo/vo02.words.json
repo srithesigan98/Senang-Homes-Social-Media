@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.04,
+  "end": 0.343
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.343,
+  "end": 0.494
+ },
+ {
+  "id": "w2",
+  "text": "leak",
+  "start": 0.494,
+  "end": 0.746
+ },
+ {
+  "id": "w3",
+  "text": "upstairs,",
+  "start": 0.746,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.31,
+  "end": 1.476
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.476,
+  "end": 1.641
+ },
+ {
+  "id": "w6",
+  "text": "flood",
+  "start": 1.641,
+  "end": 1.918
+ },
+ {
+  "id": "w7",
+  "text": "downstairs.",
+  "start": 1.918,
+  "end": 2.47
+ },
+ {
+  "id": "w8",
+  "text": "So",
+  "start": 2.82,
+  "end": 3.039
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.039,
+  "end": 3.203
+ },
+ {
+  "id": "w10",
+  "text": "law",
+  "start": 3.203,
+  "end": 3.421
+ },
+ {
+  "id": "w11",
+  "text": "says,",
+  "start": 3.421,
+  "end": 3.64
+ },
+ {
+  "id": "w12",
+  "text": "let",
+  "start": 3.76,
+  "end": 3.91
+ },
+ {
+  "id": "w13",
+  "text": "them",
+  "start": 3.91,
+  "end": 4.06
+ },
+ {
+  "id": "w14",
+  "text": "look.",
+  "start": 4.06,
+  "end": 4.21
+ }
+]

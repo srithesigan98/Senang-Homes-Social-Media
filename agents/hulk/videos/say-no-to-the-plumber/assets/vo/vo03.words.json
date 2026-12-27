@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.03,
+  "end": 0.221
+ },
+ {
+  "id": "w1",
+  "text": "must",
+  "start": 0.221,
+  "end": 0.461
+ },
+ {
+  "id": "w2",
+  "text": "write",
+  "start": 0.461,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.7,
+  "end": 0.891
+ },
+ {
+  "id": "w4",
+  "text": "you",
+  "start": 0.891,
+  "end": 1.083
+ },
+ {
+  "id": "w5",
+  "text": "first.",
+  "start": 1.083,
+  "end": 1.37
+ },
+ {
+  "id": "w6",
+  "text": "You",
+  "start": 1.63,
+  "end": 1.866
+ },
+ {
+  "id": "w7",
+  "text": "get",
+  "start": 1.866,
+  "end": 2.102
+ },
+ {
+  "id": "w8",
+  "text": "seven",
+  "start": 2.102,
+  "end": 2.455
+ },
+ {
+  "id": "w9",
+  "text": "days.",
+  "start": 2.455,
+  "end": 2.75
+ }
+]

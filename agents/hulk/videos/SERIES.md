@@ -22,11 +22,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 14 | At 11pm your karaoke has to whisper | `your-karaoke-has-to-whisper` | on `main`, 12 Apr 2027 |
 | 15 | You can't pick the colour of your own front door | `your-front-door-has-two-faces` | on `main`, 19 Apr 2027 |
 | 16 | Your stove is not allowed to be home alone | `your-stove-needs-a-babysitter` | on `main`, 26 Apr 2027 |
+| 17 | Say no to this plumber and you could go to jail | `say-no-to-the-plumber` | finished 27 Dec 2026, waiting for a date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 ## Next topics
-- **When may the management walk into your home?** By-law 8(3): "at all reasonable times and on reasonable notice", no notice in an emergency, and only for the listed reasons. Compare with `your-ceiling-is-dripping`.
 - **Your plant pot is not allowed to jump.** By-law 21(5): potted plants and "any other solid objects placed, hung or displayed" at the edge of your home "shall not fall". 21(4): use a pot that does not drip on the neighbours and does not breed mosquitoes. `your-shoes-break-the-rules` covers plants in the corridor, `mosquito-on-floor-21` covers mosquitoes.
 - **What you may add without a fight: a lock, an insect screen, a child safety grille.** By-law 22(3) says an owner "may install" them, if they fit well, stay off the common property and match the building. Read it together with by-laws 11 and 29 (the outside look), and 13 (pest netting needs approval first).
 - **Whose cockroach is it?** By-law 13: every owner "shall take all necessary steps" against termites, rodents, pests and insects in their own home. By-law 3 is the other side: what the management must look after.
