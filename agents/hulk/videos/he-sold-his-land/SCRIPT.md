@@ -46,13 +46,15 @@ Voice: local Kokoro, `bm_george` at 1.1.
 |---|---|
 | Ungku Aziz, then an economics lecturer at Universiti Malaya, studied how people saved for the haj and gave the government a working paper on 30 September 1959 to improve the economy of future pilgrims | [Tabung Haji on Wikipedia](https://en.wikipedia.org/wiki/Tabung_Haji), opened 27 December 2026; the paper's title, "Rancangan Membaiki Keadaan Ekonomi Bakal-bakal Haji", in several Malay articles, **read through search only** |
 | The fund took its first savings on 30 September 1963: 1,281 people, RM46,610, so about RM36 each | Same page. One other source, read through search only, says RM45,610; that is still about RM36 each |
-| People paid by selling land and animals, and came home with nothing to live on; land, rice fields and livestock were how villagers saved | [isaham.my](https://www.isaham.my/blog/sejarah-penubuhan-tabung-haji) and other Malay histories of the fund, and a Universiti Sains Malaysia paper that says the fund was made so that people could save for the haj without selling property and suffering when they came home. All **read through search only**: the pages could not be opened from here |
+| People paid by selling land and animals, and came home with nothing to live on; land, rice fields and livestock were how villagers saved | [isaham.my](https://www.isaham.my/blog/sejarah-penubuhan-tabung-haji) and other Malay histories of the fund, and a Universiti Sains Malaysia paper that says the fund was made so that people could save for the haj without selling property and suffering when they came home. A [Malay Mail article](https://www.malaymail.com/news/what-you-think/2024/11/16/tabung-haji-building-financial-and-spiritual-foundations-zuraini-md-ali-and-nor-hayati-hussain/157024) of 16 Nov 2024 tells the same history. All **read through search only**: the pages could not be opened from here |
 | It is called Tabung Haji today (formed in 1969 when the savings corporation joined the haj office; short name since 1995) | Wikipedia, same page |
 | Haji is the title of somebody who has made the haj | Common knowledge |
 
 **Not claimed:** that this is one real farmer, that the land was sold cheaply, how long the voyage took, that the lecturer heard the story from him, or that anybody should invest in Tabung Haji.
 
 **Watch out:** before it posts, somebody should open one of the Malay sources, or ask Universiti Malaya's archive, for the line about selling land. It is the heart of the film and it was read through search only.
+
+**In the news:** the report of a royal commission on how Tabung Haji was run from 2014 to 2020 came out on 29 July 2026, and the government ordered investigations (Wikipedia, same page). The film only tells how the fund began. It says nothing on how it is run, and does not tell anybody to save there. Look at the news again the week before it posts.
 
 ## Rebuild
 
