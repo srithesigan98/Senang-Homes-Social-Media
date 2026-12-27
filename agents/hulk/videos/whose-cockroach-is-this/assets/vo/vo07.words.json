@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.04,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "pipes",
+  "start": 0.228,
+  "end": 0.605
+ },
+ {
+  "id": "w2",
+  "text": "everyone",
+  "start": 0.605,
+  "end": 1.106
+ },
+ {
+  "id": "w3",
+  "text": "shares?",
+  "start": 1.106,
+  "end": 1.42
+ },
+ {
+  "id": "w4",
+  "text": "That's",
+  "start": 1.69,
+  "end": 1.94
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.94,
+  "end": 2.09
+ },
+ {
+  "id": "w6",
+  "text": "management",
+  "start": 2.09,
+  "end": 2.64
+ },
+ {
+  "id": "w7",
+  "text": "again.",
+  "start": 2.64,
+  "end": 2.89
+ }
+]

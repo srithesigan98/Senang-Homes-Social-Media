@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.19
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.19,
+  "end": 0.34
+ },
+ {
+  "id": "w2",
+  "text": "corridor?",
+  "start": 0.34,
+  "end": 0.79
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 0.98,
+  "end": 1.138
+ },
+ {
+  "id": "w4",
+  "text": "management's.",
+  "start": 1.138,
+  "end": 1.77
+ }
+]

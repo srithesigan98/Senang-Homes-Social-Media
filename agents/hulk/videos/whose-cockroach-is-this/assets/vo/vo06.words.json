@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.277
+ },
+ {
+  "id": "w1",
+  "text": "wrap",
+  "start": 0.277,
+  "end": 0.514
+ },
+ {
+  "id": "w2",
+  "text": "your",
+  "start": 0.514,
+  "end": 0.75
+ },
+ {
+  "id": "w3",
+  "text": "rubbish",
+  "start": 0.75,
+  "end": 1.106
+ },
+ {
+  "id": "w4",
+  "text": "tightly.",
+  "start": 1.106,
+  "end": 1.52
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 1.77,
+  "end": 1.964
+ },
+ {
+  "id": "w6",
+  "text": "clean",
+  "start": 1.964,
+  "end": 2.255
+ },
+ {
+  "id": "w7",
+  "text": "up",
+  "start": 2.255,
+  "end": 2.401
+ },
+ {
+  "id": "w8",
+  "text": "what",
+  "start": 2.401,
+  "end": 2.595
+ },
+ {
+  "id": "w9",
+  "text": "leaks",
+  "start": 2.595,
+  "end": 2.886
+ },
+ {
+  "id": "w10",
+  "text": "out.",
+  "start": 2.886,
+  "end": 3.08
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.305
+ },
+ {
+  "id": "w1",
+  "text": "stay",
+  "start": 0.305,
+  "end": 0.65
+ },
+ {
+  "id": "w2",
+  "text": "inside",
+  "start": 0.65,
+  "end": 1.132
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 1.132,
+  "end": 1.407
+ },
+ {
+  "id": "w4",
+  "text": "walls.",
+  "start": 1.407,
+  "end": 1.82
+ }
+]

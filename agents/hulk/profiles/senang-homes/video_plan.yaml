@@ -757,6 +757,14 @@ calendar:
        title: "He sold his land to go to Mecca", object: "a farmer's field that turns into a ship's ticket",
        project: videos/he-sold-his-land,
        note: "Hari Raya Aidiladha; true story of how Tabung Haji began, hand-painted animated-cinema look, English Kokoro voice, 52 s loop, follow CTA (no comment keyword); owner, 2026-12-28, picked it from three stories for each Hari Raya; the farmer is made up and the film says so; the sources say some villagers sold property for the haj, so never say many; a royal commission report on Tabung Haji came out on 2026-07-29, so look at the news and at the moon sighting the week before; no money amounts on TikTok", status: ready}
+    - {date: 2027-05-24, slug: your-condo-is-your-castle, type: education, angle: curiosity-loop,
+       title: "Your condo is your castle. No moat allowed", object: "a moat with a crocodile in a condo corridor",
+       project: videos/your-condo-is-your-castle,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-28; no project or developer names; no money amounts; by-law 22 quoted from the Strata Management Regulations 2015, netting and the outside look need a yes first (by-laws 13 and 11); no lawyer has looked at it", status: ready}
+    - {date: 2027-05-31, slug: whose-cockroach-is-this, type: education, angle: curiosity-loop,
+       title: "Whose cockroach is this?", object: "a cockroach with a suitcase on a condo doorstep, between the management and the owner",
+       project: videos/whose-cockroach-is-this,
+       note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-28; no project or developer names; no money amounts; by-laws 13, 26 and 3 quoted from the Strata Management Regulations 2015; the law does not name cockroaches or corridors, that part is our reading of section 59 of Act 757; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

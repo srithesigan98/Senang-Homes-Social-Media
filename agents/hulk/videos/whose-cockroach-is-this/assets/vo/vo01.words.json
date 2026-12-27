@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Whose",
+  "start": 0.04,
+  "end": 0.304
+ },
+ {
+  "id": "w1",
+  "text": "cockroach",
+  "start": 0.304,
+  "end": 0.831
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.831,
+  "end": 0.989
+ },
+ {
+  "id": "w3",
+  "text": "this?",
+  "start": 0.989,
+  "end": 1.2
+ },
+ {
+  "id": "w4",
+  "text": "It",
+  "start": 1.42,
+  "end": 1.578
+ },
+ {
+  "id": "w5",
+  "text": "depends",
+  "start": 1.578,
+  "end": 2.001
+ },
+ {
+  "id": "w6",
+  "text": "where",
+  "start": 2.001,
+  "end": 2.212
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.212,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "stands.",
+  "start": 2.37,
+  "end": 2.74
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.32
+ },
+ {
+  "id": "w1",
+  "text": "step",
+  "start": 0.32,
+  "end": 0.67
+ },
+ {
+  "id": "w2",
+  "text": "inside,",
+  "start": 0.67,
+  "end": 1.16
+ },
+ {
+  "id": "w3",
+  "text": "and",
+  "start": 1.36,
+  "end": 1.586
+ },
+ {
+  "id": "w4",
+  "text": "it's",
+  "start": 1.586,
+  "end": 1.811
+ },
+ {
+  "id": "w5",
+  "text": "yours.",
+  "start": 1.811,
+  "end": 2.15
+ }
+]
