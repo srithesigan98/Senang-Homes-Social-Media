@@ -6,7 +6,7 @@
 
 52.25 s, loops into its first frame.
 
-**The cast:** a rice farmer of about sixty with a grey moustache, his buffalo, his grandchildren, a young lecturer with a typewriter. The farmer is made up; what he does is what many villagers did.
+**The cast:** a rice farmer of about sixty with a grey moustache, his buffalo, his granddaughter, a young lecturer with a typewriter. The farmer is made up; what he does is what many villagers did.
 
 - **Hook (0-2 s):** "He sold his land to go to Mecca." On screen from frame 0
 - **Open loop:** what did he come home to?
@@ -24,7 +24,7 @@
 | vo02 | In those days, a rice field was a savings account. So was the buffalo. | (picture only) | He plants rice in water that mirrors the sky; the buffalo watches |
 | vo03 | So when his turn came, the savings had to be sold. | (picture only) | On the veranda he signs a paper; the buyer holds the notes |
 | vo04 | He went. It was everything he had hoped for. | (picture only) | A white steamship leaves; the village waves |
-| vo05 | He came home, and people called him Haji. | Haji / the title of one who has made the haj | The grandchildren hug him |
+| vo05 | He came home, and people called him Haji. | Haji / the title of one who has made the haj | His granddaughter hugs him, the family stands around in baju Melayu |
 | vo06 | Next morning, he walked to his field. It was somebody else's. | (picture only) | Mist. He stands at the fence. Another man ploughs |
 | vo07 | A young lecturer kept hearing this story. So in nineteen fifty-nine, he sent the government a plan. | 1959 | Night, a green lamp, a typewriter |
 | vo08 | Save a few coins at a time. And keep the land. | Save a little. Keep the land. | A coin drops into a bamboo tube on the window sill, the field outside |
