@@ -1,0 +1,12 @@
+# Review: This train station is a person
+- **Status:** built 27 Dec 2026. Holds 21 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Built:** new for this film: a station with a face and a songkok, a train with passengers, seven floors of parked cars, a boat, a village, towers in sunglasses, a wooden house made of 24 pieces that comes apart and goes back together, a sleeping crate, a mosque. The hornbill leads; the goose and the kingfisher help once. Birds and drawing helpers come from the earlier reels. Not copied from any channel's own videos.
+- **Measured:** 1080x1920, 30 fps, 40.0 s, 22 MB, -15.1 LUFS, peak -2.7 dB, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.9 dB. Last frame against first frame: 36.9 dB, so the loop does not show. A speech-to-text pass gives the whole script back ("Hukum" is heard as "Hookum", "Senang" as "Sonang").
+- **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** 40 stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Fixed on the way:** the station's hat was behind the headline; the level counter covered the house; the boat's mast went through "SUMATRA"; the label numbers hid behind the windows; the car park had basement floors nobody has confirmed, so it is ground with stones now; small print over the cars is on a solid box.
+- **Not done:** nobody has listened to it. Nobody from the family, the mosque or KL Eco City has looked at it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** the reports about the house are from 2016. How it is kept today, and whether visitors can go up, was not confirmed, so the film says "ask the building first". His age and his year of arrival come from news reports; accounts differ, and the small print says so.
+- **Respect:** the mosque is drawn plainly, without a face, a joke or a drum in the music. The man is shown friendly and plain; it is not a portrait.
+- **Weakest shot:** 13 to 16.5 s, the name plate passed along; three figures in a row.
+- **Overlap:** `bangsar-two-names` tells how Bangsar got its name; this film leaves that out.

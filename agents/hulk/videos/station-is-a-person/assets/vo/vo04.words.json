@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.198
+ },
+ {
+  "id": "w1",
+  "text": "village",
+  "start": 0.198,
+  "end": 0.591
+ },
+ {
+  "id": "w2",
+  "text": "took",
+  "start": 0.591,
+  "end": 0.815
+ },
+ {
+  "id": "w3",
+  "text": "his",
+  "start": 0.815,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "name.",
+  "start": 1.04,
+  "end": 1.32
+ },
+ {
+  "id": "w5",
+  "text": "Then",
+  "start": 1.62,
+  "end": 1.833
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.833,
+  "end": 1.992
+ },
+ {
+  "id": "w7",
+  "text": "station",
+  "start": 1.992,
+  "end": 2.417
+ },
+ {
+  "id": "w8",
+  "text": "took",
+  "start": 2.417,
+  "end": 2.63
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.63,
+  "end": 2.789
+ },
+ {
+  "id": "w10",
+  "text": "village's",
+  "start": 2.789,
+  "end": 3.214
+ },
+ {
+  "id": "w11",
+  "text": "name.",
+  "start": 3.214,
+  "end": 3.48
+ }
+]
