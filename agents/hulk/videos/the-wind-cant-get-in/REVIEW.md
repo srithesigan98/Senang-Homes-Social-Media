@@ -1,6 +1,6 @@
 # Review: The wind can't get in
 
-- **Status:** built 26 Dec 2026, on the calendar for 8 April 2027 (owner approved the date on 27 Dec 2026).
+- **Status:** built 26 Dec 2026, not scheduled. The owner approved 8 April 2027 on 27 Dec 2026, but another video took that day first, so a new date is needed.
 - **Measured (the finished file):** 1080x1920, 30 fps, 44.95 s, 30.7 MB, -14.43 LUFS, peak -2.34 dB, no black or frozen stretch found. Last frame and first frame were compared by eye: the loop runs on.
 - **Listened to by speech-to-text only:** every sentence was heard as written; the brand name came out as "Sonang Homes", the usual mishearing of a computer listener
 - **`hyperframes check`:** 0 errors, warnings only about duplicate_audio_track, nested_structure_needs_subcomposition, outside_safe_zone, timeline_track_too_dense
