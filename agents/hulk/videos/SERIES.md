@@ -30,6 +30,8 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
+**Blinking birds, fixed 28 Dec 2026 (owner):** in 35 reels made by several sessions the birds blinked every few frames in the closing scene, because the blink was worked out with a time below zero (`%` keeps the minus sign in JavaScript). Copy the `c = ` line of `bird()` only from a reel that has the fix. Only the closing seconds were rendered again and joined to the old file; the picture before that and the sound are unchanged.
+
 ## Next topics
 - **One nail can flood three homes.** By-law 29(1): no hacking, drilling or nails within 300 mm of hidden pipes and wires, and the contractor must use a metal detector first. The building's plans are kept at the management office. `half-this-wall` uses the 30 cm in one line, so this one needs the detector and the plans as its story.
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
