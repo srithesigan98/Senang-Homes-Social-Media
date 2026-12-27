@@ -181,6 +181,7 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
 - Free days in April 2027 on 27 December: 17, 18, 20, 21, 22, 23, 25, and 27 to 30. Every day before 17 April is taken.
+- **[Owner]** The scheduled task that builds a flat cartoon every five hours stays on flat cartoons only (27 Dec 2026). It makes more facts than the mix can use, so only 4 of every 10 new dates go to them. The rest wait.
 - From 28 December the calendar holds 90 education films and 24 property films. To reach the new mix before April, approved films have to swap days, and the owner decides which.
 
 ## 11. Where the sessions do not agree
