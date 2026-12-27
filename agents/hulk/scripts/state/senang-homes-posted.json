@@ -2099,6 +2099,36 @@
         }
       ]
     },
+    "video-rail-last-mile": {
+      "last_posted": "2026-12-27T12:38:56.103158+00:00",
+      "posts": [
+        {
+          "at": "2026-12-27T12:36:10.982622+00:00",
+          "platform": "threads",
+          "post_id": "18440719735178085"
+        },
+        {
+          "at": "2026-12-27T12:36:14.598200+00:00",
+          "platform": "facebook",
+          "post_id": "2920992911614345"
+        },
+        {
+          "at": "2026-12-27T12:36:16.414984+00:00",
+          "platform": "youtube",
+          "post_id": "Z7PbbD4y9Bc"
+        },
+        {
+          "at": "2026-12-27T12:36:59.674219+00:00",
+          "platform": "instagram",
+          "post_id": "18226249945345061"
+        },
+        {
+          "at": "2026-12-27T12:38:56.103169+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7723961918137961780"
+        }
+      ]
+    },
     "video-rental-yield": {
       "last_posted": "2026-12-01T13:44:54.203711+00:00",
       "posts": [
