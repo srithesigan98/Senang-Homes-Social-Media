@@ -4,7 +4,7 @@
 
 **Style:** hand-painted Japanese animated cinema, for the "real story" films of the ten-film mix (owner, 27 December 2026). Only the feeling is borrowed; posts name no studio or director. **Topic:** land that people sold, and why. Logo top right for the whole video.
 
-52.25 s, loops into its first frame.
+52.4 s, loops into its first frame.
 
 **The cast:** a rice farmer of about sixty with a grey moustache, his buffalo, his granddaughter, a young lecturer with a typewriter. The farmer is made up; what he does is what some villagers did.
 
