@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.03,
+  "end": 0.234
+ },
+ {
+  "id": "w1",
+  "text": "here's",
+  "start": 0.234,
+  "end": 0.488
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.488,
+  "end": 0.641
+ },
+ {
+  "id": "w3",
+  "text": "fun",
+  "start": 0.641,
+  "end": 0.845
+ },
+ {
+  "id": "w4",
+  "text": "part.",
+  "start": 0.845,
+  "end": 1.15
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.37,
+  "end": 1.521
+ },
+ {
+  "id": "w6",
+  "text": "co-owner",
+  "start": 1.521,
+  "end": 1.923
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 1.923,
+  "end": 2.125
+ },
+ {
+  "id": "w8",
+  "text": "use",
+  "start": 2.125,
+  "end": 2.376
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.376,
+  "end": 2.527
+ },
+ {
+  "id": "w10",
+  "text": "whole",
+  "start": 2.527,
+  "end": 2.778
+ },
+ {
+  "id": "w11",
+  "text": "home.",
+  "start": 2.778,
+  "end": 3.03
+ },
+ {
+  "id": "w12",
+  "text": "Yes.",
+  "start": 3.33,
+  "end": 3.73
+ },
+ {
+  "id": "w13",
+  "text": "Even",
+  "start": 3.87,
+  "end": 4.181
+ },
+ {
+  "id": "w14",
+  "text": "the",
+  "start": 4.181,
+  "end": 4.337
+ },
+ {
+  "id": "w15",
+  "text": "kitchen.",
+  "start": 4.337,
+  "end": 4.7
+ }
+]

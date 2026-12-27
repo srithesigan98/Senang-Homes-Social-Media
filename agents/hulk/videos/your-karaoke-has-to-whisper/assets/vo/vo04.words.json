@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "not",
+  "start": 0.232,
+  "end": 0.471
+ },
+ {
+  "id": "w2",
+  "text": "just",
+  "start": 0.471,
+  "end": 0.759
+ },
+ {
+  "id": "w3",
+  "text": "karaoke.",
+  "start": 0.759,
+  "end": 1.19
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.52,
+  "end": 1.712
+ },
+ {
+  "id": "w5",
+  "text": "TV.",
+  "start": 1.712,
+  "end": 2.16
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 2.34,
+  "end": 2.487
+ },
+ {
+  "id": "w7",
+  "text": "blender.",
+  "start": 2.487,
+  "end": 2.83
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 3.07,
+  "end": 3.224
+ },
+ {
+  "id": "w9",
+  "text": "washing",
+  "start": 3.224,
+  "end": 3.582
+ },
+ {
+  "id": "w10",
+  "text": "machine.",
+  "start": 3.582,
+  "end": 3.94
+ },
+ {
+  "id": "w11",
+  "text": "Even",
+  "start": 4.04,
+  "end": 4.368
+ },
+ {
+  "id": "w12",
+  "text": "your",
+  "start": 4.368,
+  "end": 4.587
+ },
+ {
+  "id": "w13",
+  "text": "guitar.",
+  "start": 4.587,
+  "end": 4.97
+ }
+]

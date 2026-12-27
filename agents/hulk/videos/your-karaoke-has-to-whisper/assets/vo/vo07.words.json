@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Viewing",
+  "start": 0.05,
+  "end": 0.373
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.373,
+  "end": 0.511
+ },
+ {
+  "id": "w2",
+  "text": "condo?",
+  "start": 0.511,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "Go",
+  "start": 1.0,
+  "end": 1.175
+ },
+ {
+  "id": "w4",
+  "text": "back",
+  "start": 1.175,
+  "end": 1.35
+ },
+ {
+  "id": "w5",
+  "text": "at",
+  "start": 1.35,
+  "end": 1.481
+ },
+ {
+  "id": "w6",
+  "text": "night.",
+  "start": 1.481,
+  "end": 1.7
+ },
+ {
+  "id": "w7",
+  "text": "Then",
+  "start": 1.94,
+  "end": 2.16
+ },
+ {
+  "id": "w8",
+  "text": "just",
+  "start": 2.16,
+  "end": 2.49
+ },
+ {
+  "id": "w9",
+  "text": "listen.",
+  "start": 2.49,
+  "end": 2.82
+ }
+]

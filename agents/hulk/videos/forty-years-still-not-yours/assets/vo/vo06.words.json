@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.04,
+  "end": 0.412
+ },
+ {
+  "id": "w1",
+  "text": "here,",
+  "start": 0.412,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.66,
+  "end": 0.908
+ },
+ {
+  "id": "w3",
+  "text": "thing",
+  "start": 0.908,
+  "end": 1.156
+ },
+ {
+  "id": "w4",
+  "text": "counts.",
+  "start": 1.156,
+  "end": 1.59
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.86,
+  "end": 2.009
+ },
+ {
+  "id": "w6",
+  "text": "name",
+  "start": 2.009,
+  "end": 2.256
+ },
+ {
+  "id": "w7",
+  "text": "on",
+  "start": 2.256,
+  "end": 2.405
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.405,
+  "end": 2.553
+ },
+ {
+  "id": "w9",
+  "text": "title.",
+  "start": 2.553,
+  "end": 2.9
+ }
+]
