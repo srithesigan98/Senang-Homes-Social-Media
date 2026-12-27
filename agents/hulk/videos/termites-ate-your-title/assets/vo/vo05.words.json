@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "ask",
+  "start": 0.242,
+  "end": 0.443
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.443,
+  "end": 0.695
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.695,
+  "end": 0.846
+ },
+ {
+  "id": "w4",
+  "text": "new",
+  "start": 0.846,
+  "end": 1.048
+ },
+ {
+  "id": "w5",
+  "text": "copy.",
+  "start": 1.048,
+  "end": 1.35
+ },
+ {
+  "id": "w6",
+  "text": "In",
+  "start": 1.59,
+  "end": 1.779
+ },
+ {
+  "id": "w7",
+  "text": "writing.",
+  "start": 1.779,
+  "end": 2.22
+ },
+ {
+  "id": "w8",
+  "text": "Show",
+  "start": 2.48,
+  "end": 2.685
+ },
+ {
+  "id": "w9",
+  "text": "them",
+  "start": 2.685,
+  "end": 2.889
+ },
+ {
+  "id": "w10",
+  "text": "what",
+  "start": 2.889,
+  "end": 3.094
+ },
+ {
+  "id": "w11",
+  "text": "happened,",
+  "start": 3.094,
+  "end": 3.452
+ },
+ {
+  "id": "w12",
+  "text": "and",
+  "start": 3.452,
+  "end": 3.657
+ },
+ {
+  "id": "w13",
+  "text": "pay",
+  "start": 3.657,
+  "end": 3.862
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 3.862,
+  "end": 4.015
+ },
+ {
+  "id": "w15",
+  "text": "fee.",
+  "start": 4.015,
+  "end": 4.22
+ }
+]

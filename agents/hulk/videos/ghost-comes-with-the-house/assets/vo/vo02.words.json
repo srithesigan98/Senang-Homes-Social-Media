@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Usually,",
+  "start": 0.03,
+  "end": 0.573
+ },
+ {
+  "id": "w1",
+  "text": "no.",
+  "start": 0.573,
+  "end": 0.79
+ },
+ {
+  "id": "w2",
+  "text": "In",
+  "start": 1.1,
+  "end": 1.28
+ },
+ {
+  "id": "w3",
+  "text": "Malaysia,",
+  "start": 1.28,
+  "end": 1.76
+ },
+ {
+  "id": "w4",
+  "text": "keeping",
+  "start": 1.87,
+  "end": 2.224
+ },
+ {
+  "id": "w5",
+  "text": "quiet",
+  "start": 2.224,
+  "end": 2.577
+ },
+ {
+  "id": "w6",
+  "text": "is",
+  "start": 2.577,
+  "end": 2.729
+ },
+ {
+  "id": "w7",
+  "text": "not",
+  "start": 2.729,
+  "end": 2.981
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.981,
+  "end": 3.133
+ },
+ {
+  "id": "w9",
+  "text": "same",
+  "start": 3.133,
+  "end": 3.385
+ },
+ {
+  "id": "w10",
+  "text": "as",
+  "start": 3.385,
+  "end": 3.537
+ },
+ {
+  "id": "w11",
+  "text": "lying.",
+  "start": 3.537,
+  "end": 3.84
+ }
+]

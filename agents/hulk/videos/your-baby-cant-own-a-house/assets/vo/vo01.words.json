@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Your",
+  "start": 0.03,
+  "end": 0.25
+ },
+ {
+  "id": "w1",
+  "text": "baby,",
+  "start": 0.25,
+  "end": 0.58
+ },
+ {
+  "id": "w2",
+  "text": "can't",
+  "start": 0.69,
+  "end": 0.975
+ },
+ {
+  "id": "w3",
+  "text": "own",
+  "start": 0.975,
+  "end": 1.204
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.204,
+  "end": 1.375
+ },
+ {
+  "id": "w5",
+  "text": "house.",
+  "start": 1.375,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "Not",
+  "start": 1.91,
+  "end": 2.132
+ },
+ {
+  "id": "w7",
+  "text": "even",
+  "start": 2.132,
+  "end": 2.398
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.398,
+  "end": 2.531
+ },
+ {
+  "id": "w9",
+  "text": "very",
+  "start": 2.531,
+  "end": 2.752
+ },
+ {
+  "id": "w10",
+  "text": "rich",
+  "start": 2.752,
+  "end": 2.974
+ },
+ {
+  "id": "w11",
+  "text": "baby.",
+  "start": 2.974,
+  "end": 3.24
+ }
+]

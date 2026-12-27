@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.193
+ },
+ {
+  "id": "w1",
+  "text": "sea",
+  "start": 0.193,
+  "end": 0.411
+ },
+ {
+  "id": "w2",
+  "text": "just",
+  "start": 0.411,
+  "end": 0.738
+ },
+ {
+  "id": "w3",
+  "text": "ate",
+  "start": 0.738,
+  "end": 0.956
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 0.956,
+  "end": 1.174
+ },
+ {
+  "id": "w5",
+  "text": "garden.",
+  "start": 1.174,
+  "end": 1.61
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 1.9,
+  "end": 2.135
+ },
+ {
+  "id": "w7",
+  "text": "now,",
+  "start": 2.135,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "it's",
+  "start": 2.51,
+  "end": 2.7
+ },
+ {
+  "id": "w9",
+  "text": "not",
+  "start": 2.7,
+  "end": 2.938
+ },
+ {
+  "id": "w10",
+  "text": "yours",
+  "start": 2.938,
+  "end": 3.223
+ },
+ {
+  "id": "w11",
+  "text": "any",
+  "start": 3.223,
+  "end": 3.413
+ },
+ {
+  "id": "w12",
+  "text": "more.",
+  "start": 3.413,
+  "end": 3.65
+ }
+]

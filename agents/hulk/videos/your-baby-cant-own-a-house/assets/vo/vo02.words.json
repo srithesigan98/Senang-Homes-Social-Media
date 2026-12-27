@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.05,
+  "end": 0.213
+ },
+ {
+  "id": "w1",
+  "text": "company",
+  "start": 0.213,
+  "end": 0.646
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.646,
+  "end": 0.863
+ },
+ {
+  "id": "w3",
+  "text": "own",
+  "start": 0.863,
+  "end": 1.079
+ },
+ {
+  "id": "w4",
+  "text": "land.",
+  "start": 1.079,
+  "end": 1.35
+ },
+ {
+  "id": "w5",
+  "text": "Even",
+  "start": 1.6,
+  "end": 1.951
+ },
+ {
+  "id": "w6",
+  "text": "a",
+  "start": 1.951,
+  "end": 2.127
+ },
+ {
+  "id": "w7",
+  "text": "foreign",
+  "start": 2.127,
+  "end": 2.536
+ },
+ {
+  "id": "w8",
+  "text": "embassy",
+  "start": 2.536,
+  "end": 2.946
+ },
+ {
+  "id": "w9",
+  "text": "can.",
+  "start": 2.946,
+  "end": 3.18
+ },
+ {
+  "id": "w10",
+  "text": "But",
+  "start": 3.45,
+  "end": 3.619
+ },
+ {
+  "id": "w11",
+  "text": "not",
+  "start": 3.619,
+  "end": 3.83
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 3.83,
+  "end": 3.957
+ },
+ {
+  "id": "w13",
+  "text": "baby.",
+  "start": 3.957,
+  "end": 4.21
+ }
+]

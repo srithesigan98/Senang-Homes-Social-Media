@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Nobody",
+  "start": 0.04,
+  "end": 0.506
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.506,
+  "end": 0.712
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.712,
+  "end": 0.919
+ },
+ {
+  "id": "w3",
+  "text": "sign",
+  "start": 0.919,
+  "end": 1.178
+ },
+ {
+  "id": "w4",
+  "text": "anything.",
+  "start": 1.178,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.87,
+  "end": 2.026
+ },
+ {
+  "id": "w6",
+  "text": "water",
+  "start": 2.026,
+  "end": 2.338
+ },
+ {
+  "id": "w7",
+  "text": "moves,",
+  "start": 2.338,
+  "end": 2.65
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.87,
+  "end": 3.086
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 3.086,
+  "end": 3.302
+ },
+ {
+  "id": "w10",
+  "text": "land",
+  "start": 3.302,
+  "end": 3.572
+ },
+ {
+  "id": "w11",
+  "text": "gets",
+  "start": 3.572,
+  "end": 3.842
+ },
+ {
+  "id": "w12",
+  "text": "smaller.",
+  "start": 3.842,
+  "end": 4.22
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Rivers",
+  "start": 0.02,
+  "end": 0.351
+ },
+ {
+  "id": "w1",
+  "text": "can",
+  "start": 0.351,
+  "end": 0.572
+ },
+ {
+  "id": "w2",
+  "text": "do",
+  "start": 0.572,
+  "end": 0.793
+ },
+ {
+  "id": "w3",
+  "text": "it",
+  "start": 0.793,
+  "end": 0.959
+ },
+ {
+  "id": "w4",
+  "text": "too.",
+  "start": 0.959,
+  "end": 1.18
+ },
+ {
+  "id": "w5",
+  "text": "A",
+  "start": 1.47,
+  "end": 1.626
+ },
+ {
+  "id": "w6",
+  "text": "hungry",
+  "start": 1.626,
+  "end": 1.99
+ },
+ {
+  "id": "w7",
+  "text": "river,",
+  "start": 1.99,
+  "end": 2.25
+ },
+ {
+  "id": "w8",
+  "text": "can",
+  "start": 2.45,
+  "end": 2.643
+ },
+ {
+  "id": "w9",
+  "text": "take",
+  "start": 2.643,
+  "end": 2.883
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 2.883,
+  "end": 3.028
+ },
+ {
+  "id": "w11",
+  "text": "whole",
+  "start": 3.028,
+  "end": 3.269
+ },
+ {
+  "id": "w12",
+  "text": "back",
+  "start": 3.269,
+  "end": 3.461
+ },
+ {
+  "id": "w13",
+  "text": "yard.",
+  "start": 3.461,
+  "end": 3.75
+ }
+]

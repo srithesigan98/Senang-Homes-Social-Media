@@ -1,0 +1,47 @@
+# Post copy for "Your baby can't own a house." Sources for every claim: SCRIPT.md. No project or developer names, no prices.
+# Queued for 16 April 2027, 20:30 MYT, in video_plan.yaml.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-your-baby-cant-own-a-house.mp4
+cover: senang-homes-video-your-baby-cant-own-a-house-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Your baby can't own a house. Not even a very rich baby. 🍼
+    A company can own land. Even a foreign embassy can. But not a baby. You have to be eighteen before your name can go on the title.
+    So a grown-up holds the house for them. That's called a trustee, and the word goes right on the title.
+    But careful. From then on it's the child's house, not your piggy bank. The land office can even put a lock on it.
+    Then on birthday number eighteen, it can be theirs. Best present ever. And impossible to wrap.
+    Follow Senang Homes for more info.
+  instagram: |-
+    🍼 YOUR BABY CAN'T OWN A HOUSE. NOT EVEN A VERY RICH BABY.
+
+    🏢 A company can own land.
+    🏛️ Even a foreign embassy can.
+    🐣 But not a baby.
+
+    You have to be EIGHTEEN. Before that, your name can't go on the title. And a baby can't sign a contract. Nice try, crayon. 🖍️
+
+    So a grown-up holds the house for them. That's called a TRUSTEE. The word goes right on the title.
+
+    ⚠️ But careful. From then on, it's the child's house. Not your piggy bank. The land office can even put a lock on it. 🔒
+
+    🎂 Then on birthday number eighteen, the house can be theirs.
+
+    Best present ever. And impossible to wrap. 🎁
+
+    Send this to a new parent. 👇
+    Follow Senang Homes for more info.
+
+    National Land Code, Sections 43, 205, 320 and 344, Age of Majority Act 1971 and Contracts Act 1950. Land rules: Peninsular Malaysia. It depends on what the trust says. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
+  tiktok: |-
+    🍼 Your baby can't own a house. Not even a very rich baby.
+
+    You have to be eighteen before your name can go on the title. So a grown-up holds it for them. That's called a trustee.
+
+    But careful. It's the child's house, not your piggy bank.
+
+    Follow Senang Homes for more info. General info, not legal advice.
+
+    #klproperty #kualalumpur #malaysiaproperty #homebuyertips #senanghomes
