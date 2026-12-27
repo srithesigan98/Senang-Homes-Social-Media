@@ -8,6 +8,6 @@
 - **Logo:** Senang Homes logo top right on every frame, measured on all 1,296 (owner rule, 2026-12-23).
 - **Checked against the source:** see the table in SCRIPT.md.
 - **Confirm with the developer before posting:** the three temperatures (38, 3 and 90 degrees) and that the onsen can be booked for one person. Both come from an agent's listing we could only read through a search summary. Also that agents' posts are allowed, and the use of the building picture.
-- **Before posting:** the BEVERLY reply in Zernio is already set up ("Chat with us" and "See price"); check it is still switched on. Recheck Q2 2032 and the price in the Instagram caption, or take that line out.
+- **Before posting (6 April 2027, 20:30 Malaysia time):** the BEVERLY reply in Zernio is already set up ("Chat with us" and "See price"); check it is still switched on. Recheck Q2 2032 and the price in the Instagram caption, or take that line out.
 - **Never:** say the onsen can be used now, which floor it is on, a promised completion date, a view. No short stays, no rental returns.
 - **Render:** in three parts (`--start`, `--end`) of 432 frames, joined in the delivery copy; frames 396 to 467 (the sign) were rendered again and put in. Sound in the delivery copy is mixed from the voice, music and effects at the levels in `index.html`.
