@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "how",
+  "start": 0.222,
+  "end": 0.413
+ },
+ {
+  "id": "w2",
+  "text": "does",
+  "start": 0.413,
+  "end": 0.605
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.605,
+  "end": 0.749
+ },
+ {
+  "id": "w4",
+  "text": "towel",
+  "start": 0.749,
+  "end": 1.037
+ },
+ {
+  "id": "w5",
+  "text": "get",
+  "start": 1.037,
+  "end": 1.228
+ },
+ {
+  "id": "w6",
+  "text": "out?",
+  "start": 1.228,
+  "end": 1.42
+ },
+ {
+  "id": "w7",
+  "text": "One.",
+  "start": 1.67,
+  "end": 1.99
+ },
+ {
+  "id": "w8",
+  "text": "A",
+  "start": 2.16,
+  "end": 2.322
+ },
+ {
+  "id": "w9",
+  "text": "drying",
+  "start": 2.322,
+  "end": 2.699
+ },
+ {
+  "id": "w10",
+  "text": "area,",
+  "start": 2.699,
+  "end": 2.969
+ },
+ {
+  "id": "w11",
+  "text": "made",
+  "start": 2.969,
+  "end": 3.239
+ },
+ {
+  "id": "w12",
+  "text": "for",
+  "start": 3.239,
+  "end": 3.508
+ },
+ {
+  "id": "w13",
+  "text": "it.",
+  "start": 3.508,
+  "end": 3.67
+ },
+ {
+  "id": "w14",
+  "text": "But",
+  "start": 3.95,
+  "end": 4.14
+ },
+ {
+  "id": "w15",
+  "text": "not",
+  "start": 4.14,
+  "end": 4.378
+ },
+ {
+  "id": "w16",
+  "text": "forever.",
+  "start": 4.378,
+  "end": 4.71
+ }
+]

@@ -2,14 +2,14 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 37,
+   "queued": 38,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: Eskala Residence by the numbers (26 Dec), Near the LRT on the map? Walk the last mile (27 Dec), Golden Crown Residence by the numbers (28 Dec)."
+   "detail": "One video a day at 20:30 MYT. Next: Near the LRT on the map? Walk the last mile (27 Dec), Golden Crown Residence by the numbers (28 Dec), Where is RM600K biggest? (29 Dec)."
   },
   {
    "platform": "YouTube",
-   "queued": 28,
-   "not_posted": "19 scheduled, 9 waiting",
+   "queued": 27,
+   "not_posted": "21 scheduled, 6 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-26T00:45:19+00:00"
+   "value": "2026-12-27T00:15:26+00:00"
   }
  ]
 }

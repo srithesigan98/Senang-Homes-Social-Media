@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Buying",
+  "start": 0.04,
+  "end": 0.333
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.333,
+  "end": 0.479
+ },
+ {
+  "id": "w2",
+  "text": "condo?",
+  "start": 0.479,
+  "end": 0.87
+ },
+ {
+  "id": "w3",
+  "text": "Ask",
+  "start": 1.07,
+  "end": 1.313
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 1.313,
+  "end": 1.557
+ },
+ {
+  "id": "w5",
+  "text": "question",
+  "start": 1.557,
+  "end": 2.105
+ },
+ {
+  "id": "w6",
+  "text": "first.",
+  "start": 2.105,
+  "end": 2.47
+ },
+ {
+  "id": "w7",
+  "text": "Where",
+  "start": 2.77,
+  "end": 2.966
+ },
+ {
+  "id": "w8",
+  "text": "does",
+  "start": 2.966,
+  "end": 3.163
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 3.163,
+  "end": 3.31
+ },
+ {
+  "id": "w10",
+  "text": "washing",
+  "start": 3.31,
+  "end": 3.654
+ },
+ {
+  "id": "w11",
+  "text": "go?",
+  "start": 3.654,
+  "end": 3.85
+ }
+]
