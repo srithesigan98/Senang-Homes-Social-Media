@@ -15,6 +15,17 @@ How the four video sessions make their films, written down on 27 December 2026 s
 | C. Kurzgesagt-style property tax | Land law, tax, loans, landlord and tenant | 36 | flat cartoon 29, paper collage 5, pop-up book 1, infographics 1 |
 | D. Kaya Residence | One film per project we list | 15 | paper collage 11, architect's model 3, flat cartoon 1 |
 
+## 0. Script first, film after
+
+**[Owner]** (28 Dec 2026) At most 2 films are made in one day. No film is made before its script is approved.
+
+1. The session writes a draft and puts it on the owner's private page, senanghomes.com/adminaccess, under **Video scripts**. It holds the spoken lines, on-screen words, pictures, captions, sources, the planned day and what the owner should check.
+2. The owner taps **Approve** or writes changes there. Changes bring a new version back to the same page. Changes written together with an approval are used without another look.
+3. After the approval the session makes the film, runs every check in section 9 and puts it on the calendar as `ready`, on its planned day or another empty day. It does not ask a second time.
+4. The finished film is sent to the owner, who can still stop it before its day.
+
+How a session works with that page is in [`SCRIPT_APPROVAL.md`](SCRIPT_APPROVAL.md).
+
 ## 1. Topic
 
 - **[Owner]** Malaysian real estate only (25 Dec 2026). Two finished films about air-con and lifts were dropped for this.
@@ -187,7 +198,7 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 
 - **[Owner]** One film a day at 8:30 pm Malaysia time, on Threads, Facebook, YouTube, Instagram and TikTok.
 - **[Owner]** A video that already has a day keeps it. If the day you want is taken, use another empty day (27 Dec 2026).
-- **[Habit]** Days for the cycle are held with `status: planned`, which posts nothing. A film becomes `ready` only after the owner has seen it.
+- **[Habit]** Days for the cycle are held with `status: planned`, which posts nothing. A film becomes `ready` once its script was approved and every check in section 9 passed (section 0).
 - The calendar is `profiles/senang-homes/video_plan.yaml` on `main`, and all sessions share it. Take the newest copy just before saving, and stop if the change would remove another session's line.
 - Two films about the same law need at least two weeks between them.
 - Films on law, prices or completion dates are checked again shortly before they post.
@@ -251,8 +262,8 @@ Type and look: project = paper collage / property fact = flat cartoon with the h
 Series and part, if any:
 
 1. Check the calendar, SERIES.md and all branches for the same topic.
-2. Research it and put every claim with its source in SCRIPT.md.
-3. Build it: voice, word timings, picture, music, captions.
-4. Do every check in section 9 and write REVIEW.md.
-5. Send me the video. Use its held day, or another empty day if that one is taken. Mark it ready only after I have seen it.
+2. Research it, write the draft with every claim and its source, and put it on the Video scripts page. Stop there.
+3. After I approve it on that page: build it with my changes. Voice, word timings, picture, music, captions.
+4. Do every check in section 9 and write SCRIPT.md and REVIEW.md.
+5. Send me the video and mark it ready on its held day, or another empty day if that one is taken.
 ```
