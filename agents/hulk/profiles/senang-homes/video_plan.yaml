@@ -114,7 +114,7 @@ calendar:
     - {date: 2026-12-28, slug: golden-crown-by-the-numbers, type: property, angle: by-the-numbers,
        title: "Golden Crown Residence by the numbers", project: videos/golden-crown-by-the-numbers,
        sheet_projects: [Golden Crown Residence],
-       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: ready}
+       note: "scripts/numbers_reel.py (Kokoro voice + HyperFrames); no prices; asks for the latest handover date (VP Q3 2026 passed)", status: posted}
     - {date: 2026-12-29, slug: rm600k-biggest-area, type: education, angle: by-the-numbers,
        title: "Where is RM600K biggest?", project: videos/rm600k-biggest-area,
        note: "paper collage, 27.8 s seamless loop, Kokoro voice; owner approved the date 2026-12-24, so condo-layout-fit moved to 01-04; recheck the six sizes against the price list on the day and set up the SPACE keyword in LinkDM before it posts", status: ready}
