@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.05,
+  "end": 0.239
+ },
+ {
+  "id": "w1",
+  "text": "land",
+  "start": 0.239,
+  "end": 0.554
+ },
+ {
+  "id": "w2",
+  "text": "office",
+  "start": 0.554,
+  "end": 0.933
+ },
+ {
+  "id": "w3",
+  "text": "wrote",
+  "start": 0.933,
+  "end": 1.248
+ },
+ {
+  "id": "w4",
+  "text": "down",
+  "start": 1.248,
+  "end": 1.563
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.563,
+  "end": 1.753
+ },
+ {
+  "id": "w6",
+  "text": "new",
+  "start": 1.753,
+  "end": 2.005
+ },
+ {
+  "id": "w7",
+  "text": "owner.",
+  "start": 2.005,
+  "end": 2.32
+ },
+ {
+  "id": "w8",
+  "text": "And",
+  "start": 2.68,
+  "end": 2.912
+ },
+ {
+  "id": "w9",
+  "text": "her",
+  "start": 2.912,
+  "end": 3.145
+ },
+ {
+  "id": "w10",
+  "text": "name",
+  "start": 3.145,
+  "end": 3.435
+ },
+ {
+  "id": "w11",
+  "text": "was",
+  "start": 3.435,
+  "end": 3.668
+ },
+ {
+  "id": "w12",
+  "text": "gone.",
+  "start": 3.668,
+  "end": 3.9
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "No",
+  "start": 0.04,
+  "end": 0.32
+ },
+ {
+  "id": "w1",
+  "text": "sofa.",
+  "start": 0.32,
+  "end": 0.74
+ },
+ {
+  "id": "w2",
+  "text": "No",
+  "start": 0.91,
+  "end": 1.206
+ },
+ {
+  "id": "w3",
+  "text": "fridge.",
+  "start": 1.206,
+  "end": 1.65
+ },
+ {
+  "id": "w4",
+  "text": "No",
+  "start": 1.94,
+  "end": 2.139
+ },
+ {
+  "id": "w5",
+  "text": "uncle",
+  "start": 2.139,
+  "end": 2.437
+ },
+ {
+  "id": "w6",
+  "text": "stuck",
+  "start": 2.437,
+  "end": 2.686
+ },
+ {
+  "id": "w7",
+  "text": "in",
+  "start": 2.686,
+  "end": 2.835
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.835,
+  "end": 2.984
+ },
+ {
+  "id": "w9",
+  "text": "lift",
+  "start": 2.984,
+  "end": 3.233
+ },
+ {
+  "id": "w10",
+  "text": "with",
+  "start": 3.233,
+  "end": 3.432
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.432,
+  "end": 3.581
+ },
+ {
+  "id": "w12",
+  "text": "bed.",
+  "start": 3.581,
+  "end": 3.78
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.325
+ },
+ {
+  "id": "w1",
+  "text": "where",
+  "start": 0.325,
+  "end": 0.61
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.61,
+  "end": 0.824
+ },
+ {
+  "id": "w3",
+  "text": "everything",
+  "start": 0.824,
+  "end": 1.395
+ },
+ {
+  "id": "w4",
+  "text": "else?",
+  "start": 1.395,
+  "end": 1.68
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "Already",
+  "start": 0.04,
+  "end": 0.51
+ },
+ {
+  "id": "w1",
+  "text": "upstairs.",
+  "start": 0.51,
+  "end": 0.98
+ },
+ {
+  "id": "w2",
+  "text": "This",
+  "start": 1.35,
+  "end": 1.575
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.575,
+  "end": 1.743
+ },
+ {
+  "id": "w4",
+  "text": "Viia",
+  "start": 1.743,
+  "end": 2.024
+ },
+ {
+  "id": "w5",
+  "text": "Residence,",
+  "start": 2.024,
+  "end": 2.53
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 2.7,
+  "end": 2.9
+ },
+ {
+  "id": "w7",
+  "text": "KL",
+  "start": 2.9,
+  "end": 3.299
+ },
+ {
+  "id": "w8",
+  "text": "Eco",
+  "start": 3.299,
+  "end": 3.698
+ },
+ {
+  "id": "w9",
+  "text": "City,",
+  "start": 3.698,
+  "end": 4.03
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 4.27,
+  "end": 4.48
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 4.48,
+  "end": 4.637
+ },
+ {
+  "id": "w12",
+  "text": "comes",
+  "start": 4.637,
+  "end": 4.9
+ },
+ {
+  "id": "w13",
+  "text": "furnished.",
+  "start": 4.9,
+  "end": 5.32
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Until",
+  "start": 0.03,
+  "end": 0.372
+ },
+ {
+  "id": "w1",
+  "text": "another",
+  "start": 0.372,
+  "end": 0.715
+ },
+ {
+  "id": "w2",
+  "text": "man",
+  "start": 0.715,
+  "end": 0.943
+ },
+ {
+  "id": "w3",
+  "text": "walked",
+  "start": 0.943,
+  "end": 1.286
+ },
+ {
+  "id": "w4",
+  "text": "into",
+  "start": 1.286,
+  "end": 1.571
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.571,
+  "end": 1.742
+ },
+ {
+  "id": "w6",
+  "text": "same",
+  "start": 1.742,
+  "end": 2.028
+ },
+ {
+  "id": "w7",
+  "text": "court.",
+  "start": 2.028,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "Follow",
+  "start": 2.83,
+  "end": 3.294
+ },
+ {
+  "id": "w9",
+  "text": "senanghomes,",
+  "start": 3.294,
+  "end": 4.09
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 4.33,
+  "end": 4.587
+ },
+ {
+  "id": "w11",
+  "text": "part",
+  "start": 4.587,
+  "end": 4.895
+ },
+ {
+  "id": "w12",
+  "text": "two.",
+  "start": 4.895,
+  "end": 5.1
+ }
+]

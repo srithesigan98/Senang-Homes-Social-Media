@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Abdullah",
+  "start": 0.03,
+  "end": 0.396
+ },
+ {
+  "id": "w1",
+  "text": "Hukum",
+  "start": 0.396,
+  "end": 0.814
+ },
+ {
+  "id": "w2",
+  "text": "came",
+  "start": 0.814,
+  "end": 1.076
+ },
+ {
+  "id": "w3",
+  "text": "from",
+  "start": 1.076,
+  "end": 1.337
+ },
+ {
+  "id": "w4",
+  "text": "Sumatra,",
+  "start": 1.337,
+  "end": 1.86
+ },
+ {
+  "id": "w5",
+  "text": "with",
+  "start": 1.97,
+  "end": 2.187
+ },
+ {
+  "id": "w6",
+  "text": "his",
+  "start": 2.187,
+  "end": 2.403
+ },
+ {
+  "id": "w7",
+  "text": "dad.",
+  "start": 2.403,
+  "end": 2.62
+ },
+ {
+  "id": "w8",
+  "text": "He",
+  "start": 3.0,
+  "end": 3.185
+ },
+ {
+  "id": "w9",
+  "text": "was",
+  "start": 3.185,
+  "end": 3.37
+ },
+ {
+  "id": "w10",
+  "text": "fifteen.",
+  "start": 3.37,
+  "end": 3.74
+ }
+]

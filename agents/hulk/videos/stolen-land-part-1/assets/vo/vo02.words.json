@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.03,
+  "end": 0.206
+ },
+ {
+  "id": "w1",
+  "text": "was",
+  "start": 0.206,
+  "end": 0.441
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.441,
+  "end": 0.617
+ },
+ {
+  "id": "w3",
+  "text": "Penang.",
+  "start": 0.617,
+  "end": 0.97
+ },
+ {
+  "id": "w4",
+  "text": "And",
+  "start": 1.25,
+  "end": 1.516
+ },
+ {
+  "id": "w5",
+  "text": "on",
+  "start": 1.516,
+  "end": 1.715
+ },
+ {
+  "id": "w6",
+  "text": "paper,",
+  "start": 1.715,
+  "end": 2.113
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.113,
+  "end": 2.312
+ },
+ {
+  "id": "w8",
+  "text": "was",
+  "start": 2.312,
+  "end": 2.578
+ },
+ {
+  "id": "w9",
+  "text": "hers.",
+  "start": 2.578,
+  "end": 2.91
+ }
+]

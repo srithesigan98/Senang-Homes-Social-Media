@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.03,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "2000,",
+  "start": 0.217,
+  "end": 1.4
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 1.62,
+  "end": 1.798
+ },
+ {
+  "id": "w3",
+  "text": "highest",
+  "start": 1.798,
+  "end": 2.213
+ },
+ {
+  "id": "w4",
+  "text": "court",
+  "start": 2.213,
+  "end": 2.569
+ },
+ {
+  "id": "w5",
+  "text": "gave",
+  "start": 2.569,
+  "end": 2.866
+ },
+ {
+  "id": "w6",
+  "text": "its",
+  "start": 2.866,
+  "end": 3.103
+ },
+ {
+  "id": "w7",
+  "text": "answer.",
+  "start": 3.103,
+  "end": 3.4
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 3.76,
+  "end": 3.933
+ },
+ {
+  "id": "w9",
+  "text": "buyer",
+  "start": 3.933,
+  "end": 4.221
+ },
+ {
+  "id": "w10",
+  "text": "keeps",
+  "start": 4.221,
+  "end": 4.567
+ },
+ {
+  "id": "w11",
+  "text": "it.",
+  "start": 4.567,
+  "end": 4.74
+ }
+]
