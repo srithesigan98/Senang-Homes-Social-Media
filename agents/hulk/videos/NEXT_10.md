@@ -4,10 +4,10 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 | Round | Films | Where it stands on 27 December 2026 |
 |---|---|---|
-| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films not made yet |
+| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films 1, 2 and 3 are made, approved by the owner on 28 December and ready to post; the other seven are not made yet |
 | 2 | [Draft](#round-2-draft) further down | Topics only |
 
-**No video here is finished.** The held days post nothing until a film is marked ready. The facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
+**Films 1, 2 and 3 are made** (folders `station-is-a-person`, `viia-one-suitcase`, `stolen-land-part-1`). The held days post nothing until a film is marked ready. For the other seven, the facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
 
 ## Round 1
 
@@ -18,7 +18,7 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 | 3 | Real story, hand-painted | "She never sold her land. It was sold anyway." | A forged sale in Penang. In 2000 the highest court let the buyer keep the land | Stolen land, 1 |
 | 4 | Fact, hornbill | "This MRT station is a policeman." | William Lance Conlay, police chief about 100 years ago | Station names, 2 |
 | 5 | Project, paper collage | "KL is hot all year. So why does this pool have a heater?" | **The Conlay**: heated infinity pool, finished, about 250 to 310 m from MRT Conlay | Next door to film 4 |
-| 6 | Real story, hand-painted | "It took the court ten years to say: we got it wrong." | A forged signature in Kuantan, and the 2010 judgment that changed the rule | Stolen land, 2 |
+| 6 | Real story, hand-painted | "It took the court nine years to say: we got it wrong." | A forged signature in Kuantan, and the 2010 judgment that changed the rule | Stolen land, 2 |
 | 7 | Fact, hornbill | "There is a wall of crystal behind KL." | The Klang Gates quartz ridge, usually given as more than 14 km long | One-off |
 | 8 | Project, paper collage | "Your neighbour is 14 kilometres long." | **Hana Hills**, Taman Melawati: near the ridge, 297 homes, 50 m rooftop pool | Next door to film 7 |
 | 9 | Fact, hornbill | "Three train lines meet at this man." | Chan Sow Lin, tin miner and "Father of Iron Works" | Station names, 3 |
@@ -44,7 +44,7 @@ None of these four projects has its own film yet. Two are finished homes that pe
 |---|---|---|
 | 1 | Why is a kampung house on the seventh floor? | The city grew over his village, so they moved the house up |
 | 2 | Where is everything else? | The home unfolds like a pop-up card, already furnished |
-| 3 | Who gets the land, the owner or the buyer? | The buyer. "And that stayed the law for ten years." |
+| 3 | Who gets the land, the owner or the buyer? | The buyer. "So for nine years, a forged signature could take your land, too." |
 | 4 | What did he do to get a station? | Ran the police, got a road, and the station took the road's name |
 | 5 | Who heats a pool in KL? | To be confirmed with the developer. Do not guess the reason |
 | 6 | Can a court admit it was wrong? | Yes. The rule changed, and a forged paper no longer wins straight away |

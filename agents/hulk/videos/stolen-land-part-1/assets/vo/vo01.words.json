@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "She",
+  "start": 0.03,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "never",
+  "start": 0.255,
+  "end": 0.536
+ },
+ {
+  "id": "w2",
+  "text": "sold",
+  "start": 0.536,
+  "end": 0.874
+ },
+ {
+  "id": "w3",
+  "text": "her",
+  "start": 0.874,
+  "end": 1.099
+ },
+ {
+  "id": "w4",
+  "text": "land.",
+  "start": 1.099,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "It",
+  "start": 1.67,
+  "end": 1.85
+ },
+ {
+  "id": "w6",
+  "text": "was",
+  "start": 1.85,
+  "end": 2.09
+ },
+ {
+  "id": "w7",
+  "text": "sold",
+  "start": 2.09,
+  "end": 2.45
+ },
+ {
+  "id": "w8",
+  "text": "anyway.",
+  "start": 2.45,
+  "end": 2.87
+ }
+]

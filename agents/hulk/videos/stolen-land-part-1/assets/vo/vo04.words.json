@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "stranger",
+  "start": 0.2,
+  "end": 0.765
+ },
+ {
+  "id": "w2",
+  "text": "signed",
+  "start": 0.765,
+  "end": 1.105
+ },
+ {
+  "id": "w3",
+  "text": "her",
+  "start": 1.105,
+  "end": 1.331
+ },
+ {
+  "id": "w4",
+  "text": "signature.",
+  "start": 1.331,
+  "end": 1.84
+ },
+ {
+  "id": "w5",
+  "text": "And",
+  "start": 2.25,
+  "end": 2.475
+ },
+ {
+  "id": "w6",
+  "text": "sold",
+  "start": 2.475,
+  "end": 2.812
+ },
+ {
+  "id": "w7",
+  "text": "her",
+  "start": 2.812,
+  "end": 3.038
+ },
+ {
+  "id": "w8",
+  "text": "land",
+  "start": 3.038,
+  "end": 3.319
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 3.319,
+  "end": 3.544
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.544,
+  "end": 3.713
+ },
+ {
+  "id": "w11",
+  "text": "company",
+  "start": 3.713,
+  "end": 4.163
+ },
+ {
+  "id": "w12",
+  "text": "that",
+  "start": 4.163,
+  "end": 4.388
+ },
+ {
+  "id": "w13",
+  "text": "didn't",
+  "start": 4.388,
+  "end": 4.725
+ },
+ {
+  "id": "w14",
+  "text": "know.",
+  "start": 4.725,
+  "end": 4.95
+ }
+]

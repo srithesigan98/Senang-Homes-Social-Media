@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.267
+ },
+ {
+  "id": "w1",
+  "text": "when",
+  "start": 0.267,
+  "end": 0.493
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.493,
+  "end": 0.663
+ },
+ {
+  "id": "w3",
+  "text": "train",
+  "start": 0.663,
+  "end": 1.003
+ },
+ {
+  "id": "w4",
+  "text": "says",
+  "start": 1.003,
+  "end": 1.23
+ },
+ {
+  "id": "w5",
+  "text": "Abdullah",
+  "start": 1.23,
+  "end": 1.627
+ },
+ {
+  "id": "w6",
+  "text": "Hukum,",
+  "start": 1.627,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "look",
+  "start": 2.26,
+  "end": 2.466
+ },
+ {
+  "id": "w8",
+  "text": "up.",
+  "start": 2.466,
+  "end": 2.62
+ }
+]

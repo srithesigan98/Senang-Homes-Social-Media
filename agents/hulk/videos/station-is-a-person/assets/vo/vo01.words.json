@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.255
+ },
+ {
+  "id": "w1",
+  "text": "train",
+  "start": 0.255,
+  "end": 0.579
+ },
+ {
+  "id": "w2",
+  "text": "station",
+  "start": 0.579,
+  "end": 1.01
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.01,
+  "end": 1.171
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.171,
+  "end": 1.333
+ },
+ {
+  "id": "w5",
+  "text": "person.",
+  "start": 1.333,
+  "end": 1.71
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 1.98,
+  "end": 2.199
+ },
+ {
+  "id": "w7",
+  "text": "his",
+  "start": 2.199,
+  "end": 2.419
+ },
+ {
+  "id": "w8",
+  "text": "house",
+  "start": 2.419,
+  "end": 2.693
+ },
+ {
+  "id": "w9",
+  "text": "is",
+  "start": 2.693,
+  "end": 2.857
+ },
+ {
+  "id": "w10",
+  "text": "on",
+  "start": 2.857,
+  "end": 3.022
+ },
+ {
+  "id": "w11",
+  "text": "level",
+  "start": 3.022,
+  "end": 3.351
+ },
+ {
+  "id": "w12",
+  "text": "seven.",
+  "start": 3.351,
+  "end": 3.68
+ },
+ {
+  "id": "w13",
+  "text": "Of",
+  "start": 3.97,
+  "end": 4.109
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 4.109,
+  "end": 4.249
+ },
+ {
+  "id": "w15",
+  "text": "car",
+  "start": 4.249,
+  "end": 4.481
+ },
+ {
+  "id": "w16",
+  "text": "park.",
+  "start": 4.481,
+  "end": 4.76
+ }
+]

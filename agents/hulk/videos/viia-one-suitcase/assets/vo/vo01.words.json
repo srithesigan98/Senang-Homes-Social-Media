@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.196
+ },
+ {
+  "id": "w1",
+  "text": "removal",
+  "start": 0.196,
+  "end": 0.695
+ },
+ {
+  "id": "w2",
+  "text": "truck",
+  "start": 0.695,
+  "end": 0.973
+ },
+ {
+  "id": "w3",
+  "text": "came.",
+  "start": 0.973,
+  "end": 1.25
+ },
+ {
+  "id": "w4",
+  "text": "It",
+  "start": 1.47,
+  "end": 1.658
+ },
+ {
+  "id": "w5",
+  "text": "carried",
+  "start": 1.658,
+  "end": 2.035
+ },
+ {
+  "id": "w6",
+  "text": "one",
+  "start": 2.035,
+  "end": 2.285
+ },
+ {
+  "id": "w7",
+  "text": "suitcase.",
+  "start": 2.285,
+  "end": 2.85
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.265
+ },
+ {
+  "id": "w1",
+  "text": "problem.",
+  "start": 0.265,
+  "end": 0.77
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.99,
+  "end": 1.167
+ },
+ {
+  "id": "w3",
+  "text": "suitcase",
+  "start": 1.167,
+  "end": 1.7
+ },
+ {
+  "id": "w4",
+  "text": "took",
+  "start": 1.7,
+  "end": 1.936
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.936,
+  "end": 2.113
+ },
+ {
+  "id": "w6",
+  "text": "bed.",
+  "start": 2.113,
+  "end": 2.35
+ }
+]

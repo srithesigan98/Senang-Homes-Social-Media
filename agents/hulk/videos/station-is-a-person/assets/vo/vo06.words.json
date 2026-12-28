@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.04,
+  "end": 0.263
+ },
+ {
+  "id": "w1",
+  "text": "labelled",
+  "start": 0.263,
+  "end": 0.71
+ },
+ {
+  "id": "w2",
+  "text": "every",
+  "start": 0.71,
+  "end": 0.99
+ },
+ {
+  "id": "w3",
+  "text": "piece",
+  "start": 0.99,
+  "end": 1.269
+ },
+ {
+  "id": "w4",
+  "text": "of",
+  "start": 1.269,
+  "end": 1.437
+ },
+ {
+  "id": "w5",
+  "text": "wood.",
+  "start": 1.437,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "Took",
+  "start": 1.9,
+  "end": 2.1
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.1,
+  "end": 2.25
+ },
+ {
+  "id": "w8",
+  "text": "apart.",
+  "start": 2.25,
+  "end": 2.6
+ },
+ {
+  "id": "w9",
+  "text": "And",
+  "start": 2.87,
+  "end": 3.049
+ },
+ {
+  "id": "w10",
+  "text": "put",
+  "start": 3.049,
+  "end": 3.228
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 3.228,
+  "end": 3.362
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.362,
+  "end": 3.541
+ },
+ {
+  "id": "w13",
+  "text": "sleep",
+  "start": 3.541,
+  "end": 3.809
+ },
+ {
+  "id": "w14",
+  "text": "for",
+  "start": 3.809,
+  "end": 4.033
+ },
+ {
+  "id": "w15",
+  "text": "three",
+  "start": 4.033,
+  "end": 4.256
+ },
+ {
+  "id": "w16",
+  "text": "years.",
+  "start": 4.256,
+  "end": 4.48
+ }
+]

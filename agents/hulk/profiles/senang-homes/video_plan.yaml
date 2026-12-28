@@ -711,14 +711,17 @@ calendar:
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-laws 8, 11, 27 and 29 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
     - {date: 2027-04-20, slug: stolen-land-part-1, type: story, angle: curiosity-loop,
        title: "She never sold her land. It was sold anyway", object: "a land title signed by the wrong hand",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 3, real story part 1, hand-painted; plan in videos/NEXT_10.md", status: planned}
+       project: videos/stolen-land-part-1,
+       note: "10-film cycle, round 1 film 3; hand-painted, our own paintings and music, English Kokoro voice, 48.1 s seamless loop, follow CTA (no comment keyword); owner approved it 2026-12-28; real case, no names of people or companies and no money amounts; Penang and December 2000 were read in search results only; no lawyer has looked at it; part 2 posts 23 April and must say nine years, not ten", status: ready}
     - {date: 2027-04-21, slug: station-is-a-person, type: education, angle: curiosity-loop,
        title: "This train station is a person", object: "a hornbill meets the man an LRT station is named after",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 1, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+       project: videos/station-is-a-person,
+       note: "10-film cycle, round 1 film 1; flat cartoon led by the hornbill, English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved it 2026-12-28; before it posts: the reports about the house are from 2016, so check how it is kept today and whether visitors can go up", status: ready}
     - {date: 2027-04-22, slug: viia-one-suitcase, type: property, angle: curiosity-loop,
        title: "The removal truck came. It carried one suitcase", object: "a removal truck with one small suitcase inside",
        sheet_projects: ["Viia Residence"],
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 2, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+       project: videos/viia-one-suitcase,
+       note: "10-film cycle, round 1 film 2; paper collage, English Kokoro voice, 39.8 s seamless loop, comment VIIA (the GENERAL reply in Zernio answers it, without the floor plan); owner approved it 2026-12-28; no prices on screen; before it posts: ask the sales team which furniture is included and whether Type A is still available", status: ready}
     - {date: 2027-04-23, slug: stolen-land-part-2, type: story, angle: curiosity-loop,
        title: "It took the court ten years to say: we got it wrong", object: "a land title going back to its owner",
        note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 6, real story part 2, hand-painted, at most 3 days after part 1; plan in videos/NEXT_10.md", status: planned}
