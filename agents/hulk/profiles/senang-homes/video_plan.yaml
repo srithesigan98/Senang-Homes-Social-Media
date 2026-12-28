@@ -543,10 +543,16 @@ calendar:
        title: "When are you buying a house?", object: "a green packet with RM10 in it, and 4,999 more to go",
        project: videos/when-are-you-buying-a-house,
        note: "Hari Raya Aidilfitri, day 1; flat kurzgesagt look, hornbill as the lead, two English Kokoro voices, 38 s seamless loop, follow CTA (no keyword); owner, 2026-12-28, picked from three stories for each Hari Raya; the date follows the moon sighting, so check it the week before", status: ready}
+    - {date: 2027-03-10, slug: when-are-you-buying-a-house-trial, type: education, angle: curiosity-loop,
+       title: "When are you buying a house? (trial reel)", project: videos/when-are-you-buying-a-house, trial: true,
+       note: "same film as the day's normal video, own caption (captions.trial); Instagram trial reel only (owner, 2026-12-28); it carries the Raya wish, so if the moon sighting moves the normal video, move this one with it; no after:, or it would be held to the next day", status: ready}
     - {date: 2027-03-11, slug: forty-guests-one-condo, type: property, angle: curiosity-loop,
        title: "40 guests are coming. Where do they sit?", object: "forty pairs of shoes in one condo corridor",
        project: videos/forty-guests-one-condo,
        note: "Hari Raya Aidilfitri, day 2; ASA Sri Petaling; paper cut, Vox style, project promotion, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-28, picked from three stories for each Hari Raya; no prices on screen; before it posts: check the moon sighting, read the ASA page again (sizes, RM1,120,000 list price in the IG caption, keys Q1 2030); follow CTA with the wish only (no comment keyword); guests and the 650 sq ft condo are made up; the picture is the show gallery", status: ready}
+    - {date: 2027-03-11, slug: forty-guests-one-condo-trial, type: property, angle: curiosity-loop,
+       title: "40 guests are coming. Where do they sit? (trial reel)", project: videos/forty-guests-one-condo, trial: true,
+       note: "same film as the day's normal video, own caption (captions.trial); Instagram trial reel only (owner, 2026-12-28); it carries the Raya wish, so if the moon sighting moves the normal video, move this one with it; no after:, or it would be held to the next day", status: ready}
     - {date: 2027-03-12, slug: won-now-run, type: education, angle: curiosity-loop,
        title: "You won this house at an auction. Now, run!", object: "an angry alarm clock that chases a goose with a house key",
        project: videos/won-now-run,
@@ -757,6 +763,9 @@ calendar:
        title: "He sold his land to go to Mecca", object: "a farmer's field that turns into a ship's ticket",
        project: videos/he-sold-his-land,
        note: "Hari Raya Aidiladha; true story of how Tabung Haji began, hand-painted animated-cinema look, English Kokoro voice, 52 s loop, follow CTA (no comment keyword); owner, 2026-12-28, picked it from three stories for each Hari Raya; the farmer is made up and the film says so; the sources say some villagers sold property for the haj, so never say many; a royal commission report on Tabung Haji came out on 2026-07-29, so look at the news and at the moon sighting the week before; no money amounts on TikTok", status: ready}
+    - {date: 2027-05-17, slug: he-sold-his-land-trial, type: education, angle: curiosity-loop,
+       title: "He sold his land to go to Mecca (trial reel)", project: videos/he-sold-his-land, trial: true,
+       note: "same film as the day's normal video, own caption (captions.trial); Instagram trial reel only (owner, 2026-12-28); it carries the Raya wish, so if the moon sighting moves the normal video, move this one with it; no after:, or it would be held to the next day", status: ready}
     - {date: 2027-05-24, slug: your-condo-is-your-castle, type: education, angle: curiosity-loop,
        title: "Your condo is your castle. No moat allowed", object: "a moat with a crocodile in a condo corridor",
        project: videos/your-condo-is-your-castle,
