@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.203
+ },
+ {
+  "id": "w1",
+  "text": "how",
+  "start": 0.203,
+  "end": 0.366
+ },
+ {
+  "id": "w2",
+  "text": "do",
+  "start": 0.366,
+  "end": 0.528
+ },
+ {
+  "id": "w3",
+  "text": "you",
+  "start": 0.528,
+  "end": 0.691
+ },
+ {
+  "id": "w4",
+  "text": "find",
+  "start": 0.691,
+  "end": 0.935
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 0.935,
+  "end": 1.057
+ },
+ {
+  "id": "w6",
+  "text": "pipe",
+  "start": 1.057,
+  "end": 1.261
+ },
+ {
+  "id": "w7",
+  "text": "you",
+  "start": 1.261,
+  "end": 1.424
+ },
+ {
+  "id": "w8",
+  "text": "can't",
+  "start": 1.424,
+  "end": 1.627
+ },
+ {
+  "id": "w9",
+  "text": "see?",
+  "start": 1.627,
+  "end": 1.79
+ }
+]

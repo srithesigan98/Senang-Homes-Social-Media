@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Moving",
+  "start": 0.04,
+  "end": 0.481
+ },
+ {
+  "id": "w1",
+  "text": "in?",
+  "start": 0.481,
+  "end": 0.67
+ },
+ {
+  "id": "w2",
+  "text": "Ask",
+  "start": 0.82,
+  "end": 0.99
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.99,
+  "end": 1.203
+ },
+ {
+  "id": "w4",
+  "text": "the",
+  "start": 1.203,
+  "end": 1.33
+ },
+ {
+  "id": "w5",
+  "text": "map,",
+  "start": 1.33,
+  "end": 1.5
+ },
+ {
+  "id": "w6",
+  "text": "before",
+  "start": 1.78,
+  "end": 2.11
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.11,
+  "end": 2.251
+ },
+ {
+  "id": "w8",
+  "text": "first",
+  "start": 2.251,
+  "end": 2.534
+ },
+ {
+  "id": "w9",
+  "text": "nail.",
+  "start": 2.534,
+  "end": 2.77
+ }
+]

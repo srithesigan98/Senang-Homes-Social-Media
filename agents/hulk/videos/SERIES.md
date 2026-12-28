@@ -27,15 +27,17 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 | 19 | When are you buying a house? (Hari Raya) | `when-are-you-buying-a-house` | on `main`, 10 Mar 2027 |
 | 20 | Your condo is your castle. No moat allowed | `your-condo-is-your-castle` | on `main`, 24 May 2027 |
 | 21 | Whose cockroach is this? | `whose-cockroach-is-this` | on `main`, 31 May 2027 |
+| 22 | One nail can flood three homes | `one-nail-three-homes` | built 28 Dec 2026, waiting for a date |
 
 **Malaysian law, official text:** lom.agc.gov.my is allowed here now. Open the site in a browser (Playwright), ACT > Principal > Updated, search "strata"; by-laws are under P.U.(A) 107/2015. Share units (reel 5) are in Act 757, First Schedule.
 
 **Blinking birds, fixed 28 Dec 2026 (owner):** in 35 reels made by several sessions the birds blinked every few frames in the closing scene, because the blink was worked out with a time below zero (`%` keeps the minus sign in JavaScript). Copy the `c = ` line of `bird()` only from a reel that has the fix. Only the closing seconds were rendered again and joined to the old file; the picture before that and the sound are unchanged.
 
 ## Next topics
-- **One nail can flood three homes.** By-law 29(1): no hacking, drilling or nails within 300 mm of hidden pipes and wires, and the contractor must use a metal detector first. The building's plans are kept at the management office. `half-this-wall` uses the 30 cm in one line, so this one needs the detector and the plans as its story.
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
 - **Your old mattress is still yours.** By-law 26(5): large, bulky or heavy things may not go into the refuse chute or the common refuse chamber; the owner must take them out of the building, unless the management has a place for them. By-law 26(6)(b): nothing abandoned in the corridor, lobby, lift, staircase or car park.
+- **The free socket in the corridor is not free.** By-law 28(3): nobody may tap water or electricity from the common property without written approval from the management. Think of a scooter on charge or a car wash with the common tap.
+- **You can't build a second floor inside your own condo.** By-law 28(1)(a): splitting the level or adding a platform needs written approval from the authority and from the management. Moving a front door or window, too (28(1)(b), one line in `half-this-wall`).
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 

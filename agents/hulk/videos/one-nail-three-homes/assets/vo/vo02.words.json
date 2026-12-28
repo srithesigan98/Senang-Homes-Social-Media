@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Behind",
+  "start": 0.03,
+  "end": 0.403
+ },
+ {
+  "id": "w1",
+  "text": "your",
+  "start": 0.403,
+  "end": 0.59
+ },
+ {
+  "id": "w2",
+  "text": "paint,",
+  "start": 0.59,
+  "end": 0.87
+ },
+ {
+  "id": "w3",
+  "text": "pipes",
+  "start": 1.11,
+  "end": 1.412
+ },
+ {
+  "id": "w4",
+  "text": "and",
+  "start": 1.412,
+  "end": 1.614
+ },
+ {
+  "id": "w5",
+  "text": "wires",
+  "start": 1.614,
+  "end": 1.916
+ },
+ {
+  "id": "w6",
+  "text": "are",
+  "start": 1.916,
+  "end": 2.117
+ },
+ {
+  "id": "w7",
+  "text": "hiding.",
+  "start": 2.117,
+  "end": 2.47
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "by",
+  "start": 0.253,
+  "end": 0.477
+ },
+ {
+  "id": "w2",
+  "text": "law,",
+  "start": 0.477,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "every",
+  "start": 0.96,
+  "end": 1.243
+ },
+ {
+  "id": "w4",
+  "text": "nail",
+  "start": 1.243,
+  "end": 1.525
+ },
+ {
+  "id": "w5",
+  "text": "must",
+  "start": 1.525,
+  "end": 1.808
+ },
+ {
+  "id": "w6",
+  "text": "stay",
+  "start": 1.808,
+  "end": 2.09
+ },
+ {
+  "id": "w7",
+  "text": "thirty",
+  "start": 2.09,
+  "end": 2.429
+ },
+ {
+  "id": "w8",
+  "text": "centimetres",
+  "start": 2.429,
+  "end": 3.107
+ },
+ {
+  "id": "w9",
+  "text": "away.",
+  "start": 3.107,
+  "end": 3.39
+ }
+]

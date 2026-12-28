@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "Step",
+  "start": 0.04,
+  "end": 0.384
+ },
+ {
+  "id": "w1",
+  "text": "one.",
+  "start": 0.384,
+  "end": 0.66
+ },
+ {
+  "id": "w2",
+  "text": "A",
+  "start": 0.76,
+  "end": 0.928
+ },
+ {
+  "id": "w3",
+  "text": "metal",
+  "start": 0.928,
+  "end": 1.263
+ },
+ {
+  "id": "w4",
+  "text": "detector.",
+  "start": 1.263,
+  "end": 1.71
+ },
+ {
+  "id": "w5",
+  "text": "Your",
+  "start": 1.98,
+  "end": 2.179
+ },
+ {
+  "id": "w6",
+  "text": "contractor",
+  "start": 2.179,
+  "end": 2.675
+ },
+ {
+  "id": "w7",
+  "text": "has",
+  "start": 2.675,
+  "end": 2.874
+ },
+ {
+  "id": "w8",
+  "text": "to",
+  "start": 2.874,
+  "end": 3.073
+ },
+ {
+  "id": "w9",
+  "text": "use",
+  "start": 3.073,
+  "end": 3.321
+ },
+ {
+  "id": "w10",
+  "text": "it.",
+  "start": 3.321,
+  "end": 3.47
+ }
+]

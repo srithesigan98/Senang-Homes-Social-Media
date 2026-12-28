@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Hit",
+  "start": 0.04,
+  "end": 0.226
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.226,
+  "end": 0.365
+ },
+ {
+  "id": "w2",
+  "text": "pipe",
+  "start": 0.365,
+  "end": 0.597
+ },
+ {
+  "id": "w3",
+  "text": "while",
+  "start": 0.597,
+  "end": 0.829
+ },
+ {
+  "id": "w4",
+  "text": "renovating?",
+  "start": 0.829,
+  "end": 1.34
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.6,
+  "end": 1.791
+ },
+ {
+  "id": "w6",
+  "text": "repair",
+  "start": 1.791,
+  "end": 2.173
+ },
+ {
+  "id": "w7",
+  "text": "bill",
+  "start": 2.173,
+  "end": 2.427
+ },
+ {
+  "id": "w8",
+  "text": "is",
+  "start": 2.427,
+  "end": 2.618
+ },
+ {
+  "id": "w9",
+  "text": "yours.",
+  "start": 2.618,
+  "end": 3.0
+ }
+]

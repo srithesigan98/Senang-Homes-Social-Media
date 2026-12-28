@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "One",
+  "start": 0.04,
+  "end": 0.299
+ },
+ {
+  "id": "w1",
+  "text": "nail",
+  "start": 0.299,
+  "end": 0.623
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.623,
+  "end": 0.883
+ },
+ {
+  "id": "w3",
+  "text": "flood",
+  "start": 0.883,
+  "end": 1.207
+ },
+ {
+  "id": "w4",
+  "text": "three",
+  "start": 1.207,
+  "end": 1.531
+ },
+ {
+  "id": "w5",
+  "text": "homes.",
+  "start": 1.531,
+  "end": 1.92
+ }
+]

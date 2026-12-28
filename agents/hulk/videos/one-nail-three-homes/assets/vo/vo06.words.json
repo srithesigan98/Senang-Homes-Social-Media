@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "plastic",
+  "start": 0.259,
+  "end": 0.717
+ },
+ {
+  "id": "w2",
+  "text": "pipes",
+  "start": 0.717,
+  "end": 1.06
+ },
+ {
+  "id": "w3",
+  "text": "don't",
+  "start": 1.06,
+  "end": 1.404
+ },
+ {
+  "id": "w4",
+  "text": "beep.",
+  "start": 1.404,
+  "end": 1.69
+ }
+]

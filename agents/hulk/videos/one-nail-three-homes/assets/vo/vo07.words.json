@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "Step",
+  "start": 0.04,
+  "end": 0.322
+ },
+ {
+  "id": "w1",
+  "text": "two.",
+  "start": 0.322,
+  "end": 0.547
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.547,
+  "end": 0.716
+ },
+ {
+  "id": "w3",
+  "text": "treasure",
+  "start": 0.716,
+  "end": 1.055
+ },
+ {
+  "id": "w4",
+  "text": "map.",
+  "start": 1.055,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "Your",
+  "start": 1.65,
+  "end": 1.877
+ },
+ {
+  "id": "w6",
+  "text": "building's",
+  "start": 1.877,
+  "end": 2.33
+ },
+ {
+  "id": "w7",
+  "text": "plans,",
+  "start": 2.33,
+  "end": 2.67
+ },
+ {
+  "id": "w8",
+  "text": "at",
+  "start": 2.83,
+  "end": 2.972
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.972,
+  "end": 3.114
+ },
+ {
+  "id": "w10",
+  "text": "management",
+  "start": 3.114,
+  "end": 3.636
+ },
+ {
+  "id": "w11",
+  "text": "office.",
+  "start": 3.636,
+  "end": 3.92
+ }
+]
