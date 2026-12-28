@@ -1,5 +1,5 @@
 # Review: This train station is a person
-- **Status:** built 27 Dec 2026. Holds 21 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Status:** built 27 Dec 2026. Posts on 21 April 2027. The owner approved it on 28 Dec 2026, so it is `ready` on the calendar.
 - **Built:** new for this film: a station with a face and a songkok, a train with passengers, seven floors of parked cars, a boat, a village, towers in sunglasses, a wooden house made of 24 pieces that comes apart and goes back together, a sleeping crate, a mosque. The hornbill leads; the goose and the kingfisher help once. Birds and drawing helpers come from the earlier reels. Not copied from any channel's own videos.
 - **Measured:** 1080x1920, 30 fps, 40.0 s, 22 MB, -15.1 LUFS, peak -2.7 dB, no black or frozen stretches. The render came out at -13.2 LUFS, so the whole mix was turned down by 1.9 dB. Last frame against first frame: 36.9 dB, so the loop does not show. A speech-to-text pass gives the whole script back ("Hukum" is heard as "Hookum", "Senang" as "Sonang").
 - **`hyperframes check`:** 0 errors, 11 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).

@@ -1,6 +1,6 @@
 # This train station is a person
 
-**Status: built 27 Dec 2026. Held for 21 April 2027 (planned, posts nothing until the owner has seen it).**
+**Status: built 27 Dec 2026. Posts on 21 April 2027. The owner approved it on 28 Dec 2026, so it is ready on the calendar.**
 
 **Style:** the flat, colourful science-cartoon look, hornbill in the lead. World, characters and copy are our own. Logo top right for the whole video.
 

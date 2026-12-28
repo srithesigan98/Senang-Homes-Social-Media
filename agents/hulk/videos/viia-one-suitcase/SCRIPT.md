@@ -1,6 +1,6 @@
 # The removal truck came. It carried one suitcase.
 
-**Status: built 27 Dec 2026.** Holds 22 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+**Status: built 27 Dec 2026.** Posts on 22 April 2027. The owner approved it on 28 Dec 2026, so it is `ready` on the calendar.
 
 **Type:** project promotion, **Viia Residence**, KL Eco City. **Style:** paper cut, Vox style, as the owner asked for project films on 27 Dec 2026. Film 2 of round 1 in [`NEXT_10.md`](../NEXT_10.md). It posts the day after "This train station is a person", about the station next door. World, characters and copy are our own. Logo top right for the whole video.
 

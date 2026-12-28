@@ -1,5 +1,5 @@
 # Review: The removal truck came. It carried one suitcase.
-- **Status:** built 27 Dec 2026. Holds 22 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Status:** built 27 Dec 2026. Posts on 22 April 2027. The owner approved it on 28 Dec 2026, so it is `ready` on the calendar.
 - **Built:** new for this film: the truck, the suitcase that feels things, the uncle in the lift, the fridge, the inside of the empty truck, the tower lift, the home that opens like a pop-up card, the lost phone, the tower in a bow, the crossed-out brochure, the cupboard, the toilet, the station in a songkok, the floor plan sheet and the bed. The buyer, neighbours, sofa, pot and phone are prints from earlier paper films. New tune, 20 bars.
 - **Render:** the raw file is 91 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
 - **Measured:** 1080x1920, 30 fps, 39.8 s, 25 MB, -14.9 LUFS, peak -3.0 dB, no black or frozen stretches. The last frame and the first show the same picture; the truck moves by a few pixels. Speech-to-text gives the closing lines back right ("VIIA" is heard as "via", which is how it is said).

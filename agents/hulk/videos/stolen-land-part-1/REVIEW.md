@@ -1,5 +1,5 @@
 # Review: She never sold her land. It was sold anyway. (part 1)
-- **Status:** built 27 Dec 2026. Holds 20 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+- **Status:** built 27 Dec 2026. Posts on 20 April 2027. The owner approved it on 28 Dec 2026, so it is `ready` on the calendar.
 - **Built:** ten paintings made for this film with our own prompts, new music in 24 bars, new lettering. Not copied from any studio's film, character or place.
 - **Retouched by hand:** the made-up writing on the transfer paper was cleared, so the pen signs an empty sheet with the heading "Transfer of land"; the bench had two judges and now has three, as the real one; three stray letters on the buyer's jacket were painted over; one of the four listeners got a missing eye.
 - **Render:** the raw file is 158 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.

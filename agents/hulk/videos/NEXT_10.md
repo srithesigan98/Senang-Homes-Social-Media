@@ -4,7 +4,7 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 | Round | Films | Where it stands on 27 December 2026 |
 |---|---|---|
-| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films 1, 2 and 3 are made and wait for the owner's yes; the other seven are not made yet |
+| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films 1, 2 and 3 are made, approved by the owner on 28 December and ready to post; the other seven are not made yet |
 | 2 | [Draft](#round-2-draft) further down | Topics only |
 
 **Films 1, 2 and 3 are made** (folders `station-is-a-person`, `viia-one-suitcase`, `stolen-land-part-1`). The held days post nothing until a film is marked ready. For the other seven, the facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.

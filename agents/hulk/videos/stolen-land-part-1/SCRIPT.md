@@ -1,6 +1,6 @@
 # She never sold her land. It was sold anyway. (part 1 of 2)
 
-**Status: built 27 Dec 2026.** Holds 20 April 2027 on the calendar as `planned`. It becomes `ready` only after the owner has seen it.
+**Status: built 27 Dec 2026.** Posts on 20 April 2027. The owner approved it on 28 Dec 2026, so it is `ready` on the calendar.
 
 **Type:** real story from this market. **Style:** hand-painted film, as the owner asked for real stories on 27 Dec 2026. Film 3 of round 1 in [`NEXT_10.md`](../NEXT_10.md), and part 1 of the series "The stolen land". The paintings, music and words are our own. Logo top right for the whole video.
 
