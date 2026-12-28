@@ -33,10 +33,18 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 
 **Blinking birds, fixed 28 Dec 2026 (owner):** in 35 reels made by several sessions the birds blinked every few frames in the closing scene, because the blink was worked out with a time below zero (`%` keeps the minus sign in JavaScript). Copy the `c = ` line of `bird()` only from a reel that has the fix. Only the closing seconds were rendered again and joined to the old file; the picture before that and the sound are unchanged.
 
+## Script first (owner, 28 Dec 2026)
+No film is made before its script is approved on senanghomes.com/adminaccess, tab Video scripts, and at most 2 films are made a day. This covers the flat reels too. How it works: `VIDEO_RULES.md` section 0 and `SCRIPT_APPROVAL.md` (on branch `claude/sharp-brahmagupta-dfc92q` until it is on `main`).
+
+On 28 Dec 2026, 05:10 UTC, the page's tables did not exist yet. Drafts wait in `drafts/`, in the page's format, until it is live. Put them there first, before writing a new one.
+
+| Draft | Working title | Stands |
+|---|---|---|
+| `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | waiting for the page, then for the owner |
+
 ## Next topics
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
 - **Your old mattress is still yours.** By-law 26(5): large, bulky or heavy things may not go into the refuse chute or the common refuse chamber; the owner must take them out of the building, unless the management has a place for them. By-law 26(6)(b): nothing abandoned in the corridor, lobby, lift, staircase or car park.
-- **The free socket in the corridor is not free.** By-law 28(3): nobody may tap water or electricity from the common property without written approval from the management. Think of a scooter on charge or a car wash with the common tap.
 - **You can't build a second floor inside your own condo.** By-law 28(1)(a): splitting the level or adding a platform needs written approval from the authority and from the management. Moving a front door or window, too (28(1)(b), one line in `half-this-wall`).
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.

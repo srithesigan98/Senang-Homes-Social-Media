@@ -1,0 +1,118 @@
+{
+ "slug": "charged-by-300-neighbours",
+ "title": "This phone is being charged by 300 people",
+ "type": "fact",
+ "look": "flat cartoon, hornbill",
+ "planned_day": "2027-06-14",
+ "version": 1,
+ "script": {
+  "seconds": 38,
+  "about": "A hornbill charges a phone at the free socket in the condo corridor. The first line says 300 people are paying for it, and the film follows the cable through the wall to find them. The answer comes in the last 5 seconds: one of the 300 is the hornbill itself. Flat cartoon look, hornbill in the lead, about 105 spoken words.",
+  "ask": "1) The by-law says \"tap\" electricity. That plugging a charger into a corridor socket counts as that is our own plain reading; no lawyer has checked it. 2) A socket the management offers you, such as in a lounge or at a car charger, is a different case. The film only talks about taking power without a written yes. 3) The Act does not name the electricity bill. It says the maintenance account pays for \"maintaining the common property in good condition on a day-to-day basis\". 4) A fine needs a decision at a general meeting first, so the line says \"can\". 5) 300 is an example, and the small print says so.",
+  "lines": [
+   {
+    "say": "This phone is being charged by three hundred people.",
+    "screen": "CHARGED BY 300 PEOPLE",
+    "picture": "A phone on the corridor floor, a cable in the wall. The hornbill stands next to it and whistles. Behind every door, a light flickers with each pulse of the cable."
+   },
+   {
+    "say": "Not one of them knows.",
+    "screen": "NOBODY KNOWS",
+    "picture": "The hornbill looks left and right. All the doors look back with sleepy eyes."
+   },
+   {
+    "say": "Our hornbill found a free socket, in the corridor.",
+    "screen": "A FREE SOCKET!",
+    "picture": "Back a moment: the socket shines like treasure. The hornbill runs in with a phone, then a fan, then an e-scooter."
+   },
+   {
+    "say": "But who pays for it? The building? A building has no wallet.",
+    "screen": "WHO PAYS?",
+    "picture": "The whole tower turns out its pockets. A moth flies out."
+   },
+   {
+    "say": "So, let's follow the cable.",
+    "screen": "FOLLOW THE CABLE",
+    "picture": "The camera dives into the wall and rides along the cable, past the lift, the lobby lamp and the pool pump. All of them drink from the same cable."
+   },
+   {
+    "say": "It ends in one big jar. The maintenance fee.",
+    "screen": "THE MAINTENANCE FEE",
+    "picture": "A giant glass jar in the basement, with a tap that feeds the cable. A goose with a cap guards it."
+   },
+   {
+    "say": "Every owner in the building fills it.",
+    "screen": "EVERY OWNER PAYS IN",
+    "picture": "Hundreds of small wings drop coins from above."
+   },
+   {
+    "say": "That's why the law says, no taking power from shared areas. No water, either. Not without a written yes.",
+    "screen": "NOT WITHOUT A WRITTEN YES",
+    "picture": "The goose puts a padlock on the socket and one on the garden tap. A paper with a big tick opens them."
+   },
+   {
+    "say": "Get caught, and your building can fine you.",
+    "screen": "THEY CAN FINE YOU",
+    "picture": "The goose blows a whistle. The hornbill hides behind the phone, which is much too small."
+   },
+   {
+    "say": "And the fine? It goes in the jar.",
+    "screen": "BACK IN THE JAR",
+    "picture": "The fine folds itself into a paper plane and lands in the jar. Pling."
+   },
+   {
+    "say": "Oh, and those three hundred people? One of them is you.",
+    "screen": "ONE OF THEM IS YOU",
+    "picture": "The camera rises along the row of wings that drop coins. The last wing belongs to the hornbill. It looks at the phone, then at the coin."
+   },
+   {
+    "say": "Follow senanghomes for more information like this.",
+    "screen": "Follow senanghomes for more information like this",
+    "picture": "The coin falls, rolls through the wall along the cable and becomes the green charging light of the phone: the first frame again."
+   }
+  ],
+  "captions": {
+   "threads": "This phone is being charged by 300 people. 🔌\nThe free socket in your condo corridor isn't free. Shared areas run on the maintenance fee, and every owner pays in.\nSo strata by-law 28 says: no taking water or electricity from the common property without written approval from the management.\nYes, you'd be taking it from yourself, too. 😅\nWhat's the strangest thing you've seen plugged in outside a condo door? 👇\nFollow senanghomes for more information like this.",
+   "instagram": "🔌 THIS PHONE IS BEING CHARGED BY 300 PEOPLE\n\nThe free socket in the corridor isn't free.\n\nShared areas run on the maintenance account, and every owner in the building pays into it.\n\nSo by-law 28 says: no taking water or electricity from the common property, unless the management gave you a written yes first.\n\n🛵 Charging the scooter in the corridor? Ask first\n🚿 Washing the car with the common tap? Ask first\n🏠 Renting? The by-laws are for you too\n\nBreak a by-law, and the building can fine you, if its general meeting decided on fines. The fine goes into the same maintenance account.\n\nWhat's the strangest thing you've seen plugged in outside a condo door? 👇\n\nFollow senanghomes for more information like this.\n\nStrata homes in Peninsular Malaysia. General information, not legal advice. Sources: Act 757, sections 50 and 60; strata by-laws 2015, P.U.(A) 107/2015, by-laws 2, 7 and 28.\n\n#malaysiaproperty #klcondo #condolife #maintenancefee #senanghomes",
+   "tiktok": "🔌 This phone is being charged by 300 people.\n\nThe free socket in your condo corridor isn't free. Shared areas run on the maintenance fee, and every owner pays in.\n\nBy-law 28: no taking water or electricity from the common property without written approval from the management.\n\nWhat's the strangest thing you've seen plugged in outside a condo door? 👇\n\nFollow senanghomes for more information like this.\n\n#malaysiaproperty #klcondo #condolife #maintenancefee #senanghomes",
+   "trial": "👀 WHO PAYS WHEN YOU CHARGE YOUR SCOOTER IN THE CONDO CORRIDOR?\n\nNot \"the building\". A building has no wallet.\n\nEvery owner pays, through the maintenance fee. You too.\n\nThat's why taking water or electricity from the common property needs a written yes from the management first.\n\nWould you say something if your neighbour did it? 👇\n\nStrata homes in Peninsular Malaysia. General information, not legal advice.\n\nFollow senanghomes for more information like this.\n\n#malaysiaproperty #klcondo #condolife #maintenancefee #senanghomes"
+  },
+  "sources": [
+   {
+    "fact": "No taking water or electricity from the common property without written approval",
+    "source": "Strata Management (Maintenance and Management) Regulations 2015, P.U.(A) 107/2015, Third Schedule, by-law 28(3): \"A proprietor shall not tap water or electricity supply from the common property unless prior approval in writing is given by the management corporation.\" English and Malay text read",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "Every owner fills the jar",
+    "source": "Strata Management Act 2013 (Act 757), section 60(3)(b): charges on the proprietors in proportion to the share units of their parcels",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "The jar pays for the shared areas",
+    "source": "Act 757, section 50(3)(a): \"maintaining the common property in good condition on a day-to-day basis\". Electricity is not named",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "The corridor is common property",
+    "source": "Act 757, section 2 definition: not part of any parcel, and used or capable of being used by occupiers of two or more parcels",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "The building can fine you, and the fine goes in the jar",
+    "source": "By-law 7(1): a fine decided by a general meeting. By-law 7(2): fines \"shall be deposited into the maintenance account\"",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "Tenants and guests too (caption)",
+    "source": "By-law 2(3): a proprietor includes family, tenant, occupier and invitee",
+    "url": "https://lom.agc.gov.my"
+   },
+   {
+    "fact": "300 people",
+    "source": "Our own example of a building with 300 homes",
+    "url": ""
+   }
+  ]
+ }
+}
