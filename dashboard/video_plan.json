@@ -1,12 +1,6 @@
 {
  "rows": [
   {
-   "date": "2026-12-20",
-   "title": "Aetas Taman Desa: Mum's Empty Lift",
-   "type": "property",
-   "status": "posted"
-  },
-  {
    "date": "2026-12-21",
    "title": "A condo viewing checklist",
    "type": "education",
@@ -58,7 +52,7 @@
    "date": "2026-12-27",
    "title": "Near the LRT on the map? Walk the last mile",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2026-12-28",
@@ -281,6 +275,18 @@
    "title": "Lightning just hit this condo (trial reel)",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-18",
+   "title": "Planes used to land here",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-18",
+   "title": "Your floor changes your interest (trial reel)",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -290,7 +296,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-27T00:15:26+00:00"
+   "value": "2026-12-28T00:26:08+00:00"
   }
  ]
 }
