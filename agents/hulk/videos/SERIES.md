@@ -36,11 +36,11 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 ## Script first (owner, 28 Dec 2026)
 No film is made before its script is approved on senanghomes.com/adminaccess, tab Video scripts, and at most 2 films are made a day. This covers the flat reels too. How it works: `VIDEO_RULES.md` section 0 and `SCRIPT_APPROVAL.md` (on branch `claude/sharp-brahmagupta-dfc92q` until it is on `main`).
 
-On 28 Dec 2026, 05:10 UTC, the page's tables did not exist yet. Drafts wait in `drafts/`, in the page's format, until it is live. Put them there first, before writing a new one.
+The page is live since 29 Dec 2026. The scheduled task for this look writes drafts only (owner, 29 Dec 2026: "Keep it for drafts"). Drafts are kept in `drafts/` as first written; the page holds the newest version. Project films come before facts (owner, 27 Dec 2026) and at most four scripts wait at once, so write a new fact draft only when fewer than two facts (type `education`) are waiting on the page.
 
 | Draft | Working title | Stands |
 |---|---|---|
-| `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | waiting for the page, then for the owner |
+| `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, planned for 14 June 2027, waiting for the owner |
 
 ## Next topics
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.

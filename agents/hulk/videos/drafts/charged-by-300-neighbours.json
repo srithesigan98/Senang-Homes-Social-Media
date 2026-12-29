@@ -1,14 +1,18 @@
 {
  "slug": "charged-by-300-neighbours",
  "title": "This phone is being charged by 300 people",
- "type": "fact",
- "look": "flat cartoon, hornbill",
- "planned_day": "2027-06-14",
+ "type": "education",
  "version": 1,
  "script": {
   "seconds": 38,
   "about": "A hornbill charges a phone at the free socket in the condo corridor. The first line says 300 people are paying for it, and the film follows the cable through the wall to find them. The answer comes in the last 5 seconds: one of the 300 is the hornbill itself. Flat cartoon look, hornbill in the lead, about 105 spoken words.",
-  "ask": "1) The by-law says \"tap\" electricity. That plugging a charger into a corridor socket counts as that is our own plain reading; no lawyer has checked it. 2) A socket the management offers you, such as in a lounge or at a car charger, is a different case. The film only talks about taking power without a written yes. 3) The Act does not name the electricity bill. It says the maintenance account pays for \"maintaining the common property in good condition on a day-to-day basis\". 4) A fine needs a decision at a general meeting first, so the line says \"can\". 5) 300 is an example, and the small print says so.",
+  "ask": [
+   "The by-law says \"tap\" electricity. That plugging a charger into a corridor socket counts as that is our own plain reading; no lawyer has checked it.",
+   "A socket the management offers you, such as in a lounge or at a car charger, is a different case. The film only talks about taking power without a written yes.",
+   "The Act does not name the electricity bill. It says the maintenance account pays for \"maintaining the common property in good condition on a day-to-day basis\".",
+   "A fine needs a decision at a general meeting first, so the line says \"can\".",
+   "300 is an example, and the small print says so."
+  ],
   "lines": [
    {
     "say": "This phone is being charged by three hundred people.",
@@ -114,5 +118,6 @@
     "url": ""
    }
   ]
- }
+ },
+ "planned": "2027-06-14"
 }
