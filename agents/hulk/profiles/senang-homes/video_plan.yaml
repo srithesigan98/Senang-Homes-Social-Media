@@ -739,7 +739,8 @@ calendar:
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts; by-law 18 quoted from the Strata Management Regulations 2015; no fire officer has looked at it; no lawyer has looked at it", status: ready}
     - {date: 2027-04-27, slug: station-is-a-policeman, type: education, angle: curiosity-loop,
        title: "This MRT station is a policeman", object: "a colonial police chief standing in for an MRT station",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 4, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+       project: videos/station-is-a-policeman,
+       note: "10-film cycle, round 1 film 4; flat cartoon led by the hornbill, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-29; the 1949 police journal and the 1951 study were read in search results only; sources differ on his years as police chief, so the film says about a hundred years ago; posts the day before The Conlay", status: ready}
     - {date: 2027-04-28, slug: conlay-heated-pool, type: property, angle: curiosity-loop,
        title: "Why does a pool in KL need a heater?", object: "a pool with a heater in a hot city",
        sheet_projects: ["The Conlay"],

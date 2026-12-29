@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.198
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.198,
+  "end": 0.332
+ },
+ {
+  "id": "w2",
+  "text": "worked.",
+  "start": 0.332,
+  "end": 0.6
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 0.92,
+  "end": 1.067
+ },
+ {
+  "id": "w4",
+  "text": "police",
+  "start": 1.067,
+  "end": 1.41
+ },
+ {
+  "id": "w5",
+  "text": "here",
+  "start": 1.41,
+  "end": 1.607
+ },
+ {
+  "id": "w6",
+  "text": "sorted",
+  "start": 1.607,
+  "end": 1.999
+ },
+ {
+  "id": "w7",
+  "text": "fingerprints",
+  "start": 1.999,
+  "end": 2.588
+ },
+ {
+  "id": "w8",
+  "text": "his",
+  "start": 2.588,
+  "end": 2.784
+ },
+ {
+  "id": "w9",
+  "text": "way,",
+  "start": 2.784,
+  "end": 2.98
+ },
+ {
+  "id": "w10",
+  "text": "for",
+  "start": 3.22,
+  "end": 3.494
+ },
+ {
+  "id": "w11",
+  "text": "about",
+  "start": 3.494,
+  "end": 3.823
+ },
+ {
+  "id": "w12",
+  "text": "forty",
+  "start": 3.823,
+  "end": 4.206
+ },
+ {
+  "id": "w13",
+  "text": "years.",
+  "start": 4.206,
+  "end": 4.48
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.275
+ },
+ {
+  "id": "w1",
+  "text": "MRT",
+  "start": 0.275,
+  "end": 0.828
+ },
+ {
+  "id": "w2",
+  "text": "station",
+  "start": 0.828,
+  "end": 1.318
+ },
+ {
+  "id": "w3",
+  "text": "is",
+  "start": 1.318,
+  "end": 1.502
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.502,
+  "end": 1.686
+ },
+ {
+  "id": "w5",
+  "text": "policeman.",
+  "start": 1.686,
+  "end": 2.3
+ },
+ {
+  "id": "w6",
+  "text": "And",
+  "start": 2.61,
+  "end": 2.791
+ },
+ {
+  "id": "w7",
+  "text": "he",
+  "start": 2.791,
+  "end": 2.973
+ },
+ {
+  "id": "w8",
+  "text": "likes",
+  "start": 2.973,
+  "end": 3.245
+ },
+ {
+  "id": "w9",
+  "text": "your",
+  "start": 3.245,
+  "end": 3.426
+ },
+ {
+  "id": "w10",
+  "text": "fingerprints.",
+  "start": 3.426,
+  "end": 3.97
+ }
+]

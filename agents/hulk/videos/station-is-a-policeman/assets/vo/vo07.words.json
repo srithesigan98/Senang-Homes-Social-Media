@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "KL",
+  "start": 0.04,
+  "end": 0.392
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.392,
+  "end": 0.627
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.627,
+  "end": 0.803
+ },
+ {
+  "id": "w3",
+  "text": "road",
+  "start": 0.803,
+  "end": 1.097
+ },
+ {
+  "id": "w4",
+  "text": "with",
+  "start": 1.097,
+  "end": 1.332
+ },
+ {
+  "id": "w5",
+  "text": "his",
+  "start": 1.332,
+  "end": 1.566
+ },
+ {
+  "id": "w6",
+  "text": "name.",
+  "start": 1.566,
+  "end": 1.86
+ },
+ {
+  "id": "w7",
+  "text": "And",
+  "start": 2.23,
+  "end": 2.415
+ },
+ {
+  "id": "w8",
+  "text": "in",
+  "start": 2.415,
+  "end": 2.553
+ },
+ {
+  "id": "w9",
+  "text": "2023,",
+  "start": 2.553,
+  "end": 3.43
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 3.74,
+  "end": 3.892
+ },
+ {
+  "id": "w11",
+  "text": "road",
+  "start": 3.892,
+  "end": 4.144
+ },
+ {
+  "id": "w12",
+  "text": "gave",
+  "start": 4.144,
+  "end": 4.397
+ },
+ {
+  "id": "w13",
+  "text": "its",
+  "start": 4.397,
+  "end": 4.599
+ },
+ {
+  "id": "w14",
+  "text": "name",
+  "start": 4.599,
+  "end": 4.852
+ },
+ {
+  "id": "w15",
+  "text": "to",
+  "start": 4.852,
+  "end": 5.054
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 5.054,
+  "end": 5.206
+ },
+ {
+  "id": "w17",
+  "text": "station.",
+  "start": 5.206,
+  "end": 5.61
+ }
+]
