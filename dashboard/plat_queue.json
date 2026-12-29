@@ -2,14 +2,14 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 39,
+   "queued": 40,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: Golden Crown Residence by the numbers (28 Dec), Where is RM600K biggest? (29 Dec), The Ashbourne: why do embassies choose this street? (30 Dec)."
+   "detail": "One video a day at 20:30 MYT. Next: Where is RM600K biggest? (29 Dec), The Ashbourne: why do embassies choose this street? (30 Dec), This signature costs RM96,000 (31 Dec)."
   },
   {
    "platform": "YouTube",
-   "queued": 26,
-   "not_posted": "23 scheduled, 3 waiting",
+   "queued": 25,
+   "not_posted": "25 scheduled, 0 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-28T00:26:08+00:00"
+   "value": "2026-12-29T03:19:11+00:00"
   }
  ]
 }
