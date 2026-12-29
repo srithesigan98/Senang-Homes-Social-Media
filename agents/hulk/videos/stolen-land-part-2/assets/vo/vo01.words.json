@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.06,
+  "end": 0.26
+ },
+ {
+  "id": "w1",
+  "text": "didn't",
+  "start": 0.26,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "know",
+  "start": 0.56,
+  "end": 0.76
+ },
+ {
+  "id": "w3",
+  "text": "he",
+  "start": 0.76,
+  "end": 0.96
+ },
+ {
+  "id": "w4",
+  "text": "owned",
+  "start": 0.96,
+  "end": 1.21
+ },
+ {
+  "id": "w5",
+  "text": "this",
+  "start": 1.21,
+  "end": 1.41
+ },
+ {
+  "id": "w6",
+  "text": "land.",
+  "start": 1.41,
+  "end": 1.66
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 1.94,
+  "end": 2.145
+ },
+ {
+  "id": "w8",
+  "text": "bank",
+  "start": 2.145,
+  "end": 2.487
+ },
+ {
+  "id": "w9",
+  "text": "did.",
+  "start": 2.487,
+  "end": 2.76
+ }
+]
