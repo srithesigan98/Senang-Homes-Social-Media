@@ -1,6 +1,12 @@
 # Review: He didn't know he owned this land. The bank did. (part 2)
-- **Status:** in the making, 29 Dec 2026. Planned for 23 April 2027. The owner approved the script on the adminaccess page on 29 Dec 2026.
+- **Status:** built 29 Dec 2026. Posts on 23 April 2027. The owner approved the script on the adminaccess page on 29 Dec 2026, so it is `ready` on the calendar.
 - **Built:** ten paintings made for this film with our own prompts, a new tune in 24 bars, new lettering. The gate and the court are the ones from part 1, painted again in other light. Not copied from any studio's film, character or place.
+- **Retouched by hand:** picture 1 moved down to make room for the title; picture 3 lost painted clouds on the wall and stray writing on the paper; in picture 4 the umbrella got a handle and the woman her grey hair and bun from part 1 (the model had painted short black hair); the paper boat, the wax pot and the new letter are cut out so that they can move.
+- **Measured:** 1080x1920, 30 fps, 49.9 s, 39 MB, -15.0 LUFS, peak -2.9 dB, no black or frozen stretches. The whole mix was turned down by 1.9 dB. Last frame against first frame: 26.2 dB, the same as between neighbouring frames (25.8 to 35.7 dB), so the loop does not show. A speech-to-text pass gives the whole script back ("Kuantan" is heard as "Quanton", "Senang" as "Sonang").
+- **`hyperframes check`:** 0 errors, 12 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track; the subtitles end 299 px before the right edge, as in part 1).
+- **Looked at:** every painting in full size, about 70 stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Fixed on the way:** the drifting sky tore the roof and the man's hair, so it now moves very little; the wax pot was dragged along by the writing hand; the last lettering lay over the man's face.
+- **Weakest shot:** 13 to 18 s, the old case at the gate; without part 1 nobody knows who the woman is.
 - **Not done:** nobody has listened to it. No lawyer has read it. The TikTok check runs by itself before posting.
 - **Easy to get wrong:** the film is about Peninsular Malaysia. The new rule protects an owner whose name was forged, but land sold on to a later honest buyer can still be lost, so the film says "safer now, not perfectly safe". "Almost twenty five years" runs from the bank's letter (9 March 1985) to the judgment (21 January 2010).
 - **Respect:** no names, no company, no bank, no amount of money. The captions name the case, because it is public law. The hat of the forger is the same as in part 1; it was not the same person, and the film does not say so.

@@ -1,6 +1,6 @@
 # He didn't know he owned this land. The bank did. (part 2 of 2)
 
-**Status: in the making, 29 Dec 2026.** Planned for 23 April 2027. The owner approved the script on the adminaccess page on 29 Dec 2026.
+**Status: built 29 Dec 2026.** Posts on 23 April 2027. The owner approved the script on the adminaccess page on 29 Dec 2026, so it is `ready` on the calendar.
 
 **Type:** real story from this market. **Style:** hand-painted film, as in [part 1](../stolen-land-part-1/SCRIPT.md). Film 4 of round 1 in [`NEXT_10.md`](../NEXT_10.md), the end of the series "The stolen land". The paintings, music and words are our own. Logo top right for the whole video.
 
