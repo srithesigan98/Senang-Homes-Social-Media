@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.06,
+  "end": 0.235
+ },
+ {
+  "id": "w1",
+  "text": "learned",
+  "start": 0.235,
+  "end": 0.498
+ },
+ {
+  "id": "w2",
+  "text": "it.",
+  "start": 0.498,
+  "end": 0.63
+ },
+ {
+  "id": "w3",
+  "text": "Then",
+  "start": 0.84,
+  "end": 1.033
+ },
+ {
+  "id": "w4",
+  "text": "he",
+  "start": 1.033,
+  "end": 1.227
+ },
+ {
+  "id": "w5",
+  "text": "said,",
+  "start": 1.227,
+  "end": 1.42
+ },
+ {
+  "id": "w6",
+  "text": "I",
+  "start": 1.58,
+  "end": 1.745
+ },
+ {
+  "id": "w7",
+  "text": "can",
+  "start": 1.745,
+  "end": 1.965
+ },
+ {
+  "id": "w8",
+  "text": "do",
+  "start": 1.965,
+  "end": 2.185
+ },
+ {
+  "id": "w9",
+  "text": "better.",
+  "start": 2.185,
+  "end": 2.46
+ }
+]

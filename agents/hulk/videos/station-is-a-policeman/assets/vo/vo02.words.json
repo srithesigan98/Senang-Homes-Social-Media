@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "His",
+  "start": 0.04,
+  "end": 0.286
+ },
+ {
+  "id": "w1",
+  "text": "name",
+  "start": 0.286,
+  "end": 0.593
+ },
+ {
+  "id": "w2",
+  "text": "was",
+  "start": 0.593,
+  "end": 0.839
+ },
+ {
+  "id": "w3",
+  "text": "Conlay.",
+  "start": 0.839,
+  "end": 1.27
+ },
+ {
+  "id": "w4",
+  "text": "He",
+  "start": 1.65,
+  "end": 1.845
+ },
+ {
+  "id": "w5",
+  "text": "ran",
+  "start": 1.845,
+  "end": 2.039
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 2.039,
+  "end": 2.185
+ },
+ {
+  "id": "w7",
+  "text": "police",
+  "start": 2.185,
+  "end": 2.525
+ },
+ {
+  "id": "w8",
+  "text": "here,",
+  "start": 2.525,
+  "end": 2.72
+ },
+ {
+  "id": "w9",
+  "text": "about",
+  "start": 2.89,
+  "end": 3.181
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.181,
+  "end": 3.327
+ },
+ {
+  "id": "w11",
+  "text": "hundred",
+  "start": 3.327,
+  "end": 3.715
+ },
+ {
+  "id": "w12",
+  "text": "years",
+  "start": 3.715,
+  "end": 3.957
+ },
+ {
+  "id": "w13",
+  "text": "ago.",
+  "start": 3.957,
+  "end": 4.2
+ }
+]

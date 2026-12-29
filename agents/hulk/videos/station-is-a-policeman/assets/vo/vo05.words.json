@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "London",
+  "start": 0.04,
+  "end": 0.46
+ },
+ {
+  "id": "w1",
+  "text": "said,",
+  "start": 0.46,
+  "end": 0.7
+ },
+ {
+  "id": "w2",
+  "text": "no",
+  "start": 0.7,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "thank",
+  "start": 0.94,
+  "end": 1.24
+ },
+ {
+  "id": "w4",
+  "text": "you.",
+  "start": 1.24,
+  "end": 1.48
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 1.76,
+  "end": 1.939
+ },
+ {
+  "id": "w6",
+  "text": "he",
+  "start": 1.939,
+  "end": 2.119
+ },
+ {
+  "id": "w7",
+  "text": "went",
+  "start": 2.119,
+  "end": 2.343
+ },
+ {
+  "id": "w8",
+  "text": "home,",
+  "start": 2.343,
+  "end": 2.567
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.567,
+  "end": 2.747
+ },
+ {
+  "id": "w10",
+  "text": "tried",
+  "start": 2.747,
+  "end": 3.016
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 3.016,
+  "end": 3.151
+ },
+ {
+  "id": "w12",
+  "text": "here.",
+  "start": 3.151,
+  "end": 3.33
+ }
+]

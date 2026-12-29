@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "In",
+  "start": 0.04,
+  "end": 0.195
+ },
+ {
+  "id": "w1",
+  "text": "1904,",
+  "start": 0.195,
+  "end": 1.07
+ },
+ {
+  "id": "w2",
+  "text": "they",
+  "start": 1.34,
+  "end": 1.52
+ },
+ {
+  "id": "w3",
+  "text": "sent",
+  "start": 1.52,
+  "end": 1.745
+ },
+ {
+  "id": "w4",
+  "text": "him",
+  "start": 1.745,
+  "end": 1.925
+ },
+ {
+  "id": "w5",
+  "text": "to",
+  "start": 1.925,
+  "end": 2.105
+ },
+ {
+  "id": "w6",
+  "text": "London,",
+  "start": 2.105,
+  "end": 2.42
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.69,
+  "end": 2.881
+ },
+ {
+  "id": "w8",
+  "text": "learn",
+  "start": 2.881,
+  "end": 3.119
+ },
+ {
+  "id": "w9",
+  "text": "how",
+  "start": 3.119,
+  "end": 3.31
+ },
+ {
+  "id": "w10",
+  "text": "to",
+  "start": 3.31,
+  "end": 3.501
+ },
+ {
+  "id": "w11",
+  "text": "sort",
+  "start": 3.501,
+  "end": 3.787
+ },
+ {
+  "id": "w12",
+  "text": "fingerprints.",
+  "start": 3.787,
+  "end": 4.36
+ }
+]
