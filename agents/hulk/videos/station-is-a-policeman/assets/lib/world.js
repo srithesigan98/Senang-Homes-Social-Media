@@ -413,7 +413,7 @@
     one(w("vo03", 0), w("vo03", 7) - 0.04, "1904: OFF TO", 108, A, "SCOTLAND YARD", Y, { ss: 116, sa: w("vo03", 3) }); one(w("vo03", 7), w("vo04", 0) - 0.2, "TO LEARN TO SORT", 104, A, "FINGERPRINTS", Y, { ss: 122, sa: w("vo03", 12) });
     one(w("vo04", 0), w("vo04", 3) - 0.02, "HE", 112, A, "LEARNED IT", Y, { ss: 122, sa: w("vo04", 1) }); one(w("vo04", 3), w("vo05", 0) - 0.2, "\u201CI CAN", 116, A, "DO BETTER\u201D", Y, { ss: 124, sa: w("vo04", 8) });
     one(w("vo05", 0), w("vo05", 5) - 0.04, "LONDON:", 116, A, "NO, THANK YOU", "#FF8A7D", { ss: 116, sa: w("vo05", 2) }); one(w("vo05", 5), w("vo06", 0) - 0.2, "SO HE TRIED IT", 108, A, "HERE", Y, { ss: 120, sa: w("vo05", 12) });
-    one(w("vo06", 0), w("vo06", 3) - 0.04, "AND IT", 112, A, "WORKED", Y, { ss: 120, sa: w("vo06", 2) }); one(w("vo06", 3), w("vo07", 0) - 0.2, "HIS WAY, FOR", 108, A, "ABOUT 40 YEARS", Y, { ss: 112, sa: w("vo06", 11) });
+    one(w("vo06", 0), w("vo06", 3) - 0.04, "AND IT", 112, A, "WORKED", Y, { ss: 120, sa: w("vo06", 2) }); one(w("vo06", 3), w("vo07", 0) - 0.2, "HIS WAY,", 112, A, "FOR ABOUT 40 YEARS", Y, { ss: 100, sa: w("vo06", 10) });
     one(w("vo07", 0), w("vo07", 7) - 0.04, "A MAN.", 116, A, "A ROAD.", Y, { ss: 120, sa: w("vo07", 3) }); one(w("vo07", 7), w("vo08", 0) - 0.2, "A MAN. A ROAD.", 108, A, "A STATION.", Y, { ss: 120, sa: w("vo07", 17) });
     one(w("vo08", 0), w("vo08", 8) - 0.04, "TAP IN", 112, A, "AT CONLAY?", Y, { ss: 120, sa: w("vo08", 6) }); one(w("vo08", 8), w("vo09", 0) - 0.3, "MIND YOUR", 112, A, "FINGERS", Y, { ss: 120, sa: w("vo08", 10) });
   }
