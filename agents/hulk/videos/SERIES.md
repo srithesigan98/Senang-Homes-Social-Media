@@ -42,10 +42,10 @@ The page is live since 29 Dec 2026. The scheduled task for this look writes draf
 |---|---|---|
 | `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, planned for 14 June 2027, approved by the owner 29 Dec 2026 |
 | page only, `mattress-keeps-coming-home` | This mattress keeps coming home (by-law 26(5), bulky things) | on the page since 29 Dec 2026, planned for 21 June 2027, waiting for the owner |
+| page only, `secret-floor-nineteen` | 18 floors. So who built number 19? (by-law 28(1)(a), an added level) | on the page since 30 Dec 2026, planned for 28 June 2027, waiting for the owner |
 
 ## Next topics
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
-- **You can't build a second floor inside your own condo.** By-law 28(1)(a): splitting the level or adding a platform needs written approval from the authority and from the management. Moving a front door or window, too (28(1)(b), one line in `half-this-wall`).
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 
