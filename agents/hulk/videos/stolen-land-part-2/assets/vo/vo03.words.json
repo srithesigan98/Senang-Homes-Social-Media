@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "Somebody",
+  "start": 0.03,
+  "end": 0.51
+ },
+ {
+  "id": "w1",
+  "text": "had",
+  "start": 0.51,
+  "end": 0.723
+ },
+ {
+  "id": "w2",
+  "text": "forged",
+  "start": 0.723,
+  "end": 1.15
+ },
+ {
+  "id": "w3",
+  "text": "his",
+  "start": 1.15,
+  "end": 1.363
+ },
+ {
+  "id": "w4",
+  "text": "name,",
+  "start": 1.363,
+  "end": 1.63
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 1.94,
+  "end": 2.146
+ },
+ {
+  "id": "w6",
+  "text": "used",
+  "start": 2.146,
+  "end": 2.454
+ },
+ {
+  "id": "w7",
+  "text": "his",
+  "start": 2.454,
+  "end": 2.66
+ },
+ {
+  "id": "w8",
+  "text": "land",
+  "start": 2.66,
+  "end": 2.917
+ },
+ {
+  "id": "w9",
+  "text": "to",
+  "start": 2.917,
+  "end": 3.123
+ },
+ {
+  "id": "w10",
+  "text": "get",
+  "start": 3.123,
+  "end": 3.329
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.329,
+  "end": 3.483
+ },
+ {
+  "id": "w12",
+  "text": "loan.",
+  "start": 3.483,
+  "end": 3.74
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Kuantan,",
+  "start": 0.04,
+  "end": 0.576
+ },
+ {
+  "id": "w1",
+  "text": "1985.",
+  "start": 0.576,
+  "end": 1.85
+ },
+ {
+  "id": "w2",
+  "text": "A",
+  "start": 2.19,
+  "end": 2.384
+ },
+ {
+  "id": "w3",
+  "text": "letter",
+  "start": 2.384,
+  "end": 2.707
+ },
+ {
+  "id": "w4",
+  "text": "came,",
+  "start": 2.707,
+  "end": 3.03
+ },
+ {
+  "id": "w5",
+  "text": "and",
+  "start": 3.27,
+  "end": 3.459
+ },
+ {
+  "id": "w6",
+  "text": "it",
+  "start": 3.459,
+  "end": 3.602
+ },
+ {
+  "id": "w7",
+  "text": "wanted",
+  "start": 3.602,
+  "end": 3.933
+ },
+ {
+  "id": "w8",
+  "text": "money.",
+  "start": 3.933,
+  "end": 4.17
+ }
+]

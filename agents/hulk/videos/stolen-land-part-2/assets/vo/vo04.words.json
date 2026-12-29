@@ -1,0 +1,98 @@
+[
+ {
+  "id": "w0",
+  "text": "He",
+  "start": 0.05,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "never",
+  "start": 0.269,
+  "end": 0.542
+ },
+ {
+  "id": "w2",
+  "text": "signed.",
+  "start": 0.542,
+  "end": 0.87
+ },
+ {
+  "id": "w3",
+  "text": "But",
+  "start": 1.28,
+  "end": 1.488
+ },
+ {
+  "id": "w4",
+  "text": "an",
+  "start": 1.488,
+  "end": 1.643
+ },
+ {
+  "id": "w5",
+  "text": "old",
+  "start": 1.643,
+  "end": 1.903
+ },
+ {
+  "id": "w6",
+  "text": "case",
+  "start": 1.903,
+  "end": 2.162
+ },
+ {
+  "id": "w7",
+  "text": "said,",
+  "start": 2.162,
+  "end": 2.37
+ },
+ {
+  "id": "w8",
+  "text": "if",
+  "start": 2.54,
+  "end": 2.709
+ },
+ {
+  "id": "w9",
+  "text": "the",
+  "start": 2.709,
+  "end": 2.877
+ },
+ {
+  "id": "w10",
+  "text": "bank",
+  "start": 2.877,
+  "end": 3.158
+ },
+ {
+  "id": "w11",
+  "text": "didn't",
+  "start": 3.158,
+  "end": 3.495
+ },
+ {
+  "id": "w12",
+  "text": "know,",
+  "start": 3.495,
+  "end": 3.72
+ },
+ {
+  "id": "w13",
+  "text": "the",
+  "start": 3.86,
+  "end": 4.058
+ },
+ {
+  "id": "w14",
+  "text": "bank",
+  "start": 4.058,
+  "end": 4.389
+ },
+ {
+  "id": "w15",
+  "text": "wins.",
+  "start": 4.389,
+  "end": 4.72
+ }
+]

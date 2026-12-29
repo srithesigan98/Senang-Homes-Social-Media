@@ -1,0 +1,12 @@
+# Review: This MRT station is a policeman
+- **Status:** built 29 Dec 2026. Posts on 27 April 2027. The owner approved the script on the adminaccess page on 29 Dec 2026, so it is `ready` on the calendar.
+- **Built:** new for this film: a station with a moustache and a police cap, a ticket gate with a face, a giant magnifying glass, a talking thumb, a steamship, a room of card drawers, a rubber stamp, a year counter, a ribbon to cut. The hornbill leads as the police chief; the goose is London, once. Birds and drawing helpers come from the earlier reels. Not copied from any channel's own videos.
+- **Measured:** 1080x1920, 30 fps, 42.0 s, 27 MB, -15.1 LUFS, peak -2.9 dB, no black or frozen stretches. The render came out louder, so the whole mix was turned down by 1.9 dB. Last frame against first frame: 33.3 dB, so the loop does not show. A speech-to-text pass gives the whole script back ("Conlay" is heard as "Conley", "Senang" as "Sonang").
+- **`hyperframes check`:** 0 errors, 20 warnings, all kept (sound tails overlap in the editor's lanes; dense captions track).
+- **Looked at:** more than 100 stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Fixed on the way:** the salute was hidden under the cap; the bird's face disappeared in the pile of cards; the stamp's words were behind the birds; three spots stood still too long, so the cards now change in pairs, the years roll to 2023 and a ribbon is cut; the headline "HIS WAY, FOR" stood unfinished for three seconds and is now split differently.
+- **Not done:** nobody has listened to it. Nobody from the police or MRT Corp has looked at it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** the fingerprint story (London, "no advantage", 42 years) comes from a police journal of 1949 and a study of 1951, both read only in search results. Sources differ on his years as police chief, so the film says "about a hundred years ago" and the small print says why.
+- **Respect:** the hornbill plays the chief, it is not a portrait. The police are drawn as friendly birds. He was a colonial officer; the film says what he did here and does not celebrate the rest.
+- **Weakest shot:** 5 to 9 s, the bird salutes; the row of small birds repeats.
+- **Overlap:** none. `station-is-a-person` (21 April) is part 1 of the same series.
