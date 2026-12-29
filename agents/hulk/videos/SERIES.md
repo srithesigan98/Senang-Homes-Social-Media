@@ -36,15 +36,15 @@ How: copy the last folder, change `tools/lines.tsv`, make the voice (`tools/tts.
 ## Script first (owner, 28 Dec 2026)
 No film is made before its script is approved on senanghomes.com/adminaccess, tab Video scripts, and at most 2 films are made a day. This covers the flat reels too. How it works: `VIDEO_RULES.md` section 0 and `SCRIPT_APPROVAL.md` (on branch `claude/sharp-brahmagupta-dfc92q` until it is on `main`).
 
-The page is live since 29 Dec 2026. The scheduled task for this look writes drafts only (owner, 29 Dec 2026: "Keep it for drafts"). Drafts are kept in `drafts/` as first written; the page holds the newest version. Project films come before facts (owner, 27 Dec 2026) and at most four scripts wait at once, so write a new fact draft only when fewer than two facts (type `education`) are waiting on the page.
+The page is live since 29 Dec 2026. The scheduled task for this look writes drafts only (owner, 29 Dec 2026: "Keep it for drafts"). New drafts go straight to the page, which holds the newest version; `drafts/` keeps the first one as a model. Project films come before facts (owner, 27 Dec 2026) and at most four scripts wait at once, so write a new fact draft only when fewer than two facts (type `education`) are waiting on the page.
 
 | Draft | Working title | Stands |
 |---|---|---|
-| `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, planned for 14 June 2027, waiting for the owner |
+| `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, planned for 14 June 2027, approved by the owner 29 Dec 2026 |
+| page only, `mattress-keeps-coming-home` | This mattress keeps coming home (by-law 26(5), bulky things) | on the page since 29 Dec 2026, planned for 21 June 2027, waiting for the owner |
 
 ## Next topics
 - **New bathroom tiles need a raincoat underneath.** By-law 27(9): change the floor of a wet area and you must also replace the damp proof membrane, at least 150 mm up the wall. `your-ceiling-is-dripping` covers who pays for a leak.
-- **Your old mattress is still yours.** By-law 26(5): large, bulky or heavy things may not go into the refuse chute or the common refuse chamber; the owner must take them out of the building, unless the management has a place for them. By-law 26(6)(b): nothing abandoned in the corridor, lobby, lift, staircase or car park.
 - **You can't build a second floor inside your own condo.** By-law 28(1)(a): splitting the level or adding a platform needs written approval from the authority and from the management. Moving a front door or window, too (28(1)(b), one line in `half-this-wall`).
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
