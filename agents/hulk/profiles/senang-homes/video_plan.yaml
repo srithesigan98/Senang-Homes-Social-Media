@@ -723,8 +723,9 @@ calendar:
        project: videos/viia-one-suitcase,
        note: "10-film cycle, round 1 film 2; paper collage, English Kokoro voice, 39.8 s seamless loop, comment VIIA (the GENERAL reply in Zernio answers it, without the floor plan); owner approved it 2026-12-28; no prices on screen; before it posts: ask the sales team which furniture is included and whether Type A is still available", status: ready}
     - {date: 2027-04-23, slug: stolen-land-part-2, type: story, angle: curiosity-loop,
-       title: "It took the court ten years to say: we got it wrong", object: "a land title going back to its owner",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 6, real story part 2, hand-painted, at most 3 days after part 1; plan in videos/NEXT_10.md", status: planned}
+       title: "He didn't know he owned this land. The bank did", object: "a land title going back to its owner",
+       project: videos/stolen-land-part-2,
+       note: "10-film cycle, round 1 film 6; hand-painted, our own paintings and music, English Kokoro voice, 49.9 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-29; real case, no names of people, company or bank and no money amounts; no lawyer has looked at it; part 1 posts 20 April", status: ready}
     - {date: 2027-04-24, slug: the-sea-took-this-garden, type: education, angle: curiosity-loop,
        title: "The sea took this garden", object: "grandfather and granddaughter look at the fence that walks into the sea",
        project: videos/the-sea-took-this-garden,

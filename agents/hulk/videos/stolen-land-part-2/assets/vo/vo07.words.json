@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.297
+ },
+ {
+  "id": "w1",
+  "text": "time,",
+  "start": 0.297,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "five",
+  "start": 0.63,
+  "end": 0.963
+ },
+ {
+  "id": "w3",
+  "text": "judges",
+  "start": 0.963,
+  "end": 1.497
+ },
+ {
+  "id": "w4",
+  "text": "read",
+  "start": 1.497,
+  "end": 1.83
+ },
+ {
+  "id": "w5",
+  "text": "the",
+  "start": 1.83,
+  "end": 2.03
+ },
+ {
+  "id": "w6",
+  "text": "old",
+  "start": 2.03,
+  "end": 2.363
+ },
+ {
+  "id": "w7",
+  "text": "answer",
+  "start": 2.363,
+  "end": 2.697
+ },
+ {
+  "id": "w8",
+  "text": "again.",
+  "start": 2.697,
+  "end": 3.03
+ },
+ {
+  "id": "w9",
+  "text": "And",
+  "start": 3.38,
+  "end": 3.59
+ },
+ {
+  "id": "w10",
+  "text": "said,",
+  "start": 3.59,
+  "end": 3.8
+ },
+ {
+  "id": "w11",
+  "text": "it",
+  "start": 4.1,
+  "end": 4.277
+ },
+ {
+  "id": "w12",
+  "text": "was",
+  "start": 4.277,
+  "end": 4.514
+ },
+ {
+  "id": "w13",
+  "text": "wrong.",
+  "start": 4.514,
+  "end": 4.75
+ }
+]

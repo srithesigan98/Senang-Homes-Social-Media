@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.275
+ },
+ {
+  "id": "w1",
+  "text": "check",
+  "start": 0.275,
+  "end": 0.57
+ },
+ {
+  "id": "w2",
+  "text": "what's",
+  "start": 0.57,
+  "end": 0.864
+ },
+ {
+  "id": "w3",
+  "text": "in",
+  "start": 0.864,
+  "end": 1.04
+ },
+ {
+  "id": "w4",
+  "text": "your",
+  "start": 1.04,
+  "end": 1.276
+ },
+ {
+  "id": "w5",
+  "text": "name.",
+  "start": 1.276,
+  "end": 1.57
+ },
+ {
+  "id": "w6",
+  "text": "Follow",
+  "start": 1.96,
+  "end": 2.402
+ },
+ {
+  "id": "w7",
+  "text": "senanghomes,",
+  "start": 2.402,
+  "end": 3.16
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 3.45,
+  "end": 3.708
+ },
+ {
+  "id": "w9",
+  "text": "more",
+  "start": 3.708,
+  "end": 3.967
+ },
+ {
+  "id": "w10",
+  "text": "information",
+  "start": 3.967,
+  "end": 4.535
+ },
+ {
+  "id": "w11",
+  "text": "like",
+  "start": 4.535,
+  "end": 4.793
+ },
+ {
+  "id": "w12",
+  "text": "this.",
+  "start": 4.793,
+  "end": 5.0
+ }
+]

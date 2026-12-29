@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.03,
+  "end": 0.245
+ },
+ {
+  "id": "w1",
+  "text": "he",
+  "start": 0.245,
+  "end": 0.461
+ },
+ {
+  "id": "w2",
+  "text": "lost.",
+  "start": 0.461,
+  "end": 0.73
+ },
+ {
+  "id": "w3",
+  "text": "Then",
+  "start": 0.94,
+  "end": 1.184
+ },
+ {
+  "id": "w4",
+  "text": "he",
+  "start": 1.184,
+  "end": 1.429
+ },
+ {
+  "id": "w5",
+  "text": "lost",
+  "start": 1.429,
+  "end": 1.734
+ },
+ {
+  "id": "w6",
+  "text": "again.",
+  "start": 1.734,
+  "end": 2.04
+ }
+]

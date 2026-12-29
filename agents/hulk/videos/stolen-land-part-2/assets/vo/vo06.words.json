@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "There",
+  "start": 0.04,
+  "end": 0.284
+ },
+ {
+  "id": "w1",
+  "text": "was",
+  "start": 0.284,
+  "end": 0.527
+ },
+ {
+  "id": "w2",
+  "text": "one",
+  "start": 0.527,
+  "end": 0.771
+ },
+ {
+  "id": "w3",
+  "text": "door",
+  "start": 0.771,
+  "end": 1.075
+ },
+ {
+  "id": "w4",
+  "text": "left.",
+  "start": 1.075,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.72,
+  "end": 1.88
+ },
+ {
+  "id": "w6",
+  "text": "same",
+  "start": 1.88,
+  "end": 2.146
+ },
+ {
+  "id": "w7",
+  "text": "court",
+  "start": 2.146,
+  "end": 2.465
+ },
+ {
+  "id": "w8",
+  "text": "that",
+  "start": 2.465,
+  "end": 2.677
+ },
+ {
+  "id": "w9",
+  "text": "let",
+  "start": 2.677,
+  "end": 2.89
+ },
+ {
+  "id": "w10",
+  "text": "the",
+  "start": 2.89,
+  "end": 3.05
+ },
+ {
+  "id": "w11",
+  "text": "buyer",
+  "start": 3.05,
+  "end": 3.316
+ },
+ {
+  "id": "w12",
+  "text": "keep",
+  "start": 3.316,
+  "end": 3.582
+ },
+ {
+  "id": "w13",
+  "text": "her",
+  "start": 3.582,
+  "end": 3.794
+ },
+ {
+  "id": "w14",
+  "text": "garden.",
+  "start": 3.794,
+  "end": 4.22
+ }
+]
