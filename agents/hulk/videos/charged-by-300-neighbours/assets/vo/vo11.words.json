@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "Oh,",
+  "start": 0.03,
+  "end": 0.189
+ },
+ {
+  "id": "w1",
+  "text": "and",
+  "start": 0.189,
+  "end": 0.402
+ },
+ {
+  "id": "w2",
+  "text": "those",
+  "start": 0.402,
+  "end": 0.667
+ },
+ {
+  "id": "w3",
+  "text": "300",
+  "start": 0.667,
+  "end": 1.358
+ },
+ {
+  "id": "w4",
+  "text": "people?",
+  "start": 1.358,
+  "end": 1.73
+ },
+ {
+  "id": "w5",
+  "text": "One",
+  "start": 2.01,
+  "end": 2.212
+ },
+ {
+  "id": "w6",
+  "text": "of",
+  "start": 2.212,
+  "end": 2.364
+ },
+ {
+  "id": "w7",
+  "text": "them",
+  "start": 2.364,
+  "end": 2.566
+ },
+ {
+  "id": "w8",
+  "text": "is",
+  "start": 2.566,
+  "end": 2.718
+ },
+ {
+  "id": "w9",
+  "text": "you.",
+  "start": 2.718,
+  "end": 2.92
+ }
+]

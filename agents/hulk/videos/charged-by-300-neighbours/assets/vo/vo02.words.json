@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "Not",
+  "start": 0.03,
+  "end": 0.332
+ },
+ {
+  "id": "w1",
+  "text": "one",
+  "start": 0.332,
+  "end": 0.574
+ },
+ {
+  "id": "w2",
+  "text": "of",
+  "start": 0.574,
+  "end": 0.756
+ },
+ {
+  "id": "w3",
+  "text": "them",
+  "start": 0.756,
+  "end": 0.998
+ },
+ {
+  "id": "w4",
+  "text": "knows.",
+  "start": 0.998,
+  "end": 1.3
+ }
+]

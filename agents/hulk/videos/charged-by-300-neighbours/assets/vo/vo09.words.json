@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "Get",
+  "start": 0.05,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "caught,",
+  "start": 0.259,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.66,
+  "end": 0.864
+ },
+ {
+  "id": "w3",
+  "text": "your",
+  "start": 0.864,
+  "end": 1.069
+ },
+ {
+  "id": "w4",
+  "text": "building",
+  "start": 1.069,
+  "end": 1.426
+ },
+ {
+  "id": "w5",
+  "text": "can",
+  "start": 1.426,
+  "end": 1.63
+ },
+ {
+  "id": "w6",
+  "text": "fine",
+  "start": 1.63,
+  "end": 1.886
+ },
+ {
+  "id": "w7",
+  "text": "you.",
+  "start": 1.886,
+  "end": 2.09
+ }
+]

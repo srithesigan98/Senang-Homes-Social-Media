@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.05,
+  "end": 0.253
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.253,
+  "end": 0.406
+ },
+ {
+  "id": "w2",
+  "text": "fine?",
+  "start": 0.406,
+  "end": 0.66
+ },
+ {
+  "id": "w3",
+  "text": "It",
+  "start": 0.84,
+  "end": 0.996
+ },
+ {
+  "id": "w4",
+  "text": "goes",
+  "start": 0.996,
+  "end": 1.256
+ },
+ {
+  "id": "w5",
+  "text": "in",
+  "start": 1.256,
+  "end": 1.412
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.412,
+  "end": 1.568
+ },
+ {
+  "id": "w7",
+  "text": "jar.",
+  "start": 1.568,
+  "end": 1.88
+ }
+]
