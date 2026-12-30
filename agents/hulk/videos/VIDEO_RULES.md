@@ -148,7 +148,7 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 - **[Habit]** Small print at about 28 px for the law section, "Peninsular Malaysia. Not legal advice.", or "Artist's impression". Leave it up long enough to read.
 - **[Habit]** Something new to look at every two seconds. No fast flashing.
 - **[Habit]** Every film has its own cover picture. The film itself starts on the hook, not on the cover, so it can loop.
-- **[Owner]** No home prices on screen. Example sums are fine if they are not a real listing.
+- **[Owner]** No home prices on screen. Example sums are fine if they are not a real listing. Budget lines that compare homes, such as "up to RM600K", are fine too (2026-12-30).
 
 ## 7. Music and sound
 
