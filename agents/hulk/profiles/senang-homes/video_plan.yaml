@@ -121,7 +121,7 @@ calendar:
     - {date: 2026-12-30, slug: ashbourne-the-address, type: property, angle: curiosity-loop,
        title: "The Ashbourne: why do embassies choose this street?", sheet_projects: [The Ashbourne],
        project: videos/ashbourne-the-address,
-       note: "Three.js architect's model of Jalan Ampang, 27.5 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the ASHBOURNE keyword before it posts", status: ready}
+       note: "Three.js architect's model of Jalan Ampang, 27.5 s seamless loop, Kokoro voice; no prices on screen; recheck the RM price in the IG caption and set up the ASHBOURNE keyword before it posts", status: posted}
     - {date: 2026-12-31, slug: foreigner-stamp-duty, type: education, angle: by-the-numbers,
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
