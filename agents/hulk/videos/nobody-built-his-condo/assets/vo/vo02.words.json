@@ -1,0 +1,32 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.287
+ },
+ {
+  "id": "w1",
+  "text": "why",
+  "start": 0.287,
+  "end": 0.534
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.534,
+  "end": 0.719
+ },
+ {
+  "id": "w3",
+  "text": "he",
+  "start": 0.719,
+  "end": 0.966
+ },
+ {
+  "id": "w4",
+  "text": "smiling?",
+  "start": 0.966,
+  "end": 1.46
+ }
+]
