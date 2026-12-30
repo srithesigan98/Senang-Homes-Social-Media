@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Our",
+  "start": 0.03,
+  "end": 0.222
+ },
+ {
+  "id": "w1",
+  "text": "hornbill",
+  "start": 0.222,
+  "end": 0.653
+ },
+ {
+  "id": "w2",
+  "text": "found",
+  "start": 0.653,
+  "end": 0.941
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.941,
+  "end": 1.085
+ },
+ {
+  "id": "w4",
+  "text": "free",
+  "start": 1.085,
+  "end": 1.324
+ },
+ {
+  "id": "w5",
+  "text": "socket,",
+  "start": 1.324,
+  "end": 1.66
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 1.91,
+  "end": 2.058
+ },
+ {
+  "id": "w7",
+  "text": "the",
+  "start": 2.058,
+  "end": 2.206
+ },
+ {
+  "id": "w8",
+  "text": "corridor.",
+  "start": 2.206,
+  "end": 2.65
+ }
+]

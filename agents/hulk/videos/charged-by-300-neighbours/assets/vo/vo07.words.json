@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Every",
+  "start": 0.03,
+  "end": 0.364
+ },
+ {
+  "id": "w1",
+  "text": "owner",
+  "start": 0.364,
+  "end": 0.698
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.698,
+  "end": 0.898
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.898,
+  "end": 1.098
+ },
+ {
+  "id": "w4",
+  "text": "building",
+  "start": 1.098,
+  "end": 1.566
+ },
+ {
+  "id": "w5",
+  "text": "fills",
+  "start": 1.566,
+  "end": 1.9
+ },
+ {
+  "id": "w6",
+  "text": "it.",
+  "start": 1.9,
+  "end": 2.1
+ }
+]
