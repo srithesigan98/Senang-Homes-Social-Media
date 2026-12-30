@@ -1,0 +1,80 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.02,
+  "end": 0.246
+ },
+ {
+  "id": "w1",
+  "text": "his",
+  "start": 0.246,
+  "end": 0.472
+ },
+ {
+  "id": "w2",
+  "text": "money",
+  "start": 0.472,
+  "end": 0.755
+ },
+ {
+  "id": "w3",
+  "text": "comes",
+  "start": 0.755,
+  "end": 1.038
+ },
+ {
+  "id": "w4",
+  "text": "back",
+  "start": 1.038,
+  "end": 1.264
+ },
+ {
+  "id": "w5",
+  "text": "too.",
+  "start": 1.264,
+  "end": 1.49
+ },
+ {
+  "id": "w6",
+  "text": "All",
+  "start": 1.72,
+  "end": 1.884
+ },
+ {
+  "id": "w7",
+  "text": "of",
+  "start": 1.884,
+  "end": 2.007
+ },
+ {
+  "id": "w8",
+  "text": "it,",
+  "start": 2.007,
+  "end": 2.13
+ },
+ {
+  "id": "w9",
+  "text": "plus",
+  "start": 2.32,
+  "end": 2.576
+ },
+ {
+  "id": "w10",
+  "text": "4%",
+  "start": 2.576,
+  "end": 3.191
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.191,
+  "end": 3.345
+ },
+ {
+  "id": "w12",
+  "text": "year.",
+  "start": 3.345,
+  "end": 3.55
+ }
+]

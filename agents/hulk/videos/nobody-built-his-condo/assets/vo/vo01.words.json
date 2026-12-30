@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "bird",
+  "start": 0.232,
+  "end": 0.486
+ },
+ {
+  "id": "w2",
+  "text": "put",
+  "start": 0.486,
+  "end": 0.688
+ },
+ {
+  "id": "w3",
+  "text": "money",
+  "start": 0.688,
+  "end": 0.941
+ },
+ {
+  "id": "w4",
+  "text": "on",
+  "start": 0.941,
+  "end": 1.093
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.093,
+  "end": 1.245
+ },
+ {
+  "id": "w6",
+  "text": "condo.",
+  "start": 1.245,
+  "end": 1.65
+ },
+ {
+  "id": "w7",
+  "text": "Nobody",
+  "start": 1.92,
+  "end": 2.418
+ },
+ {
+  "id": "w8",
+  "text": "built",
+  "start": 2.418,
+  "end": 2.694
+ },
+ {
+  "id": "w9",
+  "text": "it.",
+  "start": 2.694,
+  "end": 2.86
+ }
+]

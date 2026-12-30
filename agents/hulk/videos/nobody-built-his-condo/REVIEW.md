@@ -1,0 +1,11 @@
+# Review: This bird paid for a condo. Nobody built it.
+- **Status:** built 30 Dec 2026. Posts on 4 January 2027. The owner approved the script on the adminaccess page on 30 Dec 2026, so it is `ready` on the calendar.
+- **Built:** new for this film: a deckchair, a "coming soon" sign that fades and comes back, a lonely brick, 15 worms with their own mood in every scene, a contract as big as a house, a small ticket, a permit, twenty coins, a price tag that freezes, pockets with faces, a glass safe, an abacus audience, a crane with a suitcase, a pop-up tower, a theatre with a rule book and a cricket. Three new sounds: tape running back, ice, cricket. The hornbill leads; the goose is the auditor and the clerk; the kingfisher is the developer. Birds and drawing helpers come from the earlier films. Not copied from any channel's own videos.
+- **Measured:** @@MEASURED@@
+- **`hyperframes check`:** passed, 0 errors, 0 warnings in motion, contrast, craft and audio.
+- **Looked at:** @@LOOKED@@
+- **Fixed on the way:** a wing covered his eyes; a badge covered the word CONTRACT; the ice was too milky to see the price tag; the crane stood in front of the sign; beaks covered the coin, the tower and the book; the tower at the end hid behind the sign, so it now stands in the sign's place, folds, and the sign pops up after it; small print that said most projects are finished had no source, so it now says "An example, not a real project."
+- **Not done:** nobody has listened to it. No lawyer has looked at it. The news sites do not open from our machine, so the sources were read through search results only. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** the rule is new and may still change. What a buyer gets back after changing their mind was not announced on 30 December 2026. **Look once more before it posts on 4 January:** if that has been announced, the film and its captions are wrong and must not go out as they are.
+- **Weakest shot:** 5.4 to 7 s, the rewind. A lot moves at once.
+- **Overlap:** the carousel `campaigns/otp-5-percent.yaml` (8 December) explains the same rule in a list. No film does.

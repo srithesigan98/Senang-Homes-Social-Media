@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Then",
+  "start": 0.03,
+  "end": 0.242
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.242,
+  "end": 0.401
+ },
+ {
+  "id": "w2",
+  "text": "crane",
+  "start": 0.401,
+  "end": 0.72
+ },
+ {
+  "id": "w3",
+  "text": "goes",
+  "start": 0.72,
+  "end": 0.985
+ },
+ {
+  "id": "w4",
+  "text": "home.",
+  "start": 0.985,
+  "end": 1.25
+ },
+ {
+  "id": "w5",
+  "text": "Project",
+  "start": 1.45,
+  "end": 2.011
+ },
+ {
+  "id": "w6",
+  "text": "cancelled.",
+  "start": 2.011,
+  "end": 2.46
+ }
+]

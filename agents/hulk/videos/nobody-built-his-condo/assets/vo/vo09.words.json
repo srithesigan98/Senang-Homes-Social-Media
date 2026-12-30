@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Nobody",
+  "start": 0.03,
+  "end": 0.521
+ },
+ {
+  "id": "w1",
+  "text": "has",
+  "start": 0.521,
+  "end": 0.739
+ },
+ {
+  "id": "w2",
+  "text": "announced",
+  "start": 0.739,
+  "end": 1.176
+ },
+ {
+  "id": "w3",
+  "text": "that",
+  "start": 1.176,
+  "end": 1.394
+ },
+ {
+  "id": "w4",
+  "text": "part",
+  "start": 1.394,
+  "end": 1.722
+ },
+ {
+  "id": "w5",
+  "text": "yet.",
+  "start": 1.722,
+  "end": 1.94
+ }
+]
