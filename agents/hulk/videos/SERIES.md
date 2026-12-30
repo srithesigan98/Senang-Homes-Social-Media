@@ -46,8 +46,7 @@ The page is live since 29 Dec 2026. The scheduled task for this look writes draf
 | page only, `bathtub-under-the-floor` | There's a bathtub under this floor (by-law 27(9), the layer under bathroom tiles) | on the page since 31 Dec 2026, planned for 5 July 2027, waiting for the owner |
 
 ## Next topics
-- **This car is banned for shouting.** By-law 25(7): a car whose alarm keeps going off for nothing can be kept out of the condo for a time. `your-condo-can-clamp-your-car` covers clamping and towing.
-- **Your air-con's other half has a fixed address.** By-law 29(4): the outdoor unit goes only where the management has approved it, and its water into a proper drain. `your-towel-is-not-allowed-out` covers the balcony.
+- **Your air-con's other half has a fixed address.** By-law 29(4): the outdoor unit goes only where the management has approved it, and its water into a proper drain. `your-front-door-has-two-faces` has one line on painting its pipes.
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 
