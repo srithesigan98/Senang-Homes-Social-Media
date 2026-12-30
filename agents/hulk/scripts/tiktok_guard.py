@@ -6,8 +6,9 @@
 
 Added 2026-11-19 after TikTok issued Community Guidelines violations on posts showing prices. The
 owner's rule (as corrected the same day): no price or instalment of an actual property on TikTok;
-educational figures (DSR examples, illustrations) are fine on screen; captions carry no money amounts
-at all (callers pass clean_caption(...)). Every TikTok post is checked first.
+educational figures (DSR examples, illustrations) are fine on screen, and so are budget lines used to
+compare homes ("up to RM600K", owner 2026-12-30); captions carry no money amounts at all (callers pass
+clean_caption(...)). Every TikTok post is checked first.
 
 Two layers. A regex catches money amounts left in the caption for free. Otherwise Claude reads the caption
 and every slide / a frame every 2 s of each video against RULES. A failed check (API error, refusal,
@@ -40,7 +41,11 @@ anywhere — on screen in any image or video frame, or in the caption — the po
    Educational money figures ARE allowed on screen: worked examples and illustrations that are not the price
    of a real listing — a DSR example on a RM5,000 salary, an illustrative RM500K loan or home, fees on an
    example purchase, a made-up price-per-sqft comparison.
-   The caption must contain no money amounts at all (the video may show educational figures).
+   Budget lines ARE also allowed on screen (the owner's rule, 2026-12-30): a budget used to sort or compare homes,
+   such as "RM600K: how big?" or "biggest on our list up to RM600K", as a headline, banner, ticket or sticker, even
+   while real listings are shown under it by area and size. Still reject an amount given as the price of a named
+   project or unit ("Khaya from RM600K", "Minest: RM560,000").
+   The caption must contain no money amounts at all (the video may show educational figures and budget lines).
 2. No financial promises (TikTok: Frauds and Scams — fake investment offers, get-rich-quick schemes).
    Reject claims that returns, rental yield, capital appreciation or income are guaranteed or certain,
    loan-approval guarantees, "can't lose" claims, and invented urgency or scarcity ("last unit", "today only").
