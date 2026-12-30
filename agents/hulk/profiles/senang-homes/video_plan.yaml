@@ -147,9 +147,9 @@ calendar:
     - {date: 2027-01-03, slug: late-keys-paper, type: education, angle: by-the-numbers,
        title: "Your keys are late (paper version, trial reel)", project: videos/late-keys-paper, trial: true,
        note: "first version, paper collage, 41 s; trial: true = Instagram trial reel only, posted next to the day's normal video", status: ready}
-    - {date: 2027-01-04, slug: condo-layout-fit, type: education, angle: checklist,
-       title: "Will your sofa fit?", project: videos/condo-layout-fit,
-       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24)", status: ready}
+    - {date: 2027-01-04, slug: nobody-built-his-condo, type: education, angle: curiosity-loop,
+       title: "This bird paid for a condo. Nobody built it.", object: "a hornbill smiling in a deckchair on an empty plot",
+       note: "day held by the owner (2026-12-30), so condo-layout-fit moved to 05-02; the 5% option to purchase announced for 1 January 2027; script on the adminaccess page (Video scripts), not made before it is approved there; recheck the rule before it is made and before it posts", status: planned}
     - {date: 2027-01-04, slug: selangor-gave-up-capital-trial, type: education, angle: curiosity-loop,
        title: "Selangor gave up its own capital (trial reel)", project: videos/selangor-gave-up-capital, trial: true,
        note: "the video of 2027-02-01 with its own caption (captions.trial in its post.yaml); not after 1 February 2027", status: ready}
@@ -267,7 +267,7 @@ calendar:
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English voice, 46 s, ends with 'Follow Senang Homes for more info' (no LinkDM keyword); owner approved the date 2026-12-24; RM430,000 is what it cost to save the tree, not a home price", status: ready}
     - {date: 2027-01-21, slug: condo-layout-fit-trial, type: education, angle: checklist,
        title: "Will your sofa fit? (trial reel)", project: videos/condo-layout-fit, trial: true, after: condo-layout-fit,
-       note: "the video of 2027-01-04 with its own caption (captions.trial in its post.yaml)", status: ready}
+       note: "the video of 2027-05-02 (held until it is out) with its own caption (captions.trial in its post.yaml)", status: ready}
     - {date: 2027-01-22, slug: batu-caves-in-your-condo, type: property, angle: curiosity-loop,
        title: "There's a Batu Caves inside your condo", object: "a giant hand pulls the front off a condo and the Batu Caves hill is inside, then its 272 steps become the fire staircase", sheet_projects: [Minest (Sentul), Alaia, Tuju Residences],
        project: videos/batu-caves-in-your-condo,
@@ -756,6 +756,9 @@ calendar:
     - {date: 2027-05-01, slug: three-lines-one-man, type: education, angle: curiosity-loop,
        title: "Three train lines meet at this man", object: "Chan Sow Lin holding three train lines",
        note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 9, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+    - {date: 2027-05-02, slug: condo-layout-fit, type: education, angle: checklist,
+       title: "Will your sofa fit?", project: videos/condo-layout-fit,
+       note: "Codex clip (Daily Social Content/2026-10-26), taken in 2026-12-17: Senang cover + rewritten captions; moved from 12-29 (owner, 2026-12-24), then from 01-04 (owner, 2026-12-30)", status: ready}
     - {date: 2027-05-03, slug: say-no-to-the-plumber, type: education, angle: curiosity-loop,
        title: "Say no to this plumber and you could go to jail", object: "an octopus plumber with a tool in every arm at a condo door",
        project: videos/say-no-to-the-plumber,
