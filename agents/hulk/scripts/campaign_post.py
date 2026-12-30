@@ -235,9 +235,7 @@ def main() -> None:
     camp = yaml.safe_load(common.profile_path(cfg, f"campaigns/{args.campaign}.yaml").read_text(encoding="utf-8"))
     data, rows = sheet_data(cfg, camp["project"])
     platform_list = args.platform or cfg["schedule"]["platforms"]
-    if args.next and f"campaign-{args.campaign}" not in common.read_state(cfg, "posted").get("listings", {}):
-        args.next = False  # a project's first focus slot introduces it with the full carousel
-        print("Carousel not posted yet for this campaign — posting it first.")
+    # (a project's first focus slot used to open with the full carousel; carousels stopped 2026-12-30, owner)
     if args.reel or args.next:
         run = post_reel if args.reel else post_next
         failures = run(cfg, args.campaign, camp, data, rows, platform_list, args)

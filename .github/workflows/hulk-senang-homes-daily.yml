@@ -1,7 +1,7 @@
 name: Hulk (Senang Homes) daily post
 
 # ONE post a day at 19:30 MYT (11:30 UTC) to Threads + Instagram. What goes out depends on the day:
-#   Monday    — weekly recap carousel of the last 7 days' listings (weekly_posts.py --recap)
+#   Monday    — a normal listing day (the weekly recap carousel stopped 2026-12-30: owner stopped all carousels)
 #   Thursday  — off-sheet buyer tip, e.g. "rental yield in 10 seconds" (weekly_posts.py --tip)
 #   other days — odd days: a focus project (Khaya / One Seputeh); even days: the rest of the sheet.
 # Fully automatic (no review). Runs on GitHub's servers — free, no computer needed.
@@ -82,10 +82,8 @@ jobs:
           # every other day; the other days rotate the rest of the sheet with them excluded.
           DOW=$(date -u +%u)                  # 1 = Monday ... 7 = Sunday
           ODD_DAY=$(( 10#$(date -u +%j) % 2 ))
-          if [ "$DOW" = 1 ]; then
-            python weekly_posts.py --profile senang-homes --recap --yes
-          elif [ "$DOW" = 4 ]; then
-            echo "Thursday: the tip posts at 12:30 from hulk-senang-homes-carousel.yml"
+          if [ "$DOW" = 4 ]; then
+            echo "Thursday: no listing post (it was the tip carousel day; carousels stopped 2026-12-30)"
           elif [ "$ODD_DAY" = 1 ]; then
             python campaign_post.py focus --profile senang-homes --next --yes
           else
