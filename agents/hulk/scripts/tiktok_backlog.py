@@ -56,7 +56,7 @@ def main() -> None:
     load_dotenv(HERE / ".env")
     cfg = common.load_config(args.profile)
     queue = yaml.safe_load(common.profile_path(cfg, "tiktok_queue.yaml").read_text(encoding="utf-8")) or []
-    queue += ready_carousels()   # once the old-post backlog runs out, the slot goes to photo carousels
+    queue = [i for i in queue if not i.get("images")]   # owner stopped all carousels, 2026-12-30 (ready_carousels() no longer added)
     state = common.read_state(cfg, "posted")
     history = state.setdefault("listings", {})
 
