@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "It",
+  "start": 0.04,
+  "end": 0.22
+ },
+ {
+  "id": "w1",
+  "text": "ends",
+  "start": 0.22,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "in",
+  "start": 0.52,
+  "end": 0.7
+ },
+ {
+  "id": "w3",
+  "text": "one",
+  "start": 0.7,
+  "end": 0.94
+ },
+ {
+  "id": "w4",
+  "text": "big",
+  "start": 0.94,
+  "end": 1.18
+ },
+ {
+  "id": "w5",
+  "text": "jar.",
+  "start": 1.18,
+  "end": 1.54
+ },
+ {
+  "id": "w6",
+  "text": "The",
+  "start": 1.81,
+  "end": 1.965
+ },
+ {
+  "id": "w7",
+  "text": "maintenance",
+  "start": 1.965,
+  "end": 2.533
+ },
+ {
+  "id": "w8",
+  "text": "fee.",
+  "start": 2.533,
+  "end": 2.74
+ }
+]

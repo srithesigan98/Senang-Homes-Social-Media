@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.217
+ },
+ {
+  "id": "w1",
+  "text": "who",
+  "start": 0.217,
+  "end": 0.394
+ },
+ {
+  "id": "w2",
+  "text": "pays",
+  "start": 0.394,
+  "end": 0.616
+ },
+ {
+  "id": "w3",
+  "text": "for",
+  "start": 0.616,
+  "end": 0.837
+ },
+ {
+  "id": "w4",
+  "text": "it?",
+  "start": 0.837,
+  "end": 0.97
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.19,
+  "end": 1.346
+ },
+ {
+  "id": "w6",
+  "text": "building?",
+  "start": 1.346,
+  "end": 1.71
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 1.94,
+  "end": 2.101
+ },
+ {
+  "id": "w8",
+  "text": "building",
+  "start": 2.101,
+  "end": 2.478
+ },
+ {
+  "id": "w9",
+  "text": "has",
+  "start": 2.478,
+  "end": 2.692
+ },
+ {
+  "id": "w10",
+  "text": "no",
+  "start": 2.692,
+  "end": 2.907
+ },
+ {
+  "id": "w11",
+  "text": "wallet.",
+  "start": 2.907,
+  "end": 3.23
+ }
+]

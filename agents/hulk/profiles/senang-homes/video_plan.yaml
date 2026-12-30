@@ -779,6 +779,10 @@ calendar:
        title: "Whose cockroach is this?", object: "a cockroach with a suitcase on a condo doorstep, between the management and the owner",
        project: videos/whose-cockroach-is-this,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 36 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-28; no project or developer names; no money amounts; by-laws 13, 26 and 3 quoted from the Strata Management Regulations 2015; the law does not name cockroaches or corridors, that part is our reading of section 59 of Act 757; no lawyer has looked at it", status: ready}
+    - {date: 2027-06-14, slug: charged-by-300-neighbours, type: education, angle: curiosity-loop,
+       title: "This phone is being charged by 300 people", object: "a phone with a face on a condo corridor floor, a hornbill that whistles next to it",
+       project: videos/charged-by-300-neighbours,
+       note: "flat cartoon led by the hornbill, English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the script and the day on the adminaccess page 2026-12-29; no project or developer names; no money amounts; by-laws 28 and 7 and Act 757 sections 2, 50 and 60 read at lom.agc.gov.my; 300 is an example and the small print says so; that a charger in a corridor socket counts as tapping is our reading, no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.254
+ },
+ {
+  "id": "w1",
+  "text": "phone",
+  "start": 0.254,
+  "end": 0.535
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.535,
+  "end": 0.703
+ },
+ {
+  "id": "w3",
+  "text": "being",
+  "start": 0.703,
+  "end": 1.039
+ },
+ {
+  "id": "w4",
+  "text": "charged",
+  "start": 1.039,
+  "end": 1.544
+ },
+ {
+  "id": "w5",
+  "text": "by",
+  "start": 1.544,
+  "end": 1.768
+ },
+ {
+  "id": "w6",
+  "text": "300",
+  "start": 1.768,
+  "end": 2.497
+ },
+ {
+  "id": "w7",
+  "text": "people.",
+  "start": 2.497,
+  "end": 2.89
+ }
+]

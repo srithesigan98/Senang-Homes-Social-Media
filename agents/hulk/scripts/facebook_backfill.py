@@ -185,6 +185,8 @@ def main() -> None:
     for m in all_posts(cfg):
         if done >= args.limit:
             break
+        if m["media_type"] == "CAROUSEL_ALBUM":   # owner stopped carousels on the Page, 2026-12-30
+            continue
         prev = state.get(m["id"])
         if prev and not (prev.get("failed") and prev.get("tries", 1) < 3):
             continue
