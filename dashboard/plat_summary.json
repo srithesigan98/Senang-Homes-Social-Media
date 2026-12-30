@@ -3,49 +3,49 @@
   {
    "platform": "Instagram",
    "window": "Last 14 days",
-   "posts": 155,
+   "posts": 157,
    "followers": 559,
-   "views": 7838,
-   "likes": 128,
-   "comments": 20,
-   "shares": 44,
-   "saves": 10,
-   "engagement": 202,
-   "eng_rate": 2.58,
-   "note": "99 reels + 56 feed posts overall."
+   "views": 8233,
+   "likes": 125,
+   "comments": 17,
+   "shares": 50,
+   "saves": 9,
+   "engagement": 201,
+   "eng_rate": 2.44,
+   "note": "101 reels + 56 feed posts overall."
   },
   {
    "platform": "Threads",
    "window": "Last 14 days",
-   "posts": 217,
+   "posts": 219,
    "followers": 17,
-   "views": 1027,
+   "views": 1015,
    "likes": 19,
    "comments": 3,
-   "shares": 9,
+   "shares": 8,
    "saves": null,
-   "engagement": 31,
-   "eng_rate": 3.02,
+   "engagement": 30,
+   "eng_rate": 2.96,
    "note": "Shares = reposts + quotes."
   },
   {
    "platform": "YouTube",
    "window": "All time",
-   "posts": 68,
+   "posts": 70,
    "followers": 17,
-   "views": 8149,
-   "likes": 76,
+   "views": 8196,
+   "likes": 77,
    "comments": 1,
    "shares": null,
    "saves": null,
-   "engagement": 77,
-   "eng_rate": 0.94,
-   "note": "Posts include 25 scheduled. Likes and comments are of public videos."
+   "engagement": 78,
+   "eng_rate": 0.95,
+   "note": "Posts include 24 scheduled. Likes and comments are of public videos."
   },
   {
    "platform": "Facebook",
    "window": "Last 14 days",
-   "posts": 39,
+   "posts": 42,
    "followers": 1,
    "views": 58,
    "likes": null,
@@ -59,15 +59,15 @@
   {
    "platform": "TikTok",
    "window": "Last 14 days",
-   "posts": 21,
+   "posts": 19,
    "followers": null,
-   "views": 5126,
+   "views": 4542,
    "likes": null,
    "comments": 1,
    "shares": 6,
    "saves": null,
    "engagement": 7,
-   "eng_rate": 0.14,
+   "eng_rate": 0.15,
    "note": "From Buffer: posts sent through Buffer only, no follower count."
   }
  ],
@@ -78,7 +78,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-29T03:19:11+00:00"
+   "value": "2026-12-30T01:44:24+00:00"
   }
  ]
 }
