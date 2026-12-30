@@ -1,0 +1,74 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.04,
+  "end": 0.241
+ },
+ {
+  "id": "w1",
+  "text": "what",
+  "start": 0.241,
+  "end": 0.443
+ },
+ {
+  "id": "w2",
+  "text": "if",
+  "start": 0.443,
+  "end": 0.594
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.594,
+  "end": 0.745
+ },
+ {
+  "id": "w4",
+  "text": "condo",
+  "start": 0.745,
+  "end": 1.147
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 1.147,
+  "end": 1.298
+ },
+ {
+  "id": "w6",
+  "text": "fine,",
+  "start": 1.298,
+  "end": 1.55
+ },
+ {
+  "id": "w7",
+  "text": "and",
+  "start": 1.82,
+  "end": 1.991
+ },
+ {
+  "id": "w8",
+  "text": "he",
+  "start": 1.991,
+  "end": 2.163
+ },
+ {
+  "id": "w9",
+  "text": "changes",
+  "start": 2.163,
+  "end": 2.591
+ },
+ {
+  "id": "w10",
+  "text": "his",
+  "start": 2.591,
+  "end": 2.763
+ },
+ {
+  "id": "w11",
+  "text": "mind?",
+  "start": 2.763,
+  "end": 3.02
+ }
+]

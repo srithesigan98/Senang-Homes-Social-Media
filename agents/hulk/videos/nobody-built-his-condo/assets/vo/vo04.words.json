@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.02,
+  "end": 0.223
+ },
+ {
+  "id": "w1",
+  "text": "pay",
+  "start": 0.223,
+  "end": 0.426
+ },
+ {
+  "id": "w2",
+  "text": "up",
+  "start": 0.426,
+  "end": 0.578
+ },
+ {
+  "id": "w3",
+  "text": "to",
+  "start": 0.578,
+  "end": 0.781
+ },
+ {
+  "id": "w4",
+  "text": "5%.",
+  "start": 0.781,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.66,
+  "end": 1.835
+ },
+ {
+  "id": "w6",
+  "text": "price",
+  "start": 1.835,
+  "end": 2.184
+ },
+ {
+  "id": "w7",
+  "text": "freezes.",
+  "start": 2.184,
+  "end": 2.65
+ }
+]

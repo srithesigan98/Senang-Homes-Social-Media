@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.197
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.197,
+  "end": 0.329
+ },
+ {
+  "id": "w2",
+  "text": "money?",
+  "start": 0.329,
+  "end": 0.55
+ },
+ {
+  "id": "w3",
+  "text": "It",
+  "start": 0.82,
+  "end": 0.978
+ },
+ {
+  "id": "w4",
+  "text": "goes",
+  "start": 0.978,
+  "end": 1.241
+ },
+ {
+  "id": "w5",
+  "text": "into",
+  "start": 1.241,
+  "end": 1.504
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.504,
+  "end": 1.662
+ },
+ {
+  "id": "w7",
+  "text": "project's",
+  "start": 1.662,
+  "end": 2.24
+ },
+ {
+  "id": "w8",
+  "text": "own",
+  "start": 2.24,
+  "end": 2.451
+ },
+ {
+  "id": "w9",
+  "text": "audited",
+  "start": 2.451,
+  "end": 2.872
+ },
+ {
+  "id": "w10",
+  "text": "account.",
+  "start": 2.872,
+  "end": 3.24
+ }
+]

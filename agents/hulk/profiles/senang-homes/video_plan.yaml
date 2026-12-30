@@ -149,7 +149,8 @@ calendar:
        note: "first version, paper collage, 41 s; trial: true = Instagram trial reel only, posted next to the day's normal video", status: ready}
     - {date: 2027-01-04, slug: nobody-built-his-condo, type: education, angle: curiosity-loop,
        title: "This bird paid for a condo. Nobody built it.", object: "a hornbill smiling in a deckchair on an empty plot",
-       note: "day held by the owner (2026-12-30), so condo-layout-fit moved to 05-02; the 5% option to purchase announced for 1 January 2027; script on the adminaccess page (Video scripts), not made before it is approved there; recheck the rule before it is made and before it posts", status: planned}
+       project: videos/nobody-built-his-condo,
+       note: "day held by the owner (2026-12-30), so condo-layout-fit moved to 05-02; flat cartoon led by the hornbill, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-30; the 5% option to purchase announced on 2 December 2026 for 1 January 2027, sources read in search results only, no lawyer; RECHECK THE RULE BEFORE IT POSTS: if the ministry has announced what a buyer gets back after changing their mind, or how long the option lasts, do not post it as it is", status: ready}
     - {date: 2027-01-04, slug: selangor-gave-up-capital-trial, type: education, angle: curiosity-loop,
        title: "Selangor gave up its own capital (trial reel)", project: videos/selangor-gave-up-capital, trial: true,
        note: "the video of 2027-02-01 with its own caption (captions.trial in its post.yaml); not after 1 February 2027", status: ready}
