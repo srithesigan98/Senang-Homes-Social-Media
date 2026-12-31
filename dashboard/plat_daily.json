@@ -1,11 +1,23 @@
 {
  "rows": [
   {
+   "date": "2026-12-30",
+   "ig_views": 1786,
+   "ig_likes": 42,
+   "ig_comments": 7,
+   "ig_shares": 13,
+   "ig_saves": 8,
+   "th_views": 56,
+   "th_likes": 0,
+   "th_replies": 0,
+   "th_reposts": 0
+  },
+  {
    "date": "2026-12-29",
-   "ig_views": 535,
-   "ig_likes": 5,
+   "ig_views": 827,
+   "ig_likes": 6,
    "ig_comments": 0,
-   "ig_shares": 6,
+   "ig_shares": 8,
    "ig_saves": 0,
    "th_views": 38,
    "th_likes": 1,
@@ -155,18 +167,6 @@
    "th_likes": 1,
    "th_replies": 0,
    "th_reposts": 0
-  },
-  {
-   "date": "2026-12-16",
-   "ig_views": 285,
-   "ig_likes": 13,
-   "ig_comments": 0,
-   "ig_shares": 1,
-   "ig_saves": 1,
-   "th_views": 74,
-   "th_likes": 4,
-   "th_replies": 2,
-   "th_reposts": 1
   }
  ],
  "meta": [
@@ -176,7 +176,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-30T01:44:24+00:00"
+   "value": "2026-12-31T01:27:07+00:00"
   }
  ]
 }

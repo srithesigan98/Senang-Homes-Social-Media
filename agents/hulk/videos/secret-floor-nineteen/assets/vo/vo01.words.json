@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.04,
+  "end": 0.269
+ },
+ {
+  "id": "w1",
+  "text": "condo",
+  "start": 0.269,
+  "end": 0.728
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.728,
+  "end": 0.957
+ },
+ {
+  "id": "w3",
+  "text": "eighteen",
+  "start": 0.957,
+  "end": 1.359
+ },
+ {
+  "id": "w4",
+  "text": "floors.",
+  "start": 1.359,
+  "end": 1.76
+ },
+ {
+  "id": "w5",
+  "text": "So",
+  "start": 2.04,
+  "end": 2.229
+ },
+ {
+  "id": "w6",
+  "text": "who",
+  "start": 2.229,
+  "end": 2.417
+ },
+ {
+  "id": "w7",
+  "text": "built",
+  "start": 2.417,
+  "end": 2.653
+ },
+ {
+  "id": "w8",
+  "text": "number",
+  "start": 2.653,
+  "end": 2.936
+ },
+ {
+  "id": "w9",
+  "text": "nineteen?",
+  "start": 2.936,
+  "end": 3.36
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "Because",
+  "start": 0.04,
+  "end": 0.411
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.411,
+  "end": 0.597
+ },
+ {
+  "id": "w2",
+  "text": "other",
+  "start": 0.597,
+  "end": 0.845
+ },
+ {
+  "id": "w3",
+  "text": "way",
+  "start": 0.845,
+  "end": 1.092
+ },
+ {
+  "id": "w4",
+  "text": "is",
+  "start": 1.092,
+  "end": 1.278
+ },
+ {
+  "id": "w5",
+  "text": "one",
+  "start": 1.278,
+  "end": 1.525
+ },
+ {
+  "id": "w6",
+  "text": "long",
+  "start": 1.525,
+  "end": 1.773
+ },
+ {
+  "id": "w7",
+  "text": "corridor,",
+  "start": 1.773,
+  "end": 2.33
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 2.67,
+  "end": 2.877
+ },
+ {
+  "id": "w9",
+  "text": "twelve",
+  "start": 2.877,
+  "end": 3.187
+ },
+ {
+  "id": "w10",
+  "text": "doors",
+  "start": 3.187,
+  "end": 3.497
+ },
+ {
+  "id": "w11",
+  "text": "that",
+  "start": 3.497,
+  "end": 3.704
+ },
+ {
+  "id": "w12",
+  "text": "know",
+  "start": 3.704,
+  "end": 3.911
+ },
+ {
+  "id": "w13",
+  "text": "when",
+  "start": 3.911,
+  "end": 4.118
+ },
+ {
+  "id": "w14",
+  "text": "you",
+  "start": 4.118,
+  "end": 4.325
+ },
+ {
+  "id": "w15",
+  "text": "come",
+  "start": 4.325,
+  "end": 4.531
+ },
+ {
+  "id": "w16",
+  "text": "home.",
+  "start": 4.531,
+  "end": 4.79
+ }
+]

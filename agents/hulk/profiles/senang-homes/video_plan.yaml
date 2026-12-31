@@ -734,7 +734,8 @@ calendar:
     - {date: 2027-04-25, slug: aosis-semi-d-lift, type: property, angle: curiosity-loop,
        title: "This semi-D needs a lift", object: "a semi-D house lifted into a tower",
        sheet_projects: ["AOSIS Mont' Kiara"],
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 10, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+       project: videos/aosis-semi-d-lift,
+       note: "10-film cycle, round 1; paper collage, our own tune, English Kokoro voice, 48.5 s seamless loop, comment AOSIS (own Zernio reply) + follow CTA; owner approved the script on the adminaccess page 2026-12-30; two homes to a wing confirmed by the owner in chat 2026-12-30; no prices and no completion year in the film; check that the layouts are still on sale before it posts", status: ready}
     - {date: 2027-04-26, slug: your-stove-needs-a-babysitter, type: education, angle: curiosity-loop,
        title: "Your stove is not allowed to be home alone", object: "a gas cooker as a toddler that throws a party when the door shuts",
        project: videos/your-stove-needs-a-babysitter,
@@ -787,6 +788,10 @@ calendar:
        title: "This phone is being charged by 300 people", object: "a phone with a face on a condo corridor floor, a hornbill that whistles next to it",
        project: videos/charged-by-300-neighbours,
        note: "flat cartoon led by the hornbill, English Kokoro voice, 40 s seamless loop, follow CTA (no comment keyword); owner approved the script and the day on the adminaccess page 2026-12-29; no project or developer names; no money amounts; by-laws 28 and 7 and Act 757 sections 2, 50 and 60 read at lom.agc.gov.my; 300 is an example and the small print says so; that a charger in a corridor socket counts as tapping is our reading, no lawyer has looked at it", status: ready}
+    - {date: 2027-06-28, slug: secret-floor-nineteen, type: education, angle: curiosity-loop,
+       title: "18 floors. So who built number 19?", object: "a goose with a torch that counts the lights of a condo and gets one floor too many",
+       project: videos/secret-floor-nineteen,
+       note: "flat cartoon led by the hornbill, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-30; no project or developer names; no money amounts; strata by-law 28 (P.U.(A) 107/2015) read at lom.agc.gov.my in English and Malay; the condo with 18 floors is made up and the small print says so; no lawyer has looked at it", status: ready}
 backlog:   # pull from here when a slot frees up or for January
   removed:   # owner 2026-12-21: "unfinished style" (tiny text, one static diagram, empty lower half, no voice); never re-queue
     - {slug: daily-routine, type: education, angle: how-to-steps,

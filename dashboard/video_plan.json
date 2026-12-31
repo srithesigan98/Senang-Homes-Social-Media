@@ -1,12 +1,6 @@
 {
  "rows": [
   {
-   "date": "2026-12-23",
-   "title": "Khaya Residences: who cut this tower?",
-   "type": "property",
-   "status": "posted"
-  },
-  {
    "date": "2026-12-24",
    "title": "Move-in ready in KL",
    "type": "property",
@@ -58,7 +52,7 @@
    "date": "2026-12-30",
    "title": "The Ashbourne: why do embassies choose this street?",
    "type": "property",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2026-12-31",
@@ -104,7 +98,7 @@
   },
   {
    "date": "2027-01-04",
-   "title": "Will your sofa fit?",
+   "title": "This bird paid for a condo. Nobody built it.",
    "type": "education",
    "status": "ready"
   },
@@ -299,6 +293,18 @@
    "title": "The day KL has no shadows (trial reel)",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-21",
+   "title": "This tree cost RM430,000",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-21",
+   "title": "Will your sofa fit? (trial reel)",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -308,7 +314,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-30T01:44:24+00:00"
+   "value": "2026-12-31T01:27:07+00:00"
   }
  ]
 }
