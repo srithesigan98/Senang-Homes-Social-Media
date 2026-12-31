@@ -42,7 +42,7 @@ The page is live since 29 Dec 2026. The scheduled task for this look writes draf
 |---|---|---|
 | `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, approved by the owner 29 Dec 2026, film made 30 Dec, on the calendar for 14 June 2027 |
 | page only, `mattress-keeps-coming-home` | This mattress keeps coming home (by-law 26(5), bulky things) | on the page since 29 Dec 2026, planned for 21 June 2027, waiting for the owner |
-| page only, `secret-floor-nineteen` | 18 floors. So who built number 19? (by-law 28(1)(a), an added level) | on the page since 30 Dec 2026, planned for 28 June 2027, approved by the owner 30 Dec 2026 |
+| page only, `secret-floor-nineteen` | 18 floors. So who built number 19? (by-law 28(1)(a), an added level) | on the page since 30 Dec 2026, approved by the owner 30 Dec 2026, film made 31 Dec, on the calendar for 28 June 2027 |
 | page only, `bathtub-under-the-floor` | There's a bathtub under this floor (by-law 27(9), the layer under bathroom tiles) | on the page since 31 Dec 2026, planned for 5 July 2027, waiting for the owner |
 
 ## Next topics
