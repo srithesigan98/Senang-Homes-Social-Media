@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.243
+ },
+ {
+  "id": "w1",
+  "text": "it",
+  "start": 0.243,
+  "end": 0.411
+ },
+ {
+  "id": "w2",
+  "text": "needs",
+  "start": 0.411,
+  "end": 0.746
+ },
+ {
+  "id": "w3",
+  "text": "two",
+  "start": 0.746,
+  "end": 0.97
+ },
+ {
+  "id": "w4",
+  "text": "written",
+  "start": 0.97,
+  "end": 1.249
+ },
+ {
+  "id": "w5",
+  "text": "yeses.",
+  "start": 1.249,
+  "end": 1.64
+ },
+ {
+  "id": "w6",
+  "text": "One",
+  "start": 1.93,
+  "end": 2.162
+ },
+ {
+  "id": "w7",
+  "text": "from",
+  "start": 2.162,
+  "end": 2.453
+ },
+ {
+  "id": "w8",
+  "text": "the",
+  "start": 2.453,
+  "end": 2.627
+ },
+ {
+  "id": "w9",
+  "text": "authority.",
+  "start": 2.627,
+  "end": 3.15
+ },
+ {
+  "id": "w10",
+  "text": "One",
+  "start": 3.4,
+  "end": 3.603
+ },
+ {
+  "id": "w11",
+  "text": "from",
+  "start": 3.603,
+  "end": 3.858
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.858,
+  "end": 4.01
+ },
+ {
+  "id": "w13",
+  "text": "management.",
+  "start": 4.01,
+  "end": 4.57
+ }
+]

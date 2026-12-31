@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.03,
+  "end": 0.155
+ },
+ {
+  "id": "w1",
+  "text": "few",
+  "start": 0.155,
+  "end": 0.364
+ },
+ {
+  "id": "w2",
+  "text": "weeks",
+  "start": 0.364,
+  "end": 0.615
+ },
+ {
+  "id": "w3",
+  "text": "ago,",
+  "start": 0.615,
+  "end": 0.823
+ },
+ {
+  "id": "w4",
+  "text": "our",
+  "start": 0.823,
+  "end": 0.99
+ },
+ {
+  "id": "w5",
+  "text": "hornbill",
+  "start": 0.99,
+  "end": 1.366
+ },
+ {
+  "id": "w6",
+  "text": "looked",
+  "start": 1.366,
+  "end": 1.575
+ },
+ {
+  "id": "w7",
+  "text": "up.",
+  "start": 1.575,
+  "end": 1.7
+ },
+ {
+  "id": "w8",
+  "text": "High",
+  "start": 2.05,
+  "end": 2.305
+ },
+ {
+  "id": "w9",
+  "text": "ceiling.",
+  "start": 2.305,
+  "end": 2.75
+ },
+ {
+  "id": "w10",
+  "text": "Lots",
+  "start": 2.97,
+  "end": 3.29
+ },
+ {
+  "id": "w11",
+  "text": "of",
+  "start": 3.29,
+  "end": 3.45
+ },
+ {
+  "id": "w12",
+  "text": "air.",
+  "start": 3.45,
+  "end": 3.61
+ },
+ {
+  "id": "w13",
+  "text": "An",
+  "start": 3.77,
+  "end": 3.963
+ },
+ {
+  "id": "w14",
+  "text": "idea.",
+  "start": 3.963,
+  "end": 4.35
+ }
+]

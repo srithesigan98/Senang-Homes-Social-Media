@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Cosy.",
+  "start": 0.04,
+  "end": 0.5
+ },
+ {
+  "id": "w1",
+  "text": "But",
+  "start": 0.64,
+  "end": 0.852
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.852,
+  "end": 1.012
+ },
+ {
+  "id": "w3",
+  "text": "law",
+  "start": 1.012,
+  "end": 1.224
+ },
+ {
+  "id": "w4",
+  "text": "calls",
+  "start": 1.224,
+  "end": 1.542
+ },
+ {
+  "id": "w5",
+  "text": "that",
+  "start": 1.542,
+  "end": 1.755
+ },
+ {
+  "id": "w6",
+  "text": "another",
+  "start": 1.755,
+  "end": 2.073
+ },
+ {
+  "id": "w7",
+  "text": "floor",
+  "start": 2.073,
+  "end": 2.392
+ },
+ {
+  "id": "w8",
+  "text": "level.",
+  "start": 2.392,
+  "end": 2.71
+ }
+]
