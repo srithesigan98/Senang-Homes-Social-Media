@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.02,
+  "end": 0.183
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.183,
+  "end": 0.305
+ },
+ {
+  "id": "w2",
+  "text": "neighbour?",
+  "start": 0.305,
+  "end": 0.55
+ },
+ {
+  "id": "w3",
+  "text": "No.",
+  "start": 0.8,
+  "end": 1.15
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.4,
+  "end": 1.561
+ },
+ {
+  "id": "w5",
+  "text": "neighbour",
+  "start": 1.561,
+  "end": 1.883
+ },
+ {
+  "id": "w6",
+  "text": "comes",
+  "start": 1.883,
+  "end": 2.152
+ },
+ {
+  "id": "w7",
+  "text": "along.",
+  "start": 2.152,
+  "end": 2.42
+ },
+ {
+  "id": "w8",
+  "text": "One",
+  "start": 2.73,
+  "end": 2.951
+ },
+ {
+  "id": "w9",
+  "text": "neighbour",
+  "start": 2.951,
+  "end": 3.282
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 3.282,
+  "end": 3.448
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.448,
+  "end": 3.614
+ },
+ {
+  "id": "w12",
+  "text": "whole",
+  "start": 3.614,
+  "end": 3.89
+ },
+ {
+  "id": "w13",
+  "text": "idea",
+  "start": 3.89,
+  "end": 4.221
+ },
+ {
+  "id": "w14",
+  "text": "of",
+  "start": 4.221,
+  "end": 4.387
+ },
+ {
+  "id": "w15",
+  "text": "a",
+  "start": 4.387,
+  "end": 4.553
+ },
+ {
+  "id": "w16",
+  "text": "semi-D.",
+  "start": 4.553,
+  "end": 5.05
+ }
+]

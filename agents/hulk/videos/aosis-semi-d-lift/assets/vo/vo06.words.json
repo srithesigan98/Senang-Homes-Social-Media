@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.175
+ },
+ {
+  "id": "w1",
+  "text": "garden?",
+  "start": 0.175,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.8,
+  "end": 0.956
+ },
+ {
+  "id": "w3",
+  "text": "snails",
+  "start": 0.956,
+  "end": 1.319
+ },
+ {
+  "id": "w4",
+  "text": "have",
+  "start": 1.319,
+  "end": 1.526
+ },
+ {
+  "id": "w5",
+  "text": "been",
+  "start": 1.526,
+  "end": 1.734
+ },
+ {
+  "id": "w6",
+  "text": "running",
+  "start": 1.734,
+  "end": 2.045
+ },
+ {
+  "id": "w7",
+  "text": "it",
+  "start": 2.045,
+  "end": 2.201
+ },
+ {
+  "id": "w8",
+  "text": "for",
+  "start": 2.201,
+  "end": 2.461
+ },
+ {
+  "id": "w9",
+  "text": "years.",
+  "start": 2.461,
+  "end": 2.72
+ }
+]

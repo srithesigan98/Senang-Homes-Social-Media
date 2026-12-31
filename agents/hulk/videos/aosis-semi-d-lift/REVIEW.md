@@ -1,0 +1,12 @@
+# Review: This semi-D needs a lift
+- **Status:** built 31 Dec 2026. Posts on 25 April 2027. The owner approved the script on the adminaccess page on 30 Dec 2026, so it is `ready` on the calendar.
+- **Built:** new for this film: the semi-D with two faces, the lift that has opinions, the cat, the washing line, the gate that cries, the roof that comes off, the snails' head office, the hug, the corridor with 24 eyes, the magnifying glass on the wing, the building site and the layout cards. New tune, 24 bars of lift music.
+- **Render:** the raw file is 112 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Measured:** 1080x1920, 30 fps, 48.5 s, 31 MB, -15.2 LUFS, peak -3.0 dB, no black or frozen stretches. The last frame and the first show the same picture; the hand lands on the lift button as the film starts again. Speech-to-text gives the closing lines back right ("AOSIS" is heard as "Eosys", which is how it is said).
+- **`hyperframes check`:** 0 errors, 46 warnings about overlapping sound tails, a dense timeline and the number of overlays, 2 about the logo edge (3 px) and the small print near the left edge; all kept. Contrast 16 of 16.
+- **Looked at:** every scene in stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Not done:** nobody has listened to it. Nobody at the developer has seen it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** "two homes to a wing" was confirmed by the owner in chat on 30 Dec 2026; it is not written on our project page. The project is still being built. The layouts come from our price list of 21 Nov 2026, so check that they are still on sale before this posts. The tower in the film is a drawing, not the design.
+- **Comment word:** AOSIS has its own reply on Instagram in Zernio (chat button first).
+- **Weakest shot:** 10 to 13 s, the list of things that could stay behind; it is mostly a list.
+- **Overlap:** `viia-one-suitcase`, three days earlier, also has a lift and a suitcase, but tells another story. `mont-kiara-half-french` (20 January 2027) lists AOSIS among its homes.
