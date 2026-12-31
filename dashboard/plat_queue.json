@@ -2,14 +2,14 @@
  "rows": [
   {
    "platform": "Instagram and Threads",
-   "queued": 41,
+   "queued": 42,
    "not_posted": "Ready videos in the plan",
-   "detail": "One video a day at 20:30 MYT. Next: The Ashbourne: why do embassies choose this street? (30 Dec), This signature costs RM96,000 (31 Dec), New year, new me: landlord (1 Jan)."
+   "detail": "One video a day at 20:30 MYT. Next: This signature costs RM96,000 (31 Dec), New year, new me: landlord (1 Jan), New year, new me: landlord (trial reel) (1 Jan)."
   },
   {
    "platform": "YouTube",
-   "queued": 24,
-   "not_posted": "24 scheduled, 0 waiting",
+   "queued": 23,
+   "not_posted": "23 scheduled, 0 waiting",
    "detail": "Scheduled ones go public at 12:00 MYT. Waiting: older Instagram reels still to add as Shorts, up to 3 a day."
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-30T01:44:24+00:00"
+   "value": "2026-12-31T01:27:07+00:00"
   }
  ]
 }
