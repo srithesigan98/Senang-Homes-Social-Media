@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.173
+ },
+ {
+  "id": "w1",
+  "text": "platform",
+  "start": 0.173,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "for",
+  "start": 0.617,
+  "end": 0.839
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.839,
+  "end": 0.972
+ },
+ {
+  "id": "w4",
+  "text": "bed.",
+  "start": 0.972,
+  "end": 1.15
+ },
+ {
+  "id": "w5",
+  "text": "Some",
+  "start": 1.38,
+  "end": 1.688
+ },
+ {
+  "id": "w6",
+  "text": "stairs.",
+  "start": 1.688,
+  "end": 2.15
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 2.29,
+  "end": 2.436
+ },
+ {
+  "id": "w8",
+  "text": "little",
+  "start": 2.436,
+  "end": 2.727
+ },
+ {
+  "id": "w9",
+  "text": "lamp.",
+  "start": 2.727,
+  "end": 2.97
+ }
+]

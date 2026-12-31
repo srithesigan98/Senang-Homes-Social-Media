@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "Did",
+  "start": 0.03,
+  "end": 0.228
+ },
+ {
+  "id": "w1",
+  "text": "our",
+  "start": 0.228,
+  "end": 0.427
+ },
+ {
+  "id": "w2",
+  "text": "hornbill",
+  "start": 0.427,
+  "end": 0.873
+ },
+ {
+  "id": "w3",
+  "text": "have",
+  "start": 0.873,
+  "end": 1.072
+ },
+ {
+  "id": "w4",
+  "text": "them?",
+  "start": 1.072,
+  "end": 1.27
+ },
+ {
+  "id": "w5",
+  "text": "Knock,",
+  "start": 1.48,
+  "end": 1.865
+ },
+ {
+  "id": "w6",
+  "text": "knock.",
+  "start": 1.865,
+  "end": 2.25
+ }
+]

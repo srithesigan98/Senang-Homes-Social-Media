@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.205
+ },
+ {
+  "id": "w1",
+  "text": "lift",
+  "start": 0.205,
+  "end": 0.497
+ },
+ {
+  "id": "w2",
+  "text": "says",
+  "start": 0.497,
+  "end": 0.731
+ },
+ {
+  "id": "w3",
+  "text": "eighteen.",
+  "start": 0.731,
+  "end": 1.14
+ },
+ {
+  "id": "w4",
+  "text": "The",
+  "start": 1.37,
+  "end": 1.535
+ },
+ {
+  "id": "w5",
+  "text": "lights",
+  "start": 1.535,
+  "end": 1.865
+ },
+ {
+  "id": "w6",
+  "text": "say",
+  "start": 1.865,
+  "end": 2.085
+ },
+ {
+  "id": "w7",
+  "text": "nineteen.",
+  "start": 2.085,
+  "end": 2.58
+ }
+]
