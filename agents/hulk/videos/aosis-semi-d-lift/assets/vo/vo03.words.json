@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "They",
+  "start": 0.04,
+  "end": 0.186
+ },
+ {
+  "id": "w1",
+  "text": "want",
+  "start": 0.186,
+  "end": 0.368
+ },
+ {
+  "id": "w2",
+  "text": "to",
+  "start": 0.368,
+  "end": 0.514
+ },
+ {
+  "id": "w3",
+  "text": "go",
+  "start": 0.514,
+  "end": 0.66
+ },
+ {
+  "id": "w4",
+  "text": "up.",
+  "start": 0.66,
+  "end": 0.77
+ },
+ {
+  "id": "w5",
+  "text": "But",
+  "start": 1.1,
+  "end": 1.308
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.308,
+  "end": 1.463
+ },
+ {
+  "id": "w7",
+  "text": "lift",
+  "start": 1.463,
+  "end": 1.722
+ },
+ {
+  "id": "w8",
+  "text": "says:",
+  "start": 1.722,
+  "end": 1.93
+ },
+ {
+  "id": "w9",
+  "text": "too",
+  "start": 2.06,
+  "end": 2.322
+ },
+ {
+  "id": "w10",
+  "text": "heavy.",
+  "start": 2.322,
+  "end": 2.65
+ }
+]

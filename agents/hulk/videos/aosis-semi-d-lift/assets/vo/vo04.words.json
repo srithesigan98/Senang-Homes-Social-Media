@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "So,",
+  "start": 0.03,
+  "end": 0.248
+ },
+ {
+  "id": "w1",
+  "text": "what",
+  "start": 0.248,
+  "end": 0.465
+ },
+ {
+  "id": "w2",
+  "text": "can",
+  "start": 0.465,
+  "end": 0.683
+ },
+ {
+  "id": "w3",
+  "text": "stay",
+  "start": 0.683,
+  "end": 0.955
+ },
+ {
+  "id": "w4",
+  "text": "behind?",
+  "start": 0.955,
+  "end": 1.39
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.61,
+  "end": 1.779
+ },
+ {
+  "id": "w6",
+  "text": "gate?",
+  "start": 1.779,
+  "end": 2.06
+ },
+ {
+  "id": "w7",
+  "text": "The",
+  "start": 2.36,
+  "end": 2.503
+ },
+ {
+  "id": "w8",
+  "text": "cat",
+  "start": 2.503,
+  "end": 2.694
+ },
+ {
+  "id": "w9",
+  "text": "never",
+  "start": 2.694,
+  "end": 2.933
+ },
+ {
+  "id": "w10",
+  "text": "cared",
+  "start": 2.933,
+  "end": 3.172
+ },
+ {
+  "id": "w11",
+  "text": "about",
+  "start": 3.172,
+  "end": 3.458
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 3.458,
+  "end": 3.601
+ },
+ {
+  "id": "w13",
+  "text": "gate.",
+  "start": 3.601,
+  "end": 3.84
+ }
+]

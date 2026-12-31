@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.176
+ },
+ {
+  "id": "w1",
+  "text": "roof?",
+  "start": 0.176,
+  "end": 0.42
+ },
+ {
+  "id": "w2",
+  "text": "Up",
+  "start": 0.57,
+  "end": 0.763
+ },
+ {
+  "id": "w3",
+  "text": "there,",
+  "start": 0.763,
+  "end": 1.02
+ },
+ {
+  "id": "w4",
+  "text": "somebody",
+  "start": 1.19,
+  "end": 1.637
+ },
+ {
+  "id": "w5",
+  "text": "else's",
+  "start": 1.637,
+  "end": 1.935
+ },
+ {
+  "id": "w6",
+  "text": "floor",
+  "start": 1.935,
+  "end": 2.234
+ },
+ {
+  "id": "w7",
+  "text": "is",
+  "start": 2.234,
+  "end": 2.383
+ },
+ {
+  "id": "w8",
+  "text": "your",
+  "start": 2.383,
+  "end": 2.582
+ },
+ {
+  "id": "w9",
+  "text": "roof.",
+  "start": 2.582,
+  "end": 2.83
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "w0",
+  "text": "Ding.",
+  "start": 0.04,
+  "end": 0.83
+ },
+ {
+  "id": "w1",
+  "text": "The",
+  "start": 0.93,
+  "end": 1.042
+ },
+ {
+  "id": "w2",
+  "text": "cat",
+  "start": 1.042,
+  "end": 1.192
+ },
+ {
+  "id": "w3",
+  "text": "was",
+  "start": 1.192,
+  "end": 1.341
+ },
+ {
+  "id": "w4",
+  "text": "already",
+  "start": 1.341,
+  "end": 1.64
+ },
+ {
+  "id": "w5",
+  "text": "there.",
+  "start": 1.64,
+  "end": 1.79
+ }
+]
