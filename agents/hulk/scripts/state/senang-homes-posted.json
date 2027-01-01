@@ -2174,6 +2174,46 @@
         }
       ]
     },
+    "video-new-year-new-landlord": {
+      "last_posted": "2027-01-01T12:42:19.800306+00:00",
+      "posts": [
+        {
+          "at": "2027-01-01T12:39:14.734393+00:00",
+          "platform": "threads",
+          "post_id": "17985218529159426"
+        },
+        {
+          "at": "2027-01-01T12:39:19.711534+00:00",
+          "platform": "facebook",
+          "post_id": "1123480297403597"
+        },
+        {
+          "at": "2027-01-01T12:39:23.034728+00:00",
+          "platform": "youtube",
+          "post_id": "J4KjWh2x-Fs"
+        },
+        {
+          "at": "2027-01-01T12:40:17.014152+00:00",
+          "platform": "instagram",
+          "post_id": "18080783918759690"
+        },
+        {
+          "at": "2027-01-01T12:42:19.800316+00:00",
+          "platform": "tiktok",
+          "post_id": "https://tiktok.com/@senanghomes/video/7725818198389509377"
+        }
+      ]
+    },
+    "video-new-year-new-landlord-trial": {
+      "last_posted": "2027-01-01T12:43:25.486884+00:00",
+      "posts": [
+        {
+          "at": "2027-01-01T12:43:25.486898+00:00",
+          "platform": "instagram",
+          "post_id": "17907766716610533"
+        }
+      ]
+    },
     "video-offplan-vs-completed": {
       "last_posted": "2026-12-08T23:45:50.543445+00:00",
       "posts": [
