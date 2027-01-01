@@ -59,8 +59,7 @@
   },
   "17927946201204771": {
     "cap": "the price says rm500k here s what goes on top down payment banks usually lend 90 so you bring 10 rm50 000 legal fees sale agreement loan on a fixed scale rm6 250 rm5 625 stamp duty rm9 000 on the tran",
-    "failed": "caption rejected: not JSON",
-    "tries": 1
+    "skipped": "same caption as an earlier post"
   },
   "17928904494262381": {
     "at": "2026-12-17T06:37:33.368687+00:00",
@@ -148,6 +147,10 @@
     "cap": "from rm 460 000 tuju residence duta north it is one of the few residential condominiums still below market value in kl the price per square foot is 20 lower than the median price in kl buyers can buy ",
     "skipped": "same caption as an earlier post"
   },
+  "18030798383870197": {
+    "cap": "rm4 266 instalment rm5 500 estimated rent on current area listings that s a gap of over rm1 200 a month before accounting for vacancy or maintenance khaya residences jalan bangsar 1 032 sqft type f fu",
+    "skipped": "mirrored to Facebook live"
+  },
   "18032145740645378": {
     "cap": "live elevated sfera residence wangsa maju step into modern city living just 50m from wangsa walk mall 200m to lrt sri rampai 2 bedrooms from rm550k partially furnished low density only 8 units floor c",
     "skipped": "Instagram withholds the media file"
@@ -209,6 +212,10 @@
   "18073714027680727": {
     "cap": "hana hills melawati your peaceful retreat just 5 minutes from the buzz residential title save more on utilities taxes leasehold completion q4 2027 secure your future now low density only 297 units eas",
     "skipped": "same caption as an earlier post"
+  },
+  "18079835258783476": {
+    "cap": "twenty tabs open and still asking which condo was that again pick your area set your budget and filter for a walk to the mrt compare up to three homes side by side then see which layout has room for y",
+    "skipped": "mirrored to Facebook live"
   },
   "18080305339684518": {
     "cap": "sfera residence wangsa maju where city living meets serene comfort 50m to wangsa walk mall 200m to lrt 3 bedrooms 997 sqft from rm700k low density 4 lifts partially furnished ready q1 2026 leasehold 9",
@@ -383,6 +390,12 @@
     "fb_id": "1100116333070221",
     "sched": "2027-01-12T04:00:00+00:00"
   },
+  "18140151073640198": {
+    "at": "2027-01-01T11:48:16.491050+00:00",
+    "cap": "instalment rm2 947 market rent rm4 200 in the area that s rm1 253 a month of headroom before you even count the 14 rebate 5 bumi if applicable khaya residences jalan bangsar 772 sqft type a fully furn",
+    "fb_id": "1561768857010850_122112564609579365",
+    "sched": "2027-01-30T04:00:00+00:00"
+  },
   "18140246905633422": {
     "cap": "rest in peace warren buffett 1930 2026 the oracle of omaha died on 1 december aged 96 he s famous for stocks but his few property deals left some of his clearest lessons 1958 his omaha home for 31 500",
     "skipped": "carousel cancelled on Facebook 2026-12-30 (owner stopped carousels; was 2027-01-15)"
@@ -456,6 +469,10 @@
   "18293287510222451": {
     "cap": "too good to be true this luxury freehold unit in kl city centre is going from rm995k only type c 809 sqft 2r 2b tier 1 cbd address direct link to mrt lrt ampang park 8 units per floor 5 lifts rooftop ",
     "skipped": "same caption as an earlier post"
+  },
+  "18295372708294247": {
+    "cap": "this signature costs rm96 000 the malaysian next door paid rm32 000 for the same rm1 2 million condo malaysians and permanent residents pay stamp duty in steps 1 on the first rm100 000 2 up to rm500 0",
+    "skipped": "mirrored to Facebook live"
   },
   "18340728214274796": {
     "at": "2026-12-16T15:42:09.714513+00:00",
