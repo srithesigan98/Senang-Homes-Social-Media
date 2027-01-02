@@ -38,6 +38,8 @@ No film is made before its script is approved on senanghomes.com/adminaccess, ta
 
 The page is live since 29 Dec 2026. The scheduled task for this look writes drafts only (owner, 29 Dec 2026: "Keep it for drafts"). New drafts go straight to the page, which holds the newest version; `drafts/` keeps the first one as a model. Project films come before facts (owner, 27 Dec 2026) and at most four scripts wait at once, so write a new fact draft only when fewer than two facts (type `education`) are waiting on the page.
 
+**From 2 Jan 2027 every new script follows the five owner rules in `VIDEO_RULES.md` section 3:** an odd opening, one story with one money fact, the answer in the last 5 seconds, 30 to 45 seconds, and a last line that asks people to send it to a specific friend ("follow senanghomes" comes just before the answer). They win over the older model in `drafts/` and over the closing line in the scheduled task's text. Scripts approved before stay word for word as they are.
+
 | Draft | Working title | Stands |
 |---|---|---|
 | `drafts/charged-by-300-neighbours.json` | This phone is being charged by 300 people (by-law 28(3), corridor socket) | on the page since 29 Dec 2026, approved by the owner 29 Dec 2026, film made 30 Dec, on the calendar for 14 June 2027 |
@@ -46,7 +48,7 @@ The page is live since 29 Dec 2026. The scheduled task for this look writes draf
 | page only, `bathtub-under-the-floor` | There's a bathtub under this floor (by-law 27(9), the layer under bathroom tiles) | on the page since 31 Dec 2026, planned for 5 July 2027, approved by the owner 2 Jan 2027 |
 
 ## Next topics
-- **Your air-con's other half has a fixed address.** By-law 29(4): the outdoor unit goes only where the management has approved it, and its water into a proper drain. `your-front-door-has-two-faces` has one line on painting its pipes.
+- **Your air-con's other half has a fixed address.** (Needs a money fact first, else drop it.) By-law 29(4): the outdoor unit goes only where the management has approved it, and its water into a proper drain. `your-front-door-has-two-faces` has one line on painting its pipes.
 
 Also built here, in another look: `pay-with-love` (pink 3D doll's house, Valentine's Day), on `main`, 14 Feb 2027.
 
