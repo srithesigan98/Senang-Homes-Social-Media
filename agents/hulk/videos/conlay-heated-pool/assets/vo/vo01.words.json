@@ -1,0 +1,50 @@
+[
+ {
+  "id": "w0",
+  "text": "This",
+  "start": 0.03,
+  "end": 0.237
+ },
+ {
+  "id": "w1",
+  "text": "pool",
+  "start": 0.237,
+  "end": 0.496
+ },
+ {
+  "id": "w2",
+  "text": "has",
+  "start": 0.496,
+  "end": 0.704
+ },
+ {
+  "id": "w3",
+  "text": "a",
+  "start": 0.704,
+  "end": 0.859
+ },
+ {
+  "id": "w4",
+  "text": "heater.",
+  "start": 0.859,
+  "end": 1.17
+ },
+ {
+  "id": "w5",
+  "text": "In",
+  "start": 1.39,
+  "end": 1.558
+ },
+ {
+  "id": "w6",
+  "text": "Kuala",
+  "start": 1.558,
+  "end": 1.949
+ },
+ {
+  "id": "w7",
+  "text": "Lumpur.",
+  "start": 1.949,
+  "end": 2.34
+ }
+]

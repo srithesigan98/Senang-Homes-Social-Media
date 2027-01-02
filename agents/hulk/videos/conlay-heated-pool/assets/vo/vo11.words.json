@@ -1,0 +1,110 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.04,
+  "end": 0.246
+ },
+ {
+  "id": "w1",
+  "text": "finished,",
+  "start": 0.246,
+  "end": 0.605
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.605,
+  "end": 0.811
+ },
+ {
+  "id": "w3",
+  "text": "it's",
+  "start": 0.811,
+  "end": 1.016
+ },
+ {
+  "id": "w4",
+  "text": "freehold.",
+  "start": 1.016,
+  "end": 1.53
+ },
+ {
+  "id": "w5",
+  "text": "Comment",
+  "start": 1.93,
+  "end": 2.305
+ },
+ {
+  "id": "w6",
+  "text": "CONLAY",
+  "start": 2.305,
+  "end": 2.634
+ },
+ {
+  "id": "w7",
+  "text": "to",
+  "start": 2.634,
+  "end": 2.822
+ },
+ {
+  "id": "w8",
+  "text": "see",
+  "start": 2.822,
+  "end": 3.009
+ },
+ {
+  "id": "w9",
+  "text": "it,",
+  "start": 3.009,
+  "end": 3.15
+ },
+ {
+  "id": "w10",
+  "text": "and",
+  "start": 3.41,
+  "end": 3.638
+ },
+ {
+  "id": "w11",
+  "text": "follow",
+  "start": 3.638,
+  "end": 4.037
+ },
+ {
+  "id": "w12",
+  "text": "senanghomes,",
+  "start": 4.037,
+  "end": 4.72
+ },
+ {
+  "id": "w13",
+  "text": "for",
+  "start": 5.0,
+  "end": 5.235
+ },
+ {
+  "id": "w14",
+  "text": "more",
+  "start": 5.235,
+  "end": 5.47
+ },
+ {
+  "id": "w15",
+  "text": "information",
+  "start": 5.47,
+  "end": 5.987
+ },
+ {
+  "id": "w16",
+  "text": "like",
+  "start": 5.987,
+  "end": 6.222
+ },
+ {
+  "id": "w17",
+  "text": "this.",
+  "start": 6.222,
+  "end": 6.41
+ }
+]

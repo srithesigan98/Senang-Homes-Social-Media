@@ -745,9 +745,10 @@ calendar:
        project: videos/station-is-a-policeman,
        note: "10-film cycle, round 1 film 4; flat cartoon led by the hornbill, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-29; the 1949 police journal and the 1951 study were read in search results only; sources differ on his years as police chief, so the film says about a hundred years ago; posts the day before The Conlay", status: ready}
     - {date: 2027-04-28, slug: conlay-heated-pool, type: property, angle: curiosity-loop,
-       title: "Why does a pool in KL need a heater?", object: "a pool with a heater in a hot city",
+       title: "This pool has a heater. In Kuala Lumpur", object: "a pool with a heater in a hot city",
        sheet_projects: ["The Conlay"],
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 5, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+       project: videos/conlay-heated-pool,
+       note: "10-film cycle, round 1 film 5; paper collage, our own tune, English Kokoro voice, 48 s seamless loop, comment CONLAY (own Zernio reply since 2027-01-02) + follow CTA; owner approved the script on the adminaccess page 2027-01-02; the film never gives the developer's reason for the heater, a temperature or a floor; no prices; posts the day after the Conlay station film and mentions it; before it posts: check that our page still says heated infinity pool and that homes are still on sale", status: ready}
     - {date: 2027-04-29, slug: crystal-wall-behind-kl, type: education, angle: curiosity-loop,
        title: "There is a wall of crystal behind KL", object: "a hornbill flying along the quartz ridge",
        note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 7, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}

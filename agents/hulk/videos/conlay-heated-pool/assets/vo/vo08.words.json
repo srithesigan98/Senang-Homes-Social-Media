@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.04,
+  "end": 0.211
+ },
+ {
+  "id": "w1",
+  "text": "pool",
+  "start": 0.211,
+  "end": 0.495
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.495,
+  "end": 0.666
+ },
+ {
+  "id": "w3",
+  "text": "always",
+  "start": 0.666,
+  "end": 1.122
+ },
+ {
+  "id": "w4",
+  "text": "drying,",
+  "start": 1.122,
+  "end": 1.52
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.71,
+  "end": 1.845
+ },
+ {
+  "id": "w6",
+  "text": "little",
+  "start": 1.845,
+  "end": 2.115
+ },
+ {
+  "id": "w7",
+  "text": "at",
+  "start": 2.115,
+  "end": 2.25
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.25,
+  "end": 2.385
+ },
+ {
+  "id": "w9",
+  "text": "time.",
+  "start": 2.385,
+  "end": 2.61
+ },
+ {
+  "id": "w10",
+  "text": "And",
+  "start": 2.98,
+  "end": 3.174
+ },
+ {
+  "id": "w11",
+  "text": "the",
+  "start": 3.174,
+  "end": 3.32
+ },
+ {
+  "id": "w12",
+  "text": "water",
+  "start": 3.32,
+  "end": 3.611
+ },
+ {
+  "id": "w13",
+  "text": "that",
+  "start": 3.611,
+  "end": 3.805
+ },
+ {
+  "id": "w14",
+  "text": "leaves",
+  "start": 3.805,
+  "end": 4.096
+ },
+ {
+  "id": "w15",
+  "text": "takes",
+  "start": 4.096,
+  "end": 4.388
+ },
+ {
+  "id": "w16",
+  "text": "heat",
+  "start": 4.388,
+  "end": 4.63
+ },
+ {
+  "id": "w17",
+  "text": "with",
+  "start": 4.63,
+  "end": 4.824
+ },
+ {
+  "id": "w18",
+  "text": "it.",
+  "start": 4.824,
+  "end": 4.97
+ }
+]

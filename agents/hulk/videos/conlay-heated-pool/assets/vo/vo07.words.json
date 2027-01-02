@@ -1,0 +1,44 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.03,
+  "end": 0.257
+ },
+ {
+  "id": "w1",
+  "text": "the",
+  "start": 0.257,
+  "end": 0.427
+ },
+ {
+  "id": "w2",
+  "text": "pool.",
+  "start": 0.427,
+  "end": 0.71
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 0.86,
+  "end": 1.051
+ },
+ {
+  "id": "w4",
+  "text": "pool",
+  "start": 1.051,
+  "end": 1.368
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 1.368,
+  "end": 1.559
+ },
+ {
+  "id": "w6",
+  "text": "cold.",
+  "start": 1.559,
+  "end": 1.94
+ }
+]

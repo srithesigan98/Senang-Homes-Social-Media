@@ -1,0 +1,86 @@
+[
+ {
+  "id": "w0",
+  "text": "You",
+  "start": 0.03,
+  "end": 0.206
+ },
+ {
+  "id": "w1",
+  "text": "know",
+  "start": 0.206,
+  "end": 0.381
+ },
+ {
+  "id": "w2",
+  "text": "the",
+  "start": 0.381,
+  "end": 0.513
+ },
+ {
+  "id": "w3",
+  "text": "feeling.",
+  "start": 0.513,
+  "end": 0.82
+ },
+ {
+  "id": "w4",
+  "text": "You",
+  "start": 1.03,
+  "end": 1.231
+ },
+ {
+  "id": "w5",
+  "text": "climb",
+  "start": 1.231,
+  "end": 1.533
+ },
+ {
+  "id": "w6",
+  "text": "out,",
+  "start": 1.533,
+  "end": 1.735
+ },
+ {
+  "id": "w7",
+  "text": "wet,",
+  "start": 1.735,
+  "end": 1.936
+ },
+ {
+  "id": "w8",
+  "text": "and",
+  "start": 1.936,
+  "end": 2.137
+ },
+ {
+  "id": "w9",
+  "text": "you",
+  "start": 2.137,
+  "end": 2.338
+ },
+ {
+  "id": "w10",
+  "text": "shiver.",
+  "start": 2.338,
+  "end": 2.59
+ },
+ {
+  "id": "w11",
+  "text": "In",
+  "start": 2.84,
+  "end": 2.986
+ },
+ {
+  "id": "w12",
+  "text": "the",
+  "start": 2.986,
+  "end": 3.132
+ },
+ {
+  "id": "w13",
+  "text": "tropics.",
+  "start": 3.132,
+  "end": 3.57
+ }
+]
