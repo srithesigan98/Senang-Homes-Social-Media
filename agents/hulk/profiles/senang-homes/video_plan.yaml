@@ -765,6 +765,10 @@ calendar:
        title: "Say no to this plumber and you could go to jail", object: "an octopus plumber with a tool in every arm at a condo door",
        project: videos/say-no-to-the-plumber,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts in the video or on TikTok, the maximum fine is in the Instagram text; regulation 63 and by-law 8 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-05-04, slug: december-or-january, type: education, angle: before-after,
+       title: "December or January? RM10,500 apart", object: "two buyers with calendars for heads pulling at one agreement",
+       project: videos/december-or-january,
+       note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2027-01-02; every figure checked against the gazetted orders P.U.(A) 461/2026 and 454/2026; RM600K is an example, not a listing; transfer duty only; set up the FIRSTHOME reply in Zernio before it posts", status: ready}
     - {date: 2027-05-10, slug: the-cat-did-it, type: education, angle: curiosity-loop,
        title: "Your cat pushed the plant. You broke the rule", object: "a bored grey cat pushing a flowerpot off a balcony on floor 20",
        project: videos/the-cat-did-it,
