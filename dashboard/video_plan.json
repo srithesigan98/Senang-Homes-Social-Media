@@ -1,30 +1,6 @@
 {
  "rows": [
   {
-   "date": "2026-12-24",
-   "title": "Move-in ready in KL",
-   "type": "property",
-   "status": "posted"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Bangsar South: more than a condo",
-   "type": "education",
-   "status": "posted"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "How does Santa get into a condo?",
-   "type": "education",
-   "status": "posted"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "How does Santa get into a condo? (trial reel)",
-   "type": "education",
-   "status": "posted"
-  },
-  {
    "date": "2026-12-26",
    "title": "Eskala Residence by the numbers",
    "type": "property",
@@ -58,19 +34,19 @@
    "date": "2026-12-31",
    "title": "This signature costs RM96,000",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2027-01-01",
    "title": "New year, new me: landlord",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2027-01-01",
    "title": "New year, new me: landlord (trial reel)",
    "type": "education",
-   "status": "ready"
+   "status": "posted"
   },
   {
    "date": "2027-01-02",
@@ -305,6 +281,30 @@
    "title": "Will your sofa fit? (trial reel)",
    "type": "education",
    "status": "ready"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "There's a Batu Caves inside your condo",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "This prison wall was a rainforest (trial reel)",
+   "type": "education",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-23",
+   "title": "This condo cut off its 4 corners. Now it has 8",
+   "type": "property",
+   "status": "ready"
+  },
+  {
+   "date": "2027-01-23",
+   "title": "This phone call costs RM15,000. (trial reel)",
+   "type": "education",
+   "status": "ready"
   }
  ],
  "meta": [
@@ -314,7 +314,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-12-31T01:27:07+00:00"
+   "value": "2027-01-02T01:45:53+00:00"
   }
  ]
 }

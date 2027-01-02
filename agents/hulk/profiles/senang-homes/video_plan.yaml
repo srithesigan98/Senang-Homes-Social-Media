@@ -125,21 +125,21 @@ calendar:
     - {date: 2026-12-31, slug: foreigner-stamp-duty, type: education, angle: by-the-numbers,
        title: "This signature costs RM96,000", object: "a tax staircase next to a flat 8% wall, drawn to scale",
        project: videos/foreigner-stamp-duty,
-       note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: ready}
+       note: "flat-vector science-explainer look, English voice + Mandarin subtitles, 43 s; RM1.2M is an example, not a listing; set up the DUTY keyword in LinkDM before it posts", status: posted}
   2027-01:   # free slots (01-08 E, 01-09 P ...): filled at the Sunday 2026-12-27 intake
     - {date: 2027-01-01, slug: new-year-new-landlord, type: education, angle: reality-check,
        title: "New year, new me: landlord", object: "twelve calendar pages of rent, eight left, and a loan that wants almost twelve, drawn to scale",
        project: videos/new-year-new-landlord,
-       note: "New Year's Day greeting about getting into property investment, paper collage, Vox style, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-25: 'new year new me, getting into property investment'; one made-up example (RM500,000, RM2,000 rent), no real project, no promise of returns; the LANDLORD reply in Zernio is on (made 2026-12-25)", status: ready}
+       note: "New Year's Day greeting about getting into property investment, paper collage, Vox style, English Kokoro voice, 43.2 s seamless loop; owner, 2026-12-25: 'new year new me, getting into property investment'; one made-up example (RM500,000, RM2,000 rent), no real project, no promise of returns; the LANDLORD reply in Zernio is on (made 2026-12-25)", status: posted}
     - {date: 2027-01-01, slug: new-year-new-landlord-trial, type: education, angle: reality-check,
        title: "New year, new me: landlord (trial reel)", project: videos/new-year-new-landlord, trial: true,
-       note: "same film as the day's normal video, own caption (captions.trial); trial: true = Instagram trial reel only (owner, 2026-12-26); no after:, or it would be held to 2 January and share that day with another trial", status: ready}
+       note: "same film as the day's normal video, own caption (captions.trial); trial: true = Instagram trial reel only (owner, 2026-12-26); no after:, or it would be held to 2 January and share that day with another trial", status: posted}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
-       note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
+       note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: posted}
     - {date: 2027-01-02, slug: weakest-shower-trial, type: education, angle: curiosity-loop,
        title: "The best view can have the weakest shower (trial reel)", project: videos/weakest-shower, trial: true,
-       note: "the video of 2027-01-30 with its own caption (captions.trial in its post.yaml)", status: ready}
+       note: "the video of 2027-01-30 with its own caption (captions.trial in its post.yaml)", status: posted}
     - {date: 2027-01-03, slug: late-keys, type: education, angle: by-the-numbers,
        title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
        project: videos/late-keys,
