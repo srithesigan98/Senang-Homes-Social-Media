@@ -1,0 +1,38 @@
+# Post copy for "December or January?" (paper collage). On the calendar for 4 May 2027; the owner approved the date on 2 Jan 2027.
+# The first-home orders were gazetted on 30 Dec 2026 (P.U.(A) 461/2026 transfer, 454/2026 loan). Every figure was checked against them on 2 Jan 2027, see SCRIPT.md.
+# Set up the FIRSTHOME reply in Zernio before it posts (Instagram replies run there, not in LinkDM). No money amounts in the TikTok caption.
+# post_video.py uploads the mp4 and cover from scripts/posters to R2 when it posts.
+video_url: https://pub-59b0ad395f0643cd9bd0a8ae4c5835f4.r2.dev/senang-homes-video-december-or-january.mp4
+cover: senang-homes-video-december-or-january-cover.png
+append_whatsapp_cta: false
+captions:
+  threads: |-
+    Two buyers. Same RM600K first home. One pays RM10,500 more in stamp duty because of the signing date. 🗓️
+    Since 1 January 2027, the relief covers first homes worth up to RM750K, for Malaysians who never owned a home, even an inherited one.
+    Catch: many new condos are serviced residences. Ask your lawyer if yours counts.
+    First homes up to RM500K were already exempt.
+    Comment "FIRSTHOME" for homes that fit 👇
+    (Illustration: duty on the transfer only. Your lawyer confirms the amount.)
+  instagram: |-
+    🗓️ SAME FIRST HOME. DIFFERENT SIGNING DATE. DIFFERENT BILL.
+
+    Since 1 January 2027, stamp duty relief for a first home covers more homes.
+
+    ✅ Malaysian citizen
+    ✅ Never owned a home (an inherited, gifted or shared home counts as owning one)
+    ✅ Home worth up to RM750K (market value, not the price after rebate)
+    ✅ Agreement signed from 1 January 2027 to 31 December 2030
+
+    ⚠️ Many new condos are SERVICED RESIDENCES. Ask your lawyer if yours counts before you sign.
+
+    First homes up to RM500K were already exempt, so the date changes nothing for them.
+
+    Illustration only: a RM600K first home, stamp duty on the transfer. The loan agreement has its own duty. Your lawyer confirms the exact amounts.
+
+    Comment "FIRSTHOME" and we'll send you homes that fit.
+    🎯 Save this before you sign.
+
+    #rumahpertama #stampduty #firsthomebuyer #propertymalaysia #senanghomes
+  tiktok: |-
+    Same first home, two signing dates, two very different bills 🗓️ Guess who pays more, then watch for the catch. For Malaysians buying their first home. Illustration only, your lawyer confirms the exact amount. Comment FIRSTHOME for homes that fit.
+    #rumahpertama #stampduty #firsthomebuyer #belirumah #propertymalaysia

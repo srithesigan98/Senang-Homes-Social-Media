@@ -745,12 +745,14 @@ calendar:
        project: videos/station-is-a-policeman,
        note: "10-film cycle, round 1 film 4; flat cartoon led by the hornbill, English Kokoro voice, 42 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2026-12-29; the 1949 police journal and the 1951 study were read in search results only; sources differ on his years as police chief, so the film says about a hundred years ago; posts the day before The Conlay", status: ready}
     - {date: 2027-04-28, slug: conlay-heated-pool, type: property, angle: curiosity-loop,
-       title: "Why does a pool in KL need a heater?", object: "a pool with a heater in a hot city",
+       title: "This pool has a heater. In Kuala Lumpur", object: "a pool with a heater in a hot city",
        sheet_projects: ["The Conlay"],
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 5, project film, paper collage; plan in videos/NEXT_10.md", status: planned}
+       project: videos/conlay-heated-pool,
+       note: "10-film cycle, round 1 film 5; paper collage, our own tune, English Kokoro voice, 48 s seamless loop, comment CONLAY (own Zernio reply since 2027-01-02) + follow CTA; owner approved the script on the adminaccess page 2027-01-02; the film never gives the developer's reason for the heater, a temperature or a floor; no prices; posts the day after the Conlay station film and mentions it; before it posts: check that our page still says heated infinity pool and that homes are still on sale", status: ready}
     - {date: 2027-04-29, slug: crystal-wall-behind-kl, type: education, angle: curiosity-loop,
        title: "There is a wall of crystal behind KL", object: "a hornbill flying along the quartz ridge",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 7, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+       project: videos/crystal-wall-behind-kl,
+       note: "10-film cycle, round 1; flat cartoon led by the hornbill, English Kokoro voice, 48 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2027-01-02; 300 lots, 1924, farmland and the 2021 fine were read in search results only; no owner, lot number or amount is named; two searches on 2027-01-02 found no later news about the swap: LOOK AGAIN BEFORE IT POSTS; posts the day before the Hana Hills film", status: ready}
     - {date: 2027-04-30, slug: hana-hills-long-neighbour, type: property, angle: curiosity-loop,
        title: "Your neighbour is 14 kilometres long", object: "a condo beside a very long neighbour",
        sheet_projects: ["Hana Hills"],
@@ -765,6 +767,10 @@ calendar:
        title: "Say no to this plumber and you could go to jail", object: "an octopus plumber with a tool in every arm at a condo door",
        project: videos/say-no-to-the-plumber,
        note: "flat-vector science-explainer look (owner: 'kurzgesagt style'), English Kokoro voice, 38 s seamless loop, follow CTA (no comment keyword); owner approved the date 2026-12-27; no project or developer names; no money amounts in the video or on TikTok, the maximum fine is in the Instagram text; regulation 63 and by-law 8 quoted from the Strata Management Regulations 2015; no lawyer has looked at it", status: ready}
+    - {date: 2027-05-04, slug: december-or-january, type: education, angle: before-after,
+       title: "December or January? RM10,500 apart", object: "two buyers with calendars for heads pulling at one agreement",
+       project: videos/december-or-january,
+       note: "paper collage, Vox style, 30 s seamless loop, Kokoro voice; owner approved the date 2027-01-02; every figure checked against the gazetted orders P.U.(A) 461/2026 and 454/2026; RM600K is an example, not a listing; transfer duty only; set up the FIRSTHOME reply in Zernio before it posts", status: ready}
     - {date: 2027-05-10, slug: the-cat-did-it, type: education, angle: curiosity-loop,
        title: "Your cat pushed the plant. You broke the rule", object: "a bored grey cat pushing a flowerpot off a balcony on floor 20",
        project: videos/the-cat-did-it,

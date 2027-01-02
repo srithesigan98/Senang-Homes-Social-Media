@@ -1,0 +1,26 @@
+[
+ {
+  "id": "w0",
+  "text": "But",
+  "start": 0.03,
+  "end": 0.23
+ },
+ {
+  "id": "w1",
+  "text": "there's",
+  "start": 0.23,
+  "end": 0.48
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.48,
+  "end": 0.63
+ },
+ {
+  "id": "w3",
+  "text": "catch.",
+  "start": 0.63,
+  "end": 0.88
+ }
+]
