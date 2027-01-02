@@ -1,0 +1,14 @@
+# Review: This pool has a heater. In Kuala Lumpur
+- **Status:** built 2 Jan 2027. Posts on 28 April 2027. The owner approved the script on the adminaccess page on 2 Jan 2027, so it is `ready` on the calendar.
+- **Built:** new for this film: the pool with chattering teeth and a woolly hat, the ice kacang that turns into soup, the detective's magnifying glass, the wall of 491 curtains, the auntie, the concierge who melts over his desk, the station with the police cap, the water drops with their HEAT suitcases, the swimmer, the night roof with the towel out of reach. New tune, 24 bars of a slow detective swing.
+- **Render:** the raw file is 109 MB because of the paper grain. The delivered file was re-encoded with x264, crf 24, maxrate 9M.
+- **Measured:** 1080x1920, 30 fps, 48.0 s, 30 MB, -15.2 LUFS, peak -2.9 dB, no black or frozen stretches. The last frame and the first show the same picture.
+- **`hyperframes check`:** passed on the final source, 0 errors; 58 warnings about overlapping sound tails, a dense timeline and the number of overlays, 2 about the logo edge (3 px) and the small print near the left edge; all kept. Contrast 16 of 16.
+- **Speech-to-text:** every line comes back right ("Conlay" is heard as "Conle", which is how it is said).
+- **Looked at:** every scene in stills while drawing, then two frames per second of the final render, the loop and the cover.
+- **Not done:** nobody has listened to it; speech-to-text read it back. Nobody at the developer has seen it. The TikTok check runs by itself before posting.
+- **Easy to get wrong:** the developer gives no reason for the heater, so the film says only why pools in general lose heat, and its small print says so. "Three hundred metres" stands for the 250 to 310 m on our project page. The pool is drawn on a roof; our page does not say which floor it is on, and the film says the building is a drawing. Concierge, housekeeping and valet are services; the caption says to ask which ones cost extra.
+- **Before it posts:** check that our project page still says heated infinity pool and that homes are still on sale.
+- **Comment word:** CONLAY has its own reply on Instagram in Zernio since 2 Jan 2027 (chat button first).
+- **Weakest shot:** 11 to 12.5 s, the wall of curtains before the auntie opens hers; it is a pattern with a number on it.
+- **Overlap:** `station-is-a-policeman` posts one day earlier; this film borrows its station as the third suspect, and the Instagram caption says "yesterday's video". If either film moves, change that line.

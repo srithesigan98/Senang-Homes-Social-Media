@@ -21,8 +21,8 @@ DISPLAY = {
     "vo10": "The pool does that all night. And nobody brings it a towel.",
     "vo11": "It's finished, and it's freehold. Comment CONLAY to see it, and follow senanghomes,{2} for more information like this.",
 }
-JOIN = {}  # phrases the voice runs together
-SPLIT = {}  # one phrase the loudness test cut in two
+JOIN = {"vo04": [1], "vo11": [0]}  # phrases the voice runs together
+SPLIT = {"vo04": [0]}  # one phrase the loudness test cut in two
 tok = Tokenizer()
 
 
