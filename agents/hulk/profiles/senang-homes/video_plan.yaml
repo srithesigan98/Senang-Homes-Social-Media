@@ -136,10 +136,10 @@ calendar:
        note: "same film as the day's normal video, own caption (captions.trial); trial: true = Instagram trial reel only (owner, 2026-12-26); no after:, or it would be held to 2 January and share that day with another trial", status: posted}
     - {date: 2027-01-02, slug: your-floor-your-interest, type: education, angle: two-sides-story,
        title: "Your floor changes your interest", project: videos/your-floor-your-interest,
-       note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: ready}
+       note: "paper collage, 28.3 s seamless loop, Kokoro voice; owner approved the date 2026-12-24; set up the FLOOR keyword in LinkDM before it posts", status: posted}
     - {date: 2027-01-02, slug: weakest-shower-trial, type: education, angle: curiosity-loop,
        title: "The best view can have the weakest shower (trial reel)", project: videos/weakest-shower, trial: true,
-       note: "the video of 2027-01-30 with its own caption (captions.trial in its post.yaml)", status: ready}
+       note: "the video of 2027-01-30 with its own caption (captions.trial in its post.yaml)", status: posted}
     - {date: 2027-01-03, slug: late-keys, type: education, angle: by-the-numbers,
        title: "Your keys are late. That's RM164 a day.", object: "a key on a crane, a planet ringed by 36 months and a 365-day calendar, drawn to scale",
        project: videos/late-keys,
