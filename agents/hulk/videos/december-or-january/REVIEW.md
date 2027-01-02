@@ -1,5 +1,5 @@
 # Review: December or January? (paper collage)
-- **HOLD:** not in the calendar. The first-home exemption order was not gazetted on 24 Dec 2026. When it is, check every figure and condition in SCRIPT.md against it before asking the owner for a date.
+- **Gazetted and checked:** the first-home orders came out on 30 Dec 2026. On 2 Jan 2027 every figure and condition in the video was checked against them and holds, so the film was not rendered again; three caption lines were made more exact. On the calendar for 4 May 2027; the owner approved the date on 2 Jan 2027.
 - **Built:** paper collage, Vox style (owner, 2026-12-23), fully animated, no real person. The two buyers are museum clothing photos with tear-off calendars for heads.
 - **Measured on the final mp4:** 1080x1920, 30 fps, 30.0 s, 22 MB, -15.2 LUFS, peak -1.0 dB, no black or frozen stretches. `hyperframes check`: ok, no errors.
 - **Warnings kept:** labels that cross the apps' safe lines, mostly the top line by a little or only while they slam in; scenery outside the frame; and the closing return to the hook (about 0.9 s, it is the loop).

@@ -1,6 +1,6 @@
 # December or January? (first-home stamp duty)
 
-> **HOLD. Do not post until the exemption order is gazetted.** Checked again on 24 Dec 2026: news reports say LHDN expects to gazette it by 31 Dec 2026, and we found no gazette. When it is out, check every figure and condition below against the order. If anything differs, change the script and render again.
+> **Gazetted. On the calendar for 4 May 2027; the owner approved the date on 2 Jan 2027.** The orders were published on 30 Dec 2026 and came into force on 1 Jan 2027. Every figure and condition below was checked against them on 2 Jan 2027 and holds. Set up the FIRSTHOME reply in Zernio before it posts.
 
 **Style (owner, 2026-12-23): paper collage, Vox style, animated. No filming.** Logo top right for the whole video.
 
@@ -32,13 +32,19 @@ The first script compared RM14,700 with about RM1,600 (RM13,000 apart). Those to
 
 | Claim | Source |
 |---|---|
-| RM12,000 now | senanghomes.com calculator, transfer duty on RM600,000: RM9,000 on the first RM500,000 + RM3,000 on the next RM100,000. A first home above RM500,000 gets no exemption under the current rule |
+| RM12,000 in December 2026 | senanghomes.com calculator, transfer duty on RM600,000: RM9,000 on the first RM500,000 + RM3,000 on the next RM100,000. A first home above RM500,000 gets no exemption under the current rule. Same rates in the Stamp Act 1949, First Schedule, item 32(a), read on 2 Jan 2027 |
 | RM1,500 from 1 Jan 2027 | Our calculation: first RM500,000 exempt, 50% off the RM3,000 on the rest. The same method gives the published RM750K figure (RM16,500 falls to RM3,750) |
 | 24, 18, 3 and 3 stamps | 24 x RM500 = RM12,000. 18 x RM500 = RM9,000 (exempt). 6 x RM500 = RM3,000, half of it leaves 3 stamps = RM1,500 |
-| Citizens who have never owned a home, up to RM750K, agreements signed 1 Jan 2027 to 31 Dec 2030 | senanghomes.com Budget 2027 guide; news reports of 3 and 17 Dec 2026 (search summaries only, the pages could not be opened from here): [The Star](https://www.thestar.com.my/business/business-news/2026/12/03/stamp-duty-exemption-order-for-first-home-ownership-to-be-published-before-dec-31-2026), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/03/lhdn-first-home-stamp-duty-exemption-for-properties-up-to-rm750000-to-take-effect-jan-1/245747), [Pocket News](https://pocketnews.com.my/2026/12/17/malaysia-to-extend-first-home-stamp-duty-exemption-to-properties-worth-up-to-rm750000-from-january-1/) |
+| Citizens who have never owned a home, worth up to RM750K, agreements signed 1 Jan 2027 to 31 Dec 2030; first RM500K waived in full, half off the rest | The order itself, read in full on 2 Jan 2027: [P.U.(A) 461/2026](https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901607/PUA%20461_2026.pdf) (transfer). The loan agreement gets the same relief, worked out on the loan amount: [P.U.(A) 454/2026](https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901591/PUA%20454.pdf) |
 | "Many new condos are serviced residences" | senanghomes.com listings, 23 Dec 2026: only 19 of 76 layouts at RM750K or below have a residential title |
 
-**Check in the gazetted order:** the "first RM500K exempt, half off the rest" rule for the transfer, the RM750K limit, the start date and that it goes by the date the agreement is signed, whether a serviced residence counts, whether an inherited home rules a buyer out, and which price is used after a rebate.
-**Not claimed:** "wait to buy". Homes up to RM500K are already exempt for agreements signed to 31 Dec 2027, so the date makes no difference to them. The caption says so.
+## Checked in the gazetted order (2 Jan 2027)
+- **Rate:** 100% of the duty on the first RM500,000 and 50% of the duty on the rest. The order calls it a remission; the money is the same as in the video.
+- **Limit:** more than RM500,000 and not more than RM750,000, by the **market value** of the home, not the price after a rebate.
+- **Date:** goes by the sale and purchase agreement, signed by the buyer from 1 Jan 2027 to 31 Dec 2030.
+- **Who:** Malaysian citizens who have never owned a residential property. An inherited or gifted home counts as owning one, held alone or jointly. A statutory declaration goes with the application. One home only.
+- **Serviced residences: still not clear.** The order says "a house, a condominium unit, an apartment or a flat, purchased or obtained solely to be used as a dwelling house". The Stamp Act's own definition also names a service apartment; the order does not. So "Ask your lawyer if yours counts" stays.
+
+**Not claimed:** "wait to buy". Homes up to RM500K were already exempt, and that now runs to 31 Dec 2030 (P.U.(A) 460/2026 and 453/2026), so the date makes no difference to them. The caption says so.
 
 Captions: `post.yaml`.

@@ -1,5 +1,5 @@
 GOAL:   A first-home buyer learns that the signing date and the land title decide their stamp duty, and comments FIRSTHOME.
-STATUS: HOLD until the exemption order is gazetted (see SCRIPT.md).
+STATUS: on the calendar for 4 May 2027; the owner approved the date on 2 Jan 2027. Exemption orders gazetted 30 Dec 2026 and checked (see SCRIPT.md).
 OUTPUT: HyperFrames 1080x1920, 30 fps, 30.0 s. The voice is the clock (tools/build.py START, assets/vo/*.words.json).
 LOOK:   Paper collage, Vox style (owner, 2026-12-23: every video after the comic). Newsprint-dot cut-outs with a scissor edge and a soft shadow, on coloured craft paper.
         Mustard is December, blue is January; the hook tears one against the other. Red #E4512B, teal #5FA8A0, mustard #EFB136, blue #3B6FB5, cream #FBF6EA, ink #1D2023.
