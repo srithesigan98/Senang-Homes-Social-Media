@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "And",
+  "start": 0.04,
+  "end": 0.229
+ },
+ {
+  "id": "w1",
+  "text": "until",
+  "start": 0.229,
+  "end": 0.513
+ },
+ {
+  "id": "w2",
+  "text": "that",
+  "start": 0.513,
+  "end": 0.703
+ },
+ {
+  "id": "w3",
+  "text": "second",
+  "start": 0.703,
+  "end": 1.034
+ },
+ {
+  "id": "w4",
+  "text": "yes",
+  "start": 1.034,
+  "end": 1.223
+ },
+ {
+  "id": "w5",
+  "text": "comes,",
+  "start": 1.223,
+  "end": 1.46
+ },
+ {
+  "id": "w6",
+  "text": "the",
+  "start": 1.73,
+  "end": 1.876
+ },
+ {
+  "id": "w7",
+  "text": "best",
+  "start": 1.876,
+  "end": 2.119
+ },
+ {
+  "id": "w8",
+  "text": "seat",
+  "start": 2.119,
+  "end": 2.361
+ },
+ {
+  "id": "w9",
+  "text": "in",
+  "start": 2.361,
+  "end": 2.507
+ },
+ {
+  "id": "w10",
+  "text": "town",
+  "start": 2.507,
+  "end": 2.75
+ },
+ {
+  "id": "w11",
+  "text": "belongs",
+  "start": 2.75,
+  "end": 3.09
+ },
+ {
+  "id": "w12",
+  "text": "to",
+  "start": 3.09,
+  "end": 3.284
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 3.284,
+  "end": 3.43
+ },
+ {
+  "id": "w14",
+  "text": "papaya.",
+  "start": 3.43,
+  "end": 3.77
+ }
+]

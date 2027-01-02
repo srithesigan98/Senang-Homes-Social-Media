@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.191
+ },
+ {
+  "id": "w1",
+  "text": "land",
+  "start": 0.191,
+  "end": 0.459
+ },
+ {
+  "id": "w2",
+  "text": "title",
+  "start": 0.459,
+  "end": 0.835
+ },
+ {
+  "id": "w3",
+  "text": "says:",
+  "start": 0.835,
+  "end": 1.05
+ },
+ {
+  "id": "w4",
+  "text": "yours.",
+  "start": 1.26,
+  "end": 1.65
+ },
+ {
+  "id": "w5",
+  "text": "The",
+  "start": 1.88,
+  "end": 2.048
+ },
+ {
+  "id": "w6",
+  "text": "town",
+  "start": 2.048,
+  "end": 2.327
+ },
+ {
+  "id": "w7",
+  "text": "plan",
+  "start": 2.327,
+  "end": 2.606
+ },
+ {
+  "id": "w8",
+  "text": "says:",
+  "start": 2.606,
+  "end": 2.83
+ },
+ {
+  "id": "w9",
+  "text": "farm.",
+  "start": 2.98,
+  "end": 3.32
+ }
+]

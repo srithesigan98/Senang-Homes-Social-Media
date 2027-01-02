@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Say",
+  "start": 0.04,
+  "end": 0.232
+ },
+ {
+  "id": "w1",
+  "text": "our",
+  "start": 0.232,
+  "end": 0.425
+ },
+ {
+  "id": "w2",
+  "text": "hornbill",
+  "start": 0.425,
+  "end": 0.857
+ },
+ {
+  "id": "w3",
+  "text": "gets",
+  "start": 0.857,
+  "end": 1.098
+ },
+ {
+  "id": "w4",
+  "text": "one.",
+  "start": 1.098,
+  "end": 1.29
+ },
+ {
+  "id": "w5",
+  "text": "He",
+  "start": 1.51,
+  "end": 1.685
+ },
+ {
+  "id": "w6",
+  "text": "wants",
+  "start": 1.685,
+  "end": 1.947
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 1.947,
+  "end": 2.078
+ },
+ {
+  "id": "w8",
+  "text": "castle.",
+  "start": 2.078,
+  "end": 2.34
+ }
+]
