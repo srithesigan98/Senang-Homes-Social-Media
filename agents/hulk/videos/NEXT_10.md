@@ -2,12 +2,12 @@
 
 The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stories, then the next ten. The goal is more watch time. How the cycle runs is in [`VIDEO_RULES.md`](VIDEO_RULES.md), section 1.
 
-| Round | Films | Where it stands on 27 December 2026 |
+| Round | Films | Where it stands on 2 January 2027 |
 |---|---|---|
-| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films 1, 2 and 3 are made, approved by the owner on 28 December and ready to post; the other seven are not made yet |
+| 1 | The ten below | Days held on the calendar, 20 April to 1 May 2027. Films 1 to 7 and 10 are made and ready to post. Scripts 8 and 9 wait for the owner on the Video scripts page |
 | 2 | [Draft](#round-2-draft) further down | Topics only |
 
-**Films 1, 2 and 3 are made** (folders `station-is-a-person`, `viia-one-suitcase`, `stolen-land-part-1`). The held days post nothing until a film is marked ready. For the other seven, the facts were read in search results and on senanghomes.com project pages. Each one still needs its own source table in `SCRIPT.md` before a script is final.
+The held days post nothing until a film is marked ready. The plan below was written on 27 December from search results and senanghomes.com project pages. What a film really says, and its sources, are in its own `SCRIPT.md`.
 
 ## Round 1
 
@@ -20,8 +20,8 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 | 5 | Project, paper collage | "KL is hot all year. So why does this pool have a heater?" | **The Conlay**: heated infinity pool, finished, about 250 to 310 m from MRT Conlay | Next door to film 4 |
 | 6 | Real story, hand-painted | "It took the court nine years to say: we got it wrong." | A forged signature in Kuantan, and the 2010 judgment that changed the rule | Stolen land, 2 |
 | 7 | Fact, hornbill | "There is a wall of crystal behind KL." | The Klang Gates quartz ridge, usually given as more than 14 km long | One-off |
-| 8 | Project, paper collage | "Your neighbour is 14 kilometres long." | **Hana Hills**, Taman Melawati: near the ridge, 297 homes, 50 m rooftop pool | Next door to film 7 |
-| 9 | Fact, hornbill | "Three train lines meet at this man." | Chan Sow Lin, tin miner and "Father of Iron Works" | Station names, 3 |
+| 8 | Project, paper collage | "One neighbour doesn't fit in this photo. He's fourteen kilometres long." | **Hana Hills**, Taman Melawati: near the ridge, 297 homes, 50 m rooftop pool. A group photo, and the photographer has to step back a very long way | Next door to film 7 |
+| 9 | Fact, hornbill | "This man is a hostage. It was his own idea." | Chan Sow Lin, the man behind the station where three lines meet. He gave himself up so that two enemies would come to one dinner | Station names, 3 |
 | 10 | Project, paper collage | "This semi-D needs a lift." | **AOSIS Mont' Kiara**: a semi-D house lifted into a tower. The developer says two homes per wing | One-off |
 
 **Held days (2027).** Videos that already had a day did not move.
@@ -36,6 +36,8 @@ The mix is a cycle that repeats: 4 project films, 4 property facts, 2 real stori
 
 The order moved a little so that each fact still posts the day before its project, and the two story parts are 3 days apart.
 
+**From 2 January 2027 every new script follows the five rules at the top of [`VIDEO_RULES.md`](VIDEO_RULES.md), section 3** (owner). Films 8 and 9 were written again to fit them. The round 2 first lines below are older, so check each one against the five rules before you write its script.
+
 None of these four projects has its own film yet. Two are finished homes that people can view now (Viia and The Conlay).
 
 ## What makes people stay
@@ -49,8 +51,8 @@ None of these four projects has its own film yet. Two are finished homes that pe
 | 5 | Who heats a pool in KL? | To be confirmed with the developer. Do not guess the reason |
 | 6 | Can a court admit it was wrong? | Yes. The rule changed, and a forged paper no longer wins straight away |
 | 7 | Who built the wall? | Nobody. The softer rock around it wore away |
-| 8 | Who is this long neighbour? | The quartz ridge, from film 7 |
-| 9 | Why him? | He helped build early KL, and a road carries his name |
+| 8 | Who is the neighbour who doesn't fit? | The quartz ridge, from film 7 |
+| 9 | Why would anybody do that? | He was the deposit, so that the other side would come to dinner |
 | 10 | How does a semi-D go up there? | Two homes to a wing, with no long corridor |
 
 ## Series ideas

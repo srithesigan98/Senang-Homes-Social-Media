@@ -71,14 +71,29 @@ How a session works with that page is in [`SCRIPT_APPROVAL.md`](SCRIPT_APPROVAL.
 
 ## 3. Script
 
-- **[Habit]** Most films run 28 to 45 seconds, with about 95 to 120 spoken words in 8 to 12 short lines.
+**[Owner]** These five hold for every new script from 2 January 2027. They come from our own numbers (section 12).
+
+1. **Open with something odd that is already happening.** Not a question about property, not a greeting: "This man is a hostage. It was his own idea."
+2. **One story, one money fact.** The fact is part of the story, not a lesson after it. The answer to the story comes only in the last 5 seconds.
+3. **30 to 45 seconds, one question.** At most about 125 spoken words.
+4. **Ask people to send it to a specific friend,** such as "Send this to the friend who is about to sign". Name the friend, never "share this video".
+5. **No "by the numbers" films and no instalment cards.** Make a short story about the project instead.
+
+How to fit them together **[Suggestion]**, not tried yet:
+
+- Put "comment KEYWORD" and "follow senanghomes" just before the answer, while people are still waiting for it ("While we wait..."). Put the friend line last, after the answer.
+- The film holds one question. Small jokes may open and close on the way, but no second question.
+- Before the draft goes to the owner, write down the second where the answer starts. If it is more than 8 seconds before the end, shorten what comes after it.
+
+These hold for new scripts only. A script the owner already approved stays word for word as it is.
+
+- **[Habit]** 8 to 12 short lines.
 - **[Habit]** The first line is the surprise, spoken at once. Aim for 10 words or fewer. The four patterns that repeat:
   - Something impossible: "You can walk to Tokyo from this condo. In slippers."
   - It is about you: "Your towel is not allowed out."
   - A question: "This house has a ghost. Does the seller have to tell you?"
   - A character: "This capybara just quit Japan."
 - **[Habit]** Frame 0 already shows the character and 2 to 8 words. Never open on a logo or a title card.
-- **[Habit]** Open a question at the start, answer it in the middle, then open a second one.
 - **[Habit]** The last frame runs into the first, so the film loops.
 - **[Habit]** Short, plain, spoken English with a dry joke. Commas and full stops are there to pace the voice.
 - **[Habit]** One character or object carries the whole film, and it has a problem.
@@ -213,7 +228,7 @@ Toy doll's house (Valentine's Day), pop-up book (tin mine lake), comic book (tax
 | Closing line | Two versions | "Follow senanghomes for more information like this." Most education films use it |
 | Voice for project films | `af_heart`, then `bm_george` | `bm_george` everywhere |
 | Trial reel captions | Session B writes one for every new film, the newest films of A, C and D have none | Write one every time, or stop |
-| `formats/animated-explainer.yaml` | Still says 55 to 65 seconds, `af_heart`, another look and no approval step | Follow this file where the two differ |
+| `formats/animated-explainer.yaml` | Describes the old "by the numbers" films, which are not made any more. Still says 55 to 65 seconds, `af_heart`, another look and no approval step | Follow this file where the two differ |
 
 ## 12. Watch time and series
 
@@ -236,10 +251,20 @@ What our Instagram numbers said on 27 December 2026:
 - Four of the five story reels held people for about 15 seconds. The tip reels held them for 2 to 6.
 - Read this with care. These are few reels with small reach. The same Santa video scored 15.0 s and 6.5 s, and Khaya by the numbers did well with only 40 people, so one result proves little.
 
-**Rules for every new film**
-- **[Suggestion]** No tip lists and no "by the numbers" films. Put the fact inside a story.
-- **[Suggestion]** Open on something that looks wrong, and give the answer in the last 5 seconds.
-- **[Suggestion]** Stay between 30 and 45 seconds, and loop.
+**What the numbers said on 2 January 2027** (123 Instagram posts since 5 October, 138 shares)
+
+| | Left in the first seconds | Average watch |
+|---|---|---|
+| Our four best-held reels: a small story where something odd happens | about 39% | 14.9 s |
+| All other reels | about 80% | 4.7 s |
+
+- Most shared for the people they reached: nett price against SPA price, the RM96,000 stamp duty for foreign buyers, and "pay 5% before you sign". All three are one money fact.
+- "By the numbers" films lost 70 to 90% in the first seconds. The nine 7-second instalment cards had no shares at all.
+- Read this with care too. Most reels reached a few hundred people.
+
+**Rules for every new film:** the five in section 3 **[Owner]**. Also no tip lists, and always loop **[Suggestion]**.
+
+**Words people search for [Suggestion].** Use one in the caption, and in the YouTube title where it fits: an area with "condo" (Taman Desa, Taman Melawati, Old Klang Road, Sentul, Ampang, Subang Jaya, near KLCC), "freehold or leasehold", "hak milik kekal", "serviced residence or condominium", "progressive interest", "rent or buy in KL".
 
 **Rules for a series**
 - **[Suggestion]** Every part makes sense alone, because most people will meet part 2 first. Recap in one line, 3 seconds at most.
@@ -261,7 +286,7 @@ Round and number in the cycle (see NEXT_10.md):
 Type and look: project = paper collage / property fact = flat cartoon with the hornbill / real story = hand-painted
 Series and part, if any:
 
-1. Check the calendar, SERIES.md and all branches for the same topic.
+1. Check the calendar, SERIES.md and all branches for the same topic. Follow the five rules at the top of section 3.
 2. Research it, write the draft with every claim and its source, and put it on the Video scripts page. Stop there.
 3. After I approve it on that page: build it with my changes. Voice, word timings, picture, music, captions.
 4. Do every check in section 9 and write SCRIPT.md and REVIEW.md.
