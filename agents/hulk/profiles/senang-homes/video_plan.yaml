@@ -751,7 +751,8 @@ calendar:
        note: "10-film cycle, round 1 film 5; paper collage, our own tune, English Kokoro voice, 48 s seamless loop, comment CONLAY (own Zernio reply since 2027-01-02) + follow CTA; owner approved the script on the adminaccess page 2027-01-02; the film never gives the developer's reason for the heater, a temperature or a floor; no prices; posts the day after the Conlay station film and mentions it; before it posts: check that our page still says heated infinity pool and that homes are still on sale", status: ready}
     - {date: 2027-04-29, slug: crystal-wall-behind-kl, type: education, angle: curiosity-loop,
        title: "There is a wall of crystal behind KL", object: "a hornbill flying along the quartz ridge",
-       note: "day held for the 10-film cycle (owner, 2026-12-27: fill empty slots, move nothing); round 1 film 7, property fact, flat cartoon led by the hornbill; plan in videos/NEXT_10.md", status: planned}
+       project: videos/crystal-wall-behind-kl,
+       note: "10-film cycle, round 1; flat cartoon led by the hornbill, English Kokoro voice, 48 s seamless loop, follow CTA (no comment keyword); owner approved the script on the adminaccess page 2027-01-02; 300 lots, 1924, farmland and the 2021 fine were read in search results only; no owner, lot number or amount is named; two searches on 2027-01-02 found no later news about the swap: LOOK AGAIN BEFORE IT POSTS; posts the day before the Hana Hills film", status: ready}
     - {date: 2027-04-30, slug: hana-hills-long-neighbour, type: property, angle: curiosity-loop,
        title: "Your neighbour is 14 kilometres long", object: "a condo beside a very long neighbour",
        sheet_projects: ["Hana Hills"],

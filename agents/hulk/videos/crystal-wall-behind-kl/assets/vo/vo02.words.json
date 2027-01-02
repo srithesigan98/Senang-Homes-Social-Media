@@ -1,0 +1,92 @@
+[
+ {
+  "id": "w0",
+  "text": "It's",
+  "start": 0.02,
+  "end": 0.2
+ },
+ {
+  "id": "w1",
+  "text": "quartz.",
+  "start": 0.2,
+  "end": 0.56
+ },
+ {
+  "id": "w2",
+  "text": "The",
+  "start": 0.74,
+  "end": 0.891
+ },
+ {
+  "id": "w3",
+  "text": "stuff",
+  "start": 0.891,
+  "end": 1.143
+ },
+ {
+  "id": "w4",
+  "text": "in",
+  "start": 1.143,
+  "end": 1.295
+ },
+ {
+  "id": "w5",
+  "text": "kitchen",
+  "start": 1.295,
+  "end": 1.647
+ },
+ {
+  "id": "w6",
+  "text": "tops.",
+  "start": 1.647,
+  "end": 1.95
+ },
+ {
+  "id": "w7",
+  "text": "Only",
+  "start": 2.22,
+  "end": 2.53
+ },
+ {
+  "id": "w8",
+  "text": "this",
+  "start": 2.53,
+  "end": 2.737
+ },
+ {
+  "id": "w9",
+  "text": "piece",
+  "start": 2.737,
+  "end": 2.995
+ },
+ {
+  "id": "w10",
+  "text": "is",
+  "start": 2.995,
+  "end": 3.15
+ },
+ {
+  "id": "w11",
+  "text": "about",
+  "start": 3.15,
+  "end": 3.46
+ },
+ {
+  "id": "w12",
+  "text": "fourteen",
+  "start": 3.46,
+  "end": 3.925
+ },
+ {
+  "id": "w13",
+  "text": "kilometres",
+  "start": 3.925,
+  "end": 4.493
+ },
+ {
+  "id": "w14",
+  "text": "long.",
+  "start": 4.493,
+  "end": 4.7
+ }
+]
