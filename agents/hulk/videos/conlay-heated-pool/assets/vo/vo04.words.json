@@ -1,0 +1,56 @@
+[
+ {
+  "id": "w0",
+  "text": "Four",
+  "start": 0.04,
+  "end": 0.133
+ },
+ {
+  "id": "w1",
+  "text": "hundred",
+  "start": 0.133,
+  "end": 0.281
+ },
+ {
+  "id": "w2",
+  "text": "and",
+  "start": 0.281,
+  "end": 0.355
+ },
+ {
+  "id": "w3",
+  "text": "ninety",
+  "start": 0.355,
+  "end": 0.485
+ },
+ {
+  "id": "w4",
+  "text": "one",
+  "start": 0.485,
+  "end": 0.559
+ },
+ {
+  "id": "w5",
+  "text": "homes.",
+  "start": 0.559,
+  "end": 0.67
+ },
+ {
+  "id": "w6",
+  "text": "Somebody's",
+  "start": 0.82,
+  "end": 1.567
+ },
+ {
+  "id": "w7",
+  "text": "auntie,",
+  "start": 1.567,
+  "end": 1.94
+ },
+ {
+  "id": "w8",
+  "text": "maybe?",
+  "start": 2.21,
+  "end": 3.58
+ }
+]

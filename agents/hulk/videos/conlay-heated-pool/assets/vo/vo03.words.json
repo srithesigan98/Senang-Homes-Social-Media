@@ -1,0 +1,62 @@
+[
+ {
+  "id": "w0",
+  "text": "So",
+  "start": 0.04,
+  "end": 0.259
+ },
+ {
+  "id": "w1",
+  "text": "who",
+  "start": 0.259,
+  "end": 0.478
+ },
+ {
+  "id": "w2",
+  "text": "is",
+  "start": 0.478,
+  "end": 0.642
+ },
+ {
+  "id": "w3",
+  "text": "cold?",
+  "start": 0.642,
+  "end": 0.97
+ },
+ {
+  "id": "w4",
+  "text": "Let's",
+  "start": 1.22,
+  "end": 1.499
+ },
+ {
+  "id": "w5",
+  "text": "ask",
+  "start": 1.499,
+  "end": 1.723
+ },
+ {
+  "id": "w6",
+  "text": "around,",
+  "start": 1.723,
+  "end": 2.114
+ },
+ {
+  "id": "w7",
+  "text": "at",
+  "start": 2.114,
+  "end": 2.281
+ },
+ {
+  "id": "w8",
+  "text": "The",
+  "start": 2.281,
+  "end": 2.449
+ },
+ {
+  "id": "w9",
+  "text": "Conlay.",
+  "start": 2.449,
+  "end": 2.84
+ }
+]

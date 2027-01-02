@@ -1,0 +1,104 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.197
+ },
+ {
+  "id": "w1",
+  "text": "station",
+  "start": 0.197,
+  "end": 0.642
+ },
+ {
+  "id": "w2",
+  "text": "with",
+  "start": 0.642,
+  "end": 0.864
+ },
+ {
+  "id": "w3",
+  "text": "the",
+  "start": 0.864,
+  "end": 1.031
+ },
+ {
+  "id": "w4",
+  "text": "moustache?",
+  "start": 1.031,
+  "end": 1.42
+ },
+ {
+  "id": "w5",
+  "text": "It's",
+  "start": 1.68,
+  "end": 1.888
+ },
+ {
+  "id": "w6",
+  "text": "only",
+  "start": 1.888,
+  "end": 2.2
+ },
+ {
+  "id": "w7",
+  "text": "three",
+  "start": 2.2,
+  "end": 2.46
+ },
+ {
+  "id": "w8",
+  "text": "hundred",
+  "start": 2.46,
+  "end": 2.876
+ },
+ {
+  "id": "w9",
+  "text": "metres",
+  "start": 2.876,
+  "end": 3.24
+ },
+ {
+  "id": "w10",
+  "text": "away.",
+  "start": 3.24,
+  "end": 3.5
+ },
+ {
+  "id": "w11",
+  "text": "But",
+  "start": 3.8,
+  "end": 4.035
+ },
+ {
+  "id": "w12",
+  "text": "no,",
+  "start": 4.035,
+  "end": 4.27
+ },
+ {
+  "id": "w13",
+  "text": "it",
+  "start": 4.41,
+  "end": 4.536
+ },
+ {
+  "id": "w14",
+  "text": "has",
+  "start": 4.536,
+  "end": 4.705
+ },
+ {
+  "id": "w15",
+  "text": "a",
+  "start": 4.705,
+  "end": 4.831
+ },
+ {
+  "id": "w16",
+  "text": "cap.",
+  "start": 4.831,
+  "end": 5.0
+ }
+]

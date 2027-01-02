@@ -1,0 +1,68 @@
+[
+ {
+  "id": "w0",
+  "text": "The",
+  "start": 0.03,
+  "end": 0.215
+ },
+ {
+  "id": "w1",
+  "text": "concierge?",
+  "start": 0.215,
+  "end": 0.83
+ },
+ {
+  "id": "w2",
+  "text": "No.",
+  "start": 1.09,
+  "end": 1.42
+ },
+ {
+  "id": "w3",
+  "text": "The",
+  "start": 1.59,
+  "end": 1.745
+ },
+ {
+  "id": "w4",
+  "text": "concierge",
+  "start": 1.745,
+  "end": 2.261
+ },
+ {
+  "id": "w5",
+  "text": "is",
+  "start": 2.261,
+  "end": 2.415
+ },
+ {
+  "id": "w6",
+  "text": "in",
+  "start": 2.415,
+  "end": 2.57
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 2.57,
+  "end": 2.725
+ },
+ {
+  "id": "w8",
+  "text": "suit,",
+  "start": 2.725,
+  "end": 2.983
+ },
+ {
+  "id": "w9",
+  "text": "and",
+  "start": 2.983,
+  "end": 3.189
+ },
+ {
+  "id": "w10",
+  "text": "melting.",
+  "start": 3.189,
+  "end": 3.55
+ }
+]
